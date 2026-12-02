@@ -92,6 +92,20 @@
     ? '<div class="panel itin-panel"><h3>行程流程</h3><ol class="tl">' + p.itinerary.map(function(s){ return '<li><span class="tl-phase">' + JW.esc(s.phase) + '</span><span class="tl-text">' + JW.esc(s.text) + '</span></li>'; }).join('') + '</ol></div>'
     : '';
 
+  var reviewsHTML = '';
+  if (p.reviews && p.reviews.length) {
+    var reviewCard = function(r){
+      return '<article class="review-card">' +
+        '<div class="review-top">' + JW.starsHTML(r.stars) + '<span class="review-date">' + JW.esc(r.date) + '</span></div>' +
+        '<p class="review-text">' + JW.esc(r.text) + '</p>' +
+        '<div class="review-who"><b>' + JW.esc(r.name) + '</b><span> · ' + JW.esc(r.place) + '</span></div>' +
+      '</article>';
+    };
+    var reviewSet = p.reviews.map(reviewCard).join('');
+    reviewsHTML = '<div class="reviews"><div class="sec-head"><div class="kicker">游客反馈</div><h3>最新出行评价</h3></div>' +
+      '<div class="reviews-mask"><div class="reviews-track" aria-label="游客评价滚动列表">' + reviewSet + reviewSet + '</div></div></div>';
+  }
+
   root.innerHTML =
     '<nav style="font-size:12.5px;color:var(--slate-soft);margin-bottom:18px;"><a href="index.html">首页</a> · <a href="catalog.html">目的地</a> · <a href="catalog.html?region=' + encodeURIComponent(p.region) + '">' + JW.esc(p.region) + '</a></nav>' +
     '<div class="detail">' +
@@ -117,7 +131,8 @@
       '<div class="panel"><h3>费用不含</h3><ul class="fact-list">' + excl + '</ul></div>' +
     '</div>' +
     (p.note ? '<div class="note-box"><b>出行须知：</b> ' + JW.esc(p.note) + '</div>' : '') +
-    itinHTML;
+    itinHTML +
+    reviewsHTML;
 
   /* 相关推荐：同目的地优先，再看同人群、同品类，排除自身，最多 3 条 */
   var rels = P.filter(function(x){ return x.id !== p.id; })
