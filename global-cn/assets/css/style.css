@@ -278,3 +278,23 @@ img{max-width:100%;display:block;}
   .topbar{position:relative;}
   .hero--full{min-height:auto;}
 }
+
+/* ---------- 游客评价滚动墙 ---------- */
+.reviews{margin-top:34px;}
+.reviews-mask{overflow:hidden;padding-bottom:10px;}
+.reviews-track{display:flex;gap:16px;width:max-content;animation:reviews-scroll 40s linear infinite;}
+.reviews-mask:hover .reviews-track{animation-play-state:paused;}
+.review-card{flex:0 0 300px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 16px;box-shadow:var(--shadow);}
+.review-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;}
+.review-date{font-size:11.5px;color:var(--slate-soft);}
+.review-text{font-size:13.5px;color:var(--slate);line-height:1.75;min-height:72px;}
+.review-who{margin-top:12px;font-size:13px;color:var(--ink);}
+.review-who span{color:var(--slate-soft);font-size:12px;}
+@keyframes reviews-scroll{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+@media (max-width:600px){
+  .review-card{flex:0 0 260px;}
+  .review-text{min-height:0;}
+}
+@media (prefers-reduced-motion: reduce){
+  .reviews-track{animation:none;flex-wrap:wrap;width:100%;}
+}
