@@ -273,7 +273,8 @@
         '<h2>' + (g.org ? JW.esc(g.country) : JW.esc(g.country) + ' · ' + JW.esc(g.city)) + '</h2>' +
         '<span class="geo-count">共 ' + g.items.length + ' 项</span></div>';
       MODULES.forEach(function(m){
-        var items = g.items.filter(function(x){ return m.keys.indexOf(x.cat) >= 0; });
+        var items = g.items.filter(function(x){ return m.keys.indexOf(x.cat) >= 0; })
+          .slice().sort(function(a,b){ return (b.featured ? 1 : 0) - (a.featured ? 1 : 0); });
         if (!items.length) return;
         html += '<div class="cat-module">';
         html += '<div class="cat-module-head"><span class="cm-icon">' + JW.catIcon(m.icon) + '</span>' +
