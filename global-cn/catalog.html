@@ -21,6 +21,7 @@
       <a href="catalog.html" data-nav="destinations">目的地</a>
       <a href="favorites.html" data-nav="favorites" class="fav-link">收藏 <span id="fav-count">0</span></a>
       <a href="planner.html" data-nav="plan">我的行程</a>
+      <a href="business.html" data-nav="business">企业与团队</a>
       <a href="inquiry.html" data-nav="contact">联系我们</a>
     </div>
     <button class="nav-toggle" id="nav-toggle" type="button" aria-label="打开菜单">
@@ -40,6 +41,10 @@
 <section class="section section--paper">
   <div class="wrap">
     <div class="filters">
+      <div class="filters-search">
+        <input id="f-q" type="text" placeholder="搜索目的地、体验、用车、酒店、参访…" aria-label="关键词搜索">
+      </div>
+      <div class="active-bar" id="active-bar"></div>
       <div class="fgroup" data-key="continent">
         <button class="fgroup-head" type="button"><span class="f-title">大洲</span><span class="f-active"></span><span class="f-arrow" aria-hidden="true">▾</span></button>
         <div class="chip-row" id="chips-continent"></div>
@@ -59,10 +64,6 @@
       <div class="fgroup" data-key="age">
         <button class="fgroup-head" type="button"><span class="f-title">适合人群</span><span class="f-active"></span><span class="f-arrow" aria-hidden="true">▾</span></button>
         <div class="chip-row" id="chips-age"></div>
-      </div>
-      <div class="fgroup fgroup--search" data-key="q">
-        <button class="fgroup-head" type="button"><span class="f-title">关键词搜索</span><span class="f-arrow" aria-hidden="true">▾</span></button>
-        <input id="f-q" type="text" placeholder="如：邮轮、雪山、接机、参访">
       </div>
     </div>
     <p class="filter-count" id="filter-count"></p>
@@ -88,7 +89,7 @@
       <div>
         <h4>页面导航</h4>
         <a href="index.html">首页</a> · <a href="catalog.html">目的地</a> · <a href="favorites.html">收藏</a><br>
-        <a href="planner.html">我的行程</a> · <a href="inquiry.html">联系我们</a> · <a href="../index.html">返回主站</a>
+        <a href="planner.html">我的行程</a> · <a href="business.html">企业与团队</a> · <a href="inquiry.html">联系我们</a> · <a href="../index.html">返回主站</a>
       </div>
       <div>
         <h4>联系渠道</h4>
@@ -288,7 +289,45 @@
     root.innerHTML = html;
   }
 
-  function apply(){ syncActive(); render(filtered()); }
+  function clearKey(k){
+    if (k === 'continent'){ state.continent=''; state.country=''; state.city=''; renderGeoRows(); }
+    else if (k === 'country'){ state.country=''; state.city=''; renderGeoRows(); }
+    else if (k === 'city'){ state.city=''; }
+    else if (k === 'cat'){ state.cat=''; }
+    else if (k === 'age'){ state.age=''; }
+    else if (k === 'q'){ q.value=''; }
+    apply();
+  }
+  function clearAll(){
+    state.continent=''; state.country=''; state.city=''; state.cat=''; state.age='';
+    q.value=''; renderGeoRows(); apply();
+  }
+  function renderActiveBar(){
+    var bar = document.getElementById('active-bar');
+    if (!bar) return;
+    var items = [];
+    if (state.continent) items.push({k:'continent', label:'大洲：' + state.continent});
+    if (state.country) items.push({k:'country', label:'国家：' + state.country});
+    if (state.city) items.push({k:'city', label:'城市：' + state.city});
+    if (state.cat){ var m = moduleById[state.cat]; items.push({k:'cat', label:'品类：' + (m ? m.label : state.cat)}); }
+    if (state.age) items.push({k:'age', label:'人群：' + (JW.AGE[state.age] || state.age)});
+    var kw = q.value.trim();
+    if (kw) items.push({k:'q', label:'关键词：' + kw});
+    if (!items.length){ bar.innerHTML=''; return; }
+    var html = '<span class="ab-label">已选：</span>';
+    items.forEach(function(it){
+      html += '<span class="active-chip">' + JW.esc(it.label) + '<button type="button" data-clear="' + it.k + '" aria-label="清除该条件">×</button></span>';
+    });
+    html += '<button type="button" class="clear-all" id="clear-all">清除全部</button>';
+    bar.innerHTML = html;
+    bar.querySelectorAll('[data-clear]').forEach(function(btn){
+      btn.addEventListener('click', function(){ clearKey(btn.getAttribute('data-clear')); });
+    });
+    var ca = bar.querySelector('#clear-all');
+    if (ca) ca.addEventListener('click', clearAll);
+  }
+
+  function apply(){ syncActive(); renderActiveBar(); render(filtered()); }
 
   q.addEventListener('input', apply);
   apply();
