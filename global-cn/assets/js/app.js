@@ -37,6 +37,11 @@
   var FAV_KEY = 'jwcn_favs';
   var PLAN_KEY = 'jwcn_plan';
 
+  /* 价格 / 评价展示审核开关：未完成来源、币种、适用条件、核实日期（评价为真实来源与使用依据）审核前，
+     前端不展示固定价格与客户评价；products.js 内原始 price / reviews 数据保留不删，审核通过后再按条目恢复。 */
+  var PRICE_APPROVED = false;
+  var REVIEWS_APPROVED = false;
+
   /* ---------- 存储 ---------- */
   function readJSON(key, fallback) {
     try { var raw = localStorage.getItem(key); return raw ? JSON.parse(raw) : fallback; }
@@ -83,7 +88,11 @@
   function priceHTML(p) {
     if (!p.price) return '';
     if (p.price.nego) {
-      return '<div class="price"><span class="price-main">面议</span><span class="price-unit">按需定制</span></div>';
+      return '<div class="price"><span class="price-main">价格面议</span><span class="price-unit">按需定制</span></div>';
+    }
+    /* 价格未完成来源 / 币种 / 适用条件 / 核实日期审核前，不展示固定起价与区间，统一需询价 */
+    if (!PRICE_APPROVED) {
+      return '<div class="price"><span class="price-main">需询价</span><span class="price-unit">按需定制报价</span></div>';
     }
     var rng = (p.price.range || '').trim();
     var rngHTML = rng ? '<span class="price-range">' + (p.price.fixed === 0 ? esc(rng) : '常规区间：' + esc(rng)) + '</span>' : '';
@@ -118,9 +127,11 @@
     opts = opts || {};
     var fav = isFav(p.id);
     var badge = p.standalone ? '<span class="tag tag--plain">单独购票/咨询</span>' : '';
+    var showStars = (REVIEWS_APPROVED && p.reviews && p.reviews.length) ? starsHTML(p.tags.stars) : '';
     var mediaInner = p.img
       ? '<img src="' + esc(p.img) + '" alt="' + esc(p.name) + '" loading="lazy">'
       : '<span class="media-icon">' + catIcon(p.cat) + '</span>';
+    var place = [p.country, p.city].filter(Boolean).join(' · ');
     return '<article class="card prod" data-id="' + esc(p.id) + '">' +
       '<a class="media ph--' + p.cat + (p.img ? ' has-img' : '') + '" href="product.html?id=' + esc(p.id) + '">' +
         mediaInner +
@@ -128,8 +139,9 @@
         '<span class="media-cat">' + esc((CAT[p.cat] || CAT.other).label) + '</span>' +
       '</a>' +
       '<div class="body">' +
-        '<div class="row-top">' + starsHTML(p.tags.stars) + badge + '</div>' +
+        '<div class="row-top">' + showStars + badge + '</div>' +
         '<h3><a href="product.html?id=' + esc(p.id) + '">' + esc(p.name) + '</a></h3>' +
+        '<div class="card-place">' + esc(place) + '</div>' +
         metaHTML(p) +
         '<p class="desc">' + esc(p.desc.length > 92 ? p.desc.slice(0, 92) + '…' : p.desc) + '</p>' +
         priceHTML(p) +
@@ -251,6 +263,7 @@
     getPlan: getPlan, savePlan: savePlan, defaultPlan: defaultPlan,
     conflictOnDay: conflictOnDay, planSummary: planSummary,
     cardHTML: cardHTML, renderCards: renderCards, priceHTML: priceHTML,
-    starsHTML: starsHTML, metaHTML: metaHTML, catIcon: catIcon, updateFavBadge: updateFavBadge
+    starsHTML: starsHTML, metaHTML: metaHTML, catIcon: catIcon, updateFavBadge: updateFavBadge,
+    PRICE_APPROVED: PRICE_APPROVED, REVIEWS_APPROVED: REVIEWS_APPROVED
   };
 })();
