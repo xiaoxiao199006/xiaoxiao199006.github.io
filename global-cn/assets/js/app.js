@@ -28,6 +28,49 @@
     allday: '全天', flexible: '灵活', night: '夜间'
   };
 
+  /* 主题 / 场景分流（原型层映射；不改动产品数据结构，后续可在 A 库补正式 theme 字段） */
+  var THEMES = [
+    { key: 'family',  label: '亲子家庭',   desc: '节奏宽松、适合带娃的城市与自然线路。', orange: false },
+    { key: 'couple',  label: '蜜月好友',   desc: '情侣出行、好友结伴的慢节奏与浪漫安排。', orange: false },
+    { key: 'city',    label: '城市人文',   desc: '古城、街区、博物馆与地标的人文漫步。', orange: false },
+    { key: 'nature',  label: '自然野奢',   desc: '雨林、火山、峡湾、冰川与旷野风光。', orange: false },
+    { key: 'polar',   label: '极地探险',   desc: '南极半岛、极地邮轮与冰原探险项目。', orange: true },
+    { key: 'island',  label: '邮轮海岛',   desc: '海岛、海滨与邮轮航线体验。', orange: true },
+    { key: 'food',    label: '美食文化',   desc: '当地料理、市集与饮食文化体验。', orange: true },
+    { key: 'business',label: '会展商务顺访', desc: '参展参会间隙的景点、用车与商务接待。', orange: false },
+    { key: 'univ',    label: '校队交流参访', desc: '院校校园拜访、交流与赛事城市顺访。', orange: false }
+  ];
+
+  var THEME_KW = {
+    city:    ['古城','市区','城市','博物馆','地标','教堂','寺庙','塔','广场','历史','文化','街区','老城','宫殿','城堡','纪念碑','街','观景'],
+    nature:  ['雨林','火山','山','峡湾','冰川','沙漠','草原','森林','高原','瀑布','湖','自然','风光','公园','峡谷','丛林','丛林','雪山','原野','瀑布','观鸟'],
+    island:  ['邮轮','海岛','海滩','坎昆','加勒比','岛','海滨','沙滩','海岸','游艇','海湾'],
+    food:    ['美食','餐','料理','市集','小吃','葡萄酒','咖啡','饮食','美食节','餐厅','风味','品鉴']
+  };
+
+  function themeText(p){
+    return [p.name, p.desc, p.city, p.country, p.cat].join(' ').toLowerCase();
+  }
+  function hasKw(p, list){
+    var t = themeText(p);
+    for (var i = 0; i < list.length; i++) if (t.indexOf(list[i].toLowerCase()) > -1) return true;
+    return false;
+  }
+  function matchTheme(p, key){
+    switch (key) {
+      case 'family':   return (p.tags && p.tags.age) === 'family';
+      case 'couple':   return (p.tags && p.tags.age) === 'couple';
+      case 'business':return (p.tags && p.tags.age) === 'business' || p.cat === 'corp';
+      case 'univ':     return p.cat === 'univ';
+      case 'polar':    return p.continent === '南极';
+      case 'city':     return p.cat === 'attraction' && hasKw(p, THEME_KW.city);
+      case 'nature':   return p.cat === 'attraction' && hasKw(p, THEME_KW.nature);
+      case 'island':   return hasKw(p, THEME_KW.island);
+      case 'food':     return hasKw(p, THEME_KW.food);
+      default: return true;
+    }
+  }
+
   var CONTACT = {
     wechat: '微信 / 电话：+86 199 1883 8887',
     whatsapp: 'WhatsApp：+86 151 1645 6929',
@@ -258,7 +301,8 @@
 
   /* ---------- 对外暴露 ---------- */
   window.JW = {
-    CAT: CAT, AGE: AGE, SLOT: SLOT, CONTACT: CONTACT,
+    CAT: CAT, AGE: AGE, SLOT: SLOT, CONTACT: CONTACT, THEMES: THEMES,
+    matchTheme: matchTheme,
     byId: byId, esc: esc, getFavs: getFavs, isFav: isFav, toggleFav: toggleFav,
     getPlan: getPlan, savePlan: savePlan, defaultPlan: defaultPlan,
     conflictOnDay: conflictOnDay, planSummary: planSummary,
