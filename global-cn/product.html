@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>产品详情 · 经纬易行全球行程定制</title>
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@500;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css?v=20261207">
 </head>
 <body data-page="destinations">
 
@@ -65,8 +65,8 @@
   </div>
 </footer>
 
-<script src="assets/js/products.js"></script>
-<script src="assets/js/app.js"></script>
+<script src="assets/js/products.js?v=20261207"></script>
+<script src="assets/js/app.js?v=20261207"></script>
 <script>
 (function(){
   var P = window.PRODUCTS, JW = window.JW;
@@ -113,6 +113,7 @@
       '<div class="side">' +
         '<div>' + ((JW.REVIEWS_APPROVED && p.reviews && p.reviews.length) ? JW.starsHTML(p.tags.stars) : '') + (p.standalone ? ' <span class="tag tag--plain">仅门票/咨询</span>' : '') + '</div>' +
         '<h1>' + JW.esc(p.name) + '</h1>' +
+        (p.cat === 'cruise' && p.op ? '<div style="color:var(--slate);font-size:14px;margin-top:6px;">' + JW.esc(p.op) + (p.ship ? ' · ' + JW.esc(p.ship) : '') + '</div>' : '') +
         JW.metaHTML(p) +
         '<p style="margin-top:14px;">' + JW.esc(p.desc) + '</p>' +
         '<div class="panel" style="margin-top:16px;">' + JW.priceHTML(p) + '</div>' +
