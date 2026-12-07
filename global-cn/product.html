@@ -85,6 +85,21 @@
   var incl = (p.included || []).map(function(x){ return '<li>' + JW.esc(x) + '</li>'; }).join('');
   var excl = (p.excluded || []).map(function(x){ return '<li>' + JW.esc(x) + '</li>'; }).join('');
 
+  var cabinRows = (p.cabins || []).map(function(c){
+    var area = c.area ? c.area + '㎡' : '—';
+    var bed = c.bed || '—';
+    var guests = c.guests ? c.guests + '人' : '—';
+    var price = c.cny ? JW.fmtCny(c.cny) : '详询';
+    var avail = (c.avail != null && c.avail > 0) ? '剩 ' + c.avail + ' 间' : ((c.total != null && c.total > 0) ? '余位详询' : '详询');
+    return '<tr><td class="cabin-name">' + JW.esc(c.name || '—') + '</td><td>' + JW.esc(c.deck || '—') + '</td><td>' + area + '</td><td class="cabin-bed">' + JW.esc(bed) + '</td><td>' + guests + '</td><td class="cabin-price">' + price + '</td><td>' + avail + '</td></tr>';
+  }).join('');
+  var cabinHTML = (p.cabins && p.cabins.length)
+    ? '<div class="panel cabin-panel"><h3>舱位与参考价</h3><div class="table-wrap"><table class="cabin-table">' +
+      '<thead><tr><th>舱型</th><th>甲板</th><th>面积</th><th>床位</th><th>入住</th><th>参考价</th><th>余位</th></tr></thead>' +
+      '<tbody>' + cabinRows + '</tbody></table></div>' +
+      '<p class="price-note">价格可能受出发日期、舱位数量等其他因素波动，具体以详询为准。</p></div>'
+    : '';
+
   var galleryHTML = p.img
     ? '<div class="gallery"><img src="' + JW.esc(p.img) + '" alt="' + JW.esc(p.name) + '"></div>'
     : '<div class="gallery ph--' + p.cat + '"><div class="ph"><span class="media-icon">' + JW.catIcon(p.cat) + '</span><div class="media-city">' + JW.esc(p.city) + '</div><div class="media-cat">' + JW.esc(JW.CAT[p.cat].label) + '</div></div></div>';
@@ -131,6 +146,7 @@
       '<div class="panel"><h3>费用包含</h3><ul class="fact-list">' + incl + '</ul></div>' +
       '<div class="panel"><h3>费用不含</h3><ul class="fact-list">' + excl + '</ul></div>' +
     '</div>' +
+    cabinHTML +
     (p.note ? '<div class="note-box"><b>出行须知：</b> ' + JW.esc(p.note) + '</div>' : '') +
     (p.guide ? '<div class="panel guide-panel"><h3>景点攻略</h3><ul class="fact-list">' +
       '<li><b>位置：</b>' + JW.esc(p.guide.location) + '</li>' +
