@@ -214,9 +214,172 @@
     return imgs.slice(0, 6);
   }
 
-  /* ---------- 内核短名：仅取数据中逐条拟定的 short 字段；未补前沿用原名 ---------- */
+  /* ---------- 内核短名：映射表优先，数据 short 次之，未命中沿用原名 ---------- */
+  var SHORT_NAME = {
+    'ANT-004': '南极奇观：从乌斯怀亚出发的往返',
+    'ANT-005': '智利峡湾、南极、南乔治亚岛与福克兰群岛',
+    'ANT-007': '南极洲、南乔治亚与福克兰群岛',
+    'ANT-008': '终极南乔治亚、福克兰群岛及南极半岛',
+    'ANT-009': '追寻沙克尔顿的足迹',
+    'ANT-010': '南极 · 大本营',
+    'ANT-011': '福克兰群岛 · 南乔治亚岛 · 南极半岛',
+    'ANT-013': '威德尔海 · 寻觅帝企鹅之旅，含直升机',
+    'ANT-014': '巴塔哥尼亚探险与南极洲威德尔海',
+    'ANT-016': '德雷克飞行与航行',
+    'ANT-017': '威德尔海与南极洲',
+    'ANT-018': '韦德尔海 · 大本营',
+    'ANT-021': '南极探险者',
+    'ANT-026': '威廉姆斯港往返',
+    'ANT-027': '南极半岛奥德赛',
+    'ANT-029': '福克兰群岛 · 南乔治亚岛',
+    'ANT-030': '威廉姆斯港往返',
+    'ANT-031': '探险南极：威德尔海深度之旅圣诞航行',
+    'ANT-032': '罗斯海奥德赛',
+    'ANT-033': '南极直飞：飞越德雷克海峡',
+    'ANT-037': '南极探险家：探索第七大陆',
+    'ANT-038': '南极探险家：探索第七大陆',
+    'ANT-040': '南极圣诞',
+    'ANT-043': '从海角到海角的南极探险圣诞巡航',
+    'ANT-044': '威廉姆斯港往返',
+    'ANT-045': '福克兰群岛、南乔治亚岛与南极圈延展',
+    'ANT-047': '跨越南极圈的新年',
+    'ANT-048': '南极 · 探索与学习',
+    'ANT-049': '福克兰群岛 · 南乔治亚 · 南极洲',
+    'ANT-051': '穿越南极圈',
+    'ANT-052': '南极深度',
+    'ANT-053': '南极跨年',
+    'ANT-056': '南极洲 · 探险与学习 · 长距离远足',
+    'ANT-060': '经典南极',
+    'ANT-063': '南极、福克兰群岛与南乔治亚往返',
+    'ANT-064': '南极野生动物',
+    'ANT-066': '史诗南极：穿越第七大陆',
+    'ANT-072': '南极半岛：探险家的远征',
+    'ANT-075': '别林斯高晋海 · 彼得一世岛',
+    'ANT-077': '巴塔哥尼亚 · 福克兰群岛',
+    'ANT-079': '南极：白色大陆',
+    'ANT-081': '南极洲、阿根廷和巴西精华',
+    'ANT-085': '南极探险：野生动物世界深度版',
+    'ANT-086': '斯科特与沙克尔顿的南极 · 罗斯海',
+    'ANT-091': '巴塔哥尼亚与南极奇观',
+    'ANT-097': '南极、阿根廷与巴西精华',
+    'ANT-098': '遥远的威德尔海探索者 · 含直升机',
+    'ANT-100': '极南之地的企鹅：福克兰群岛、南乔治亚与南极洲',
+    'ANT-102': '远征南极洲：南极圈深度',
+    'ANT-103': '福克兰群岛 · 南乔治亚岛',
+    'ANT-106': '南极洲与巴塔哥尼亚',
+    'ANT-109': '南极女性探险：飞越德雷克海峡',
+    'ANT-110': '南方大环线',
+    'ANT-111': '南极半岛：探险家的探索',
+    'ANT-112': '从斯科舍弧到富有传奇色彩的西班牙海岸',
+    'ANT-113': '斯科舍弧、加那利群岛与西班牙',
+    'ANT-114': '终极南极洲、福克兰群岛与南乔治亚',
+    'ANT-115': '野性南极 · 威德尔海',
+    'ANT-116': '南极 · 威德尔海探索者',
+    'ANT-117': '史诗南极、福克兰群岛及南乔治亚岛',
+    'ANT-118': '南极特快',
+    'ANT-122': '南极 · 极圈',
+    'ANT-123': '南极三岛季末远征',
+    'ANT-124': '南极洲与南乔治亚空中',
+    'ANT-125': '南极 · 观鲸探索与学习',
+    'ANT-126': '南乔治亚、福克兰群岛与南极奥德赛',
+    'ANT-129': '南极野生动物',
+    'ANT-130': '南极 · 象岛 · 威德尔海 · 极圈',
+    'ANT-132': '南极与福克兰群岛',
+    'ANT-133': '巴塔哥尼亚精华',
+    'ANT-134': '福克兰群岛、南美洲、加那利群岛与西班牙',
+    'ANT-135': '福克兰群岛至法国',
+    'ANT-136': '福克兰群岛荒野与南美',
+    'ANT-137': '巴塔哥尼亚与狂野大西洋：福克兰群岛',
+    'ANT-138': '南极洲 · 观鲸',
+    'ANT-140': '大西洋奥德赛，含南极半岛至佛得角',
+    'ANT-141': '大西洋奥德赛不含南极半岛',
+    'ANT-142': '大西洋奥德赛不含南极半岛至佛得角',
+    'ANT-143': '宏大探险之旅：极地到极地',
+    'ANT-144': '宏大探险之旅：从北极到南极',
+    'ANT-145': '加勒比海、南美洲与斯科舍弧',
+    'ANT-146': '福克兰群岛马尔维纳斯与南乔治亚岛',
+    'ANT-147': '南美探险之旅：斯科舍弧',
+    'ANT-149': '福克兰群岛与南乔治亚岛：野生动物冒险',
+    'ANT-150': '南大洋精华',
+    'ANT-152': '南乔治亚岛与南极半岛：企鹅探索',
+    'ANT-156': '南极 · 探索与学习',
+    'ANT-157': '福克兰群岛 · 南乔治亚岛与南极半岛',
+    'ANT-160': '南极洲 · 帝企鹅与雪丘岛 · 直升机',
+    'ANT-166': '南极特快',
+    'ANT-170': '南极半岛探险邮轮之旅含南设得兰群岛',
+    'ANT-171': '福克兰群岛 · 南乔治亚岛与南极洲',
+    'ANT-173': '南极大本营 · 终极活动探险',
+    'ANT-176': '跨越南极圈 · 夏尔科航迹',
+    'ANT-177': '南极精神',
+    'ANT-181': '南极洲探索之旅：威德尔海强化版，圣诞航次',
+    'ANT-182': '史诗般的南极三岛远征',
+    'ANT-185': '越过南极圈 · 圣诞与新年航程',
+    'ANT-191': '海角至海角环球邮轮之旅',
+    'ANT-192': '南美洲、南极洲、南大西洋与非洲',
+    'ANT-193': '海角至海角环球航行：迈阿密至里斯本',
+    'ANT-194': '巴拿马运河、智利峡湾、南极与福克兰群岛',
+    'ANT-197': '巴塔哥尼亚与南极洲奇观',
+    'ANT-200': '从乌斯怀亚往返的南极',
+    'ANT-202': '南极探险：南极圈深度探索',
+    'ANT-203': '南极洲半环航探索之旅：极少人完成的航线',
+    'ANT-204': '利马卡亚俄至布宜诺斯艾利斯',
+    'ANT-209': '穿越两大洲之间的未探索东南极洲',
+    'ANT-210': '南极 · 威德尔海探索者',
+    'ANT-211': '探秘南极鲸鱼季',
+    'ANT-212': '野性南极：威德尔海',
+    'ANT-213': '威德尔海大本营 · 活动探险',
+    'ANT-214': '福克兰群岛 · 南乔治亚',
+    'ANT-215': '威廉姆斯港往返',
+    'ANT-216': '南极 · 象岛、威德尔海、南极圈',
+    'ANT-220': '威廉姆斯港至达喀尔',
+    'ANT-221': '威廉姆斯港至特马（阿克拉）',
+    'ANT-222': '南极洲 · 观鲸',
+    'ANT-223': '南极洲与南极圈 · 深入南方探索',
+    'ANT-224': '南极洲 · 穿越南极圈 · 观鲸',
+    'ANT-225': '南极洲、南乔治亚、中大西洋群岛与西班牙',
+    'ANT-226': '南方壮丽航道',
+    'ANT-227': '大西洋奥德赛，含南极半岛至圣赫勒拿岛',
+    'ANT-229': '史诗大西洋',
+    'ANT-230': '史诗大西洋：从南乔治亚到不列颠群岛',
+    'ANT-231': '南乔治亚岛、中大西洋群岛及马德拉',
+    'ANT-232': '大西洋中部群岛、格陵兰与拉布拉多海岸',
+    'ANT-233': '荒野岛屿探索：从南乔治亚岛到爱尔兰',
+    'ANT-234': '斯科舍弧探险与加那利群岛跨越',
+    'ANT-236': '南极洲与福克兰群岛',
+    'ANT-238': '福克兰群岛',
+    'ANT-239': '宏大探险：从极地到极地',
+    'ANT-240': '南美洲与斯科舍弧',
+    'ANT-241': '帕皮提至威廉姆斯港',
+    'ANT-243': '威廉姆斯港至乔治王岛',
+    'ANT-244': '斯科舍弧：南极洲、福克兰群岛与南乔治亚岛',
+    'ANT-247': '南极、福克兰群岛、阿根廷与巴西',
+    'ANT-248': '南极、福克兰与南乔治亚',
+    'ANT-250': '瓦尔帕莱索至威廉斯港',
+    'ANT-251': '南方远征：南极洲与马丘比丘',
+    'ANT-252': '南极洲、南乔治亚、阿根廷与巴西',
+    'ANT-253': '南极洲探索之旅：近距离体验精华',
+    'ANT-254': '秘鲁与南极洲的绚丽奇观',
+    'ANT-255': '南极罗斯海、库克山与基督城',
+    'ANT-258': '南极半岛奥德赛',
+    'ANT-260': '南极远征：深度穿越南极圈',
+    'ANT-261': '南极洲与伊瓜苏瀑布之悦',
+    'ANT-262': '南极远征：南乔治亚与南极半岛',
+    'ANT-265': '巴塔哥尼亚冒险，含南极洲、南乔治亚',
+    'ANT-266': '南极远征：智利峡湾世界',
+    'ANT-267': '南极与南美：冰原到热带',
+    'ANT-268': '秘鲁的绚丽奇观及南极圈之外',
+    'ANT-269': '南极半环航：南大洋传奇航线',
+    'ANT-270': '威廉姆斯港往返',
+    'ANT-272': '乔治王岛至威廉姆斯港',
+    'ANT-273': '马丘比丘、亚马逊与南极奇观',
+    'ANT-274': '远征南极：威德尔海',
+    'ANT-276': '从大西洋到南极冰境',
+    'ANT-277': '南极远征：精华深度游',
+    'ANT-278': '南极探险：威德尔海深度探险圣诞航程',
+    'ANT-279': '南极远征：精华深度游 · 圣诞航次'
+    };
   function shortTitle(p) {
-    return p.short ? p.short : p.name;
+    return SHORT_NAME[p.id] || p.short || p.name;
   }
 
   /* ---------- 内核导语：剥掉开头与标题重复的“原名，天数 · 班期。”前缀 ---------- */
@@ -230,44 +393,117 @@
     return d;
   }
 
-  /* ---------- 核心卖点（规则化本土化，后续可按条目细化） ---------- */
+  /* ---------- 核心卖点：结合条目字段与真实包含项，按品类生成 3–5 条 ---------- */
   function highlights(p) {
     var out = [];
+    var inc = p.included || [];
     if (p.cat === 'cruise') {
-      out.push('极地航线深度巡航，覆盖' + (p.zone || '南极海域') + '经典航段');
+      out.push('航线覆盖' + (p.zone || '南极海域') + '，' + (p.durDays || '') + '天极地巡航节奏');
+      if (p.ship) out.push('搭乘 ' + p.ship + ' 探险邮轮出行');
       out.push('冲锋舟巡游与海岸登陆探访，随队探险专家现场讲解');
-      out.push('船上观景休息区与主题分享，适配多日远洋节奏');
-      if (p.ship) out.push('搭乘 ' + p.ship + ' 等探险邮轮出行');
+      inc.slice(0, 2).forEach(function (x) { out.push(x); });
       if (p.season) out.push('集中在 ' + p.season + ' 航季，班期可选');
     } else if (p.cat === 'attraction') {
-      out.push('精选当地地标 / 自然景观，可按时段嵌入主行程');
-      out.push('提供景点背景与到访建议，便于安排游览节奏');
+      inc.slice(0, 3).forEach(function (x) { out.push(x); });
+      out.push('按点位与到访时间安排，便于嵌入主行程');
     } else if (p.cat === 'hotel') {
-      out.push('按行程区位筛选，房型与位置按需匹配');
+      out.push('按行程区位精选酒店，房型与位置按需匹配');
+      inc.slice(0, 2).forEach(function (x) { out.push(x); });
       out.push('可结合连住晚数与同行人数协调安排');
     } else if (p.cat === 'corp' || p.cat === 'univ') {
       out.push('围绕主题安排参访与交流对接，行程灵活可调');
       out.push('可配合团组主题、到访城市与时间窗口定制');
     } else if (p.cat === 'transfer' || p.cat === 'car') {
       out.push('点对点专车接送，时点随航班 / 行程调整');
+      inc.slice(0, 2).forEach(function (x) { out.push(x); });
       out.push('中文对接，行李与多人同行安排协调');
     } else {
       out.push('按需定制，可结合主行程一并协调');
     }
-    return out.slice(0, 5);
+    return out.filter(Boolean).filter(function (v, i, a) { return a.indexOf(v) === i; }).slice(0, 5);
   }
 
-  /* ---------- 行前准备：提前预订 / 适合人群 / 携带物品 ---------- */
+  /* ---------- 行前准备：提前预订 / 适合人群 / 携带物品（按品类与极地区分） ---------- */
   function prepInfo(p) {
     var isPolar = p.continent === '南极' || p.cat === 'cruise';
-    var bookLead = isPolar
-      ? '建议提前 3–6 个月预订，旺季与春节、圣诞航次宜更早锁定。'
-      : '建议提前 2–4 周确认，节假日与热门档期请更早咨询。';
-    var packing = isPolar
-      ? '防风保暖外套、防滑防水鞋、防晒墨镜与高倍防晒；晕船敏感者可备晕船药；证件、签证与旅行保险请提前办妥。'
-      : '舒适步行鞋、防晒与雨具；随身带好证件、常用药品与充电设备。';
+    var bookLead, packing;
+    if (p.cat === 'cruise') {
+      bookLead = '建议提前 3–6 个月预订，旺季与春节、圣诞航次宜更早锁定。';
+      packing = '防风保暖外套、防滑防水鞋、防晒墨镜与高倍防晒；晕船敏感者可备晕船药；证件、签证与旅行保险请提前办妥。';
+    } else if (p.cat === 'hotel') {
+      bookLead = '建议提前 2–4 周确认房态，节假日与展会档期请更早咨询。';
+      packing = '入住前确认房型、早餐与退房时间；身份证件与常用物品随身备好。';
+    } else if (p.cat === 'transfer' || p.cat === 'car') {
+      bookLead = '建议提前 2–7 天预订，注明航班号、人数与行李件数。';
+      packing = '备好身份证件与出行凭证；大件行李提前告知，便于安排车型。';
+    } else if (p.cat === 'corp' || p.cat === 'univ') {
+      bookLead = '建议提前 2–4 周对接，工作日参访与邀请函事项预留办理时间。';
+      packing = '参访证件、名片与团队名单请提前备齐；着装按对接方要求安排。';
+    } else if (isPolar) {
+      bookLead = '建议提前 2–4 周确认，旺季档期请更早咨询。';
+      packing = '防风保暖外套、防滑防水鞋、防晒与墨镜；证件、保险请提前办妥。';
+    } else {
+      bookLead = '建议提前 2–4 周确认，节假日与热门档期请更早咨询。';
+      packing = '舒适步行鞋、防晒与雨具；随身带好证件、常用药品与充电设备。';
+    }
     var audience = (p.guide && p.guide.audience) ? p.guide.audience : '适合对本线路感兴趣的旅行者，具体节奏可按同行人员情况沟通。';
     return { bookLead: bookLead, packing: packing, audience: audience };
+  }
+
+  /* ---------- 项目流程：优先自带 itinerary；其余品类按场景补分段框架 ---------- */
+  function itinerary(p) {
+    if (p.itinerary && p.itinerary.length) return p.itinerary;
+    if (p.cat === 'cruise') {
+      var z = p.zone || '南极半岛';
+      var steps = [
+        { phase: '登船门户', text: '飞抵登船港所在城市，办理行李与登船手续，船上完成安全与行程宣讲。' },
+        { phase: '跨海巡航', text: '穿越海峡与开阔海域，逐步适应船上节奏，参加探险讲座与主题分享。' },
+        { phase: '登陆探访', text: '抵达' + z + '与周边岛屿海域，冲锋舟巡游、海岸登陆，观察冰山、冰川与野生动物。' },
+        { phase: '返程回顾', text: '巡航返程，整理影像与行程记录，抵达门户港后衔接后续交通。' }
+      ];
+      if (/飞越|飞行|快线/.test(z) || /飞行/.test(p.name || '')) {
+        steps[1] = { phase: '飞渡海峡', text: '搭乘包机飞越德雷克海峡，直抵极地站点，减少海上颠簸航程。' };
+      }
+      return steps;
+    }
+    if (p.cat === 'transfer') return [
+      { phase: '接机对接', text: '抵达大厅举牌接机，核对人数、行李件数与车型安排。' },
+      { phase: '点对点送达', text: '私人车辆等候发车，按航班 / 行程时点送达酒店或下一站点。' }
+    ];
+    if (p.cat === 'car') return [
+      { phase: '集合上车', text: '按约定时间地点与用车点位集合，核对行程路线。' },
+      { phase: '行程用车', text: '全天按线路用车衔接各点位，司机等候随行程调整。' },
+      { phase: '送返结束', text: '行程结束后送返指定地点，确认行李物品无遗漏。' }
+    ];
+    if (p.cat === 'hotel') return [
+      { phase: '到店入住', text: '按晚办理入住，确认房型、早餐与后续连住安排。' },
+      { phase: '在店休整', text: '住宿作为行程基地，白天外出活动后返回酒店休息。' },
+      { phase: '退房寄存', text: '退房日按时间交回房卡，行李可寄存后衔接下一程。' }
+    ];
+    if (p.cat === 'other') return [
+      { phase: '咨询确认', text: '沟通需求与时间窗口，确认项目内容与对接方式。' },
+      { phase: '安排对接', text: '按确认结果落实项目安排，随主行程一并协调。' }
+    ];
+    return [];
+  }
+
+  /* ---------- 标准出行提示（本土化，不含供应商名与成本信息） ---------- */
+  function standardNotes(p) {
+    var n = [];
+    if (p.cat === 'cruise') {
+      n.push('单人房附加费、儿童登船年龄限制及舱位余位，以下单时确认结果为准。');
+      n.push('报价未含国际往返机票、港务税、船上小费与旅行保险。');
+      n.push('极地天气与海况可能影响登陆安排，行程顺序以船上探险队长现场安排为准。');
+    } else if (p.cat === 'transfer' || p.cat === 'car') {
+      n.push('请在咨询时提供航班号、人数、行李件数与上下车地点。');
+      n.push('高速通行费、儿童安全座椅与超重行李附加按实际另计。');
+    } else if (p.cat === 'hotel') {
+      n.push('旺季房价浮动较大，房型与早餐最终以酒店确认函为准。');
+      n.push('客房内消费、加床费与城市住宿税不含在本项内。');
+    } else {
+      n.push('请按预约时段确认票务与入场安排；步行较多时建议穿舒适鞋。');
+    }
+    return n;
   }
 
   /* ---------- 分享链接（外网转发，直达项目页） ---------- */
@@ -276,7 +512,8 @@
     return {
       wa: 'https://wa.me/8615116456929?text=' + encodeURIComponent(full),
       copy: url,
-      mailto: 'mailto:wil@jingweiyixing.com?subject=' + encodeURIComponent('咨询：' + p.name) + '&body=' + encodeURIComponent(full)
+      mailto: 'mailto:wil@jingweiyixing.com?subject=' + encodeURIComponent('咨询：' + p.name) + '&body=' + encodeURIComponent(full),
+      qr: 'https://api.qrserver.com/v1/create-qr-code/?size=180x180&margin=8&data=' + encodeURIComponent(url)
     };
   }
 
@@ -286,14 +523,15 @@
     var fav = isFav(p.id);
     var badge = p.standalone ? '<span class="tag tag--plain">单独购票/咨询</span>' : '';
     var showStars = (REVIEWS_APPROVED && p.reviews && p.reviews.length) ? starsHTML(p.tags.stars) : '';
-    var mediaInner = p.img
-      ? '<img src="' + esc(p.img) + '" alt="' + esc(p.name) + '" loading="lazy">'
+    var cover = p.img || (galleryImages(p)[0] || null);
+    var mediaInner = cover
+      ? '<img src="' + esc(cover) + '" alt="' + esc(p.name) + '" loading="lazy">'
       : '<span class="media-icon">' + catIcon(p.cat) + '</span>';
     var place = (p.cat === 'cruise' && p.op)
       ? [p.op, p.ship].filter(Boolean).join(' · ')
       : [p.country, p.city].filter(Boolean).join(' · ');
     return '<article class="card prod" data-id="' + esc(p.id) + '">' +
-      '<a class="media ph--' + p.cat + (p.img ? ' has-img' : '') + '" href="product.html?id=' + esc(p.id) + '">' +
+      '<a class="media ph--' + p.cat + (cover ? ' has-img' : '') + '" href="product.html?id=' + esc(p.id) + '">' +
         mediaInner +
         '<span class="media-city">' + esc(p.city) + '</span>' +
         '<span class="media-cat">' + esc((CAT[p.cat] || CAT.other).label) + '</span>' +
@@ -425,7 +663,7 @@
     conflictOnDay: conflictOnDay, planSummary: planSummary,
     cardHTML: cardHTML, renderCards: renderCards, priceHTML: priceHTML, fmtCny: fmtCny,
     galleryImages: galleryImages, highlights: highlights, prepInfo: prepInfo, shareLinks: shareLinks,
-    shortTitle: shortTitle, leadDesc: leadDesc,
+    shortTitle: shortTitle, leadDesc: leadDesc, itinerary: itinerary, standardNotes: standardNotes,
     starsHTML: starsHTML, metaHTML: metaHTML, catIcon: catIcon, updateFavBadge: updateFavBadge,
     PRICE_APPROVED: PRICE_APPROVED, REVIEWS_APPROVED: REVIEWS_APPROVED
   };
