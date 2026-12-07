@@ -132,14 +132,8 @@
   var hl = JW.highlights(p);
   var hlHTML = '<ul class="hl-list">' + hl.map(function(h){ return '<li>' + JW.esc(h) + '</li>'; }).join('') + '</ul>';
 
-  /* 行程流程：优先已有 itinerary；邮轮补通用分段 */
-  var cruiseSteps = [
-    { phase: '登船门户', text: '飞抵登船港所在城市，办理行李与登船手续，船上完成安全与行程宣讲。' },
-    { phase: '跨海巡航', text: '穿越海峡与开阔海域，逐步适应船上节奏，参加探险讲座与主题分享。' },
-    { phase: '登陆探访', text: '抵达南极半岛与周边岛屿海域，冲锋舟巡游、海岸登陆，观察冰山、冰川与野生动物。' },
-    { phase: '返程回顾', text: '巡航返程，整理影像与行程记录，抵达门户港后衔接后续交通。' }
-  ];
-  var steps = (p.itinerary && p.itinerary.length) ? p.itinerary : (p.cat === 'cruise' ? cruiseSteps : []);
+  /* 行程流程：优先已有 itinerary；其余品类按场景分段（JW.itinerary） */
+  var steps = JW.itinerary(p);
   var itinHTML = steps.length
     ? '<div class="panel itin-panel"><h3>行程流程</h3><ol class="tl">' + steps.map(function(s){ return '<li><span class="tl-phase">' + JW.esc(s.phase) + '</span><span class="tl-text">' + JW.esc(s.text) + '</span></li>'; }).join('') + '</ol></div>'
     : '';
@@ -151,6 +145,14 @@
     '<div class="prep-item"><h4>适合人群</h4><p>' + JW.esc(prep.audience) + '</p></div>' +
     '<div class="prep-item"><h4>携带物品</h4><p>' + JW.esc(prep.packing) + '</p></div>' +
   '</div></div>';
+
+  /* 出行须知：条目须知 + 本土化标准提示（不含供应商名与成本信息） */
+  var noteItems = [];
+  if (p.note) noteItems.push(p.note);
+  JW.standardNotes(p).forEach(function (n) { noteItems.push(n); });
+  var noteHTML = noteItems.length
+    ? '<div class="note-box"><b>出行须知：</b><ul class="note-list">' + noteItems.map(function (x) { return '<li>' + JW.esc(x) + '</li>'; }).join('') + '</ul></div>'
+    : '';
 
   var reviewsHTML = '';
   if (JW.REVIEWS_APPROVED && p.reviews && p.reviews.length) {
@@ -194,6 +196,7 @@
           '<a class="btn-share" href="' + share.wa + '" target="_blank" rel="noopener">WhatsApp 转发</a>' +
           '<a class="btn-share" href="' + share.mailto + '">邮件分享</a>' +
           '<button type="button" class="btn-share" data-share="wechat">微信转发</button>' +
+          '<button type="button" class="btn-share" data-share="qr">二维码</button>' +
         '</div>' +
       '</div>' +
     '</div>' +
@@ -203,7 +206,7 @@
       '<div class="panel"><h3>费用包含</h3><ul class="fact-list">' + incl + '</ul></div>' +
       '<div class="panel"><h3>费用不含</h3><ul class="fact-list">' + excl + '</ul></div>' +
     '</div>' +
-    (p.note ? '<div class="note-box"><b>出行须知：</b> ' + JW.esc(p.note) + '</div>' : '') +
+    noteHTML +
     prepHTML +
     (p.guide ? '<div class="panel guide-panel"><h3>景点攻略</h3><ul class="fact-list">' +
       '<li><b>位置：</b>' + JW.esc(p.guide.location) + '</li>' +
@@ -254,6 +257,12 @@
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(pageURL).then(done).catch(done);
       } else { done(); }
+    } else if (kind === 'qr') {
+      var mask = document.createElement('div');
+      mask.className = 'qr-mask';
+      mask.innerHTML = '<div class="qr-box"><img src="' + JW.esc(share.qr) + '" alt="项目页二维码"><p>扫码打开本项目页面</p><button type="button" class="btn-share qr-close">关闭</button></div>';
+      document.body.appendChild(mask);
+      mask.addEventListener('click', function(ev){ if (ev.target === mask || ev.target.closest('.qr-close')) mask.remove(); });
     }
   });
 
