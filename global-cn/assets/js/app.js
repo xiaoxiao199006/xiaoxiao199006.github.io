@@ -183,6 +183,87 @@
     return '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="' + m.icon + '"/></svg>';
   }
 
+  /* ---------- 图集：按大洲本地素材池派生多图（后续 AI 生图替换 p.gallery） ---------- */
+  var IMG_POOL = {
+    '南极': ['assets/images/commons/antarctica/an02.jpg','assets/images/commons/antarctica/an03.jpg','assets/images/commons/antarctica/an04.jpg','assets/images/commons/antarctica/an05.jpg','assets/images/commons/antarctica/an06.jpg','assets/images/commons/antarctica/an07.jpg','assets/images/commons/antarctica/an08.jpg'],
+    '亚洲': ['assets/images/commons/asia/asia01.jpg','assets/images/commons/asia/asia02.jpg','assets/images/commons/asia/asia03.jpg','assets/images/commons/asia/asia04.jpg','assets/images/commons/asia/asia05.jpg','assets/images/commons/asia/asia06.jpg','assets/images/jp/jp06.jpg'],
+    '欧洲': ['assets/images/commons/europe/eu01.jpg','assets/images/commons/europe/eu02.jpg','assets/images/commons/europe/eu03.jpg','assets/images/commons/europe/eu04.jpg','assets/images/commons/europe/eu05.jpg','assets/images/commons/europe/eu06.jpg','assets/images/commons/europe/eu07.jpg'],
+    '北美': ['assets/images/na/us02.jpg','assets/images/na/us03.jpg','assets/images/na/us06.jpg','assets/images/na/us07.jpg','assets/images/na/us08.jpg','assets/images/na/us09.jpg','assets/images/na/us10.jpg'],
+    '南美': ['assets/images/sa/ar03.jpg','assets/images/sa/br01.jpg','assets/images/sa/cl01.jpg','assets/images/sa/co01.jpg','assets/images/manaus/br03.jpg','assets/images/pe/pe01.jpg','assets/images/sa/br16.jpg'],
+    '非洲': ['assets/images/commons/africa/af01.jpg','assets/images/commons/africa/af02.jpg','assets/images/commons/africa/af03.jpg','assets/images/commons/africa/af04.jpg','assets/images/commons/africa/af05.jpg','assets/images/commons/africa/af06.jpg','assets/images/commons/africa/af07.jpg'],
+    '大洋洲': ['assets/images/commons/oceania/oc01.jpg','assets/images/commons/oceania/oc02.jpg','assets/images/commons/oceania/oc03.jpg','assets/images/commons/oceania/oc04.jpg','assets/images/commons/oceania/oc05.jpg','assets/images/commons/oceania/oc06.jpg','assets/images/au/au02.jpg']
+  };
+
+  function idHash(id) {
+    var h = 0;
+    id = String(id || 'x');
+    for (var i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) >>> 0;
+    return h;
+  }
+
+  function galleryImages(p) {
+    var imgs = [];
+    if (p.gallery && p.gallery.length) imgs = imgs.concat(p.gallery);
+    if (p.img && imgs.indexOf(p.img) < 0) imgs.unshift(p.img);
+    var pool = IMG_POOL[p.continent] || [];
+    var h = idHash(p.id || p.name);
+    for (var i = 0; imgs.length < 3 && i < pool.length; i++) {
+      var c = pool[(h + i) % pool.length];
+      if (imgs.indexOf(c) < 0) imgs.push(c);
+    }
+    return imgs.slice(0, 6);
+  }
+
+  /* ---------- 核心卖点（规则化本土化，后续可按条目细化） ---------- */
+  function highlights(p) {
+    var out = [];
+    if (p.cat === 'cruise') {
+      out.push('极地航线深度巡航，覆盖' + (p.zone || '南极海域') + '经典航段');
+      out.push('冲锋舟巡游与海岸登陆探访，随队探险专家现场讲解');
+      out.push('船上观景休息区与主题分享，适配多日远洋节奏');
+      if (p.ship) out.push('搭乘 ' + p.ship + ' 等探险邮轮出行');
+      if (p.season) out.push('集中在 ' + p.season + ' 航季，班期可选');
+    } else if (p.cat === 'attraction') {
+      out.push('精选当地地标 / 自然景观，可按时段嵌入主行程');
+      out.push('提供景点背景与到访建议，便于安排游览节奏');
+    } else if (p.cat === 'hotel') {
+      out.push('按行程区位筛选，房型与位置按需匹配');
+      out.push('可结合连住晚数与同行人数协调安排');
+    } else if (p.cat === 'corp' || p.cat === 'univ') {
+      out.push('围绕主题安排参访与交流对接，行程灵活可调');
+      out.push('可配合团组主题、到访城市与时间窗口定制');
+    } else if (p.cat === 'transfer' || p.cat === 'car') {
+      out.push('点对点专车接送，时点随航班 / 行程调整');
+      out.push('中文对接，行李与多人同行安排协调');
+    } else {
+      out.push('按需定制，可结合主行程一并协调');
+    }
+    return out.slice(0, 5);
+  }
+
+  /* ---------- 行前准备：提前预订 / 适合人群 / 携带物品 ---------- */
+  function prepInfo(p) {
+    var isPolar = p.continent === '南极' || p.cat === 'cruise';
+    var bookLead = isPolar
+      ? '建议提前 3–6 个月预订，旺季与春节、圣诞航次宜更早锁定。'
+      : '建议提前 2–4 周确认，节假日与热门档期请更早咨询。';
+    var packing = isPolar
+      ? '防风保暖外套、防滑防水鞋、防晒墨镜与高倍防晒；晕船敏感者可备晕船药；证件、签证与旅行保险请提前办妥。'
+      : '舒适步行鞋、防晒与雨具；随身带好证件、常用药品与充电设备。';
+    var audience = (p.guide && p.guide.audience) ? p.guide.audience : '适合对本线路感兴趣的旅行者，具体节奏可按同行人员情况沟通。';
+    return { bookLead: bookLead, packing: packing, audience: audience };
+  }
+
+  /* ---------- 分享链接（外网转发，直达项目页） ---------- */
+  function shareLinks(p, url) {
+    var full = '【' + p.name + '】经纬易行全球定制行程 ' + url;
+    return {
+      wa: 'https://wa.me/8615116456929?text=' + encodeURIComponent(full),
+      copy: url,
+      mailto: 'mailto:wil@jingweiyixing.com?subject=' + encodeURIComponent('咨询：' + p.name) + '&body=' + encodeURIComponent(full)
+    };
+  }
+
   /* ---------- 产品卡片 ---------- */
   function cardHTML(p, opts) {
     opts = opts || {};
@@ -327,6 +408,7 @@
     getPlan: getPlan, savePlan: savePlan, defaultPlan: defaultPlan,
     conflictOnDay: conflictOnDay, planSummary: planSummary,
     cardHTML: cardHTML, renderCards: renderCards, priceHTML: priceHTML, fmtCny: fmtCny,
+    galleryImages: galleryImages, highlights: highlights, prepInfo: prepInfo, shareLinks: shareLinks,
     starsHTML: starsHTML, metaHTML: metaHTML, catIcon: catIcon, updateFavBadge: updateFavBadge,
     PRICE_APPROVED: PRICE_APPROVED, REVIEWS_APPROVED: REVIEWS_APPROVED
   };
