@@ -6,7 +6,7 @@
 <title>经纬易行｜全球出境目的地产品库</title>
 <meta name="description" content="按目的地、主题或品类浏览全球用车、酒店、景点项目、企业与院校参访及加项服务；收藏喜欢的产品，拼成自己的每日行程，管家对接报价。">
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@500;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css?v=20261207">
 </head>
 <body data-page="home">
 
@@ -19,7 +19,6 @@
     <div class="nav" id="nav">
       <a href="index.html" data-nav="home">首页</a>
       <a href="catalog.html" data-nav="destinations">目的地</a>
-      <a href="catalog.html">主题精选</a>
       <a href="favorites.html" data-nav="favorites" class="fav-link">收藏 <span id="fav-count">0</span></a>
       <a href="planner.html" data-nav="plan">我的行程</a>
       <a href="inquiry.html" data-nav="contact">咨询管家</a>
@@ -50,6 +49,9 @@
         <img src="assets/images/na/us03.jpg" alt="华盛顿大学樱花校园 · 美国西雅图" data-caption="樱花校园 · 美国西雅图">
         <img src="assets/images/au/au02.jpg" alt="悉尼大学草坪 · 澳大利亚悉尼" data-caption="哥特校园草坪 · 澳大利亚悉尼">
         <img src="assets/images/commons/asia/asia06.jpg" alt="迪拜城市天际线航拍 · 阿联酋" data-caption="迪拜天际线 · 阿联酋">
+        <img src="assets/images/commons/europe/eu02.jpg" alt="埃菲尔铁塔与亚历山大三世桥 · 法国巴黎" data-caption="塞纳河桥塔 · 法国巴黎">
+        <img src="assets/images/commons/oceania/oc05.jpg" alt="新西兰峡湾海岸风光" data-caption="峡湾海岸 · 新西兰">
+        <img src="assets/images/commons/antarctica/an02.jpg" alt="南极半岛冰川海景" data-caption="冰山海峡 · 南极半岛">
       </div>
       <span class="mc-issue">NO.01 / 2026</span>
       <figcaption id="mc-caption">彩虹山 · 秘鲁 Vinicunca</figcaption>
@@ -114,7 +116,7 @@
       </div>
       <div>
         <h4>页面导航</h4>
-        <a href="index.html">首页</a> · <a href="catalog.html">目的地</a> · <a href="catalog.html">主题精选</a><br>
+        <a href="index.html">首页</a> · <a href="catalog.html">目的地</a><br>
         <a href="favorites.html">收藏</a> · <a href="planner.html">我的行程</a> · <a href="inquiry.html">咨询管家</a>
       </div>
       <div>
@@ -128,8 +130,8 @@
   </div>
 </footer>
 
-<script src="assets/js/products.js"></script>
-<script src="assets/js/app.js"></script>
+<script src="assets/js/products.js?v=20261207"></script>
+<script src="assets/js/app.js?v=20261207"></script>
 <script>
 (function(){
   var P = window.PRODUCTS, JW = window.JW;
@@ -238,7 +240,7 @@
   ];
   var sg = document.getElementById('service-grid');
   sg.innerHTML = services.map(function(s){
-    return '<a class="cat-card reveal" href="catalog.html?cat=' + s.cat + '">' +
+    return '<a class="cat-card reveal" href="catalog.html">' +
       '<span class="ic">' + JW.catIcon(s.icon) + '</span>' +
       '<h3>' + JW.esc(s.name) + '</h3><p>' + JW.esc(s.desc) + '</p></a>';
   }).join('');
@@ -260,13 +262,14 @@
   /* ===== 动效：Hero 依次浮现 / 导航滚动态 / 视口入场（尊重减弱动态偏好） ===== */
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var hero = document.getElementById('hero');
+  function revealHero(){ if (!hero) return; hero.classList.add('loaded'); hero.classList.remove('pre-anim'); }
   if (hero) {
     if (reduce) {
-      hero.classList.add('loaded');
+      revealHero();
     } else {
       hero.classList.add('pre-anim');
-      requestAnimationFrame(function () { requestAnimationFrame(function () { hero.classList.add('loaded'); }); });
-      setTimeout(function () { hero.classList.add('loaded'); }, 1200);
+      requestAnimationFrame(function () { requestAnimationFrame(revealHero); });
+      setTimeout(revealHero, 1200);
     }
   }
   var topbar = document.getElementById('topbar');
