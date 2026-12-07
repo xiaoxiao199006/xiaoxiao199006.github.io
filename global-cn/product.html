@@ -28,6 +28,8 @@
   </div>
 </nav>
 
+<div id="detail-hero"></div>
+
 <section class="section section--paper">
   <div class="wrap" id="detail-root"></div>
 </section>
@@ -107,18 +109,24 @@
       '<p class="price-note">价格可能受出发日期、舱位数量等其他因素波动，具体以详询为准。</p></div>'
     : '';
 
-  /* 图集轮播：多图叠放淡入 + 指示点；单图时不显示圆点 */
+  /* 首屏通栏图集轮播：多图叠放淡入 + 指示点；单图时不显示圆点 */
   var imgs = JW.galleryImages(p);
-  var galleryHTML;
+  var heroHTML;
   if (imgs.length) {
     var slides = imgs.map(function(src, i){
       return '<img class="' + (i === 0 ? 'on' : '') + '" src="' + JW.esc(src) + '" alt="' + JW.esc(p.name) + '">';
     }).join('');
     var dots = imgs.length > 1 ? '<div class="dg-dots"></div>' : '';
-    galleryHTML = '<div class="gallery detail-gallery" id="detail-gallery"><div class="dg-slides">' + slides + '</div>' + dots + '</div>';
+    heroHTML = '<div class="p-hero" id="detail-hero-box"><div class="dg-slides">' + slides + '</div><div class="p-hero-mask"></div>' + dots + '</div>';
   } else {
-    galleryHTML = '<div class="gallery ph--' + p.cat + '"><div class="ph"><span class="media-icon">' + JW.catIcon(p.cat) + '</span><div class="media-city">' + JW.esc(p.city) + '</div><div class="media-cat">' + JW.esc(JW.CAT[p.cat].label) + '</div></div></div>';
+    heroHTML = '<div class="p-hero ph--' + p.cat + '"><div class="ph"><span class="media-icon">' + JW.catIcon(p.cat) + '</span><div class="media-city">' + JW.esc(p.city) + '</div><div class="media-cat">' + JW.esc(JW.CAT[p.cat].label) + '</div></div></div>';
   }
+  document.getElementById('detail-hero').innerHTML = heroHTML;
+
+  /* 内核短名主标题；原航线名作为副标题保留 */
+  var short = JW.shortTitle(p);
+  var subHTML = (short !== p.name) ? '<div class="p-sub">' + JW.esc(p.name) + '</div>' : '';
+  var kickerHTML = JW.esc((JW.CAT[p.cat] || JW.CAT.other).label + ' · ' + p.region);
 
   /* 核心卖点 */
   var hl = JW.highlights(p);
@@ -161,13 +169,16 @@
   root.innerHTML =
     '<nav class="crumb" style="font-size:12.5px;color:var(--slate-soft);margin-bottom:18px;"><a href="index.html">首页</a> · <a href="catalog.html">目的地</a> · <a href="catalog.html?region=' + encodeURIComponent(p.region) + '">' + JW.esc(p.region) + '</a></nav>' +
     '<div class="detail">' +
-      galleryHTML +
-      '<div class="side">' +
-        '<div>' + ((JW.REVIEWS_APPROVED && p.reviews && p.reviews.length) ? JW.starsHTML(p.tags.stars) : '') + (p.standalone ? ' <span class="tag tag--plain">仅门票/咨询</span>' : '') + '</div>' +
-        '<h1>' + JW.esc(p.name) + '</h1>' +
+      '<div class="p-head">' +
+        '<span class="p-kicker">' + kickerHTML + '</span>' +
+        '<h1>' + JW.esc(short) + '</h1>' +
+        subHTML +
         (p.cat === 'cruise' && p.op ? '<div class="op-line">' + JW.esc(p.op) + (p.ship ? ' · ' + JW.esc(p.ship) : '') + '</div>' : '') +
         JW.metaHTML(p) +
-        '<p class="lead-desc">' + JW.esc(p.desc) + '</p>' +
+        '<p class="lead-desc">' + JW.esc(JW.leadDesc(p)) + '</p>' +
+      '</div>' +
+      '<div class="side">' +
+        '<div>' + ((JW.REVIEWS_APPROVED && p.reviews && p.reviews.length) ? JW.starsHTML(p.tags.stars) : '') + (p.standalone ? ' <span class="tag tag--plain">仅门票/咨询</span>' : '') + '</div>' +
         hlHTML +
         '<div class="panel" style="margin-top:16px;">' + JW.priceHTML(p) + '</div>' +
         '<div class="cta-row" style="margin-top:16px;">' +
@@ -202,7 +213,7 @@
     reviewsHTML;
 
   /* 图集轮播初始化 */
-  var dg = document.getElementById('detail-gallery');
+  var dg = document.getElementById('detail-hero-box');
   if (dg && imgs.length > 1) {
     var slides = Array.prototype.slice.call(dg.querySelectorAll('.dg-slides img'));
     var dotsBox = dg.querySelector('.dg-dots');
