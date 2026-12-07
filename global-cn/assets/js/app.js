@@ -131,12 +131,27 @@
     });
   }
 
+  function fmtCny(n) {
+    return '¥' + Number(n).toLocaleString('zh-CN');
+  }
+
   function priceHTML(p) {
-    if (!p.price) return '';
+    if (!p.price) {
+      return '<div class="price"><span class="price-main">需询价</span><span class="price-unit">按需定制报价</span></div>';
+    }
+    /* 南极邮轮：已核到舱位公开价，展示人民币最低起价（汇率按年内高点折算，最终以详询为准） */
+    if (p.price.mode === 'start' && p.price.hasPrice) {
+      return '<div class="price"><span class="price-main">' + fmtCny(p.price.cnyMin) + ' 起</span>' +
+        '<span class="price-unit">舱位最低起价，舱型与价格见下方明细</span></div>';
+    }
+    /* 无有效公开价 / 已售罄：展示历史参考价，不吐底价与返点 */
+    if (p.price.mode === 'reference') {
+      return '<div class="price"><span class="price-main">历史参考价</span><span class="price-unit">需询价 · 最终以详询为准</span></div>';
+    }
     if (p.price.nego) {
       return '<div class="price"><span class="price-main">价格面议</span><span class="price-unit">按需定制</span></div>';
     }
-    /* 价格未完成来源 / 币种 / 适用条件 / 核实日期审核前，不展示固定起价与区间，统一需询价 */
+    /* 其余产品：来源 / 币种 / 适用条件未完成审核前，统一需询价 */
     if (!PRICE_APPROVED) {
       return '<div class="price"><span class="price-main">需询价</span><span class="price-unit">按需定制报价</span></div>';
     }
@@ -311,7 +326,7 @@
     byId: byId, esc: esc, getFavs: getFavs, isFav: isFav, toggleFav: toggleFav,
     getPlan: getPlan, savePlan: savePlan, defaultPlan: defaultPlan,
     conflictOnDay: conflictOnDay, planSummary: planSummary,
-    cardHTML: cardHTML, renderCards: renderCards, priceHTML: priceHTML,
+    cardHTML: cardHTML, renderCards: renderCards, priceHTML: priceHTML, fmtCny: fmtCny,
     starsHTML: starsHTML, metaHTML: metaHTML, catIcon: catIcon, updateFavBadge: updateFavBadge,
     PRICE_APPROVED: PRICE_APPROVED, REVIEWS_APPROVED: REVIEWS_APPROVED
   };
