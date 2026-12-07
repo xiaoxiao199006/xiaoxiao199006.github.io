@@ -139,13 +139,16 @@
     itinHTML +
     reviewsHTML;
 
-  /* 相关推荐：同目的地优先，再看同人群、同品类，排除自身，最多 3 条 */
+  /* 相关推荐：同目的地优先，再看同人群、同品类，排除自身，最多 3 条；
+     跨区仅放开南极 ↔ 南美（航次多以南美港口为门户），其余大洲不跨区推荐 */
+  var CROSS_OK = { '南极': '南美', '南美': '南极' };
+  function sameZone(a, b){ return a === b || CROSS_OK[a] === b; }
   var rels = P.filter(function(x){ return x.id !== p.id; })
     .map(function(x){
       var score = (x.continent === p.continent ? 1 : 0) + (x.region === p.region ? 2 : 0) + (x.tags.age === p.tags.age ? 1 : 0) + (x.cat === p.cat ? 1 : 0);
       return { x: x, score: score };
     })
-    .filter(function(r){ return r.score > 0; })
+    .filter(function(r){ return sameZone(p.continent, r.x.continent) && r.score > 0; })
     .sort(function(a,b){ return b.score - a.score; })
     .slice(0, 3).map(function(r){ return r.x; });
   JW.renderCards(rel, rels, '');
