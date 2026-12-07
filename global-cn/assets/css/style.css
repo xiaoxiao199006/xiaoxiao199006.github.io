@@ -226,22 +226,27 @@ body[data-page="home"] .topbar.scrolled .nav-toggle{color:var(--ink);}
 .cat-module-head .cm-desc{flex-basis:100%;font-size:12.5px;color:var(--ink-soft);padding-left:0;}
 .cat-module .grid{margin-top:0;}
 
-/* ---------- detail / planner / contact（内页沿用） ---------- */
-.detail{display:grid;gap:28px;}
-.detail .gallery{position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:16/10;}
-.detail .gallery .ph{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#fff;}
-.detail .gallery .ph .media-icon svg{width:80px;height:80px;opacity:.3;}
-.detail h1{font-size:clamp(24px,4vw,34px);margin:10px 0;}
-.detail .side{display:flex;flex-direction:column;gap:16px;}
+/* ---------- detail 内页 ---------- */
+.detail{display:flex;flex-direction:column;gap:24px;}
 
-/* 详情页图集轮播 */
-.detail-gallery{aspect-ratio:16/10;}
-.dg-slides{position:absolute;inset:0;width:100%;height:100%;}
-.dg-slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .8s ease;}
-.dg-slides img.on{opacity:1;}
-.dg-dots{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);display:flex;gap:8px;z-index:3;}
-.dg-dot{width:8px;height:8px;border-radius:50%;border:0;background:rgba(255,253,248,.55);cursor:pointer;padding:0;transition:width .2s,background .2s;}
-.dg-dot.on{background:#FFFDF8;width:20px;}
+/* 首屏通栏图集 hero：全宽大图轮播置顶，标题与文字排在图下方 */
+.p-hero{position:relative;height:56vh;min-height:360px;max-height:620px;overflow:hidden;border-radius:var(--radius);}
+.p-hero .dg-slides{position:absolute;inset:0;width:100%;height:100%;}
+.p-hero .dg-slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.1s ease;}
+.p-hero .dg-slides img.on{opacity:1;}
+.p-hero-mask{position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,38,48,.12) 0%,rgba(16,38,48,.04) 46%,rgba(16,38,48,.34) 100%);}
+.p-hero .dg-dots{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);display:flex;gap:8px;z-index:3;}
+.p-hero .dg-dot{width:8px;height:8px;border-radius:50%;border:0;background:rgba(255,253,248,.55);cursor:pointer;padding:0;transition:width .2s,background .2s;}
+.p-hero .dg-dot.on{background:#FFFDF8;width:20px;}
+.p-hero .ph{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#fff;}
+.p-hero .ph .media-icon svg{width:80px;height:80px;opacity:.3;}
+
+/* 标题区：内核短名主标题 + 原航线名副标题 */
+.p-head{display:flex;flex-direction:column;gap:10px;}
+.p-kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:2px;color:var(--gold-soft);}
+.p-head h1{font-family:var(--serif);font-size:clamp(26px,4vw,36px);line-height:1.3;margin:0;}
+.p-sub{color:var(--ink-soft);font-size:15px;margin-top:-2px;}
+.detail .side{display:flex;flex-direction:column;gap:16px;}
 
 /* 卖点 / 导语 */
 .op-line{color:var(--ink-soft);font-size:14px;margin-top:6px;}
@@ -452,7 +457,6 @@ body[data-page="home"] .topbar.scrolled .nav-toggle{color:var(--ink);}
   .grid--2{grid-template-columns:repeat(2,1fr);}
   .grid--3{grid-template-columns:repeat(2,1fr);}
   .grid--4{grid-template-columns:repeat(2,1fr);}
-  .detail{grid-template-columns:1.15fr .85fr;align-items:start;}
   .related-grid{grid-template-columns:repeat(2,1fr);}
   .plan-layout{grid-template-columns:1fr 1.2fr;}
   .ways{grid-template-columns:repeat(3,1fr);}
@@ -605,4 +609,5 @@ body[data-page="home"] .topbar.scrolled .nav-toggle{color:var(--ink);}
 @media (max-width:640px){
   .cont-hero{height:52vh;min-height:340px;}
   .cont-hero-inner{padding-bottom:36px;}
+  .p-hero{height:44vh;min-height:280px;}
 }
