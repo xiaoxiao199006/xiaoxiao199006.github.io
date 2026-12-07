@@ -38,13 +38,52 @@
 
 <section class="section section--paper">
   <div class="wrap">
-    <div class="cta-row" style="margin-top:0;margin-bottom:24px;">
-      <a class="btn btn--navy" href="planner.html">前往我的行程</a>
-      <a class="btn btn--line" href="catalog.html">继续浏览</a>
+    <div class="fav-bar">
+      <div>
+        <h2 style="font-size:20px;">我的收藏 <span id="fav-total" class="fav-total">0</span></h2>
+        <p class="fav-sub">收藏仅保存在本机浏览器；勾选项目后打包发给管家，据此为您定制行程与报价。</p>
+      </div>
+      <div class="cta-row" style="margin-top:0;">
+        <button class="btn btn--gold" id="fav-pack-btn" type="button" disabled>打包发给管家</button>
+        <a class="btn btn--line" href="catalog.html">继续浏览</a>
+      </div>
     </div>
-    <div class="grid grid--3" id="fav-grid"></div>
+
+    <div id="fav-list"></div>
+    <p class="empty" id="fav-empty" hidden>还没有收藏。先去目的地清单逛逛，点 ♡ 收藏喜欢的产品。</p>
   </div>
 </section>
+
+<!-- 打包弹窗 -->
+<div class="modal-mask" id="fav-modal" hidden>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-label="打包收藏发给管家">
+    <div class="modal-head">
+      <h3>把收藏项目发给管家</h3>
+      <button type="button" class="modal-close" id="fav-modal-close" aria-label="关闭">×</button>
+    </div>
+    <div class="modal-body">
+      <div class="modal-list" id="modal-list"></div>
+      <div class="form-row">
+        <label for="m-name">称呼 <span class="req">必填</span></label>
+        <input id="m-name" type="text" placeholder="怎么称呼您">
+      </div>
+      <div class="form-row">
+        <label for="m-contact">回复联系方式 <span class="req">必填</span></label>
+        <input id="m-contact" type="text" placeholder="微信 / 电话 / 邮箱，便于管家把报价发回给您">
+      </div>
+      <div class="form-row">
+        <label for="m-note">备注</label>
+        <textarea id="m-note" placeholder="出行日期、同行人数、预算区间或特殊需求（选填）"></textarea>
+      </div>
+    </div>
+    <div class="modal-foot">
+      <button type="button" class="btn-share" id="m-copy">复制清单文本</button>
+      <a class="btn-share" id="m-wa" target="_blank" rel="noopener">WhatsApp 发送</a>
+      <a class="btn-share" id="m-mail">邮件发送</a>
+    </div>
+    <p class="modal-hint">本站为静态演示，发送通过您本机的 WhatsApp / 邮件 / 微信打开；清单含各项目直达链接，管家点开即可查看。</p>
+  </div>
+</div>
 
 <footer class="footer">
   <div class="wrap">
@@ -74,20 +113,100 @@
 <script>
 (function(){
   var JW = window.JW;
-  var grid = document.getElementById('fav-grid');
-  function render(){
-    var ids = JW.getFavs();
-    var list = ids.map(JW.byId).filter(Boolean);
-    if (!list.length) {
-      grid.innerHTML = '<p class="empty">还没有收藏。先去目的地清单逛逛，点 ♡ 收藏喜欢的产品。</p>';
-      return;
-    }
-    JW.renderCards(grid, list);
+  var listEl = document.getElementById('fav-list');
+  var emptyEl = document.getElementById('fav-empty');
+  var totalEl = document.getElementById('fav-total');
+  var packBtn = document.getElementById('fav-pack-btn');
+  var modal = document.getElementById('fav-modal');
+  var modalList = document.getElementById('modal-list');
+
+  function current(){
+    return JW.getFavs().map(JW.byId).filter(Boolean);
   }
-  render();
-  grid.addEventListener('click', function(e){
-    if (e.target.closest('[data-fav]')) setTimeout(render, 0);
+  function absUrl(id){
+    var base = (location.origin && location.origin !== 'null')
+      ? location.origin + location.pathname.replace(/[^/]*$/, '') : '';
+    return base + 'product.html?id=' + id;
+  }
+
+  function render(){
+    var list = current();
+    totalEl.textContent = list.length;
+    packBtn.disabled = list.length === 0;
+    emptyEl.hidden = list.length > 0;
+    if (!list.length) { listEl.innerHTML = ''; return; }
+    listEl.innerHTML = list.map(function(p){
+      var meta = [p.country || p.city, JW.CAT[p.cat] ? JW.CAT[p.cat].label : ''].filter(Boolean).join(' · ');
+      return '<div class="fav-row">' +
+        '<label class="fav-check-label"><input type="checkbox" class="fav-check" value="' + JW.esc(p.id) + '" checked></label>' +
+        '<span class="fav-id">' + JW.esc(p.id) + '</span>' +
+        '<a class="fav-title" href="product.html?id=' + JW.esc(p.id) + '">' + JW.esc(p.name) + '</a>' +
+        '<span class="fav-meta">' + JW.esc(meta) + '</span>' +
+        '<button type="button" class="fav-remove" data-remove="' + JW.esc(p.id) + '">移除</button>' +
+      '</div>';
+    }).join('');
+  }
+
+  /* 移除收藏 */
+  listEl.addEventListener('click', function(e){
+    var rm = e.target.closest('[data-remove]');
+    if (rm) { JW.toggleFav(rm.getAttribute('data-remove')); render(); return; }
   });
+
+  /* 弹窗 */
+  function checkedItems(){
+    var ids = Array.prototype.slice.call(document.querySelectorAll('.fav-check:checked')).map(function(c){ return c.value; });
+    return ids.map(JW.byId).filter(Boolean);
+  }
+
+  function buildText(items){
+    var lines = ['你好，我在经纬易行收藏了以下项目，希望据此为我出具定制报价：'];
+    items.forEach(function(p, i){
+      lines.push((i + 1) + '. [' + p.id + '] ' + p.name + ' — ' + absUrl(p.id));
+    });
+    var name = document.getElementById('m-name').value.trim();
+    var contact = document.getElementById('m-contact').value.trim();
+    var note = document.getElementById('m-note').value.trim();
+    if (name) lines.push('称呼：' + name);
+    if (contact) lines.push('回复联系方式：' + contact);
+    if (note) lines.push('备注：' + note);
+    return lines.join('\n');
+  }
+
+  function openModal(){
+    var items = checkedItems();
+    if (!items.length) return;
+    modalList.innerHTML = items.map(function(p){
+      return '<div class="modal-item"><span class="fav-id">' + JW.esc(p.id) + '</span><span>' + JW.esc(p.name) + '</span></div>';
+    }).join('');
+    modal.hidden = false;
+    refreshSendLinks();
+  }
+  function closeModal(){ modal.hidden = true; }
+
+  function refreshSendLinks(){
+    var items = checkedItems();
+    var text = buildText(items);
+    var wa = document.getElementById('m-wa');
+    var mail = document.getElementById('m-mail');
+    wa.href = 'https://wa.me/8615116456929?text=' + encodeURIComponent(text);
+    mail.href = 'mailto:wil@jingweiyixing.com?subject=' + encodeURIComponent('收藏项目定制咨询') + '&body=' + encodeURIComponent(text);
+    document.getElementById('m-copy').onclick = function(){
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).catch(function(){});
+      var btn = this; var old = btn.textContent; btn.textContent = '已复制'; setTimeout(function(){ btn.textContent = old; }, 1800);
+    };
+  }
+
+  packBtn.addEventListener('click', openModal);
+  document.getElementById('fav-modal-close').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if (e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeModal(); });
+  listEl.addEventListener('change', function(e){ if (e.target.classList.contains('fav-check')) refreshSendLinks(); });
+  ['m-name','m-contact','m-note'].forEach(function(id){
+    document.getElementById(id).addEventListener('input', refreshSendLinks);
+  });
+
+  render();
 })();
 </script>
 </body>
