@@ -6,9 +6,9 @@
    ============================================================ */
 :root{
   /* 新体系 */
-  --paper:#F5F1E8;
-  --paper-2:#EFE8D9;
-  --card:#FFFDF8;
+  --paper:#F6F5F1;
+  --paper-2:#EFEDE6;
+  --card:#FFFFFF;
   --ink:#23303A;
   --ink-soft:#51606A;
   --muted:#7C888F;
@@ -19,15 +19,15 @@
   --orange-soft:#F3E2D6;
   --gold:#C9A96A;
   --gold-soft:#E5D5AC;
-  --line:#E3DBCB;
+  --line:#E5E1D8;
   --line-dark:rgba(35,48,58,.14);
   --hero-deep:#15302B;
   --hero-night:#102630;
   --shadow:0 10px 30px rgba(35,48,58,.10);
   --shadow-hover:0 18px 44px rgba(35,48,58,.16);
   --radius:16px;
-  --ph-neutral:#EDEAE1;
-  --ph-neutral-2:#E4DFD0;
+  --ph-neutral:#ECEAE5;
+  --ph-neutral-2:#E3E0D8;
   --serif:'Noto Serif SC',Georgia,'Times New Roman',serif;
   --sans:'Noto Sans SC',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
 
@@ -73,7 +73,7 @@ img{max-width:100%;display:block;}
 .nav-toggle{display:none;border:0;background:transparent;color:var(--ink);width:44px;height:44px;align-items:center;justify-content:center;cursor:pointer;}
 
 /* 首页浅底封面：导航保持实底墨字；下滑后加米白毛玻璃阴影 */
-body[data-page="home"] .topbar.scrolled{background:rgba(245,241,232,.94);backdrop-filter:blur(10px);color:var(--ink);border-bottom-color:var(--line);box-shadow:0 4px 20px rgba(35,48,58,.08);}
+body[data-page="home"] .topbar.scrolled{background:rgba(246,245,241,.94);backdrop-filter:blur(10px);color:var(--ink);border-bottom-color:var(--line);box-shadow:0 4px 20px rgba(35,48,58,.08);}
 body[data-page="home"] .topbar.scrolled .brand{color:var(--ink);}
 body[data-page="home"] .topbar.scrolled .brand small{color:var(--orange);}
 body[data-page="home"] .topbar.scrolled .nav a{color:var(--ink-soft);}
@@ -429,12 +429,8 @@ body[data-page="home"] .topbar.scrolled .nav-toggle{color:var(--ink);}
 .mc-issue{position:absolute;top:18px;left:18px;background:rgba(255,253,248,.94);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:11px;letter-spacing:2px;color:var(--green);font-weight:700;}
 .mc-photo figcaption{position:absolute;left:18px;bottom:16px;color:#fff;font-size:12.5px;letter-spacing:1px;text-shadow:0 1px 6px rgba(0,0,0,.55);}
 
-.mag-cover.pre-anim .mc-text > *{opacity:0;transform:translateY(18px);}
-.mag-cover.loaded .mc-text > *{opacity:1;transform:translateY(0);transition:opacity .55s ease,transform .55s ease;}
-.mag-cover.loaded .mc-text > *:nth-child(2){transition-delay:.12s;}
-.mag-cover.loaded .mc-text > *:nth-child(3){transition-delay:.22s;}
-.mag-cover.loaded .mc-text > *:nth-child(4){transition-delay:.32s;}
-.mag-cover.loaded .mc-text > *:nth-child(5){transition-delay:.42s;}
+/* 首屏文字默认恒可见；不依赖入场动画控制透明度，避免弱渲染环境下文字被压住 */
+.mag-cover .mc-text > *{opacity:1;transform:none;}
 
 /* ===== 可交互世界地图入口 ===== */
 .map-layout{display:grid;grid-template-columns:1.25fr .75fr;gap:36px;margin-top:34px;align-items:stretch;}
