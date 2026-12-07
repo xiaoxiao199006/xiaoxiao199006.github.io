@@ -41,9 +41,7 @@
         <a class="btn btn--navy" href="catalog.html">浏览全部产品</a>
         <a class="btn btn--line" href="inquiry.html">咨询管家生成定制路书</a>
       </div>
-      <div class="mc-index">
-        <span>南美 48</span><span>亚洲 21</span><span>北美 10</span><span>欧洲 9</span><span>大洋洲 4</span><span>非洲 4</span><span>南极 2</span>
-      </div>
+      <div class="mc-index" id="mc-index"></div>
     </div>
     <figure class="mc-photo" id="mc-slider">
       <div class="mc-slides" id="mc-slides">
@@ -161,6 +159,8 @@
       desc:'经南美门户驶向南极半岛，冰原、冰川与极地邮轮的深度探险。', color:'#BFCBD2' }
   ];
   var countBy = function(c){ return P.filter(function(p){ return p.continent === c; }).length; };
+  var mi = document.getElementById('mc-index');
+  if (mi) mi.innerHTML = CONTINENTS.map(function(c){ return '<span>' + c.key + ' ' + countBy(c.key) + '</span>'; }).join('');
   var cg = document.getElementById('cont-grid');
   if (cg){
     cg.innerHTML = CONTINENTS.map(function(c){
