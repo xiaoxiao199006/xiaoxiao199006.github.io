@@ -1990,7 +1990,14 @@ window.PRODUCTS = [
     "dur": "22 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 34195,
+    "cnyMin": 241075,
+    "hasPrice": true
+  },
   "desc": "福克兰群岛、南乔治亚岛与南极半岛，22 天 · Oct 2026。搭乘 Douglas Mawson、Greg Mortimer 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -2016,7 +2023,119 @@ window.PRODUCTS = [
     "ANT-003",
     "ANT-006"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "Aurora优质客舱",
+      "deck": "Deck 7",
+      "area": 17.2,
+      "bed": "两张单人床（可拼成一张大床）",
+      "guests": 2,
+      "usd": 34195,
+      "cny": 241075,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 16.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 35095,
+      "cny": 247420,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱C类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 35095,
+      "cny": 247420,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 18.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 36995,
+      "cny": 260815,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱B类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 36995,
+      "cny": 260815,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "Deck 4",
+      "area": 21,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 39795,
+      "cny": 280555,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 39795,
+      "cny": 280555,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 26.4,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 43395,
+      "cny": 305935,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 38.8,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 51795,
+      "cny": 365155,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 40.6,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 59095,
+      "cny": 416620,
+      "avail": 2,
+      "total": 2
+    }
+  ]
 },
 {
   "id": "ANT-002",
@@ -2037,7 +2156,14 @@ window.PRODUCTS = [
     "dur": "12 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 13588,
+    "cnyMin": 95795,
+    "hasPrice": true
+  },
   "desc": "南极探险巡航亮点，12 天 · Oct 2026 · +23 个班期。搭乘 南森号、阿蒙森号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -2063,7 +2189,152 @@ window.PRODUCTS = [
     "ANT-236",
     "ANT-001"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "RR | 外景舱",
+      "deck": "Lower Deck",
+      "area": 21,
+      "bed": "双人床 | 可选双单人床",
+      "guests": 4,
+      "usd": 13588,
+      "cny": 95795,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "TT | 外景舱",
+      "deck": "Lower Deck",
+      "area": 27,
+      "bed": "双人床 | 可选双单人床",
+      "guests": 4,
+      "usd": 13708,
+      "cny": 96641,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "TY | 无障碍外景舱",
+      "deck": "Lower Deck",
+      "area": 25,
+      "bed": "双人床 | 可选双单人床",
+      "guests": 2,
+      "usd": 13708,
+      "cny": 96641,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "XTJ | 带阳台外景舱",
+      "deck": "Upper Deck",
+      "area": 18,
+      "bed": "双人床 | 可选双单人床",
+      "guests": 4,
+      "usd": 15011,
+      "cny": 105828,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "XT | 带阳台外景舱",
+      "deck": "Upper Deck",
+      "area": 18,
+      "bed": "双人床 | 可选双单人床",
+      "guests": 4,
+      "usd": 15336,
+      "cny": 108119,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "XTD | 带阳台外景舱",
+      "deck": "Upper Deck",
+      "area": 17,
+      "bed": "双人床",
+      "guests": 2,
+      "usd": 15336,
+      "cny": 108119,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "XY | 带阳台无障碍外景舱",
+      "deck": "Upper Deck",
+      "area": 19,
+      "bed": "双人床",
+      "guests": 2,
+      "usd": 15336,
+      "cny": 108119,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "MF | 转角套房",
+      "deck": "Upper Deck",
+      "area": 22,
+      "bed": "双人床 | 可选双单人床",
+      "guests": 2,
+      "usd": 15606,
+      "cny": 110022,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "ME | 带阳台套房",
+      "deck": "Upper Deck",
+      "area": 25,
+      "bed": "双人床 | 可选双单人床",
+      "guests": 4,
+      "usd": 15888,
+      "cny": 112010,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "MD | 大型套房",
+      "deck": "Upper Deck",
+      "area": 35,
+      "bed": "双人床 | 可选双单人床",
+      "guests": 4,
+      "usd": 18432,
+      "cny": 129946,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "MB | 超大型套房",
+      "deck": "Lower Deck",
+      "area": 44,
+      "bed": "双人床 | 可选双单人床",
+      "guests": 4,
+      "usd": 21823,
+      "cny": 153852,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "MC | 转角套房",
+      "deck": "Upper Deck",
+      "area": 25,
+      "bed": "双人床 | 可选双单人床",
+      "guests": 4,
+      "usd": 22388,
+      "cny": 157835,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "MA | 超大型套房",
+      "deck": "Upper Deck",
+      "area": 47,
+      "bed": "双人床 | 可选双单人床",
+      "guests": 4,
+      "usd": 28417,
+      "cny": 200340,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-003",
@@ -2084,7 +2355,14 @@ window.PRODUCTS = [
     "dur": "20 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 29965.5,
+    "cnyMin": 211257,
+    "hasPrice": true
+  },
   "desc": "循沙克尔顿的足迹，20 天 · Nov 2026 · +1 个班期。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -2110,7 +2388,119 @@ window.PRODUCTS = [
     "ANT-001",
     "ANT-006"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "Aurora优质客舱",
+      "deck": "Deck 7",
+      "area": 17.2,
+      "bed": "两张单人床（可拼成一张大床）",
+      "guests": 2,
+      "usd": 29965.5,
+      "cny": 211257,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 16.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 30775.5,
+      "cny": 216967,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 18.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 32395.5,
+      "cny": 228388,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱C类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 34195,
+      "cny": 241075,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "Deck 4",
+      "area": 21,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 34825.5,
+      "cny": 245520,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱B类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 35995,
+      "cny": 253765,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 26.4,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 38065.5,
+      "cny": 268362,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 38695,
+      "cny": 272800,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 38.8,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 45355.5,
+      "cny": 319756,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 40.6,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 51835.5,
+      "cny": 365440,
+      "avail": 2,
+      "total": 2
+    }
+  ]
 },
 {
   "id": "ANT-004",
@@ -2131,7 +2521,14 @@ window.PRODUCTS = [
     "dur": "10 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 11325,
+    "cnyMin": 79841,
+    "hasPrice": true
+  },
   "desc": "南极奇观：从乌斯怀亚出发的往返巡游，10 天 · Nov 2026 · +36 个班期。搭乘 智慧女神号、月亮女神号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -2157,7 +2554,86 @@ window.PRODUCTS = [
     "ANT-009",
     "ANT-027"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "海景D4",
+      "deck": "Deck 4",
+      "area": 20,
+      "bed": "两张单人床或一张双人床",
+      "guests": 2,
+      "usd": 11325,
+      "cny": 79841,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "海景M4",
+      "deck": "Deck 4",
+      "area": 20,
+      "bed": "两张单人床或一张双人床",
+      "guests": 3,
+      "usd": 11875,
+      "cny": 83719,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台D5",
+      "deck": "Deck 5",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 3,
+      "usd": 13575,
+      "cny": 95704,
+      "avail": 2,
+      "total": 0
+    },
+    {
+      "name": "阳台M5",
+      "deck": "Deck 5",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 5,
+      "usd": 14150,
+      "cny": 99758,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台D6",
+      "deck": "Deck 6",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 3,
+      "usd": 14850,
+      "cny": 104693,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "套房",
+      "deck": "Deck 5",
+      "area": 41,
+      "bed": "特大号床",
+      "guests": 6,
+      "usd": 20000,
+      "cny": 141000,
+      "avail": 2,
+      "total": 0
+    },
+    {
+      "name": "尊享套房",
+      "deck": "Deck 6",
+      "area": 41,
+      "bed": "特大号床",
+      "guests": 6,
+      "usd": 22825,
+      "cny": 160916,
+      "avail": 2,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-005",
@@ -2178,7 +2654,15 @@ window.PRODUCTS = [
     "dur": "30 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "reference",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": null,
+    "cnyMin": null,
+    "hasPrice": false,
+    "note": "历史参考价，具体以详询为准"
+  },
   "desc": "30天智利峡湾、南极、南乔治亚岛与福克兰群岛之旅，30 天 · Nov 2026。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -2204,7 +2688,8 @@ window.PRODUCTS = [
     "ANT-007",
     "ANT-112"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": []
 },
 {
   "id": "ANT-006",
@@ -2225,7 +2710,14 @@ window.PRODUCTS = [
     "dur": "13 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 20785.5,
+    "cnyMin": 146538,
+    "hasPrice": true
+  },
   "desc": "穿越南极圈，13 天 · Nov 2026 · +7 个班期。搭乘 Douglas Mawson、Greg Mortimer 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -2251,7 +2743,119 @@ window.PRODUCTS = [
     "ANT-001",
     "ANT-003"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "Aurora优质客舱",
+      "deck": "Deck 7",
+      "area": 17.2,
+      "bed": "两张单人床（可拼成一张大床）",
+      "guests": 2,
+      "usd": 20785.5,
+      "cny": 146538,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 16.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 21325.5,
+      "cny": 150345,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 18.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 22495.5,
+      "cny": 158593,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱C类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 23695,
+      "cny": 167050,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "Deck 4",
+      "area": 21,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 24205.5,
+      "cny": 170649,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱B类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 24995,
+      "cny": 176215,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 26.4,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 26365.5,
+      "cny": 185877,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 26895,
+      "cny": 189610,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 38.8,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 31495.5,
+      "cny": 222043,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 40.6,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 35905.5,
+      "cny": 253134,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-007",
@@ -2272,7 +2876,14 @@ window.PRODUCTS = [
     "dur": "21 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 33998,
+    "cnyMin": 239686,
+    "hasPrice": true
+  },
   "desc": "21天南极洲、南乔治亚与福克兰群岛，21 天 · Nov 2026 · +2 个班期。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -2298,7 +2909,86 @@ window.PRODUCTS = [
     "ANT-005",
     "ANT-112"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房（OB）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 33998,
+      "cny": 239686,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 33998,
+      "cny": 239686,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V2）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 36208,
+      "cny": 255266,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V3）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 39523,
+      "cny": 278637,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V4）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 41733,
+      "cny": 294218,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "冬日花园套房（WG）",
+      "deck": "",
+      "area": 74,
+      "bed": "大床或双单人床",
+      "guests": 4,
+      "usd": 95578,
+      "cny": 673825,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华冬日花园套房（GR）",
+      "deck": "",
+      "area": 130,
+      "bed": "大床或双单人床",
+      "guests": 4,
+      "usd": 136698,
+      "cny": 963721,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-008",
@@ -2319,7 +3009,14 @@ window.PRODUCTS = [
     "dur": "22 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 19420,
+    "cnyMin": 136911,
+    "hasPrice": true
+  },
   "desc": "终极南乔治亚、福克兰群岛及南极半岛巡游，22 天 · Nov 2026 · +2 个班期。搭乘 传承发现者号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -2345,7 +3042,108 @@ window.PRODUCTS = [
     "ANT-061",
     "ANT-170"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "3号甲板豪华客舱",
+      "deck": "3",
+      "area": 18,
+      "bed": "",
+      "guests": 2,
+      "usd": 19420,
+      "cny": 136911,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "4号甲板豪华客舱",
+      "deck": "4",
+      "area": 18,
+      "bed": "",
+      "guests": 2,
+      "usd": 20220,
+      "cny": 142551,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "3号甲板单人客舱",
+      "deck": "3",
+      "area": 15,
+      "bed": "",
+      "guests": 1,
+      "usd": 22580,
+      "cny": 159189,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华阳台客舱",
+      "deck": "5",
+      "area": 20,
+      "bed": "",
+      "guests": 2,
+      "usd": 23660,
+      "cny": 166803,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "4号甲板豪华单人客舱",
+      "deck": "4",
+      "area": 18,
+      "bed": "",
+      "guests": 1,
+      "usd": 24140,
+      "cny": 170187,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "探索套房",
+      "deck": "5",
+      "area": 39,
+      "bed": "",
+      "guests": 2,
+      "usd": 26460,
+      "cny": 186543,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "领航者套房",
+      "deck": "7",
+      "area": 37,
+      "bed": "",
+      "guests": 2,
+      "usd": 27180,
+      "cny": 191619,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "沃斯利套房",
+      "deck": "7",
+      "area": 57,
+      "bed": "",
+      "guests": 2,
+      "usd": 32940,
+      "cny": 232227,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "遗产套房",
+      "deck": "7",
+      "area": 67,
+      "bed": "",
+      "guests": 2,
+      "usd": 33660,
+      "cny": 237303,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-009",
@@ -2366,7 +3164,14 @@ window.PRODUCTS = [
     "dur": "19 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 24200,
+    "cnyMin": 170610,
+    "hasPrice": true
+  },
   "desc": "追寻沙克尔顿的足迹：福克兰群岛、南乔治亚岛与南极半岛，19 天 · Nov 2026 · +4 个班期。搭乘 智慧女神号、月亮女神号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -2392,7 +3197,86 @@ window.PRODUCTS = [
     "ANT-004",
     "ANT-027"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "海景D4",
+      "deck": "Deck 4",
+      "area": 20,
+      "bed": "两张单人床或一张双人床",
+      "guests": 2,
+      "usd": 24200,
+      "cny": 170610,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "海景M4",
+      "deck": "Deck 4",
+      "area": 20,
+      "bed": "两张单人床或一张双人床",
+      "guests": 2,
+      "usd": 25450,
+      "cny": 179423,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台D5",
+      "deck": "Deck 5",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 2,
+      "usd": 26650,
+      "cny": 187883,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台M5",
+      "deck": "Deck 5",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 3,
+      "usd": 27875,
+      "cny": 196519,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台D6",
+      "deck": "Deck 6",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 4,
+      "usd": 29100,
+      "cny": 205155,
+      "avail": 10,
+      "total": 0
+    },
+    {
+      "name": "套房",
+      "deck": "Deck 5",
+      "area": 41,
+      "bed": "特大号床",
+      "guests": 6,
+      "usd": 42400,
+      "cny": 298920,
+      "avail": 1,
+      "total": 0
+    },
+    {
+      "name": "尊享套房",
+      "deck": "Deck 6",
+      "area": 41,
+      "bed": "特大号床",
+      "guests": 6,
+      "usd": 48450,
+      "cny": 341573,
+      "avail": 2,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-010",
@@ -2413,7 +3297,14 @@ window.PRODUCTS = [
     "dur": "13 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 10150,
+    "cnyMin": 71558,
+    "hasPrice": true
+  },
   "desc": "南极——大本营——免费露营、皮划艇、雪鞋徒步、登山、摄影工作坊，13 天 · Nov 2026 · +3 个班期。搭乘 奥特陆斯号、普兰修斯号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -2439,7 +3330,75 @@ window.PRODUCTS = [
     "ANT-011",
     "ANT-013"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 13.3,
+      "bed": "2张上/下铺",
+      "guests": 4,
+      "usd": 10150,
+      "cny": 71558,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 13,
+      "bed": "1张上/下铺 + 1张下铺",
+      "guests": 3,
+      "usd": 12500,
+      "cny": 88125,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 13.3,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 12500,
+      "cny": 88125,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 17.6,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 13150,
+      "cny": 92708,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 17.7,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 14350,
+      "cny": 101168,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 18.4,
+      "bed": "1张双人床，1张单人（沙发）床",
+      "guests": 2,
+      "usd": 15050,
+      "cny": 106103,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-011",
@@ -2460,7 +3419,14 @@ window.PRODUCTS = [
     "dur": "19 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 12575,
+    "cnyMin": 88654,
+    "hasPrice": true
+  },
   "desc": "福克兰群岛 — 南乔治亚岛 — 南极半岛，19 天 · Nov 2026。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -2486,7 +3452,75 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-013"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "1张上/下铺 + 1张下铺",
+      "guests": 3,
+      "usd": 12575,
+      "cny": 88654,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张上下铺",
+      "guests": 4,
+      "usd": 15100,
+      "cny": 106455,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 18450,
+      "cny": 130073,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 13,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 19300,
+      "cny": 136065,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 13.5,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 21300,
+      "cny": 150165,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 22,
+      "bed": "1张双人床，1张沙发床",
+      "guests": 2,
+      "usd": 22300,
+      "cny": 157215,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-012",
@@ -2507,7 +3541,14 @@ window.PRODUCTS = [
     "dur": "14 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 16910.75,
+    "cnyMin": 119221,
+    "hasPrice": true
+  },
   "desc": "活力南极：全包活动，14 天 · Nov 2026 · +5 个班期。搭乘 摩森号、阁默号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -2533,7 +3574,108 @@ window.PRODUCTS = [
     "ANT-001",
     "ANT-003"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "Aurora优质客舱",
+      "deck": "Deck 7",
+      "area": 14,
+      "bed": "两张单人床（可拼成一张大床）",
+      "guests": 2,
+      "usd": 16910.75,
+      "cny": 119221,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 21.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 17420.75,
+      "cny": 122816,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 22.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 18270.75,
+      "cny": 128809,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "Aurora单人客舱",
+      "deck": "Deck 3",
+      "area": 9.9,
+      "bed": "一张单人床",
+      "guests": 1,
+      "usd": 18895,
+      "cny": 133210,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "",
+      "area": 23.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 19715.75,
+      "cny": 138996,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 27.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 21500.75,
+      "cny": 151580,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 23195,
+      "cny": 163525,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 41.5,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 25580.75,
+      "cny": 180344,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 45.2,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 29235.75,
+      "cny": 206112,
+      "avail": 2,
+      "total": 2
+    }
+  ]
 },
 {
   "id": "ANT-013",
@@ -2554,7 +3696,14 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 10750,
+    "cnyMin": 75788,
+    "hasPrice": true
+  },
   "desc": "威德尔海——寻觅帝企鹅之旅，含直升机，11 天 · Nov 2026 · +1 个班期。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -2580,7 +3729,75 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 13.3,
+      "bed": "2张上/下铺",
+      "guests": 4,
+      "usd": 10750,
+      "cny": 75788,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 13.3,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 12350,
+      "cny": 87068,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 17.6,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 12800,
+      "cny": 90240,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 13,
+      "bed": "1张上/下铺 + 1张下铺",
+      "guests": 3,
+      "usd": 14450,
+      "cny": 101873,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 17.7,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 17450,
+      "cny": 123023,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 18.4,
+      "bed": "1张双人床，1张单人（沙发）床",
+      "guests": 2,
+      "usd": 17950,
+      "cny": 126548,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-014",
@@ -2601,7 +3818,14 @@ window.PRODUCTS = [
     "dur": "23 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 41310,
+    "cnyMin": 291236,
+    "hasPrice": true
+  },
   "desc": "巴塔哥尼亚探险与南极洲威德尔海 - 邮轮与陆地之旅，23 天 · Nov 2026。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -2627,7 +3851,86 @@ window.PRODUCTS = [
     "ANT-017",
     "ANT-052"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房",
+      "deck": "Deck 5",
+      "area": 32,
+      "bed": "",
+      "guests": 2,
+      "usd": 41310,
+      "cny": 291236,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 5",
+      "area": 35,
+      "bed": "",
+      "guests": 2,
+      "usd": 44600,
+      "cny": 314430,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 5",
+      "area": 40,
+      "bed": "",
+      "guests": 2,
+      "usd": 45930,
+      "cny": 323807,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "SPA套房",
+      "deck": "Deck 8",
+      "area": 48,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 51810,
+      "cny": 365261,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景套房",
+      "deck": "Deck 8",
+      "area": 105,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 70360,
+      "cny": 496038,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华全景套房",
+      "deck": "Deck 6",
+      "area": 110,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 74140,
+      "cny": 522687,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东顶层套房",
+      "deck": "Deck 9",
+      "area": 195,
+      "bed": "特大床（可改为双床）",
+      "guests": 4,
+      "usd": 79950,
+      "cny": 563648,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-015",
@@ -2648,7 +3951,15 @@ window.PRODUCTS = [
     "dur": "10 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "reference",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": null,
+    "cnyMin": null,
+    "hasPrice": false,
+    "note": "历史参考价，具体以详询为准"
+  },
   "desc": "南极探索，10 天 · Nov 2026 · +11 个班期。搭乘 世界旅行者号、世界领航者号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -2674,7 +3985,8 @@ window.PRODUCTS = [
     "ANT-016",
     "ANT-020"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": []
 },
 {
   "id": "ANT-016",
@@ -2695,7 +4007,15 @@ window.PRODUCTS = [
     "dur": "10 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "reference",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": null,
+    "cnyMin": null,
+    "hasPrice": false,
+    "note": "历史参考价，具体以详询为准"
+  },
   "desc": "德雷克飞行与航行之旅，10 天 · Nov 2026 · +2 个班期。搭乘 世界旅行者号、世界领航者号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -2721,7 +4041,8 @@ window.PRODUCTS = [
     "ANT-015",
     "ANT-020"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": []
 },
 {
   "id": "ANT-017",
@@ -2742,7 +4063,14 @@ window.PRODUCTS = [
     "dur": "16 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 24745,
+    "cnyMin": 174452,
+    "hasPrice": true
+  },
   "desc": "Antarctica (南极洲) and the Weddell Sea (威德尔海)，16 天 · Dec 2026。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -2768,7 +4096,86 @@ window.PRODUCTS = [
     "ANT-014",
     "ANT-052"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房",
+      "deck": "Deck 5",
+      "area": 32,
+      "bed": "",
+      "guests": 2,
+      "usd": 24745,
+      "cny": 174452,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 6",
+      "area": 35,
+      "bed": "",
+      "guests": 2,
+      "usd": 28035,
+      "cny": 197647,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 5",
+      "area": 40,
+      "bed": "",
+      "guests": 2,
+      "usd": 29365,
+      "cny": 207023,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "SPA套房",
+      "deck": "Deck 8",
+      "area": 48,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 35245,
+      "cny": 248477,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景套房",
+      "deck": "Deck 8",
+      "area": 105,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 53795,
+      "cny": 379255,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华全景套房",
+      "deck": "Deck 6",
+      "area": 110,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 57575,
+      "cny": 405904,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东顶层套房",
+      "deck": "Deck 9",
+      "area": 195,
+      "bed": "特大床（可改为双床）",
+      "guests": 4,
+      "usd": 63385,
+      "cny": 446864,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-018",
@@ -2789,7 +4196,14 @@ window.PRODUCTS = [
     "dur": "13 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 10000,
+    "cnyMin": 70500,
+    "hasPrice": true
+  },
   "desc": "韦德尔海 - 大本营，13 天 · Dec 2026。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -2815,7 +4229,97 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 14.7,
+      "bed": "2张单人床",
+      "guests": 2,
+      "usd": 10000,
+      "cny": 70500,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 15.7,
+      "bed": "2张上下铺",
+      "guests": 4,
+      "usd": 10150,
+      "cny": 71558,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 13.2,
+      "bed": "2张单人床",
+      "guests": 2,
+      "usd": 10500,
+      "cny": 74025,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 16,
+      "bed": "1张上铺和2张下铺",
+      "guests": 3,
+      "usd": 11400,
+      "cny": 80370,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "",
+      "area": 19.6,
+      "bed": "1张双人床",
+      "guests": 2,
+      "usd": 12850,
+      "cny": 90593,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 20.4,
+      "bed": "2张单人床",
+      "guests": 2,
+      "usd": 14350,
+      "cny": 101168,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 21,
+      "bed": "1张双人床",
+      "guests": 2,
+      "usd": 15050,
+      "cny": 106103,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "带私人阳台的豪华套房",
+      "deck": "",
+      "area": 26.7,
+      "bed": "1张双人床",
+      "guests": 2,
+      "usd": 17950,
+      "cny": 126548,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-019",
@@ -2836,7 +4340,14 @@ window.PRODUCTS = [
     "dur": "12 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 17000,
+    "cnyMin": 119850,
+    "hasPrice": true
+  },
   "desc": "南极航程，12 天 · Dec 2026 · +40 个班期。搭乘 国家地理决心号、国家地理坚忍号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -2862,7 +4373,86 @@ window.PRODUCTS = [
     "ANT-022",
     "ANT-033"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "类别01",
+      "deck": "Fore Deck",
+      "area": 17,
+      "bed": "两张可合并为一张大号床的单人床；窗边沙发",
+      "guests": 2,
+      "usd": 17000,
+      "cny": 119850,
+      "avail": 0,
+      "total": 6
+    },
+    {
+      "name": "类别02",
+      "deck": "Fore Deck",
+      "area": 19,
+      "bed": "2张可合并成一张大号床的下铺单人床；靠窗沙发",
+      "guests": 2,
+      "usd": 17850,
+      "cny": 125843,
+      "avail": 0,
+      "total": 11
+    },
+    {
+      "name": "类别03",
+      "deck": "Main Deck",
+      "area": 19,
+      "bed": "两张可合并为一张大床的下层单人床；可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 22313,
+      "cny": 157307,
+      "avail": 0,
+      "total": 12
+    },
+    {
+      "name": "04类别",
+      "deck": "Lounge Deck",
+      "area": 19,
+      "bed": "两张可合并为大床的下层单人床；一张可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 23205,
+      "cny": 163595,
+      "avail": 0,
+      "total": 12
+    },
+    {
+      "name": "类别05",
+      "deck": "Bridge Deck",
+      "area": 39.9,
+      "bed": "两张可合并为一张大床的下层单人床；一张可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 24132,
+      "cny": 170131,
+      "avail": 0,
+      "total": 12
+    },
+    {
+      "name": "类别06",
+      "deck": "Bridge Deck",
+      "area": 32,
+      "bed": "两张可合并为大床的单人床；一张可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 27753,
+      "cny": 195659,
+      "avail": 0,
+      "total": 1
+    },
+    {
+      "name": "类别07",
+      "deck": "Bridge Deck",
+      "area": 39.9,
+      "bed": "两张可合并为一张大床的下层单人床；一张可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 31960,
+      "cny": 225318,
+      "avail": 0,
+      "total": 8
+    }
+  ]
 },
 {
   "id": "ANT-020",
@@ -2883,7 +4473,14 @@ window.PRODUCTS = [
     "dur": "8 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 17276.2,
+    "cnyMin": 121797,
+    "hasPrice": true
+  },
   "desc": "德雷克快线，8 天 · Dec 2026 · +5 个班期。搭乘 世界旅行者号、世界领航者号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -2909,7 +4506,53 @@ window.PRODUCTS = [
     "ANT-015",
     "ANT-016"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房",
+      "deck": "5,6",
+      "area": 25.1,
+      "bed": "大号床（可拆分为双人单床）",
+      "guests": 2,
+      "usd": 17276.2,
+      "cny": 121797,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "旅途套房",
+      "deck": "5,6",
+      "area": 35.5,
+      "bed": "大号双人床（可拆分为两张单人床）+ WTR 上为第3位宾客提供的沙发床",
+      "guests": 3,
+      "usd": 24076.2,
+      "cny": 169737,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "探索套房",
+      "deck": "5",
+      "area": 41.3,
+      "bed": "大号床（可拆分为双人单床）",
+      "guests": 3,
+      "usd": 25516.2,
+      "cny": 179889,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "领航者套房",
+      "deck": "5,6",
+      "area": 43.2,
+      "bed": "大号双人床（可拆分为两张单人床）+ WTR 上为第3位宾客提供的沙发床",
+      "guests": 3,
+      "usd": 26476.2,
+      "cny": 186657,
+      "avail": 5,
+      "total": 5
+    }
+  ]
 },
 {
   "id": "ANT-021",
@@ -2930,7 +4573,14 @@ window.PRODUCTS = [
     "dur": "12 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 18535.5,
+    "cnyMin": 130675,
+    "hasPrice": true
+  },
   "desc": "南极探险者：与 New Scientist Discovery Tours 合作呈献，12 天 · Dec 2026。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -2956,7 +4606,108 @@ window.PRODUCTS = [
     "ANT-001",
     "ANT-003"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "Aurora优质客舱",
+      "deck": "Deck 7",
+      "area": 14,
+      "bed": "两张单人床（可拼成一张大床）",
+      "guests": 2,
+      "usd": 18535.5,
+      "cny": 130675,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 21.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 19075.5,
+      "cny": 134482,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "Aurora单人客舱",
+      "deck": "Deck 3",
+      "area": 9.9,
+      "bed": "一张单人床",
+      "guests": 1,
+      "usd": 19495,
+      "cny": 137440,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 22.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 20065.5,
+      "cny": 141462,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "",
+      "area": 23.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 21505.5,
+      "cny": 151614,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 27.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 23485.5,
+      "cny": 165573,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 23895,
+      "cny": 168460,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 41.5,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 27985.5,
+      "cny": 197298,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 45.2,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 32035.5,
+      "cny": 225850,
+      "avail": 2,
+      "total": 2
+    }
+  ]
 },
 {
   "id": "ANT-022",
@@ -2977,7 +4728,14 @@ window.PRODUCTS = [
     "dur": "10 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 17200,
+    "cnyMin": 121260,
+    "hasPrice": true
+  },
   "desc": "直抵南极：航行与飞越德雷克海峡，10 天 · Dec 2026 · +19 个班期。搭乘 国家地理探索者号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -3003,7 +4761,86 @@ window.PRODUCTS = [
     "ANT-019",
     "ANT-033"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "01类舱房",
+      "deck": "Main Deck",
+      "area": 17.5,
+      "bed": "两张单人床或一张大床",
+      "guests": 2,
+      "usd": 17200,
+      "cny": 121260,
+      "avail": 0,
+      "total": 8
+    },
+    {
+      "name": "类别02",
+      "deck": "Main Deck",
+      "area": 15.9,
+      "bed": "2张下铺单人床",
+      "guests": 2,
+      "usd": 18920,
+      "cny": 133386,
+      "avail": 0,
+      "total": 6
+    },
+    {
+      "name": "类别 03",
+      "deck": "Main Deck",
+      "area": 29,
+      "bed": "两张可合并为一张大床的下层单人床；一张可变为单人沙发的沙发床（仅限341和343号舱房）",
+      "guests": 3,
+      "usd": 19410,
+      "cny": 136841,
+      "avail": 1,
+      "total": 23
+    },
+    {
+      "name": "04类",
+      "deck": "Upper Deck, Veranda Deck",
+      "area": 17.8,
+      "bed": "2张单人床或1张大号床",
+      "guests": 2,
+      "usd": 20620,
+      "cny": 145371,
+      "avail": 0,
+      "total": 15
+    },
+    {
+      "name": "05类",
+      "deck": "Upper Deck",
+      "area": 16,
+      "bed": "两张下层单人床或一张大号双人床",
+      "guests": 2,
+      "usd": 24960,
+      "cny": 175968,
+      "avail": 1,
+      "total": 9
+    },
+    {
+      "name": "06类舱房",
+      "deck": "Upper Deck, Veranda Deck",
+      "area": 33,
+      "bed": "可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 28500,
+      "cny": 200925,
+      "avail": 0,
+      "total": 3
+    },
+    {
+      "name": "07类套房",
+      "deck": "Upper Deck",
+      "area": 36,
+      "bed": "2张可合并为一张大床的下铺单人床；可变为单人床的沙发",
+      "guests": 3,
+      "usd": 31150,
+      "cny": 219608,
+      "avail": 0,
+      "total": 3
+    }
+  ]
 },
 {
   "id": "ANT-023",
@@ -3024,7 +4861,14 @@ window.PRODUCTS = [
     "dur": "6 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 20145,
+    "cnyMin": 142022,
+    "hasPrice": true
+  },
   "desc": "乔治王岛至乔治王岛，6 天 · Dec 2026 · +35 个班期。搭乘 银海奋进号、银风号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -3050,7 +4894,75 @@ window.PRODUCTS = [
     "ANT-026",
     "ANT-030"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "豪华露台套房",
+      "deck": "6, 7, 8",
+      "area": 33.1,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 2,
+      "usd": 20145,
+      "cny": 142022,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "尊享露台套房",
+      "deck": "6, 7",
+      "area": 33.1,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 2,
+      "usd": 21080,
+      "cny": 148614,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "银色套房",
+      "deck": "8",
+      "area": 49.7,
+      "bed": "",
+      "guests": 3,
+      "usd": 29580,
+      "cny": 208539,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "签名套房",
+      "deck": "8",
+      "area": 78,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 36805,
+      "cny": 259475,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "主套房",
+      "deck": "8",
+      "area": 108,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 48280,
+      "cny": 340374,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "7",
+      "area": 173.5,
+      "bed": "",
+      "guests": 3,
+      "usd": 63580,
+      "cny": 448239,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-024",
@@ -3071,7 +4983,15 @@ window.PRODUCTS = [
     "dur": "12 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "reference",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": null,
+    "cnyMin": null,
+    "hasPrice": false,
+    "note": "历史参考价，具体以详询为准"
+  },
   "desc": "南极半岛：经典航程，12 天 · Dec 2026 · +9 个班期。搭乘 发现者号、海洋信天翁号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -3097,7 +5017,8 @@ window.PRODUCTS = [
     "ANT-039",
     "ANT-045"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": []
 },
 {
   "id": "ANT-025",
@@ -3118,7 +5039,14 @@ window.PRODUCTS = [
     "dur": "12 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 10026,
+    "cnyMin": 70683,
+    "hasPrice": true
+  },
   "desc": "企鹅与冰山的国度，12 天 · Dec 2026 · +8 个班期。搭乘 海精灵号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -3144,7 +5072,97 @@ window.PRODUCTS = [
     "ANT-040",
     "ANT-053"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "三人套房",
+      "deck": "Oceanus",
+      "area": 21,
+      "bed": "两张单人床及一张舒适沙发床",
+      "guests": 3,
+      "usd": 10026,
+      "cny": 70683,
+      "avail": 1,
+      "total": 10
+    },
+    {
+      "name": "主甲板套房",
+      "deck": "Main",
+      "area": 23,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 13256,
+      "cny": 93455,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "经典套房",
+      "deck": "Oceanus",
+      "area": 21,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 14191,
+      "cny": 100047,
+      "avail": 2,
+      "total": 10
+    },
+    {
+      "name": "优质套房",
+      "deck": "Club",
+      "area": 20,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 14446,
+      "cny": 101844,
+      "avail": 4,
+      "total": 10
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Sports",
+      "area": 24,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 16061,
+      "cny": 113230,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "尊享套房",
+      "deck": "Sun",
+      "area": 30,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 17251,
+      "cny": 121620,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "单人套房",
+      "deck": "Oceanus",
+      "area": 21,
+      "bed": "特大号床",
+      "guests": 1,
+      "usd": 19886,
+      "cny": 140196,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "船东套房",
+      "deck": "Sun",
+      "area": 63,
+      "bed": "特大号床",
+      "guests": 3,
+      "usd": 21756,
+      "cny": 153380,
+      "avail": 0,
+      "total": 10
+    }
+  ]
 },
 {
   "id": "ANT-026",
@@ -3165,7 +5183,14 @@ window.PRODUCTS = [
     "dur": "12 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 17935,
+    "cnyMin": 126442,
+    "hasPrice": true
+  },
   "desc": "波多威廉斯（Puerto Williams）至波多威廉斯（Puerto Williams），12 天 · Dec 2026 · +3 个班期。搭乘 银云号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -3191,7 +5216,20 @@ window.PRODUCTS = [
     "ANT-023",
     "ANT-030"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "美景套房",
+      "deck": "4",
+      "area": 22,
+      "bed": "大床",
+      "guests": 2,
+      "usd": 17935,
+      "cny": 126442,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-027",
@@ -3212,7 +5250,14 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 12000,
+    "cnyMin": 84600,
+    "hasPrice": true
+  },
   "desc": "南极半岛奥德赛巡游，11 天 · Dec 2026 · +9 个班期。搭乘 智慧女神号、月亮女神号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -3238,7 +5283,97 @@ window.PRODUCTS = [
     "ANT-004",
     "ANT-009"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "海景D4",
+      "deck": "Deck 4",
+      "area": 20,
+      "bed": "两张单人床或一张双人床",
+      "guests": 2,
+      "usd": 12000,
+      "cny": 84600,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "海景M4",
+      "deck": "Deck 4",
+      "area": 20,
+      "bed": "两张单人床或一张双人床",
+      "guests": 5,
+      "usd": 12600,
+      "cny": 88830,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台D5",
+      "deck": "Deck 5",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 3,
+      "usd": 14400,
+      "cny": 101520,
+      "avail": 4,
+      "total": 0
+    },
+    {
+      "name": "阳台M5",
+      "deck": "Deck 5",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 4,
+      "usd": 15000,
+      "cny": 105750,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台D6",
+      "deck": "Deck 6",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 3,
+      "usd": 15750,
+      "cny": 111038,
+      "avail": 5,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 5",
+      "area": 36,
+      "bed": "两张单人床或一张双人床",
+      "guests": 4,
+      "usd": 18225,
+      "cny": 128486,
+      "avail": 4,
+      "total": 0
+    },
+    {
+      "name": "套房",
+      "deck": "Deck 5",
+      "area": 41,
+      "bed": "特大号床",
+      "guests": 6,
+      "usd": 21200,
+      "cny": 149460,
+      "avail": 4,
+      "total": 0
+    },
+    {
+      "name": "尊享套房",
+      "deck": "Deck 6",
+      "area": 41,
+      "bed": "特大号床",
+      "guests": 6,
+      "usd": 24200,
+      "cny": 170610,
+      "avail": 2,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-028",
@@ -3259,7 +5394,14 @@ window.PRODUCTS = [
     "dur": "12 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 16850,
+    "cnyMin": 118793,
+    "hasPrice": true
+  },
   "desc": "标志性南极，12 天 · Dec 2026 · +30 个班期。搭乘 北风号、南冠号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -3285,7 +5427,75 @@ window.PRODUCTS = [
     "ANT-041",
     "ANT-067"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "窗景或舷窗客舱",
+      "deck": "—",
+      "area": 21,
+      "bed": "大床可改为双床",
+      "guests": 3,
+      "usd": 16850,
+      "cny": 118793,
+      "avail": 1,
+      "total": 0
+    },
+    {
+      "name": "下甲板阳台客舱",
+      "deck": "Lower deck",
+      "area": 18,
+      "bed": "大床可改为双床",
+      "guests": 2,
+      "usd": 17930,
+      "cny": 126407,
+      "avail": 1,
+      "total": 0
+    },
+    {
+      "name": "上层甲板阳台客舱",
+      "deck": "Upper decks",
+      "area": 18,
+      "bed": "大床可改为双床",
+      "guests": 2,
+      "usd": 18690,
+      "cny": 131765,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "—",
+      "area": 27,
+      "bed": "特大床可改为双床",
+      "guests": 3,
+      "usd": 27120,
+      "cny": 191196,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "尊贵套房",
+      "deck": "—",
+      "area": 37,
+      "bed": "特大床可改为双床",
+      "guests": 4,
+      "usd": 28190,
+      "cny": 198740,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "—",
+      "area": 45,
+      "bed": "双人床",
+      "guests": 4,
+      "usd": 40620,
+      "cny": 286371,
+      "avail": 1,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-029",
@@ -3306,7 +5516,14 @@ window.PRODUCTS = [
     "dur": "19 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 15100,
+    "cnyMin": 106455,
+    "hasPrice": true
+  },
   "desc": "福克兰群岛 - 南乔治亚岛 - 南极半岛 - 观鸟，19 天 · Dec 2026。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -3332,7 +5549,75 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张上下铺",
+      "guests": 4,
+      "usd": 15100,
+      "cny": 106455,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "1张上/下铺 + 1张下铺",
+      "guests": 3,
+      "usd": 18450,
+      "cny": 130073,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 18450,
+      "cny": 130073,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 13,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 19300,
+      "cny": 136065,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 13.5,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 21300,
+      "cny": 150165,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 22,
+      "bed": "1张双人床，1张沙发床",
+      "guests": 2,
+      "usd": 22300,
+      "cny": 157215,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-030",
@@ -3353,7 +5638,14 @@ window.PRODUCTS = [
     "dur": "10 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 33500,
+    "cnyMin": 236175,
+    "hasPrice": true
+  },
   "desc": "波多威廉斯（Puerto Williams）至波多威廉斯（Puerto Williams），10 天 · Dec 2026 · +7 个班期。搭乘 银云号、银风号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -3379,7 +5671,53 @@ window.PRODUCTS = [
     "ANT-023",
     "ANT-026"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "银色套房",
+      "deck": "5, 6, 7",
+      "area": 48,
+      "bed": "大床",
+      "guests": 3,
+      "usd": 33500,
+      "cny": 236175,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "皇家套房",
+      "deck": "6",
+      "area": 69,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 36300,
+      "cny": 255915,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "7",
+      "area": 95,
+      "bed": "大床",
+      "guests": 3,
+      "usd": 39300,
+      "cny": 277065,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "7",
+      "area": 55,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 42800,
+      "cny": 301740,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-031",
@@ -3400,7 +5738,15 @@ window.PRODUCTS = [
     "dur": "22 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "reference",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": null,
+    "cnyMin": null,
+    "hasPrice": false,
+    "note": "历史参考价，具体以详询为准"
+  },
   "desc": "探险南极：威德尔海深度之旅（圣诞航行），22 天 · Dec 2026。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -3426,7 +5772,8 @@ window.PRODUCTS = [
     "ANT-043",
     "ANT-071"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": []
 },
 {
   "id": "ANT-032",
@@ -3447,7 +5794,14 @@ window.PRODUCTS = [
     "dur": "26 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 35725.5,
+    "cnyMin": 251865,
+    "hasPrice": true
+  },
   "desc": "罗斯海奥德赛之旅，26 天 · Dec 2026。搭乘 Greg Mortimer 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -3473,7 +5827,108 @@ window.PRODUCTS = [
     "ANT-001",
     "ANT-003"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 20.9,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 35725.5,
+      "cny": 251865,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 23.6,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 37615.5,
+      "cny": 265189,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱C类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 39695,
+      "cny": 279850,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "",
+      "area": 24.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 40405.5,
+      "cny": 284859,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱B类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 41795,
+      "cny": 294655,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 28.2,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 44185.5,
+      "cny": 311508,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 44895,
+      "cny": 316510,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 38.9,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 52645.5,
+      "cny": 371151,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 44.5,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 60115.5,
+      "cny": 423814,
+      "avail": 2,
+      "total": 2
+    }
+  ]
 },
 {
   "id": "ANT-033",
@@ -3494,7 +5949,14 @@ window.PRODUCTS = [
     "dur": "8 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 13701,
+    "cnyMin": 96592,
+    "hasPrice": true
+  },
   "desc": "南极直飞：8天飞越德雷克海峡，8 天 · Dec 2026 · +9 个班期。搭乘 国家地理探索者号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -3520,7 +5982,86 @@ window.PRODUCTS = [
     "ANT-019",
     "ANT-022"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "01类舱房",
+      "deck": "Main Deck",
+      "area": 17.5,
+      "bed": "两张单人床或一张大床",
+      "guests": 2,
+      "usd": 13701,
+      "cny": 96592,
+      "avail": 0,
+      "total": 8
+    },
+    {
+      "name": "类别02",
+      "deck": "Main Deck",
+      "area": 15.9,
+      "bed": "2张下铺单人床",
+      "guests": 2,
+      "usd": 14877,
+      "cny": 104883,
+      "avail": 0,
+      "total": 6
+    },
+    {
+      "name": "类别 03",
+      "deck": "Main Deck",
+      "area": 29,
+      "bed": "两张可合并为一张大床的下层单人床；一张可变为单人沙发的沙发床（仅限341和343号舱房）",
+      "guests": 3,
+      "usd": 15202,
+      "cny": 107174,
+      "avail": 0,
+      "total": 23
+    },
+    {
+      "name": "04类",
+      "deck": "Upper Deck, Veranda Deck",
+      "area": 17.8,
+      "bed": "2张单人床或1张大号床",
+      "guests": 2,
+      "usd": 16032,
+      "cny": 113026,
+      "avail": 0,
+      "total": 15
+    },
+    {
+      "name": "05类",
+      "deck": "Upper Deck",
+      "area": 16,
+      "bed": "两张下层单人床或一张大号双人床",
+      "guests": 2,
+      "usd": 18992,
+      "cny": 133894,
+      "avail": 0,
+      "total": 9
+    },
+    {
+      "name": "06类舱房",
+      "deck": "Upper Deck, Veranda Deck",
+      "area": 33,
+      "bed": "可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 21401,
+      "cny": 150877,
+      "avail": 0,
+      "total": 3
+    },
+    {
+      "name": "07类套房",
+      "deck": "Upper Deck",
+      "area": 36,
+      "bed": "2张可合并为一张大床的下铺单人床；可变为单人床的沙发",
+      "guests": 3,
+      "usd": 23215,
+      "cny": 163666,
+      "avail": 0,
+      "total": 3
+    }
+  ]
 },
 {
   "id": "ANT-034",
@@ -3541,7 +6082,15 @@ window.PRODUCTS = [
     "dur": "12 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "reference",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": null,
+    "cnyMin": null,
+    "hasPrice": false,
+    "note": "历史参考价，具体以详询为准"
+  },
   "desc": "穿越南极圈，12 天 · Dec 2026 · +3 个班期。搭乘 世界旅行者号、世界领航者号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -3567,7 +6116,8 @@ window.PRODUCTS = [
     "ANT-015",
     "ANT-016"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": []
 },
 {
   "id": "ANT-035",
@@ -3588,7 +6138,14 @@ window.PRODUCTS = [
     "dur": "13 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 13935.75,
+    "cnyMin": 98247,
+    "hasPrice": true
+  },
   "desc": "探索南极半岛，13 天 · Dec 2026。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -3614,7 +6171,86 @@ window.PRODUCTS = [
     "ANT-051",
     "ANT-123"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "舷窗客舱",
+      "deck": "Deck 3",
+      "area": 17.5,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 13935.75,
+      "cny": 98247,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "4号甲板前向窗景舱",
+      "deck": "Deck 4",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 14700.75,
+      "cny": 103640,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "5号甲板前向窗景舱",
+      "deck": "Deck 5",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 15295.75,
+      "cny": 107835,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "4号甲板中船窗景舱",
+      "deck": "Deck 4",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 15975.75,
+      "cny": 112629,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "5号甲板中船窗景舱",
+      "deck": "Deck 5",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 16740.75,
+      "cny": 118022,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱",
+      "deck": "Deck 6",
+      "area": 21.1,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 18865.75,
+      "cny": 133004,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "Deck 7",
+      "area": 30.8,
+      "bed": "一张特大床（DeRUCCI 高端床垫）",
+      "guests": 2,
+      "usd": 23965.75,
+      "cny": 168959,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-036",
@@ -3635,7 +6271,14 @@ window.PRODUCTS = [
     "dur": "23 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 35365.5,
+    "cnyMin": 249327,
+    "hasPrice": true
+  },
   "desc": "南极全览，23 天 · Dec 2026 · +3 个班期。搭乘 Douglas Mawson、Greg Mortimer 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -3661,7 +6304,108 @@ window.PRODUCTS = [
     "ANT-001",
     "ANT-003"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "Aurora优质客舱",
+      "deck": "Deck 7",
+      "area": 14,
+      "bed": "两张单人床（可拼成一张大床）",
+      "guests": 2,
+      "usd": 35365.5,
+      "cny": 249327,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 21.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 36355.5,
+      "cny": 256306,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "Aurora单人客舱",
+      "deck": "Deck 3",
+      "area": 9.9,
+      "bed": "一张单人床",
+      "guests": 1,
+      "usd": 37195,
+      "cny": 262225,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 22.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 38245.5,
+      "cny": 269631,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "",
+      "area": 23.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 41125.5,
+      "cny": 289935,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 27.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 44905.5,
+      "cny": 316584,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 45695,
+      "cny": 322150,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 41.5,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 53545.5,
+      "cny": 377496,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 45.2,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 61195.5,
+      "cny": 431428,
+      "avail": 2,
+      "total": 2
+    }
+  ]
 },
 {
   "id": "ANT-037",
@@ -3682,7 +6426,14 @@ window.PRODUCTS = [
     "dur": "12 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 18890,
+    "cnyMin": 133175,
+    "hasPrice": true
+  },
   "desc": "南极探险家:探索第七大陆，12 天 · Dec 2026 · +17 个班期。搭乘 无极号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -3708,7 +6459,108 @@ window.PRODUCTS = [
     "ANT-038",
     "ANT-074"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "探险三人舱",
+      "deck": "Deck 3",
+      "area": 26.5,
+      "bed": "三张单人床（其中两张可拼为双人床）",
+      "guests": 3,
+      "usd": 18890,
+      "cny": 133175,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台套房",
+      "deck": "Decks 4 ",
+      "area": 21,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 21811,
+      "cny": 153768,
+      "avail": 9999,
+      "total": 9999
+    },
+    {
+      "name": "探险者套房",
+      "deck": "Deck 3",
+      "area": 26.5,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 21990,
+      "cny": 155030,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华阳台套房",
+      "deck": "Decks 4 ",
+      "area": 27.8,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 28190,
+      "cny": 198740,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "顶层套房",
+      "deck": "Deck 7",
+      "area": 34.3,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 28291,
+      "cny": 199452,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "露台套房",
+      "deck": "Deck 6",
+      "area": 32.5,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 29190,
+      "cny": 205790,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "Solo全景舱",
+      "deck": "Deck 6",
+      "area": 12.3,
+      "bed": "一张单人床",
+      "guests": 1,
+      "usd": 33090,
+      "cny": 233285,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "Deck 6",
+      "area": 41.4,
+      "bed": "私人卧室配一张双人床或两张单人床 · 坐卧区配沙发床",
+      "guests": 2,
+      "usd": 38490,
+      "cny": 271355,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "至尊套房",
+      "deck": "Deck 6",
+      "area": 52.3,
+      "bed": "私人卧室配一张双人床或两张单人床 · 坐卧区配沙发床",
+      "guests": 2,
+      "usd": 42590,
+      "cny": 300260,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-038",
@@ -3729,7 +6581,14 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 16571,
+    "cnyMin": 116826,
+    "hasPrice": true
+  },
   "desc": "南极探险家:探索第七大陆，11 天 · Dec 2026 · +26 个班期。搭乘 世界航海家号、海洋探索者号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -3755,7 +6614,97 @@ window.PRODUCTS = [
     "ANT-037",
     "ANT-074"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "阳台客舱",
+      "deck": "Decks 4, 6 ",
+      "area": 25.3,
+      "bed": "一张由两张单人床拼成的双人床",
+      "guests": 2,
+      "usd": 16571,
+      "cny": 116826,
+      "avail": 9999,
+      "total": 9999
+    },
+    {
+      "name": "三人套房",
+      "deck": "Deck 6",
+      "area": 27.8,
+      "bed": "两间房共三张单人床",
+      "guests": 2,
+      "usd": 16595,
+      "cny": 116995,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房",
+      "deck": "Decks 4 ",
+      "area": 19,
+      "bed": "一张由两张单人床拼成的双人床 · 折叠沙发床",
+      "guests": 2,
+      "usd": 17591,
+      "cny": 124017,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "豪华露台前向舱",
+      "deck": "Deck 4",
+      "area": 18.1,
+      "bed": "一张由两张单人床拼成的双人床",
+      "guests": 2,
+      "usd": 18495,
+      "cny": 130390,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "单人工作室",
+      "deck": "Deck 3",
+      "area": 17.3,
+      "bed": "一张由两张单人床拼成的双人床",
+      "guests": 2,
+      "usd": 26795,
+      "cny": 188905,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "顶层套房",
+      "deck": "Deck 7",
+      "area": 25,
+      "bed": "两间房，各配一张双人床（两张单人床）· 折叠沙发床",
+      "guests": 2,
+      "usd": 28195,
+      "cny": 198775,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "单人露台工作室",
+      "deck": "Deck 7",
+      "area": 15.1,
+      "bed": "一张单人床",
+      "guests": 2,
+      "usd": 28895,
+      "cny": 203710,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "Deck 7",
+      "area": 41.2,
+      "bed": "两间房，各配一张双人床（两张单人床）· 折叠沙发床",
+      "guests": 2,
+      "usd": 30195,
+      "cny": 212875,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-039",
@@ -3776,7 +6725,14 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 13895,
+    "cnyMin": 97960,
+    "hasPrice": true
+  },
   "desc": "南极圣诞季，11 天 · Dec 2026。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -3802,7 +6758,20 @@ window.PRODUCTS = [
     "ANT-024",
     "ANT-045"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "舷窗客舱（D类）",
+      "deck": "Deck 3 ",
+      "area": 18,
+      "bed": "",
+      "guests": 2,
+      "usd": 13895,
+      "cny": 97960,
+      "avail": 0,
+      "total": 1
+    }
+  ]
 },
 {
   "id": "ANT-040",
@@ -3823,7 +6792,14 @@ window.PRODUCTS = [
     "dur": "12 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 10026,
+    "cnyMin": 70683,
+    "hasPrice": true
+  },
   "desc": "南极圣诞之旅，12 天 · Dec 2026 · +1 个班期。搭乘 海精灵号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -3849,7 +6825,97 @@ window.PRODUCTS = [
     "ANT-025",
     "ANT-053"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "三人套房",
+      "deck": "Oceanus",
+      "area": 21,
+      "bed": "两张单人床及一张舒适沙发床",
+      "guests": 3,
+      "usd": 10026,
+      "cny": 70683,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "主甲板套房",
+      "deck": "Main",
+      "area": 23,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 13256,
+      "cny": 93455,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "经典套房",
+      "deck": "Oceanus",
+      "area": 21,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 14191,
+      "cny": 100047,
+      "avail": 1,
+      "total": 10
+    },
+    {
+      "name": "优质套房",
+      "deck": "Club",
+      "area": 20,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 14446,
+      "cny": 101844,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Sports",
+      "area": 24,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 16061,
+      "cny": 113230,
+      "avail": 3,
+      "total": 10
+    },
+    {
+      "name": "尊享套房",
+      "deck": "Sun",
+      "area": 30,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 17251,
+      "cny": 121620,
+      "avail": 1,
+      "total": 10
+    },
+    {
+      "name": "单人套房",
+      "deck": "Oceanus",
+      "area": 21,
+      "bed": "特大号床",
+      "guests": 1,
+      "usd": 19886,
+      "cny": 140196,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "船东套房",
+      "deck": "Sun",
+      "area": 63,
+      "bed": "特大号床",
+      "guests": 3,
+      "usd": 21756,
+      "cny": 153380,
+      "avail": 0,
+      "total": 10
+    }
+  ]
 },
 {
   "id": "ANT-041",
@@ -3870,7 +6936,14 @@ window.PRODUCTS = [
     "dur": "19 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 26460,
+    "cnyMin": 186543,
+    "hasPrice": true
+  },
   "desc": "南方大环线，19 天 · Dec 2026 · +8 个班期。搭乘 北风号、天琴号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -3896,7 +6969,75 @@ window.PRODUCTS = [
     "ANT-028",
     "ANT-067"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "窗景或舷窗客舱",
+      "deck": "—",
+      "area": 21,
+      "bed": "大床可改为双床",
+      "guests": 3,
+      "usd": 26460,
+      "cny": 186543,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "下甲板阳台客舱",
+      "deck": "Lower deck",
+      "area": 18,
+      "bed": "大床可改为双床",
+      "guests": 2,
+      "usd": 28270,
+      "cny": 199304,
+      "avail": 4,
+      "total": 0
+    },
+    {
+      "name": "上层甲板阳台客舱",
+      "deck": "Upper decks",
+      "area": 18,
+      "bed": "大床可改为双床",
+      "guests": 2,
+      "usd": 29560,
+      "cny": 208398,
+      "avail": 11,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "—",
+      "area": 27,
+      "bed": "特大床可改为双床",
+      "guests": 3,
+      "usd": 43740,
+      "cny": 308367,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "尊贵套房",
+      "deck": "—",
+      "area": 37,
+      "bed": "特大床可改为双床",
+      "guests": 4,
+      "usd": 45550,
+      "cny": 321128,
+      "avail": 1,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "—",
+      "area": 45,
+      "bed": "双人床",
+      "guests": 4,
+      "usd": 66420,
+      "cny": 468261,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-042",
@@ -3917,7 +7058,14 @@ window.PRODUCTS = [
     "dur": "10 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 27169,
+    "cnyMin": 191541,
+    "hasPrice": true
+  },
   "desc": "南极直飞：飞越德雷克海峡，10 天 · Dec 2026。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -3943,7 +7091,75 @@ window.PRODUCTS = [
     "ANT-019",
     "ANT-022"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "01类舱房",
+      "deck": "Main Deck",
+      "area": 16.7,
+      "bed": "2张可转换为大号床的下层单人床",
+      "guests": 2,
+      "usd": 27169,
+      "cny": 191541,
+      "avail": 0,
+      "total": 5
+    },
+    {
+      "name": "02类舱房",
+      "deck": "Main Deck",
+      "area": 16.7,
+      "bed": "两张下层单人床，可合并为一张大床",
+      "guests": 2,
+      "usd": 30315,
+      "cny": 213721,
+      "avail": 0,
+      "total": 14
+    },
+    {
+      "name": "03号舱房",
+      "deck": "Upper Deck",
+      "area": 27.9,
+      "bed": "两张可合并为一张大床的单人床；一张可变为单人床的沙发（401、402和418号舱除外）",
+      "guests": 3,
+      "usd": 40161,
+      "cny": 283135,
+      "avail": 1,
+      "total": 18
+    },
+    {
+      "name": "04类舱房",
+      "deck": "Bridge Deck",
+      "area": 21.4,
+      "bed": "两张可合并为一张大号床的下铺单人床；一张可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 44517,
+      "cny": 313845,
+      "avail": 0,
+      "total": 2
+    },
+    {
+      "name": "类别05",
+      "deck": "Bridge Deck",
+      "area": 21.4,
+      "bed": "两张可合并为一张双人床的单人下床；一张可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 46710,
+      "cny": 329306,
+      "avail": 0,
+      "total": 6
+    },
+    {
+      "name": "06类套房",
+      "deck": "Bridge Deck",
+      "area": 32.1,
+      "bed": "两张可合并为双人床的单人床；一张可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 51082,
+      "cny": 360128,
+      "avail": 0,
+      "total": 4
+    }
+  ]
 },
 {
   "id": "ANT-043",
@@ -3964,7 +7180,14 @@ window.PRODUCTS = [
     "dur": "22 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 29370,
+    "cnyMin": 207059,
+    "hasPrice": true
+  },
   "desc": "从海角到海角的南极探险（圣诞巡航）：两大洲之间的终极冒险，22 天 · Dec 2026。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -3990,7 +7213,31 @@ window.PRODUCTS = [
     "ANT-031",
     "ANT-071"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "带阳台豪华套房",
+      "deck": "",
+      "area": 42,
+      "bed": "双床或大床（可转换）+ 沙发床",
+      "guests": 2,
+      "usd": 29370,
+      "cny": 207059,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "",
+      "area": 71,
+      "bed": "双床或大床（可转换）+ 沙发床",
+      "guests": 2,
+      "usd": 42670,
+      "cny": 300824,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-044",
@@ -4011,7 +7258,14 @@ window.PRODUCTS = [
     "dur": "15 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 22865,
+    "cnyMin": 161198,
+    "hasPrice": true
+  },
   "desc": "波多威廉斯（Puerto Williams）至波多威廉斯（Puerto Williams），15 天 · Dec 2026 · +3 个班期。搭乘 银云号、银风号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -4037,7 +7291,31 @@ window.PRODUCTS = [
     "ANT-023",
     "ANT-026"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "美景套房",
+      "deck": "4, 7",
+      "area": 22,
+      "bed": "大床",
+      "guests": 2,
+      "usd": 22865,
+      "cny": 161198,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "5, 6, 7",
+      "area": 27,
+      "bed": "大床",
+      "guests": 2,
+      "usd": 28985,
+      "cny": 204344,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-045",
@@ -4058,7 +7336,14 @@ window.PRODUCTS = [
     "dur": "23 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 31361,
+    "cnyMin": 221095,
+    "hasPrice": true
+  },
   "desc": "福克兰群岛、南乔治亚岛与南极圈延展之旅，23 天 · Dec 2026 · +1 个班期。搭乘 海洋信天翁号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -4084,7 +7369,42 @@ window.PRODUCTS = [
     "ANT-024",
     "ANT-039"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "优质阳台客舱（C SP类）",
+      "deck": "Deck 4 ",
+      "area": 23,
+      "bed": "",
+      "guests": 3,
+      "usd": 31361,
+      "cny": 221095,
+      "avail": 0,
+      "total": 1
+    },
+    {
+      "name": "单人客舱（G类）",
+      "deck": "Deck 3",
+      "area": 14,
+      "bed": "",
+      "guests": 1,
+      "usd": 41495,
+      "cny": 292540,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "家庭套房（Brynhilde，FS）",
+      "deck": "Deck 7",
+      "area": 50,
+      "bed": "",
+      "guests": 4,
+      "usd": 53291,
+      "cny": 375702,
+      "avail": 1,
+      "total": 1
+    }
+  ]
 },
 {
   "id": "ANT-046",
@@ -4105,7 +7425,14 @@ window.PRODUCTS = [
     "dur": "14 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 15300,
+    "cnyMin": 107865,
+    "hasPrice": true
+  },
   "desc": "航向南极圈，14 天 · Dec 2026 · +7 个班期。搭乘 月亮女神号、织女星号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -4131,7 +7458,86 @@ window.PRODUCTS = [
     "ANT-004",
     "ANT-009"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "海景D4",
+      "deck": "Deck 4",
+      "area": 20,
+      "bed": "两张单人床或一张双人床",
+      "guests": 2,
+      "usd": 15300,
+      "cny": 107865,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "海景M4",
+      "deck": "Deck 4",
+      "area": 20,
+      "bed": "两张单人床或一张双人床",
+      "guests": 3,
+      "usd": 16100,
+      "cny": 113505,
+      "avail": 1,
+      "total": 0
+    },
+    {
+      "name": "阳台D5",
+      "deck": "Deck 5",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 3,
+      "usd": 18350,
+      "cny": 129368,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台M5",
+      "deck": "Deck 5",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 5,
+      "usd": 19125,
+      "cny": 134831,
+      "avail": 1,
+      "total": 0
+    },
+    {
+      "name": "阳台D6",
+      "deck": "Deck 6",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 3,
+      "usd": 20000,
+      "cny": 141000,
+      "avail": 10,
+      "total": 0
+    },
+    {
+      "name": "套房",
+      "deck": "Deck 5",
+      "area": 41,
+      "bed": "特大号床",
+      "guests": 6,
+      "usd": 27000,
+      "cny": 190350,
+      "avail": 2,
+      "total": 0
+    },
+    {
+      "name": "尊享套房",
+      "deck": "Deck 6",
+      "area": 41,
+      "bed": "特大号床",
+      "guests": 6,
+      "usd": 30850,
+      "cny": 217493,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-047",
@@ -4152,7 +7558,14 @@ window.PRODUCTS = [
     "dur": "13 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 22195,
+    "cnyMin": 156475,
+    "hasPrice": true
+  },
   "desc": "跨越南极圈的新年之旅，13 天 · Dec 2026。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -4178,7 +7591,31 @@ window.PRODUCTS = [
     "ANT-024",
     "ANT-039"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "阳台套房（B类）",
+      "deck": "Deck 6",
+      "area": 29,
+      "bed": "",
+      "guests": 2,
+      "usd": 22195,
+      "cny": 156475,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "尊享套房",
+      "deck": "Deck 4",
+      "area": 42,
+      "bed": "",
+      "guests": 3,
+      "usd": 27095,
+      "cny": 191020,
+      "avail": 1,
+      "total": 1
+    }
+  ]
 },
 {
   "id": "ANT-048",
@@ -4199,7 +7636,14 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 9650,
+    "cnyMin": 68033,
+    "hasPrice": true
+  },
   "desc": "南极——探索与学习之旅，11 天 · Dec 2026 · +1 个班期。搭乘 宏迪斯号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -4225,7 +7669,97 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 15.7,
+      "bed": "2张上下铺",
+      "guests": 4,
+      "usd": 9650,
+      "cny": 68033,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 16,
+      "bed": "1张上铺和2张下铺",
+      "guests": 3,
+      "usd": 10800,
+      "cny": 76140,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 14.7,
+      "bed": "2张单人床",
+      "guests": 2,
+      "usd": 11900,
+      "cny": 83895,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 13.2,
+      "bed": "2张单人床",
+      "guests": 2,
+      "usd": 12350,
+      "cny": 87068,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 20.4,
+      "bed": "2张单人床",
+      "guests": 2,
+      "usd": 13600,
+      "cny": 95880,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 21,
+      "bed": "1张双人床",
+      "guests": 2,
+      "usd": 14350,
+      "cny": 101168,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "",
+      "area": 19.6,
+      "bed": "1张双人床",
+      "guests": 2,
+      "usd": 15250,
+      "cny": 107513,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "带私人阳台的豪华套房",
+      "deck": "",
+      "area": 26.7,
+      "bed": "1张双人床",
+      "guests": 2,
+      "usd": 17500,
+      "cny": 123375,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-049",
@@ -4246,7 +7780,14 @@ window.PRODUCTS = [
     "dur": "19 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 15100,
+    "cnyMin": 106455,
+    "hasPrice": true
+  },
   "desc": "福克兰群岛 - 南乔治亚 - 南极洲，19 天 · Dec 2026 · +4 个班期。搭乘 奥特陆斯号、宏迪斯号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -4272,7 +7813,75 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 13.3,
+      "bed": "2张上/下铺",
+      "guests": 4,
+      "usd": 15100,
+      "cny": 106455,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 13,
+      "bed": "1张上/下铺 + 1张下铺",
+      "guests": 3,
+      "usd": 18450,
+      "cny": 130073,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 13.3,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 18450,
+      "cny": 130073,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 17.6,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 19300,
+      "cny": 136065,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 17.7,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 21300,
+      "cny": 150165,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 18.4,
+      "bed": "1张双人床，1张单人（沙发）床",
+      "guests": 2,
+      "usd": 22300,
+      "cny": 157215,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-050",
@@ -4293,7 +7902,14 @@ window.PRODUCTS = [
     "dur": "9 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 26231,
+    "cnyMin": 184929,
+    "hasPrice": true
+  },
   "desc": "直达南极：飞越德雷克海峡，9 天 · Dec 2026 · +23 个班期。搭乘 国家地理猎户座号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -4319,7 +7935,75 @@ window.PRODUCTS = [
     "ANT-019",
     "ANT-022"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "01类舱房",
+      "deck": "Main Deck",
+      "area": 16.7,
+      "bed": "2张可转换为大号床的下层单人床",
+      "guests": 2,
+      "usd": 26231,
+      "cny": 184929,
+      "avail": 0,
+      "total": 5
+    },
+    {
+      "name": "02类舱房",
+      "deck": "Main Deck",
+      "area": 16.7,
+      "bed": "两张下层单人床，可合并为一张大床",
+      "guests": 2,
+      "usd": 29400,
+      "cny": 207270,
+      "avail": 1,
+      "total": 14
+    },
+    {
+      "name": "03号舱房",
+      "deck": "Upper Deck",
+      "area": 27.9,
+      "bed": "两张可合并为一张大床的单人床；一张可变为单人床的沙发（401、402和418号舱除外）",
+      "guests": 3,
+      "usd": 38920,
+      "cny": 274386,
+      "avail": 0,
+      "total": 18
+    },
+    {
+      "name": "04类舱房",
+      "deck": "Bridge Deck",
+      "area": 21.4,
+      "bed": "两张可合并为一张大号床的下铺单人床；一张可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 43127,
+      "cny": 304045,
+      "avail": 0,
+      "total": 2
+    },
+    {
+      "name": "类别05",
+      "deck": "Bridge Deck",
+      "area": 21.4,
+      "bed": "两张可合并为一张双人床的单人下床；一张可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 45256,
+      "cny": 319055,
+      "avail": 0,
+      "total": 6
+    },
+    {
+      "name": "06类套房",
+      "deck": "Bridge Deck",
+      "area": 32.1,
+      "bed": "两张可合并为双人床的单人床；一张可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 49480,
+      "cny": 348834,
+      "avail": 0,
+      "total": 4
+    }
+  ]
 },
 {
   "id": "ANT-051",
@@ -4340,7 +8024,14 @@ window.PRODUCTS = [
     "dur": "14 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 15125.75,
+    "cnyMin": 106637,
+    "hasPrice": true
+  },
   "desc": "穿越南极圈：探索极境之南，深入南极半岛与长城站，14 天 · Dec 2026 · +5 个班期。搭乘 海神号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -4366,7 +8057,86 @@ window.PRODUCTS = [
     "ANT-035",
     "ANT-123"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "舷窗客舱",
+      "deck": "Deck 3",
+      "area": 17.5,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 15125.75,
+      "cny": 106637,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "4号甲板前向窗景舱",
+      "deck": "Deck 4",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 15975.75,
+      "cny": 112629,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "5号甲板前向窗景舱",
+      "deck": "Deck 5",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 16655.75,
+      "cny": 117423,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "4号甲板中船窗景舱",
+      "deck": "Deck 4",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 17420.75,
+      "cny": 122816,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "5号甲板中船窗景舱",
+      "deck": "Deck 5",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 18270.75,
+      "cny": 128809,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱",
+      "deck": "Deck 6",
+      "area": 21.1,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 20480.75,
+      "cny": 144389,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "Deck 7",
+      "area": 30.8,
+      "bed": "一张特大床（DeRUCCI 高端床垫）",
+      "guests": 2,
+      "usd": 26090.75,
+      "cny": 183940,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-052",
@@ -4387,7 +8157,14 @@ window.PRODUCTS = [
     "dur": "13 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 20145,
+    "cnyMin": 142022,
+    "hasPrice": true
+  },
   "desc": "南极深度之旅，13 天 · Dec 2026 · +13 个班期。搭乘 圣境艾肯号、日月合朔Ⅰ号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -4413,7 +8190,86 @@ window.PRODUCTS = [
     "ANT-014",
     "ANT-017"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房",
+      "deck": "Deck 5",
+      "area": 32,
+      "bed": "",
+      "guests": 2,
+      "usd": 20145,
+      "cny": 142022,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 5",
+      "area": 35,
+      "bed": "",
+      "guests": 2,
+      "usd": 22730,
+      "cny": 160247,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 5",
+      "area": 40,
+      "bed": "",
+      "guests": 2,
+      "usd": 23775,
+      "cny": 167614,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "SPA套房",
+      "deck": "Deck 8",
+      "area": 48,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 28395,
+      "cny": 200185,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景套房",
+      "deck": "Deck 8",
+      "area": 105,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 42970,
+      "cny": 302939,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华全景套房",
+      "deck": "Deck 6",
+      "area": 110,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 45940,
+      "cny": 323877,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东顶层套房",
+      "deck": "Deck 9",
+      "area": 195,
+      "bed": "特大床（可改为双床）",
+      "guests": 4,
+      "usd": 50505,
+      "cny": 356060,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-053",
@@ -4434,7 +8290,14 @@ window.PRODUCTS = [
     "dur": "12 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 11156,
+    "cnyMin": 78650,
+    "hasPrice": true
+  },
   "desc": "南极跨年之旅，12 天 · Dec 2026 · +1 个班期。搭乘 海精灵号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -4460,7 +8323,97 @@ window.PRODUCTS = [
     "ANT-025",
     "ANT-040"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "三人套房",
+      "deck": "Oceanus",
+      "area": 21,
+      "bed": "两张单人床及一张舒适沙发床",
+      "guests": 3,
+      "usd": 11156,
+      "cny": 78650,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "主甲板套房",
+      "deck": "Main",
+      "area": 23,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 16295,
+      "cny": 114880,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "经典套房",
+      "deck": "Oceanus",
+      "area": 21,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 17495,
+      "cny": 123340,
+      "avail": 1,
+      "total": 10
+    },
+    {
+      "name": "优质套房",
+      "deck": "Club",
+      "area": 20,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 17795,
+      "cny": 125455,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Sports",
+      "area": 24,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 19795,
+      "cny": 139555,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "尊享套房",
+      "deck": "Sun",
+      "area": 30,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 21295,
+      "cny": 150130,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "船东套房",
+      "deck": "Sun",
+      "area": 63,
+      "bed": "特大号床",
+      "guests": 3,
+      "usd": 24116,
+      "cny": 170018,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "单人套房",
+      "deck": "Oceanus",
+      "area": 21,
+      "bed": "特大号床",
+      "guests": 1,
+      "usd": 24495,
+      "cny": 172690,
+      "avail": 0,
+      "total": 10
+    }
+  ]
 },
 {
   "id": "ANT-054",
@@ -4481,7 +8434,14 @@ window.PRODUCTS = [
     "dur": "14 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 21695,
+    "cnyMin": 152950,
+    "hasPrice": true
+  },
   "desc": "延长版跨越南极圈，14 天 · Dec 2026。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -4507,7 +8467,42 @@ window.PRODUCTS = [
     "ANT-024",
     "ANT-039"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "海景客房",
+      "deck": "Deck 3",
+      "area": 14.5,
+      "bed": "",
+      "guests": 2,
+      "usd": 21695,
+      "cny": 152950,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "阳台客舱",
+      "deck": "",
+      "area": null,
+      "bed": "",
+      "guests": 2,
+      "usd": 23795,
+      "cny": 167755,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "豪华套房",
+      "deck": "",
+      "area": null,
+      "bed": "",
+      "guests": 3,
+      "usd": 32495,
+      "cny": 229090,
+      "avail": 1,
+      "total": 1
+    }
+  ]
 },
 {
   "id": "ANT-055",
@@ -4528,7 +8523,14 @@ window.PRODUCTS = [
     "dur": "12 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 21695,
+    "cnyMin": 152950,
+    "hasPrice": true
+  },
   "desc": "南极精神，12 天 · Dec 2026 · +3 个班期。搭乘 Douglas Mawson、Greg Mortimer 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -4554,7 +8556,119 @@ window.PRODUCTS = [
     "ANT-001",
     "ANT-003"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "Aurora优质客舱",
+      "deck": "Deck 7",
+      "area": 17.2,
+      "bed": "两张单人床（可拼成一张大床）",
+      "guests": 2,
+      "usd": 21695,
+      "cny": 152950,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 16.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 22295,
+      "cny": 157180,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱C类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 22295,
+      "cny": 157180,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 18.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 23495,
+      "cny": 165640,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱B类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 23495,
+      "cny": 165640,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "Deck 4",
+      "area": 21,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 25295,
+      "cny": 178330,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 25295,
+      "cny": 178330,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 26.4,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 27595,
+      "cny": 194545,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 38.8,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 32895,
+      "cny": 231910,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 40.6,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 37595,
+      "cny": 265045,
+      "avail": 2,
+      "total": 2
+    }
+  ]
 },
 {
   "id": "ANT-056",
@@ -4575,7 +8689,14 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 9500,
+    "cnyMin": 66975,
+    "hasPrice": true
+  },
   "desc": "南极洲 - 探险与学习 + 长距离远足，11 天 · Dec 2026 · +1 个班期。搭乘 普兰修斯号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -4601,7 +8722,75 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 9500,
+      "cny": 66975,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张上下铺",
+      "guests": 4,
+      "usd": 9650,
+      "cny": 68033,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "1张上/下铺 + 1张下铺",
+      "guests": 3,
+      "usd": 11900,
+      "cny": 83895,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 13,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 12350,
+      "cny": 87068,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 13.5,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 13600,
+      "cny": 95880,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 22,
+      "bed": "1张双人床，1张沙发床",
+      "guests": 2,
+      "usd": 14350,
+      "cny": 101168,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-057",
@@ -4622,7 +8811,14 @@ window.PRODUCTS = [
     "dur": "9 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 52600,
+    "cnyMin": 370830,
+    "hasPrice": true
+  },
   "desc": "乔治王岛至威廉姆斯港，9 天 · Dec 2026 · +17 个班期。搭乘 银云号、银海奋进号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -4648,7 +8844,31 @@ window.PRODUCTS = [
     "ANT-023",
     "ANT-026"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "勋章套房",
+      "deck": "5, 6, 7",
+      "area": 48,
+      "bed": "大床",
+      "guests": 3,
+      "usd": 52600,
+      "cny": 370830,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "皇家套房",
+      "deck": "6",
+      "area": 69,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 60800,
+      "cny": 428640,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-058",
@@ -4669,7 +8889,14 @@ window.PRODUCTS = [
     "dur": "13 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 28710,
+    "cnyMin": 202406,
+    "hasPrice": true
+  },
   "desc": "乔治王岛至威廉姆斯港，13 天 · Jan 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -4695,7 +8922,20 @@ window.PRODUCTS = [
     "ANT-023",
     "ANT-026"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "豪华露台套房",
+      "deck": "6, 7, 8",
+      "area": 33.1,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 2,
+      "usd": 28710,
+      "cny": 202406,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-059",
@@ -4716,7 +8956,14 @@ window.PRODUCTS = [
     "dur": "19 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 31199,
+    "cnyMin": 219953,
+    "hasPrice": true
+  },
   "desc": "南极大冒险，19 天 · Jan 2027。搭乘 世界旅行者号、世界领航者号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -4742,7 +8989,20 @@ window.PRODUCTS = [
     "ANT-015",
     "ANT-016"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "地平线套房",
+      "deck": "5,6",
+      "area": 25.1,
+      "bed": "大号床（可拆分为双人单床）",
+      "guests": 2,
+      "usd": 31199,
+      "cny": 219953,
+      "avail": 5,
+      "total": 5
+    }
+  ]
 },
 {
   "id": "ANT-060",
@@ -4763,7 +9023,14 @@ window.PRODUCTS = [
     "dur": "8 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 33795,
+    "cnyMin": 238255,
+    "hasPrice": true
+  },
   "desc": "经典南极空海之旅，8 天 · Jan 2027 · +92 个班期。搭乘 麦哲伦发现者号、麦哲伦探索者号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -4789,7 +9056,31 @@ window.PRODUCTS = [
     "ANT-096",
     "ANT-118"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "豪华露台套房",
+      "deck": "",
+      "area": null,
+      "bed": "特大床（可按需改为两张单人床）",
+      "guests": 2,
+      "usd": 33795,
+      "cny": 238255,
+      "avail": 1,
+      "total": 8
+    },
+    {
+      "name": "单人露台舱",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床",
+      "guests": 1,
+      "usd": 33795,
+      "cny": 238255,
+      "avail": 0,
+      "total": 6
+    }
+  ]
 },
 {
   "id": "ANT-061",
@@ -4810,7 +9101,14 @@ window.PRODUCTS = [
     "dur": "28 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 33075,
+    "cnyMin": 233179,
+    "hasPrice": true
+  },
   "desc": "追随斯科特与沙克尔顿的足迹，28 天 · Jan 2027 · +3 个班期。搭乘 传承冒险者号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -4836,7 +9134,97 @@ window.PRODUCTS = [
     "ANT-008",
     "ANT-170"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "主甲板三人舱",
+      "deck": "Deck 3",
+      "area": 22,
+      "bed": "",
+      "guests": 2,
+      "usd": 33075,
+      "cny": 233179,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华三人舱",
+      "deck": "Deck 5",
+      "area": 22,
+      "bed": "",
+      "guests": 2,
+      "usd": 34285,
+      "cny": 241709,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "4号甲板豪华舱",
+      "deck": "Deck 4",
+      "area": 22,
+      "bed": "",
+      "guests": 2,
+      "usd": 36515,
+      "cny": 257431,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "5号甲板豪华舱",
+      "deck": "Deck 5",
+      "area": 22,
+      "bed": "",
+      "guests": 2,
+      "usd": 37675,
+      "cny": 265609,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "主甲板单人舱",
+      "deck": "Deck 3",
+      "area": 22,
+      "bed": "",
+      "guests": 2,
+      "usd": 44890,
+      "cny": 316475,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "沃斯利套房",
+      "deck": "Deck 6",
+      "area": 22,
+      "bed": "",
+      "guests": 2,
+      "usd": 45415,
+      "cny": 320176,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华单人舱",
+      "deck": "Deck 5",
+      "area": 22,
+      "bed": "",
+      "guests": 2,
+      "usd": 46195,
+      "cny": 325675,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "遗产套房",
+      "deck": "Deck 6",
+      "area": 44,
+      "bed": "",
+      "guests": 2,
+      "usd": 59515.5,
+      "cny": 419584,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-062",
@@ -4857,7 +9245,14 @@ window.PRODUCTS = [
     "dur": "9 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 23920,
+    "cnyMin": 168636,
+    "hasPrice": true
+  },
   "desc": "威廉姆斯港至乔治王岛，9 天 · Jan 2027 · +15 个班期。搭乘 银风号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -4883,7 +9278,42 @@ window.PRODUCTS = [
     "ANT-023",
     "ANT-026"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "美景套房",
+      "deck": "4, 7",
+      "area": 22,
+      "bed": "大床",
+      "guests": 2,
+      "usd": 23920,
+      "cny": 168636,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "经典露台套房",
+      "deck": "5, 6, 7",
+      "area": 27,
+      "bed": "大床",
+      "guests": 2,
+      "usd": 25805,
+      "cny": 181925,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "5, 6, 7",
+      "area": 27,
+      "bed": "大床",
+      "guests": 2,
+      "usd": 27690,
+      "cny": 195215,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-063",
@@ -4904,7 +9334,14 @@ window.PRODUCTS = [
     "dur": "18 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 22325,
+    "cnyMin": 157391,
+    "hasPrice": true
+  },
   "desc": "南极、福克兰群岛与南乔治亚往返游轮，18 天 · Jan 2027 · +1 个班期。搭乘 智慧女神号、织女星号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -4930,7 +9367,86 @@ window.PRODUCTS = [
     "ANT-004",
     "ANT-009"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "海景D4",
+      "deck": "Deck 4",
+      "area": 20,
+      "bed": "两张单人床或一张双人床",
+      "guests": 2,
+      "usd": 22325,
+      "cny": 157391,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "海景M4",
+      "deck": "Deck 4",
+      "area": 20,
+      "bed": "两张单人床或一张双人床",
+      "guests": 2,
+      "usd": 23425,
+      "cny": 165146,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台D5",
+      "deck": "Deck 5",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 2,
+      "usd": 24550,
+      "cny": 173078,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台M5",
+      "deck": "Deck 5",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 3,
+      "usd": 25650,
+      "cny": 180833,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台D6",
+      "deck": "Deck 6",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 4,
+      "usd": 26775,
+      "cny": 188764,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "套房",
+      "deck": "Deck 5",
+      "area": 41,
+      "bed": "特大号床",
+      "guests": 6,
+      "usd": 39000,
+      "cny": 274950,
+      "avail": 2,
+      "total": 0
+    },
+    {
+      "name": "尊享套房",
+      "deck": "Deck 6",
+      "area": 41,
+      "bed": "特大号床",
+      "guests": 6,
+      "usd": 44625,
+      "cny": 314606,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-064",
@@ -4951,7 +9467,14 @@ window.PRODUCTS = [
     "dur": "21 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 21895,
+    "cnyMin": 154360,
+    "hasPrice": true
+  },
   "desc": "南极野生动物探险之旅，21 天 · Jan 2027 · +2 个班期。搭乘 海精灵号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -4977,7 +9500,97 @@ window.PRODUCTS = [
     "ANT-025",
     "ANT-040"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "三人套房",
+      "deck": "Oceanus",
+      "area": 21,
+      "bed": "两张单人床及一张舒适沙发床",
+      "guests": 3,
+      "usd": 21895,
+      "cny": 154360,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "主甲板套房",
+      "deck": "Main",
+      "area": 23,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 28795,
+      "cny": 203005,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "经典套房",
+      "deck": "Oceanus",
+      "area": 21,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 30895,
+      "cny": 217810,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "优质套房",
+      "deck": "Club",
+      "area": 20,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 31395,
+      "cny": 221335,
+      "avail": 1,
+      "total": 10
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Sports",
+      "area": 24,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 34995,
+      "cny": 246715,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "尊享套房",
+      "deck": "Sun",
+      "area": 30,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 37595,
+      "cny": 265045,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "单人套房",
+      "deck": "Oceanus",
+      "area": 21,
+      "bed": "特大号床",
+      "guests": 1,
+      "usd": 43295,
+      "cny": 305230,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "船东套房",
+      "deck": "Sun",
+      "area": 63,
+      "bed": "特大号床",
+      "guests": 3,
+      "usd": 47495,
+      "cny": 334840,
+      "avail": 0,
+      "total": 10
+    }
+  ]
 },
 {
   "id": "ANT-065",
@@ -4998,7 +9611,14 @@ window.PRODUCTS = [
     "dur": "9 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 16395,
+    "cnyMin": 115585,
+    "hasPrice": true
+  },
   "desc": "南极探险者快线，9 天 · Jan 2027。搭乘 Douglas Mawson、Greg Mortimer 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -5024,7 +9644,108 @@ window.PRODUCTS = [
     "ANT-001",
     "ANT-003"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "Aurora单人客舱",
+      "deck": "Deck 3",
+      "area": 9.9,
+      "bed": "一张单人床",
+      "guests": 1,
+      "usd": 16395,
+      "cny": 115585,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "Aurora优质客舱",
+      "deck": "Deck 7",
+      "area": 14,
+      "bed": "两张单人床（可拼成一张大床）",
+      "guests": 2,
+      "usd": 17295,
+      "cny": 121930,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 21.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 17795,
+      "cny": 125455,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 22.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 18695,
+      "cny": 131800,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "",
+      "area": 23.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 20095,
+      "cny": 141670,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 20095,
+      "cny": 141670,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 27.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 21995,
+      "cny": 155065,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 41.5,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 26195,
+      "cny": 184675,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 45.2,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 29995,
+      "cny": 211465,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-066",
@@ -5045,7 +9766,14 @@ window.PRODUCTS = [
     "dur": "33 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 46165.5,
+    "cnyMin": 325467,
+    "hasPrice": true
+  },
   "desc": "史诗南极:穿越第七大陆，33 天 · Jan 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -5071,7 +9799,108 @@ window.PRODUCTS = [
     "ANT-001",
     "ANT-003"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 20.9,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 46165.5,
+      "cny": 325467,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 23.6,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 48595.5,
+      "cny": 342598,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱C类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 51295,
+      "cny": 361630,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "",
+      "area": 24.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 52285.5,
+      "cny": 368613,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱B类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 53995,
+      "cny": 380665,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 28.2,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 57145.5,
+      "cny": 402876,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 58095,
+      "cny": 409570,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 38.9,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 68035.5,
+      "cny": 479650,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 44.5,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 77755.5,
+      "cny": 548176,
+      "avail": 2,
+      "total": 2
+    }
+  ]
 },
 {
   "id": "ANT-067",
@@ -5092,7 +9921,15 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "reference",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": null,
+    "cnyMin": null,
+    "hasPrice": false,
+    "note": "历史参考价，具体以详询为准"
+  },
   "desc": "标志性南极洲，11 天 · Jan 2027 · +2 个班期。搭乘 南冠号、天琴号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -5118,7 +9955,8 @@ window.PRODUCTS = [
     "ANT-028",
     "ANT-041"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": []
 },
 {
   "id": "ANT-068",
@@ -5139,7 +9977,14 @@ window.PRODUCTS = [
     "dur": "20 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 33495,
+    "cnyMin": 236140,
+    "hasPrice": true
+  },
   "desc": "南极洲、南乔治亚与福克兰群岛，20 天 · Jan 2027 · +3 个班期。搭乘 日月合朔Ⅰ号、日月合朔Ⅱ号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -5165,7 +10010,86 @@ window.PRODUCTS = [
     "ANT-014",
     "ANT-017"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房",
+      "deck": "Deck 5",
+      "area": 32,
+      "bed": "",
+      "guests": 2,
+      "usd": 33495,
+      "cny": 236140,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 5",
+      "area": 35,
+      "bed": "",
+      "guests": 2,
+      "usd": 37545,
+      "cny": 264692,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 5",
+      "area": 40,
+      "bed": "",
+      "guests": 2,
+      "usd": 39255,
+      "cny": 276748,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "SPA套房",
+      "deck": "Deck 8",
+      "area": 48,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 46545,
+      "cny": 328142,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景套房",
+      "deck": "Deck 8",
+      "area": 105,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 70215,
+      "cny": 495016,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华全景套房",
+      "deck": "Deck 6",
+      "area": 110,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 71385,
+      "cny": 503264,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东顶层套房",
+      "deck": "Deck 9",
+      "area": 195,
+      "bed": "特大床（可改为双床）",
+      "guests": 4,
+      "usd": 83175,
+      "cny": 586384,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-069",
@@ -5186,7 +10110,14 @@ window.PRODUCTS = [
     "dur": "20 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 26261,
+    "cnyMin": 185140,
+    "hasPrice": true
+  },
   "desc": "福克兰群岛、南乔治亚与南极洲，20 天 · Jan 2027 · +3 个班期。搭乘 发现者号、海洋信天翁号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -5212,7 +10143,42 @@ window.PRODUCTS = [
     "ANT-024",
     "ANT-039"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "海景客房",
+      "deck": "Deck 3",
+      "area": 14.5,
+      "bed": "",
+      "guests": 2,
+      "usd": 26261,
+      "cny": 185140,
+      "avail": 8,
+      "total": 11
+    },
+    {
+      "name": "景观客舱",
+      "deck": "",
+      "area": null,
+      "bed": "",
+      "guests": 2,
+      "usd": 26516,
+      "cny": 186938,
+      "avail": 3,
+      "total": 4
+    },
+    {
+      "name": "独行旅客景观客舱",
+      "deck": "",
+      "area": null,
+      "bed": "",
+      "guests": 1,
+      "usd": 46395,
+      "cny": 327085,
+      "avail": 2,
+      "total": 2
+    }
+  ]
 },
 {
   "id": "ANT-070",
@@ -5233,7 +10199,14 @@ window.PRODUCTS = [
     "dur": "16 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 29900,
+    "cnyMin": 210795,
+    "hasPrice": true
+  },
   "desc": "追寻南极圈，16 天 · Jan 2027 · +7 个班期。搭乘 国家地理决心号、国家地理坚忍号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -5259,7 +10232,86 @@ window.PRODUCTS = [
     "ANT-019",
     "ANT-022"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "类别01",
+      "deck": "Fore Deck",
+      "area": 17,
+      "bed": "两张可合并为一张大号床的单人床；窗边沙发",
+      "guests": 2,
+      "usd": 29900,
+      "cny": 210795,
+      "avail": 0,
+      "total": 6
+    },
+    {
+      "name": "类别02",
+      "deck": "Fore Deck",
+      "area": 19,
+      "bed": "2张可合并成一张大号床的下铺单人床；靠窗沙发",
+      "guests": 2,
+      "usd": 31400,
+      "cny": 221370,
+      "avail": 0,
+      "total": 11
+    },
+    {
+      "name": "类别03",
+      "deck": "Main Deck",
+      "area": 19,
+      "bed": "两张可合并为一张大床的下层单人床；可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 39250,
+      "cny": 276713,
+      "avail": 0,
+      "total": 12
+    },
+    {
+      "name": "04类别",
+      "deck": "Lounge Deck",
+      "area": 19,
+      "bed": "两张可合并为大床的下层单人床；一张可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 40820,
+      "cny": 287781,
+      "avail": 1,
+      "total": 12
+    },
+    {
+      "name": "类别05",
+      "deck": "Bridge Deck",
+      "area": 39.9,
+      "bed": "两张可合并为一张大床的下层单人床；一张可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 42450,
+      "cny": 299273,
+      "avail": 0,
+      "total": 12
+    },
+    {
+      "name": "类别06",
+      "deck": "Bridge Deck",
+      "area": 32,
+      "bed": "两张可合并为大床的单人床；一张可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 48800,
+      "cny": 344040,
+      "avail": 0,
+      "total": 1
+    },
+    {
+      "name": "类别07",
+      "deck": "Bridge Deck",
+      "area": 39.9,
+      "bed": "两张可合并为一张大床的下层单人床；一张可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 56120,
+      "cny": 395646,
+      "avail": 0,
+      "total": 8
+    }
+  ]
 },
 {
   "id": "ANT-071",
@@ -5280,7 +10332,15 @@ window.PRODUCTS = [
     "dur": "20 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "reference",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": null,
+    "cnyMin": null,
+    "hasPrice": false,
+    "note": "历史参考价，具体以详询为准"
+  },
   "desc": "南极探险：南极圈，20 天 · Jan 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -5306,7 +10366,8 @@ window.PRODUCTS = [
     "ANT-031",
     "ANT-043"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": []
 },
 {
   "id": "ANT-072",
@@ -5327,7 +10388,15 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "reference",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": null,
+    "cnyMin": null,
+    "hasPrice": false,
+    "note": "历史参考价，具体以详询为准"
+  },
   "desc": "南极半岛:探险家的远征，11 天 · Jan 2027 · +8 个班期。搭乘 海洋信天翁号、海洋胜利号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -5353,7 +10422,8 @@ window.PRODUCTS = [
     "ANT-024",
     "ANT-039"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": []
 },
 {
   "id": "ANT-073",
@@ -5374,7 +10444,14 @@ window.PRODUCTS = [
     "dur": "10 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 25395,
+    "cnyMin": 179035,
+    "hasPrice": true
+  },
   "desc": "南极半岛：飞越德雷克海峡，10 天 · Jan 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -5400,7 +10477,108 @@ window.PRODUCTS = [
     "ANT-001",
     "ANT-003"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "Aurora单人客舱",
+      "deck": "Deck 3",
+      "area": 9.9,
+      "bed": "一张单人床",
+      "guests": 1,
+      "usd": 25395,
+      "cny": 179035,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "Aurora优质客舱",
+      "deck": "Deck 7",
+      "area": 14,
+      "bed": "两张单人床（可拼成一张大床）",
+      "guests": 2,
+      "usd": 26795,
+      "cny": 188905,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 21.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 27495,
+      "cny": 193840,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 22.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 28995,
+      "cny": 204415,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "",
+      "area": 23.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 31195,
+      "cny": 219925,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 31195,
+      "cny": 219925,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 27.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 33995,
+      "cny": 239665,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 41.5,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 40595,
+      "cny": 286195,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 45.2,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 46295,
+      "cny": 326380,
+      "avail": 2,
+      "total": 2
+    }
+  ]
 },
 {
   "id": "ANT-074",
@@ -5421,7 +10599,14 @@ window.PRODUCTS = [
     "dur": "14 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 24661,
+    "cnyMin": 173860,
+    "hasPrice": true
+  },
   "desc": "南极半岛：穿越南极圈，14 天 · Jan 2027 · +3 个班期。搭乘 世界航海家号、海洋探索者号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -5447,7 +10632,64 @@ window.PRODUCTS = [
     "ANT-037",
     "ANT-038"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "无限套房",
+      "deck": "Decks 5 ",
+      "area": 25.1,
+      "bed": "一张双人床或两张单人床",
+      "guests": 2,
+      "usd": 24661,
+      "cny": 173860,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "露台套房",
+      "deck": "Decks 5 ",
+      "area": 20,
+      "bed": "一张双人床或两张单人床",
+      "guests": 2,
+      "usd": 25896,
+      "cny": 182567,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "优质套房",
+      "deck": "Decks 5 ",
+      "area": 25.1,
+      "bed": "一张双人床或两张单人床",
+      "guests": 2,
+      "usd": 34990,
+      "cny": 246680,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 5",
+      "area": 32.1,
+      "bed": "一张双人床或两张单人床",
+      "guests": 2,
+      "usd": 37590,
+      "cny": 265010,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "Decks 5 ",
+      "area": 33.9,
+      "bed": "一张双人床或两张单人床",
+      "guests": 2,
+      "usd": 40190,
+      "cny": 283340,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-075",
@@ -5468,7 +10710,14 @@ window.PRODUCTS = [
     "dur": "25 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 18450,
+    "cnyMin": 130073,
+    "hasPrice": true
+  },
   "desc": "别林斯高晋海／彼得一世岛 + 埃尔斯沃思地——含直升机，25 天 · Jan 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -5494,7 +10743,75 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 13.3,
+      "bed": "2张上/下铺",
+      "guests": 4,
+      "usd": 18450,
+      "cny": 130073,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 13.3,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 23000,
+      "cny": 162150,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 17.6,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 24100,
+      "cny": 169905,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 17.7,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 26250,
+      "cny": 185063,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 18.4,
+      "bed": "1张双人床，1张单人（沙发）床",
+      "guests": 2,
+      "usd": 27200,
+      "cny": 191760,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 13,
+      "bed": "1张上/下铺 + 1张下铺",
+      "guests": 3,
+      "usd": 27625,
+      "cny": 194756,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-076",
@@ -5515,7 +10832,14 @@ window.PRODUCTS = [
     "dur": "10 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 18236,
+    "cnyMin": 128564,
+    "hasPrice": true
+  },
   "desc": "南极快线：南下乘船，北归乘机，10 天 · Jan 2027 · +8 个班期。搭乘 世界航海家号、海洋探索者号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -5541,7 +10865,97 @@ window.PRODUCTS = [
     "ANT-037",
     "ANT-038"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "三人套房",
+      "deck": "Deck 6",
+      "area": 27.8,
+      "bed": "两间房共三张单人床",
+      "guests": 2,
+      "usd": 18236,
+      "cny": 128564,
+      "avail": 9999,
+      "total": 9999
+    },
+    {
+      "name": "豪华露台前向舱",
+      "deck": "Deck 4",
+      "area": 18.1,
+      "bed": "一张由两张单人床拼成的双人床",
+      "guests": 2,
+      "usd": 21395,
+      "cny": 150835,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱",
+      "deck": "Decks 4, 6 ",
+      "area": 25.3,
+      "bed": "一张由两张单人床拼成的双人床",
+      "guests": 2,
+      "usd": 22595,
+      "cny": 159295,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房",
+      "deck": "Decks 4 ",
+      "area": 19,
+      "bed": "一张由两张单人床拼成的双人床 · 折叠沙发床",
+      "guests": 2,
+      "usd": 23895,
+      "cny": 168460,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "单人工作室",
+      "deck": "Deck 3",
+      "area": 17.3,
+      "bed": "一张由两张单人床拼成的双人床",
+      "guests": 2,
+      "usd": 30995,
+      "cny": 218515,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "顶层套房",
+      "deck": "Deck 7",
+      "area": 25,
+      "bed": "两间房，各配一张双人床（两张单人床）· 折叠沙发床",
+      "guests": 2,
+      "usd": 32695,
+      "cny": 230500,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "单人露台工作室",
+      "deck": "Deck 7",
+      "area": 15.1,
+      "bed": "一张单人床",
+      "guests": 2,
+      "usd": 33495,
+      "cny": 236140,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "Deck 7",
+      "area": 41.2,
+      "bed": "两间房，各配一张双人床（两张单人床）· 折叠沙发床",
+      "guests": 2,
+      "usd": 34895,
+      "cny": 246010,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-077",
@@ -5562,7 +10976,14 @@ window.PRODUCTS = [
     "dur": "25 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 79000,
+    "cnyMin": 556950,
+    "hasPrice": true
+  },
   "desc": "巴塔哥尼亚、福克兰群岛、南乔治亚岛与南极探索之旅，25 天 · Jan 2027 · +2 个班期。搭乘 国家地理决心号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -5588,7 +11009,86 @@ window.PRODUCTS = [
     "ANT-019",
     "ANT-022"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "类别01",
+      "deck": "Fore Deck",
+      "area": 17,
+      "bed": "两张可合并为一张大号床的单人床；窗边沙发",
+      "guests": 2,
+      "usd": 79000,
+      "cny": 556950,
+      "avail": 0,
+      "total": 6
+    },
+    {
+      "name": "类别02",
+      "deck": "Fore Deck",
+      "area": 19,
+      "bed": "2张下铺单人床（可合并为大号床）；窗边沙发",
+      "guests": 2,
+      "usd": 82950,
+      "cny": 584798,
+      "avail": 0,
+      "total": 11
+    },
+    {
+      "name": "类别03",
+      "deck": "Main Deck",
+      "area": 19,
+      "bed": "两张可合并为一张大床的下层单人床；可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 103690,
+      "cny": 731015,
+      "avail": 1,
+      "total": 12
+    },
+    {
+      "name": "类别04",
+      "deck": "Lounge Deck",
+      "area": 19,
+      "bed": "2张可合并为大床的下铺单人床；1张可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 108870,
+      "cny": 767534,
+      "avail": 0,
+      "total": 12
+    },
+    {
+      "name": "类别05",
+      "deck": "Bridge Deck",
+      "area": 19,
+      "bed": "两张可拼成一张大床的下层单人床；一张可转换成单人床的沙发",
+      "guests": 3,
+      "usd": 114310,
+      "cny": 805886,
+      "avail": 0,
+      "total": 12
+    },
+    {
+      "name": "类别06",
+      "deck": "Bridge Deck",
+      "area": 32,
+      "bed": "两张可合并为大床的单人床；一张可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 131460,
+      "cny": 926793,
+      "avail": 0,
+      "total": 1
+    },
+    {
+      "name": "07类阳台套房",
+      "deck": "Bridge Deck",
+      "area": 39.9,
+      "bed": "两张可转为大床的低位单人床；一张可转为单人床的沙发",
+      "guests": 3,
+      "usd": 151180,
+      "cny": 1065819,
+      "avail": 0,
+      "total": 8
+    }
+  ]
 },
 {
   "id": "ANT-078",
@@ -5609,7 +11109,14 @@ window.PRODUCTS = [
     "dur": "23 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 43590,
+    "cnyMin": 307310,
+    "hasPrice": true
+  },
   "desc": "史诗南极：福克兰群岛、南乔治亚岛与穿越南极圈，23 天 · Jan 2027 · +2 个班期。搭乘 无极号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -5635,7 +11142,108 @@ window.PRODUCTS = [
     "ANT-037",
     "ANT-038"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "探险三人舱",
+      "deck": "Deck 3",
+      "area": 26.5,
+      "bed": "三张单人床（其中两张可拼为双人床）",
+      "guests": 3,
+      "usd": 43590,
+      "cny": 307310,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "探险者套房",
+      "deck": "Deck 3",
+      "area": 26.5,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 48506,
+      "cny": 341967,
+      "avail": 4,
+      "total": 4
+    },
+    {
+      "name": "阳台套房",
+      "deck": "Decks 4 ",
+      "area": 21,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 53256,
+      "cny": 375455,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "豪华阳台套房",
+      "deck": "Decks 4 ",
+      "area": 27.8,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 65890,
+      "cny": 464525,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房",
+      "deck": "Deck 6",
+      "area": 32.5,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 68390,
+      "cny": 482150,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "顶层套房",
+      "deck": "Deck 7",
+      "area": 34.3,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 73390,
+      "cny": 517400,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "Solo全景舱",
+      "deck": "Deck 6",
+      "area": 12.3,
+      "bed": "一张单人床",
+      "guests": 1,
+      "usd": 74061,
+      "cny": 522130,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "船东套房",
+      "deck": "Deck 6",
+      "area": 41.4,
+      "bed": "私人卧室配一张双人床或两张单人床 · 坐卧区配沙发床",
+      "guests": 2,
+      "usd": 90790,
+      "cny": 640070,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "至尊套房",
+      "deck": "Deck 6",
+      "area": 52.3,
+      "bed": "私人卧室配一张双人床或两张单人床 · 坐卧区配沙发床",
+      "guests": 2,
+      "usd": 95721,
+      "cny": 674833,
+      "avail": 1,
+      "total": 1
+    }
+  ]
 },
 {
   "id": "ANT-079",
@@ -5656,7 +11264,14 @@ window.PRODUCTS = [
     "dur": "12 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 19070,
+    "cnyMin": 134444,
+    "hasPrice": true
+  },
   "desc": "南极：白色大陆——携手 Smithsonian Journeys，12 天 · Jan 2027 · +2 个班期。搭乘 L'Austral、北风号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -5682,7 +11297,75 @@ window.PRODUCTS = [
     "ANT-028",
     "ANT-041"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "窗景或舷窗客舱",
+      "deck": "—",
+      "area": 21,
+      "bed": "大床可改为双床",
+      "guests": 3,
+      "usd": 19070,
+      "cny": 134444,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "下甲板阳台客舱",
+      "deck": "Lower deck",
+      "area": 18,
+      "bed": "大床可改为双床",
+      "guests": 2,
+      "usd": 20350,
+      "cny": 143468,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "上层甲板阳台客舱",
+      "deck": "Upper decks",
+      "area": 18,
+      "bed": "大床可改为双床",
+      "guests": 2,
+      "usd": 21280,
+      "cny": 150024,
+      "avail": 2,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "—",
+      "area": 27,
+      "bed": "特大床可改为双床",
+      "guests": 3,
+      "usd": 31390,
+      "cny": 221300,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "尊贵套房",
+      "deck": "—",
+      "area": 37,
+      "bed": "双人床",
+      "guests": 4,
+      "usd": 32680,
+      "cny": 230394,
+      "avail": 1,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "—",
+      "area": 45,
+      "bed": "双人床",
+      "guests": 6,
+      "usd": 43180,
+      "cny": 304419,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-080",
@@ -5703,7 +11386,14 @@ window.PRODUCTS = [
     "dur": "12 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 12575,
+    "cnyMin": 88654,
+    "hasPrice": true
+  },
   "desc": "南极远征：威德尔海航程，12 天 · Jan 2027 · +5 个班期。搭乘 智慧女神号、月亮女神号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -5729,7 +11419,97 @@ window.PRODUCTS = [
     "ANT-004",
     "ANT-009"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "海景D4",
+      "deck": "Deck 4",
+      "area": 20,
+      "bed": "两张单人床或一张双人床",
+      "guests": 2,
+      "usd": 12575,
+      "cny": 88654,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "海景M4",
+      "deck": "Deck 4",
+      "area": 20,
+      "bed": "两张单人床或一张双人床",
+      "guests": 5,
+      "usd": 13200,
+      "cny": 93060,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台D5",
+      "deck": "Deck 5",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 3,
+      "usd": 15100,
+      "cny": 106455,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台M5",
+      "deck": "Deck 5",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 4,
+      "usd": 15725,
+      "cny": 110861,
+      "avail": 1,
+      "total": 0
+    },
+    {
+      "name": "阳台D6",
+      "deck": "Deck 6",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 3,
+      "usd": 16500,
+      "cny": 116325,
+      "avail": 3,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 5",
+      "area": 36,
+      "bed": "两张单人床或一张双人床",
+      "guests": 4,
+      "usd": 19100,
+      "cny": 134655,
+      "avail": 1,
+      "total": 0
+    },
+    {
+      "name": "套房",
+      "deck": "Deck 5",
+      "area": 41,
+      "bed": "特大号床",
+      "guests": 6,
+      "usd": 22225,
+      "cny": 156686,
+      "avail": 3,
+      "total": 0
+    },
+    {
+      "name": "尊享套房",
+      "deck": "Deck 6",
+      "area": 41,
+      "bed": "特大号床",
+      "guests": 6,
+      "usd": 25375,
+      "cny": 178894,
+      "avail": 1,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-081",
@@ -5750,7 +11530,14 @@ window.PRODUCTS = [
     "dur": "21 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 29400,
+    "cnyMin": 207270,
+    "hasPrice": true
+  },
   "desc": "南极洲、阿根廷和巴西精华之旅 - 邮轮与陆地行程，21 天 · Jan 2027 · +2 个班期。搭乘 圣境艾肯号、日月合朔Ⅰ号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -5776,7 +11563,86 @@ window.PRODUCTS = [
     "ANT-014",
     "ANT-017"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房",
+      "deck": "Deck 5",
+      "area": 32,
+      "bed": "",
+      "guests": 2,
+      "usd": 29400,
+      "cny": 207270,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 6",
+      "area": 35,
+      "bed": "",
+      "guests": 2,
+      "usd": 31985,
+      "cny": 225494,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 5",
+      "area": 40,
+      "bed": "",
+      "guests": 2,
+      "usd": 33030,
+      "cny": 232862,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "SPA套房",
+      "deck": "Deck 8",
+      "area": 48,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 37650,
+      "cny": 265433,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景套房",
+      "deck": "Deck 8",
+      "area": 105,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 52225,
+      "cny": 368186,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华全景套房",
+      "deck": "Deck 6",
+      "area": 110,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 55195,
+      "cny": 389125,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东顶层套房",
+      "deck": "Deck 9",
+      "area": 195,
+      "bed": "特大床（可改为双床）",
+      "guests": 4,
+      "usd": 59760,
+      "cny": 421308,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-082",
@@ -5797,7 +11663,14 @@ window.PRODUCTS = [
     "dur": "15 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 33700,
+    "cnyMin": 237585,
+    "hasPrice": true
+  },
   "desc": "威廉斯港至蓬塔阿雷纳斯，15 天 · Jan 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -5823,7 +11696,31 @@ window.PRODUCTS = [
     "ANT-023",
     "ANT-026"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "豪华露台套房",
+      "deck": "5, 6, 7",
+      "area": 27,
+      "bed": "大床",
+      "guests": 2,
+      "usd": 33700,
+      "cny": 237585,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "皇家套房",
+      "deck": "6",
+      "area": 69,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 47300,
+      "cny": 333465,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-083",
@@ -5844,7 +11741,14 @@ window.PRODUCTS = [
     "dur": "13 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 15395,
+    "cnyMin": 108535,
+    "hasPrice": true
+  },
   "desc": "穿越南极圈，13 天 · Jan 2027 · +4 个班期。搭乘 发现者号、海洋信天翁号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -5870,7 +11774,53 @@ window.PRODUCTS = [
     "ANT-024",
     "ANT-039"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "三人客舱（F类）",
+      "deck": "Deck 3",
+      "area": 20,
+      "bed": "",
+      "guests": 3,
+      "usd": 15395,
+      "cny": 108535,
+      "avail": 0,
+      "total": 1
+    },
+    {
+      "name": "舷窗客舱（D类）",
+      "deck": "Deck 3 ",
+      "area": 18,
+      "bed": "",
+      "guests": 2,
+      "usd": 17995,
+      "cny": 126865,
+      "avail": 0,
+      "total": 1
+    },
+    {
+      "name": "单人客舱（G类）",
+      "deck": "Deck 3",
+      "area": 14,
+      "bed": "",
+      "guests": 1,
+      "usd": 23095,
+      "cny": 162820,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "家庭套房（Brynhilde，FS）",
+      "deck": "Deck 7",
+      "area": 50,
+      "bed": "",
+      "guests": 4,
+      "usd": 69590,
+      "cny": 490610,
+      "avail": 1,
+      "total": 1
+    }
+  ]
 },
 {
   "id": "ANT-084",
@@ -5891,7 +11841,14 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 29095,
+    "cnyMin": 205120,
+    "hasPrice": true
+  },
   "desc": "南极特快：跨越南极圈，11 天 · Jan 2027 · +2 个班期。搭乘 世界航海家号、海洋探索者号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -5917,7 +11874,97 @@ window.PRODUCTS = [
     "ANT-037",
     "ANT-038"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "三人套房",
+      "deck": "Deck 6",
+      "area": 27.8,
+      "bed": "两间房共三张单人床",
+      "guests": 2,
+      "usd": 29095,
+      "cny": 205120,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台前向舱",
+      "deck": "Deck 4",
+      "area": 18.1,
+      "bed": "一张由两张单人床拼成的双人床",
+      "guests": 2,
+      "usd": 32495,
+      "cny": 229090,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房",
+      "deck": "Decks 4 ",
+      "area": 19,
+      "bed": "一张由两张单人床拼成的双人床 · 折叠沙发床",
+      "guests": 2,
+      "usd": 32576,
+      "cny": 229661,
+      "avail": 9999,
+      "total": 9999
+    },
+    {
+      "name": "阳台客舱",
+      "deck": "Decks 4, 6 ",
+      "area": 25.3,
+      "bed": "一张由两张单人床拼成的双人床",
+      "guests": 2,
+      "usd": 34195,
+      "cny": 241075,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "单人工作室",
+      "deck": "Deck 3",
+      "area": 17.3,
+      "bed": "一张由两张单人床拼成的双人床",
+      "guests": 2,
+      "usd": 46995,
+      "cny": 331315,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "顶层套房",
+      "deck": "Deck 7",
+      "area": 25,
+      "bed": "两间房，各配一张双人床（两张单人床）· 折叠沙发床",
+      "guests": 2,
+      "usd": 49595,
+      "cny": 349645,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "单人露台工作室",
+      "deck": "Deck 7",
+      "area": 15.1,
+      "bed": "一张单人床",
+      "guests": 2,
+      "usd": 50795,
+      "cny": 358105,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "Deck 7",
+      "area": 41.2,
+      "bed": "两间房，各配一张双人床（两张单人床）· 折叠沙发床",
+      "guests": 2,
+      "usd": 52995,
+      "cny": 373615,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-085",
@@ -5938,7 +11985,15 @@ window.PRODUCTS = [
     "dur": "20 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "reference",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": null,
+    "cnyMin": null,
+    "hasPrice": false,
+    "note": "历史参考价，具体以详询为准"
+  },
   "desc": "南极探险：野生动物世界(深度版)，20 天 · Jan 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -5964,7 +12019,8 @@ window.PRODUCTS = [
     "ANT-031",
     "ANT-043"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": []
 },
 {
   "id": "ANT-086",
@@ -5985,7 +12041,14 @@ window.PRODUCTS = [
     "dur": "22 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 32320,
+    "cnyMin": 227856,
+    "hasPrice": true
+  },
   "desc": "斯科特与沙克尔顿的南极 - 罗斯海探险，22 天 · Jan 2027 · +2 个班期。搭乘 Le Soléal、日丽号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -6011,7 +12074,75 @@ window.PRODUCTS = [
     "ANT-028",
     "ANT-041"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "窗景或舷窗客舱",
+      "deck": "—",
+      "area": 21,
+      "bed": "大床可改为双床",
+      "guests": 3,
+      "usd": 32320,
+      "cny": 227856,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "下甲板阳台客舱",
+      "deck": "Lower deck",
+      "area": 18,
+      "bed": "大床可改为双床",
+      "guests": 2,
+      "usd": 34800,
+      "cny": 245340,
+      "avail": 1,
+      "total": 0
+    },
+    {
+      "name": "上层甲板阳台客舱",
+      "deck": "Upper decks",
+      "area": 18,
+      "bed": "大床可改为双床",
+      "guests": 2,
+      "usd": 36570,
+      "cny": 257819,
+      "avail": 7,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "—",
+      "area": 27,
+      "bed": "特大床可改为双床",
+      "guests": 3,
+      "usd": 56010,
+      "cny": 394871,
+      "avail": 1,
+      "total": 0
+    },
+    {
+      "name": "尊贵套房",
+      "deck": "—",
+      "area": 37,
+      "bed": "特大床可改为双床",
+      "guests": 4,
+      "usd": 58490,
+      "cny": 412355,
+      "avail": 2,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "—",
+      "area": 45,
+      "bed": "双人床",
+      "guests": 6,
+      "usd": 82670,
+      "cny": 582824,
+      "avail": 1,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-087",
@@ -6032,7 +12163,14 @@ window.PRODUCTS = [
     "dur": "12 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 20515.5,
+    "cnyMin": 144634,
+    "hasPrice": true
+  },
   "desc": "南极洲：镜头之下，12 天 · Jan 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -6058,7 +12196,119 @@ window.PRODUCTS = [
     "ANT-001",
     "ANT-003"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "Aurora优质客舱",
+      "deck": "Deck 7",
+      "area": 17.2,
+      "bed": "两张单人床（可拼成一张大床）",
+      "guests": 2,
+      "usd": 20515.5,
+      "cny": 144634,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 16.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 21055.5,
+      "cny": 148441,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 18.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 22135.5,
+      "cny": 156055,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱C类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 23395,
+      "cny": 164935,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "Deck 4",
+      "area": 21,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 23845.5,
+      "cny": 168111,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱B类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 24595,
+      "cny": 173395,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 26.4,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 26005.5,
+      "cny": 183339,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 26495,
+      "cny": 186790,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 38.8,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 31045.5,
+      "cny": 218871,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 40.6,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 35455.5,
+      "cny": 249961,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-088",
@@ -6079,7 +12329,14 @@ window.PRODUCTS = [
     "dur": "15 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 15295,
+    "cnyMin": 107830,
+    "hasPrice": true
+  },
   "desc": "跨越南纬 66º，15 天 · Jan 2027 · +1 个班期。搭乘 海精灵号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -6105,7 +12362,97 @@ window.PRODUCTS = [
     "ANT-025",
     "ANT-040"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "三人套房",
+      "deck": "Oceanus",
+      "area": 21,
+      "bed": "两张单人床及一张舒适沙发床",
+      "guests": 3,
+      "usd": 15295,
+      "cny": 107830,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "主甲板套房",
+      "deck": "Main",
+      "area": 23,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 20195,
+      "cny": 142375,
+      "avail": 1,
+      "total": 10
+    },
+    {
+      "name": "经典套房",
+      "deck": "Oceanus",
+      "area": 21,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 21695,
+      "cny": 152950,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "优质套房",
+      "deck": "Club",
+      "area": 20,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 22095,
+      "cny": 155770,
+      "avail": 2,
+      "total": 10
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Sports",
+      "area": 24,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 24495,
+      "cny": 172690,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "尊享套房",
+      "deck": "Sun",
+      "area": 30,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 26395,
+      "cny": 186085,
+      "avail": 2,
+      "total": 10
+    },
+    {
+      "name": "单人套房",
+      "deck": "Oceanus",
+      "area": 21,
+      "bed": "特大号床",
+      "guests": 1,
+      "usd": 30395,
+      "cny": 214285,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "船东套房",
+      "deck": "Sun",
+      "area": 63,
+      "bed": "特大号床",
+      "guests": 3,
+      "usd": 33295,
+      "cny": 234730,
+      "avail": 1,
+      "total": 10
+    }
+  ]
 },
 {
   "id": "ANT-089",
@@ -6126,7 +12473,14 @@ window.PRODUCTS = [
     "dur": "15 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 18611,
+    "cnyMin": 131208,
+    "hasPrice": true
+  },
   "desc": "终极南极圈穿越，15 天 · Jan 2027 · +2 个班期。搭乘 发现者号、海洋信天翁号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -6152,7 +12506,53 @@ window.PRODUCTS = [
     "ANT-024",
     "ANT-039"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "海景客房",
+      "deck": "Deck 3",
+      "area": 14.5,
+      "bed": "",
+      "guests": 2,
+      "usd": 18611,
+      "cny": 131208,
+      "avail": 2,
+      "total": 4
+    },
+    {
+      "name": "景观客舱",
+      "deck": "",
+      "area": null,
+      "bed": "",
+      "guests": 2,
+      "usd": 18781,
+      "cny": 132406,
+      "avail": 0,
+      "total": 1
+    },
+    {
+      "name": "豪华套房",
+      "deck": "",
+      "area": null,
+      "bed": "",
+      "guests": 3,
+      "usd": 27961,
+      "cny": 197125,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "独行旅客景观客舱",
+      "deck": "",
+      "area": null,
+      "bed": "",
+      "guests": 1,
+      "usd": 32895,
+      "cny": 231910,
+      "avail": 1,
+      "total": 1
+    }
+  ]
 },
 {
   "id": "ANT-090",
@@ -6173,7 +12573,14 @@ window.PRODUCTS = [
     "dur": "29 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 64420,
+    "cnyMin": 454161,
+    "hasPrice": true
+  },
   "desc": "终极之旅：巴塔哥尼亚、阿根廷、巴西与南极——巡游与陆地之旅，29 天 · Jan 2027 · +4 个班期。搭乘 圣境艾肯号、日月合朔Ⅰ号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -6199,7 +12606,86 @@ window.PRODUCTS = [
     "ANT-014",
     "ANT-017"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房",
+      "deck": "Deck 5",
+      "area": 32,
+      "bed": "",
+      "guests": 2,
+      "usd": 64420,
+      "cny": 454161,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 5",
+      "area": 35,
+      "bed": "",
+      "guests": 2,
+      "usd": 69920,
+      "cny": 492936,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 5",
+      "area": 40,
+      "bed": "",
+      "guests": 2,
+      "usd": 71570,
+      "cny": 504569,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "SPA套房",
+      "deck": "Deck 8",
+      "area": 48,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 80920,
+      "cny": 570486,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景套房",
+      "deck": "Deck 8",
+      "area": 105,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 110070,
+      "cny": 775994,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华全景套房",
+      "deck": "Deck 6",
+      "area": 110,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 116120,
+      "cny": 818646,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东顶层套房",
+      "deck": "Deck 9",
+      "area": 195,
+      "bed": "特大床（可改为双床）",
+      "guests": 4,
+      "usd": 125470,
+      "cny": 884564,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-091",
@@ -6220,7 +12706,14 @@ window.PRODUCTS = [
     "dur": "20 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 39185,
+    "cnyMin": 276254,
+    "hasPrice": true
+  },
   "desc": "巴塔哥尼亚与南极奇观 - 邮轮与陆地之旅，20 天 · Jan 2027 · +1 个班期。搭乘 日月合朔Ⅰ号、日月合朔Ⅱ号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -6246,7 +12739,86 @@ window.PRODUCTS = [
     "ANT-014",
     "ANT-017"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房",
+      "deck": "Deck 5",
+      "area": 32,
+      "bed": "",
+      "guests": 2,
+      "usd": 39185,
+      "cny": 276254,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 5",
+      "area": 35,
+      "bed": "",
+      "guests": 2,
+      "usd": 41770,
+      "cny": 294479,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 5",
+      "area": 40,
+      "bed": "",
+      "guests": 2,
+      "usd": 42815,
+      "cny": 301846,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "SPA套房",
+      "deck": "Deck 8",
+      "area": 48,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 47435,
+      "cny": 334417,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景套房",
+      "deck": "Deck 8",
+      "area": 105,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 62010,
+      "cny": 437171,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华全景套房",
+      "deck": "Deck 6",
+      "area": 110,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 64980,
+      "cny": 458109,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东顶层套房",
+      "deck": "Deck 9",
+      "area": 195,
+      "bed": "特大床（可改为双床）",
+      "guests": 4,
+      "usd": 69545,
+      "cny": 490292,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-092",
@@ -6267,7 +12839,15 @@ window.PRODUCTS = [
     "dur": "31 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "reference",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": null,
+    "cnyMin": null,
+    "hasPrice": false,
+    "note": "历史参考价，具体以详询为准"
+  },
   "desc": "南极半环航探险：当代最伟大的壮举之一，31 天 · Feb 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -6293,7 +12873,8 @@ window.PRODUCTS = [
     "ANT-031",
     "ANT-043"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": []
 },
 {
   "id": "ANT-093",
@@ -6314,7 +12895,14 @@ window.PRODUCTS = [
     "dur": "10 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 19415,
+    "cnyMin": 136876,
+    "hasPrice": true
+  },
   "desc": "蓬塔阿雷纳斯至威廉姆斯港，10 天 · Feb 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -6340,7 +12928,64 @@ window.PRODUCTS = [
     "ANT-023",
     "ANT-026"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "美景套房",
+      "deck": "4",
+      "area": 22,
+      "bed": "大床",
+      "guests": 2,
+      "usd": 19415,
+      "cny": 136876,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "勋章套房",
+      "deck": "5, 6, 7",
+      "area": 48,
+      "bed": "大床",
+      "guests": 3,
+      "usd": 26400,
+      "cny": 186120,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "皇家套房",
+      "deck": "6",
+      "area": 69,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 27225,
+      "cny": 191936,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "7",
+      "area": 95,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 28105,
+      "cny": 198140,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "7",
+      "area": 55,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 28985,
+      "cny": 204344,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-094",
@@ -6361,7 +13006,14 @@ window.PRODUCTS = [
     "dur": "9 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 17695,
+    "cnyMin": 124750,
+    "hasPrice": true
+  },
   "desc": "南极快线：飞往南方，扬帆北归，9 天 · Feb 2027 · +9 个班期。搭乘 世界航海家号、海洋探索者号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -6387,7 +13039,97 @@ window.PRODUCTS = [
     "ANT-037",
     "ANT-038"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "三人套房",
+      "deck": "Deck 6",
+      "area": 27.8,
+      "bed": "两间房共三张单人床",
+      "guests": 2,
+      "usd": 17695,
+      "cny": 124750,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台前向舱",
+      "deck": "Deck 4",
+      "area": 18.1,
+      "bed": "一张由两张单人床拼成的双人床",
+      "guests": 2,
+      "usd": 19795,
+      "cny": 139555,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱",
+      "deck": "Decks 4, 6 ",
+      "area": 25.3,
+      "bed": "一张由两张单人床拼成的双人床",
+      "guests": 2,
+      "usd": 20795,
+      "cny": 146605,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房",
+      "deck": "Decks 4 ",
+      "area": 19,
+      "bed": "一张由两张单人床拼成的双人床 · 折叠沙发床",
+      "guests": 2,
+      "usd": 22095,
+      "cny": 155770,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "单人工作室",
+      "deck": "Deck 3",
+      "area": 17.3,
+      "bed": "一张由两张单人床拼成的双人床",
+      "guests": 2,
+      "usd": 28595,
+      "cny": 201595,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "顶层套房",
+      "deck": "Deck 7",
+      "area": 25,
+      "bed": "两间房，各配一张双人床（两张单人床）· 折叠沙发床",
+      "guests": 2,
+      "usd": 30195,
+      "cny": 212875,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "单人露台工作室",
+      "deck": "Deck 7",
+      "area": 15.1,
+      "bed": "一张单人床",
+      "guests": 2,
+      "usd": 30895,
+      "cny": 217810,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "Deck 7",
+      "area": 41.2,
+      "bed": "两间房，各配一张双人床（两张单人床）· 折叠沙发床",
+      "guests": 2,
+      "usd": 32295,
+      "cny": 227680,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-095",
@@ -6408,7 +13150,14 @@ window.PRODUCTS = [
     "dur": "34 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 29275,
+    "cnyMin": 206389,
+    "hasPrice": true
+  },
   "desc": "从乌斯怀亚至但尼丁的终极南极冒险，34 天 · Feb 2027 · +1 个班期。搭乘 智慧女神号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -6434,7 +13183,86 @@ window.PRODUCTS = [
     "ANT-004",
     "ANT-009"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "海景D4",
+      "deck": "Deck 4",
+      "area": 20,
+      "bed": "两张单人床或一张双人床",
+      "guests": 2,
+      "usd": 29275,
+      "cny": 206389,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "海景M4",
+      "deck": "Deck 4",
+      "area": 20,
+      "bed": "两张单人床或一张双人床",
+      "guests": 2,
+      "usd": 30725,
+      "cny": 216611,
+      "avail": 5,
+      "total": 0
+    },
+    {
+      "name": "阳台D5",
+      "deck": "Deck 5",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 2,
+      "usd": 32200,
+      "cny": 227010,
+      "avail": 2,
+      "total": 0
+    },
+    {
+      "name": "阳台M5",
+      "deck": "Deck 5",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 3,
+      "usd": 33675,
+      "cny": 237409,
+      "avail": 1,
+      "total": 0
+    },
+    {
+      "name": "阳台D6",
+      "deck": "Deck 6",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 4,
+      "usd": 35125,
+      "cny": 247631,
+      "avail": 5,
+      "total": 0
+    },
+    {
+      "name": "套房",
+      "deck": "Deck 5",
+      "area": 41,
+      "bed": "特大号床",
+      "guests": 6,
+      "usd": 51225,
+      "cny": 361136,
+      "avail": 3,
+      "total": 0
+    },
+    {
+      "name": "尊享套房",
+      "deck": "Deck 6",
+      "area": 41,
+      "bed": "特大号床",
+      "guests": 6,
+      "usd": 58525,
+      "cny": 412601,
+      "avail": 2,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-096",
@@ -6455,7 +13283,14 @@ window.PRODUCTS = [
     "dur": "10 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 34995,
+    "cnyMin": 246715,
+    "hasPrice": true
+  },
   "desc": "极地圈空海联游，10 天 · Feb 2027 · +5 个班期。搭乘 麦哲伦发现者号、麦哲伦探索者号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -6481,7 +13316,31 @@ window.PRODUCTS = [
     "ANT-060",
     "ANT-118"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "豪华露台舱",
+      "deck": "",
+      "area": null,
+      "bed": "两张单人床（可按需合并为特大床）",
+      "guests": 2,
+      "usd": 34995,
+      "cny": 246715,
+      "avail": 7,
+      "total": 24
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "",
+      "area": null,
+      "bed": "特大床（可按需改为两张单人床）",
+      "guests": 2,
+      "usd": 42995,
+      "cny": 303115,
+      "avail": 1,
+      "total": 8
+    }
+  ]
 },
 {
   "id": "ANT-097",
@@ -6502,7 +13361,14 @@ window.PRODUCTS = [
     "dur": "22 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 28960,
+    "cnyMin": 204168,
+    "hasPrice": true
+  },
   "desc": "南极、阿根廷与巴西精华之旅 - 邮轮与陆地行程，22 天 · Feb 2027 · +1 个班期。搭乘 圣境艾肯号、日月合朔Ⅰ号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -6528,7 +13394,86 @@ window.PRODUCTS = [
     "ANT-014",
     "ANT-017"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房",
+      "deck": "Deck 5",
+      "area": 32,
+      "bed": "",
+      "guests": 2,
+      "usd": 28960,
+      "cny": 204168,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 5",
+      "area": 35,
+      "bed": "",
+      "guests": 2,
+      "usd": 31545,
+      "cny": 222392,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 5",
+      "area": 40,
+      "bed": "",
+      "guests": 2,
+      "usd": 32590,
+      "cny": 229760,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "SPA套房",
+      "deck": "Deck 8",
+      "area": 48,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 37210,
+      "cny": 262331,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景套房",
+      "deck": "Deck 8",
+      "area": 105,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 51785,
+      "cny": 365084,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华全景套房",
+      "deck": "Deck 6",
+      "area": 110,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 54755,
+      "cny": 386023,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东顶层套房",
+      "deck": "Deck 9",
+      "area": 195,
+      "bed": "特大床（可改为双床）",
+      "guests": 4,
+      "usd": 59320,
+      "cny": 418206,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-098",
@@ -6549,7 +13494,14 @@ window.PRODUCTS = [
     "dur": "28 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 20750,
+    "cnyMin": 146288,
+    "hasPrice": true
+  },
   "desc": "遥远的威德尔海探索者——含直升机，28 天 · Feb 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -6575,7 +13527,75 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 13.3,
+      "bed": "2张上/下铺",
+      "guests": 4,
+      "usd": 20750,
+      "cny": 146288,
+      "avail": 4,
+      "total": 4
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 13.3,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 25850,
+      "cny": 182243,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 17.6,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 27150,
+      "cny": 191408,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 17.7,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 29550,
+      "cny": 208328,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 18.4,
+      "bed": "1张双人床，1张单人（沙发）床",
+      "guests": 2,
+      "usd": 30550,
+      "cny": 215378,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 13,
+      "bed": "1张上/下铺 + 1张下铺",
+      "guests": 3,
+      "usd": 34450,
+      "cny": 242873,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-099",
@@ -6596,7 +13616,14 @@ window.PRODUCTS = [
     "dur": "22 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 50000,
+    "cnyMin": 352500,
+    "hasPrice": true
+  },
   "desc": "南极洲、南乔治亚岛与福克兰群岛，22 天 · Feb 2027 · +2 个班期。搭乘 国家地理决心号、国家地理坚忍号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -6622,7 +13649,86 @@ window.PRODUCTS = [
     "ANT-019",
     "ANT-022"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "类别01",
+      "deck": "Fore Deck",
+      "area": 17,
+      "bed": "两张可合并为一张大号床的单人床；窗边沙发",
+      "guests": 2,
+      "usd": 50000,
+      "cny": 352500,
+      "avail": 0,
+      "total": 6
+    },
+    {
+      "name": "类别02",
+      "deck": "Fore Deck",
+      "area": 19,
+      "bed": "2张可合并成一张大号床的下铺单人床；靠窗沙发",
+      "guests": 2,
+      "usd": 52500,
+      "cny": 370125,
+      "avail": 0,
+      "total": 11
+    },
+    {
+      "name": "类别03",
+      "deck": "Main Deck",
+      "area": 19,
+      "bed": "两张可合并为一张大床的下层单人床；可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 65630,
+      "cny": 462692,
+      "avail": 0,
+      "total": 12
+    },
+    {
+      "name": "04类别",
+      "deck": "Lounge Deck",
+      "area": 19,
+      "bed": "两张可合并为大床的下层单人床；一张可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 68250,
+      "cny": 481163,
+      "avail": 0,
+      "total": 12
+    },
+    {
+      "name": "类别05",
+      "deck": "Bridge Deck",
+      "area": 39.9,
+      "bed": "两张可合并为一张大床的下层单人床；一张可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 70980,
+      "cny": 500409,
+      "avail": 0,
+      "total": 12
+    },
+    {
+      "name": "类别06",
+      "deck": "Bridge Deck",
+      "area": 32,
+      "bed": "两张可合并为大床的单人床；一张可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 81630,
+      "cny": 575492,
+      "avail": 0,
+      "total": 1
+    },
+    {
+      "name": "类别07",
+      "deck": "Bridge Deck",
+      "area": 39.9,
+      "bed": "两张可合并为一张大床的下层单人床；一张可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 93870,
+      "cny": 661784,
+      "avail": 0,
+      "total": 8
+    }
+  ]
 },
 {
   "id": "ANT-100",
@@ -6643,7 +13749,14 @@ window.PRODUCTS = [
     "dur": "20 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 32866,
+    "cnyMin": 231705,
+    "hasPrice": true
+  },
   "desc": "极南之地的企鹅:福克兰群岛、南乔治亚与南极洲，20 天 · Feb 2027 · +2 个班期。搭乘 海洋探索者号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -6669,7 +13782,97 @@ window.PRODUCTS = [
     "ANT-037",
     "ANT-038"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "三人套房",
+      "deck": "Deck 6",
+      "area": 27.8,
+      "bed": "两间房共三张单人床",
+      "guests": 2,
+      "usd": 32866,
+      "cny": 231705,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "阳台客舱",
+      "deck": "Decks 4, 6 ",
+      "area": 25.3,
+      "bed": "一张由两张单人床拼成的双人床",
+      "guests": 2,
+      "usd": 38661,
+      "cny": 272560,
+      "avail": 9999,
+      "total": 9999
+    },
+    {
+      "name": "豪华露台前向舱",
+      "deck": "Deck 4",
+      "area": 18.1,
+      "bed": "一张由两张单人床拼成的双人床",
+      "guests": 2,
+      "usd": 38695,
+      "cny": 272800,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房",
+      "deck": "Decks 4 ",
+      "area": 19,
+      "bed": "一张由两张单人床拼成的双人床 · 折叠沙发床",
+      "guests": 2,
+      "usd": 43195,
+      "cny": 304525,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "单人工作室",
+      "deck": "Deck 3",
+      "area": 17.3,
+      "bed": "一张由两张单人床拼成的双人床",
+      "guests": 2,
+      "usd": 55995,
+      "cny": 394765,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "顶层套房",
+      "deck": "Deck 7",
+      "area": 25,
+      "bed": "两间房，各配一张双人床（两张单人床）· 折叠沙发床",
+      "guests": 2,
+      "usd": 58995,
+      "cny": 415915,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "单人露台工作室",
+      "deck": "Deck 7",
+      "area": 15.1,
+      "bed": "一张单人床",
+      "guests": 2,
+      "usd": 60495,
+      "cny": 426490,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "Deck 7",
+      "area": 41.2,
+      "bed": "两间房，各配一张双人床（两张单人床）· 折叠沙发床",
+      "guests": 2,
+      "usd": 63095,
+      "cny": 444820,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-101",
@@ -6690,7 +13893,14 @@ window.PRODUCTS = [
     "dur": "8 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 23126,
+    "cnyMin": 163038,
+    "hasPrice": true
+  },
   "desc": "南极快线：飞越德雷克海峡，8 天 · Feb 2027 · +12 个班期。搭乘 世界航海家号、海洋探索者号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -6716,7 +13926,64 @@ window.PRODUCTS = [
     "ANT-037",
     "ANT-038"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房",
+      "deck": "Decks 5 ",
+      "area": 20,
+      "bed": "一张双人床或两张单人床",
+      "guests": 2,
+      "usd": 23126,
+      "cny": 163038,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "无限套房",
+      "deck": "Decks 5 ",
+      "area": 25.1,
+      "bed": "一张双人床或两张单人床",
+      "guests": 2,
+      "usd": 24495,
+      "cny": 172690,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "优质套房",
+      "deck": "Decks 5 ",
+      "area": 25.1,
+      "bed": "一张双人床或两张单人床",
+      "guests": 2,
+      "usd": 30146,
+      "cny": 212529,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 5",
+      "area": 32.1,
+      "bed": "一张双人床或两张单人床",
+      "guests": 2,
+      "usd": 32396,
+      "cny": 228392,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "船东套房",
+      "deck": "Decks 5 ",
+      "area": 33.9,
+      "bed": "一张双人床或两张单人床",
+      "guests": 2,
+      "usd": 34736,
+      "cny": 244889,
+      "avail": 2,
+      "total": 2
+    }
+  ]
 },
 {
   "id": "ANT-102",
@@ -6737,7 +14004,15 @@ window.PRODUCTS = [
     "dur": "20 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "reference",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": null,
+    "cnyMin": null,
+    "hasPrice": false,
+    "note": "历史参考价，具体以详询为准"
+  },
   "desc": "远征南极洲：南极圈（深度之旅），20 天 · Feb 2027 · +1 个班期。搭乘 汉萨灵感号、汉萨精神号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -6763,7 +14038,8 @@ window.PRODUCTS = [
     "ANT-031",
     "ANT-043"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": []
 },
 {
   "id": "ANT-103",
@@ -6784,7 +14060,14 @@ window.PRODUCTS = [
     "dur": "23 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 17050,
+    "cnyMin": 120203,
+    "hasPrice": true
+  },
   "desc": "福克兰群岛——南乔治亚岛——象岛——南极——极圈，23 天 · Feb 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -6810,7 +14093,97 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 15.7,
+      "bed": "2张上下铺",
+      "guests": 4,
+      "usd": 17050,
+      "cny": 120203,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 16,
+      "bed": "1张上铺和2张下铺",
+      "guests": 3,
+      "usd": 19450,
+      "cny": 137123,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 14.7,
+      "bed": "2张单人床",
+      "guests": 2,
+      "usd": 21250,
+      "cny": 149813,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 13.2,
+      "bed": "2张单人床",
+      "guests": 2,
+      "usd": 22300,
+      "cny": 157215,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 20.4,
+      "bed": "2张单人床",
+      "guests": 2,
+      "usd": 24450,
+      "cny": 172373,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 21,
+      "bed": "1张双人床",
+      "guests": 2,
+      "usd": 25600,
+      "cny": 180480,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "",
+      "area": 19.6,
+      "bed": "1张双人床",
+      "guests": 2,
+      "usd": 26900,
+      "cny": 189645,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "带私人阳台的豪华套房",
+      "deck": "",
+      "area": 26.7,
+      "bed": "1张双人床",
+      "guests": 2,
+      "usd": 31050,
+      "cny": 218903,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-104",
@@ -6831,7 +14204,14 @@ window.PRODUCTS = [
     "dur": "14 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 22290,
+    "cnyMin": 157145,
+    "hasPrice": true
+  },
   "desc": "直升机探索南极：跨越南极圈与南极半岛，14 天 · Feb 2027 · +3 个班期。搭乘 无极号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -6857,7 +14237,108 @@ window.PRODUCTS = [
     "ANT-037",
     "ANT-038"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "探险三人舱",
+      "deck": "Deck 3",
+      "area": 26.5,
+      "bed": "三张单人床（其中两张可拼为双人床）",
+      "guests": 3,
+      "usd": 22290,
+      "cny": 157145,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "探险者套房",
+      "deck": "Deck 3",
+      "area": 26.5,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 25990,
+      "cny": 183230,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台套房",
+      "deck": "Decks 4 ",
+      "area": 21,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 28490,
+      "cny": 200855,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华阳台套房",
+      "deck": "Decks 4 ",
+      "area": 27.8,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 33390,
+      "cny": 235400,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房",
+      "deck": "Deck 6",
+      "area": 32.5,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 34590,
+      "cny": 243860,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "顶层套房",
+      "deck": "Deck 7",
+      "area": 34.3,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 37090,
+      "cny": 261485,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "Solo全景舱",
+      "deck": "Deck 6",
+      "area": 12.3,
+      "bed": "一张单人床",
+      "guests": 1,
+      "usd": 39290,
+      "cny": 276995,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "Deck 6",
+      "area": 41.4,
+      "bed": "私人卧室配一张双人床或两张单人床 · 坐卧区配沙发床",
+      "guests": 2,
+      "usd": 45690,
+      "cny": 322115,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "至尊套房",
+      "deck": "Deck 6",
+      "area": 52.3,
+      "bed": "私人卧室配一张双人床或两张单人床 · 坐卧区配沙发床",
+      "guests": 2,
+      "usd": 48126,
+      "cny": 339288,
+      "avail": 1,
+      "total": 1
+    }
+  ]
 },
 {
   "id": "ANT-105",
@@ -6878,7 +14359,14 @@ window.PRODUCTS = [
     "dur": "29 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 35375,
+    "cnyMin": 249394,
+    "hasPrice": true
+  },
   "desc": "终极南极洲与智利南部峡湾，29 天 · Feb 2027 · +1 个班期。搭乘 圣境艾肯号、日月合朔Ⅰ号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -6904,7 +14392,86 @@ window.PRODUCTS = [
     "ANT-014",
     "ANT-017"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房",
+      "deck": "Deck 5",
+      "area": 32,
+      "bed": "",
+      "guests": 2,
+      "usd": 35375,
+      "cny": 249394,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 5",
+      "area": 35,
+      "bed": "",
+      "guests": 2,
+      "usd": 39640,
+      "cny": 279462,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 5",
+      "area": 40,
+      "bed": "",
+      "guests": 2,
+      "usd": 41405,
+      "cny": 291905,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "SPA套房",
+      "deck": "Deck 8",
+      "area": 48,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 48425,
+      "cny": 341396,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景套房",
+      "deck": "Deck 8",
+      "area": 105,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 83880,
+      "cny": 591354,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华全景套房",
+      "deck": "Deck 6",
+      "area": 110,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 86850,
+      "cny": 612293,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东顶层套房",
+      "deck": "Deck 9",
+      "area": 195,
+      "bed": "特大床（可改为双床）",
+      "guests": 4,
+      "usd": 103335,
+      "cny": 728512,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-106",
@@ -6925,7 +14492,14 @@ window.PRODUCTS = [
     "dur": "18 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 21600,
+    "cnyMin": 152280,
+    "hasPrice": true
+  },
   "desc": "南极洲与巴塔哥尼亚：传奇冰川与史诗峡湾，18 天 · Feb 2027 · +2 个班期。搭乘 国家地理决心号、国家地理探索者号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -6951,7 +14525,86 @@ window.PRODUCTS = [
     "ANT-019",
     "ANT-022"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "类别01",
+      "deck": "Fore Deck",
+      "area": 17,
+      "bed": "两张可合并为一张大号床的单人床；窗边沙发",
+      "guests": 2,
+      "usd": 21600,
+      "cny": 152280,
+      "avail": 0,
+      "total": 6
+    },
+    {
+      "name": "类别02",
+      "deck": "Fore Deck",
+      "area": 19,
+      "bed": "2张下铺单人床（可合并为大号床）；窗边沙发",
+      "guests": 2,
+      "usd": 22680,
+      "cny": 159894,
+      "avail": 1,
+      "total": 11
+    },
+    {
+      "name": "类别03",
+      "deck": "Main Deck",
+      "area": 19,
+      "bed": "两张可合并为一张大床的下层单人床；可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 28352,
+      "cny": 199882,
+      "avail": 0,
+      "total": 12
+    },
+    {
+      "name": "类别04",
+      "deck": "Lounge Deck",
+      "area": 19,
+      "bed": "2张可合并为大床的下铺单人床；1张可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 28352,
+      "cny": 199882,
+      "avail": 1,
+      "total": 12
+    },
+    {
+      "name": "类别05",
+      "deck": "Bridge Deck",
+      "area": 19,
+      "bed": "两张可拼成一张大床的下层单人床；一张可转换成单人床的沙发",
+      "guests": 3,
+      "usd": 28352,
+      "cny": 199882,
+      "avail": 1,
+      "total": 12
+    },
+    {
+      "name": "类别06",
+      "deck": "Bridge Deck",
+      "area": 32,
+      "bed": "两张可合并为大床的单人床；一张可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 32608,
+      "cny": 229886,
+      "avail": 0,
+      "total": 1
+    },
+    {
+      "name": "07类阳台套房",
+      "deck": "Bridge Deck",
+      "area": 39.9,
+      "bed": "两张可转为大床的低位单人床；一张可转为单人床的沙发",
+      "guests": 3,
+      "usd": 37496,
+      "cny": 264347,
+      "avail": 0,
+      "total": 8
+    }
+  ]
 },
 {
   "id": "ANT-107",
@@ -6972,7 +14625,14 @@ window.PRODUCTS = [
     "dur": "16 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 15895,
+    "cnyMin": 112060,
+    "hasPrice": true
+  },
   "desc": "布宜诺斯艾利斯至瓦尔帕莱索，16 天 · Feb 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -6998,7 +14658,31 @@ window.PRODUCTS = [
     "ANT-023",
     "ANT-026"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "尊享露台套房",
+      "deck": "6, 7, 8, 9",
+      "area": 33,
+      "bed": "大床",
+      "guests": 2,
+      "usd": 15895,
+      "cny": 112060,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "银色套房",
+      "deck": "6, 7, 8",
+      "area": 63,
+      "bed": "大床",
+      "guests": 3,
+      "usd": 23035,
+      "cny": 162397,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-108",
@@ -7019,7 +14703,14 @@ window.PRODUCTS = [
     "dur": "12 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 16999,
+    "cnyMin": 119843,
+    "hasPrice": true
+  },
   "desc": "探索最后一片大陆，12 天 · Feb 2027 · +7 个班期。搭乘 世界旅行者号、世界领航者号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -7045,7 +14736,53 @@ window.PRODUCTS = [
     "ANT-015",
     "ANT-016"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "探险海洋套房",
+      "deck": "3",
+      "area": 17,
+      "bed": "大号床（可拆分为双人单床）",
+      "guests": 2,
+      "usd": 16999,
+      "cny": 119843,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "旅途套房",
+      "deck": "5,6",
+      "area": 35.5,
+      "bed": "大号双人床（可拆分为两张单人床）+ WTR 上为第3位宾客提供的沙发床",
+      "guests": 3,
+      "usd": 21999,
+      "cny": 155093,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "探索套房",
+      "deck": "5",
+      "area": 41.3,
+      "bed": "大号床（可拆分为双人单床）",
+      "guests": 3,
+      "usd": 22999,
+      "cny": 162143,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "领航者套房",
+      "deck": "5,6",
+      "area": 43.2,
+      "bed": "大号双人床（可拆分为两张单人床）+ WTR 上为第3位宾客提供的沙发床",
+      "guests": 3,
+      "usd": 25999,
+      "cny": 183293,
+      "avail": 5,
+      "total": 5
+    }
+  ]
 },
 {
   "id": "ANT-109",
@@ -7066,7 +14803,14 @@ window.PRODUCTS = [
     "dur": "10 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 24995,
+    "cnyMin": 176215,
+    "hasPrice": true
+  },
   "desc": "南极女性探险:飞越德雷克海峡，10 天 · Feb 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -7092,7 +14836,119 @@ window.PRODUCTS = [
     "ANT-001",
     "ANT-003"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "Aurora优质客舱",
+      "deck": "Deck 7",
+      "area": 17.2,
+      "bed": "两张单人床（可拼成一张大床）",
+      "guests": 2,
+      "usd": 24995,
+      "cny": 176215,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 16.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 25595,
+      "cny": 180445,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱C类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 25595,
+      "cny": 180445,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 18.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 26995,
+      "cny": 190315,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱B类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 26995,
+      "cny": 190315,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "Deck 4",
+      "area": 21,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 28995,
+      "cny": 204415,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 28995,
+      "cny": 204415,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 26.4,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 31695,
+      "cny": 223450,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 38.8,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 37795,
+      "cny": 266455,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 40.6,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 43195,
+      "cny": 304525,
+      "avail": 2,
+      "total": 2
+    }
+  ]
 },
 {
   "id": "ANT-110",
@@ -7113,7 +14969,14 @@ window.PRODUCTS = [
     "dur": "20 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 22720,
+    "cnyMin": 160176,
+    "hasPrice": true
+  },
   "desc": "The Great Austral Loop（南方大环线），20 天 · Feb 2027 · +2 个班期。搭乘 L'Austral、北风号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -7139,7 +15002,75 @@ window.PRODUCTS = [
     "ANT-028",
     "ANT-041"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "窗景或舷窗客舱",
+      "deck": "—",
+      "area": 21,
+      "bed": "大床可改为双床",
+      "guests": 3,
+      "usd": 22720,
+      "cny": 160176,
+      "avail": 1,
+      "total": 0
+    },
+    {
+      "name": "下甲板阳台客舱",
+      "deck": "Lower deck",
+      "area": 18,
+      "bed": "大床可改为双床",
+      "guests": 2,
+      "usd": 24310,
+      "cny": 171386,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "上层甲板阳台客舱",
+      "deck": "Upper decks",
+      "area": 18,
+      "bed": "大床可改为双床",
+      "guests": 2,
+      "usd": 25430,
+      "cny": 179282,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "—",
+      "area": 27,
+      "bed": "特大床可改为双床",
+      "guests": 3,
+      "usd": 37830,
+      "cny": 266702,
+      "avail": 2,
+      "total": 0
+    },
+    {
+      "name": "尊贵套房",
+      "deck": "—",
+      "area": 37,
+      "bed": "双人床",
+      "guests": 4,
+      "usd": 39410,
+      "cny": 277841,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "—",
+      "area": 45,
+      "bed": "双人床",
+      "guests": 6,
+      "usd": 57630,
+      "cny": 406292,
+      "avail": 1,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-111",
@@ -7160,7 +15091,14 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 10961,
+    "cnyMin": 77275,
+    "hasPrice": true
+  },
   "desc": "南极半岛：探险家的探索之旅，11 天 · Feb 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -7186,7 +15124,31 @@ window.PRODUCTS = [
     "ANT-024",
     "ANT-039"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "舷窗客舱（D类）",
+      "deck": "Deck 3 ",
+      "area": 18,
+      "bed": "",
+      "guests": 2,
+      "usd": 10961,
+      "cny": 77275,
+      "avail": 0,
+      "total": 2
+    },
+    {
+      "name": "三人客舱（F类）",
+      "deck": "Deck 3",
+      "area": 20,
+      "bed": "",
+      "guests": 3,
+      "usd": 11095,
+      "cny": 78220,
+      "avail": 0,
+      "total": 1
+    }
+  ]
 },
 {
   "id": "ANT-112",
@@ -7207,7 +15169,15 @@ window.PRODUCTS = [
     "dur": "66 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "reference",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": null,
+    "cnyMin": null,
+    "hasPrice": false,
+    "note": "历史参考价，具体以详询为准"
+  },
   "desc": "66 天从斯科舍弧到富有传奇色彩的西班牙   海岸，66 天 · Mar 2027。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -7233,7 +15203,8 @@ window.PRODUCTS = [
     "ANT-005",
     "ANT-007"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": []
 },
 {
   "id": "ANT-113",
@@ -7254,7 +15225,14 @@ window.PRODUCTS = [
     "dur": "56 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 46098,
+    "cnyMin": 324991,
+    "hasPrice": true
+  },
   "desc": "56天斯科舍弧、加那利群岛与西班牙之旅，56 天 · Mar 2027。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -7280,7 +15258,53 @@ window.PRODUCTS = [
     "ANT-005",
     "ANT-007"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房（V1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 46098,
+      "cny": 324991,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V2）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 49093,
+      "cny": 346106,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V3）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 53588,
+      "cny": 377795,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V4）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 56583,
+      "cny": 398910,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-114",
@@ -7301,7 +15325,14 @@ window.PRODUCTS = [
     "dur": "21 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 28198,
+    "cnyMin": 198796,
+    "hasPrice": true
+  },
   "desc": "21天终极南极洲、福克兰群岛与南乔治亚，21 天 · Mar 2027 · +10 个班期。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -7327,7 +15358,141 @@ window.PRODUCTS = [
     "ANT-005",
     "ANT-007"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房（OB）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 28198,
+      "cny": 198796,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 28198,
+      "cny": 198796,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V2）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 30033,
+      "cny": 211733,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V3）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 32788,
+      "cny": 231155,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V4）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 34623,
+      "cny": 244092,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "顶层套房（PH）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 34998,
+      "cny": 246736,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "顶层套房保证价（PG）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 34998,
+      "cny": 246736,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景顶层套房（PA）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 37448,
+      "cny": 264008,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房（OW）",
+      "deck": "",
+      "area": 60,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 56998,
+      "cny": 401836,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "签名套房（SS）",
+      "deck": "",
+      "area": 78,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 57998,
+      "cny": 408886,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "冬日花园套房（WG）",
+      "deck": "",
+      "area": 74,
+      "bed": "大床或双单人床",
+      "guests": 4,
+      "usd": 73158,
+      "cny": 515764,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华冬日花园套房（GR）",
+      "deck": "",
+      "area": 130,
+      "bed": "大床或双单人床",
+      "guests": 4,
+      "usd": 107098,
+      "cny": 755041,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-115",
@@ -7348,7 +15513,14 @@ window.PRODUCTS = [
     "dur": "13 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 18865.75,
+    "cnyMin": 133004,
+    "hasPrice": true
+  },
   "desc": "野性南极——威德尔海之旅：与 New Scientist Discovery Tours 合作，13 天 · Mar 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -7374,7 +15546,119 @@ window.PRODUCTS = [
     "ANT-001",
     "ANT-003"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 26.4,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 18865.75,
+      "cny": 133004,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 16.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 19375.75,
+      "cny": 136599,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 18.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 20395.75,
+      "cny": 143790,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "Deck 4",
+      "area": 21,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 21925.75,
+      "cny": 154577,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱C类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 22795,
+      "cny": 160705,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "Aurora优质客舱",
+      "deck": "Deck 7",
+      "area": 17.2,
+      "bed": "两张单人床（可拼成一张大床）",
+      "guests": 2,
+      "usd": 23965.75,
+      "cny": 168959,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱B类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 23995,
+      "cny": 169165,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 25795,
+      "cny": 181855,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 38.8,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 28470.75,
+      "cny": 200719,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 40.6,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 32550.75,
+      "cny": 229483,
+      "avail": 2,
+      "total": 2
+    }
+  ]
 },
 {
   "id": "ANT-116",
@@ -7395,7 +15679,14 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 9650,
+    "cnyMin": 68033,
+    "hasPrice": true
+  },
   "desc": "南极——威德尔海探索者，11 天 · Mar 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -7421,7 +15712,75 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张上下铺",
+      "guests": 4,
+      "usd": 9650,
+      "cny": 68033,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "1张上/下铺 + 1张下铺",
+      "guests": 3,
+      "usd": 11900,
+      "cny": 83895,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 11900,
+      "cny": 83895,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 13,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 12350,
+      "cny": 87068,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 13.5,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 13600,
+      "cny": 95880,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 22,
+      "bed": "1张双人床，1张沙发床",
+      "guests": 2,
+      "usd": 14350,
+      "cny": 101168,
+      "avail": 3,
+      "total": 3
+    }
+  ]
 },
 {
   "id": "ANT-117",
@@ -7442,7 +15801,14 @@ window.PRODUCTS = [
     "dur": "35 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 35698,
+    "cnyMin": 251671,
+    "hasPrice": true
+  },
   "desc": "35 天史诗南极、福克兰群岛及南乔治亚岛，35 天 · Mar 2027。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -7468,7 +15834,75 @@ window.PRODUCTS = [
     "ANT-005",
     "ANT-007"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房（V1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 35698,
+      "cny": 251671,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V2）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 38018,
+      "cny": 268027,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V3）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 41498,
+      "cny": 292561,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V4）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 43818,
+      "cny": 308917,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "顶层套房（PH）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 44098,
+      "cny": 310891,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景顶层套房（PA）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 47183,
+      "cny": 332640,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-118",
@@ -7489,7 +15923,15 @@ window.PRODUCTS = [
     "dur": "7 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "reference",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": null,
+    "cnyMin": null,
+    "hasPrice": false,
+    "note": "历史参考价，具体以详询为准"
+  },
   "desc": "南极特快空海之旅，7 天 · Mar 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -7515,7 +15957,8 @@ window.PRODUCTS = [
     "ANT-060",
     "ANT-096"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": []
 },
 {
   "id": "ANT-119",
@@ -7536,7 +15979,15 @@ window.PRODUCTS = [
     "dur": "12 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "reference",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": null,
+    "cnyMin": null,
+    "hasPrice": false,
+    "note": "历史参考价，具体以详询为准"
+  },
   "desc": "南极观鲸季之最，12 天 · Mar 2027。搭乘 发现者号、海洋信天翁号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -7562,7 +16013,8 @@ window.PRODUCTS = [
     "ANT-024",
     "ANT-039"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": []
 },
 {
   "id": "ANT-120",
@@ -7583,7 +16035,14 @@ window.PRODUCTS = [
     "dur": "21 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 34300,
+    "cnyMin": 241815,
+    "hasPrice": true
+  },
   "desc": "威廉斯港至布宜诺斯艾利斯，21 天 · Mar 2027 · +1 个班期。搭乘 银海奋进号、银风号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -7609,7 +16068,53 @@ window.PRODUCTS = [
     "ANT-023",
     "ANT-026"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "豪华露台套房",
+      "deck": "6, 7, 8",
+      "area": 33.1,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 2,
+      "usd": 34300,
+      "cny": 241815,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "尊享露台套房",
+      "deck": "6, 7",
+      "area": 33.1,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 2,
+      "usd": 35300,
+      "cny": 248865,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "银色套房",
+      "deck": "8",
+      "area": 49.7,
+      "bed": "",
+      "guests": 3,
+      "usd": 47100,
+      "cny": 332055,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "7",
+      "area": 155,
+      "bed": "",
+      "guests": 3,
+      "usd": 64000,
+      "cny": 451200,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-121",
@@ -7630,7 +16135,14 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 14551,
+    "cnyMin": 102585,
+    "hasPrice": true
+  },
   "desc": "南极海洋哺乳动物：鲸与海豹的世界，11 天 · Mar 2027 · +1 个班期。搭乘 世界航海家号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -7656,7 +16168,64 @@ window.PRODUCTS = [
     "ANT-037",
     "ANT-038"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "无限套房",
+      "deck": "Decks 5 ",
+      "area": 25.1,
+      "bed": "一张双人床或两张单人床",
+      "guests": 2,
+      "usd": 14551,
+      "cny": 102585,
+      "avail": 9999,
+      "total": 9999
+    },
+    {
+      "name": "露台套房",
+      "deck": "Decks 5 ",
+      "area": 20,
+      "bed": "一张双人床或两张单人床",
+      "guests": 2,
+      "usd": 17690,
+      "cny": 124715,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "Decks 5 ",
+      "area": 33.9,
+      "bed": "一张双人床或两张单人床",
+      "guests": 2,
+      "usd": 22201,
+      "cny": 156517,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "优质套房",
+      "deck": "Decks 5 ",
+      "area": 25.1,
+      "bed": "一张双人床或两张单人床",
+      "guests": 2,
+      "usd": 22590,
+      "cny": 159260,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 5",
+      "area": 32.1,
+      "bed": "一张双人床或两张单人床",
+      "guests": 2,
+      "usd": 24290,
+      "cny": 171245,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-122",
@@ -7677,7 +16246,14 @@ window.PRODUCTS = [
     "dur": "13 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 11000,
+    "cnyMin": 77550,
+    "hasPrice": true
+  },
   "desc": "南极——极圈——深入南方探索之旅——南极光/南方极光，13 天 · Mar 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -7703,7 +16279,75 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 13.3,
+      "bed": "2张上/下铺",
+      "guests": 4,
+      "usd": 11000,
+      "cny": 77550,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 13,
+      "bed": "1张上/下铺 + 1张下铺",
+      "guests": 3,
+      "usd": 13550,
+      "cny": 95528,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 13.3,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 13550,
+      "cny": 95528,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 17.6,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 14100,
+      "cny": 99405,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 17.7,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 15550,
+      "cny": 109628,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 18.4,
+      "bed": "1张双人床，1张单人（沙发）床",
+      "guests": 2,
+      "usd": 16400,
+      "cny": 115620,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-123",
@@ -7724,7 +16368,14 @@ window.PRODUCTS = [
     "dur": "21 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 18440.75,
+    "cnyMin": 130007,
+    "hasPrice": true
+  },
   "desc": "南极三岛季末远征：极地日落与鲸鱼季的深度探险，21 天 · Mar 2027 · +1 个班期。搭乘 海神号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -7750,7 +16401,86 @@ window.PRODUCTS = [
     "ANT-035",
     "ANT-051"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "舷窗客舱",
+      "deck": "Deck 3",
+      "area": 17.5,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 18440.75,
+      "cny": 130007,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "4号甲板前向窗景舱",
+      "deck": "Deck 4",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 20225.75,
+      "cny": 142592,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "5号甲板前向窗景舱",
+      "deck": "Deck 5",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 20650.75,
+      "cny": 145588,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "4号甲板中船窗景舱",
+      "deck": "Deck 4",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 21075.75,
+      "cny": 148584,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "5号甲板中船窗景舱",
+      "deck": "Deck 5",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 21500.75,
+      "cny": 151580,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱",
+      "deck": "Deck 6",
+      "area": 21.1,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 25155.75,
+      "cny": 177348,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "Deck 7",
+      "area": 30.8,
+      "bed": "一张特大床（DeRUCCI 高端床垫）",
+      "guests": 2,
+      "usd": 31360.75,
+      "cny": 221093,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-124",
@@ -7771,7 +16501,14 @@ window.PRODUCTS = [
     "dur": "18 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 23995,
+    "cnyMin": 169165,
+    "hasPrice": true
+  },
   "desc": "南极洲与南乔治亚空中巡航，18 天 · Mar 2027 · +2 个班期。搭乘 麦哲伦发现者号、麦哲伦探索者号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -7797,7 +16534,20 @@ window.PRODUCTS = [
     "ANT-060",
     "ANT-096"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "豪华露台舱",
+      "deck": "",
+      "area": null,
+      "bed": "两张单人床（可按需合并为特大床）",
+      "guests": 2,
+      "usd": 23995,
+      "cny": 169165,
+      "avail": 1,
+      "total": 14
+    }
+  ]
 },
 {
   "id": "ANT-125",
@@ -7818,7 +16568,14 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 9200,
+    "cnyMin": 64860,
+    "hasPrice": true
+  },
   "desc": "南极——观鲸探索与学习之旅，11 天 · Mar 2027 · +2 个班期。搭乘 奥特陆斯号、宏迪斯号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -7844,7 +16601,97 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 15.7,
+      "bed": "2张上下铺",
+      "guests": 4,
+      "usd": 9200,
+      "cny": 64860,
+      "avail": 4,
+      "total": 4
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 16,
+      "bed": "1张上铺和2张下铺",
+      "guests": 3,
+      "usd": 10300,
+      "cny": 72615,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 14.7,
+      "bed": "2张单人床",
+      "guests": 2,
+      "usd": 11300,
+      "cny": 79665,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 13.2,
+      "bed": "2张单人床",
+      "guests": 2,
+      "usd": 11750,
+      "cny": 82838,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 20.4,
+      "bed": "2张单人床",
+      "guests": 2,
+      "usd": 12950,
+      "cny": 91298,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 21,
+      "bed": "1张双人床",
+      "guests": 2,
+      "usd": 13650,
+      "cny": 96233,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "豪华套房",
+      "deck": "",
+      "area": 19.6,
+      "bed": "1张双人床",
+      "guests": 2,
+      "usd": 14450,
+      "cny": 101873,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "带私人阳台的豪华套房",
+      "deck": "",
+      "area": 26.7,
+      "bed": "1张双人床",
+      "guests": 2,
+      "usd": 16650,
+      "cny": 117383,
+      "avail": 3,
+      "total": 3
+    }
+  ]
 },
 {
   "id": "ANT-126",
@@ -7865,7 +16712,14 @@ window.PRODUCTS = [
     "dur": "21 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 29065.75,
+    "cnyMin": 204914,
+    "hasPrice": true
+  },
   "desc": "南乔治亚、福克兰群岛与南极奥德赛之旅，21 天 · Mar 2027 · +2 个班期。搭乘 摩森号、阁默号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -7891,7 +16745,108 @@ window.PRODUCTS = [
     "ANT-001",
     "ANT-003"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "Aurora优质客舱",
+      "deck": "Deck 7",
+      "area": 14,
+      "bed": "两张单人床（可拼成一张大床）",
+      "guests": 2,
+      "usd": 29065.75,
+      "cny": 204914,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 21.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 29830.75,
+      "cny": 210307,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 22.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 31445.75,
+      "cny": 221693,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "Aurora单人客舱",
+      "deck": "Deck 3",
+      "area": 9.9,
+      "bed": "一张单人床",
+      "guests": 1,
+      "usd": 32395,
+      "cny": 228385,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "",
+      "area": 23.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 33740.75,
+      "cny": 237872,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 27.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 36885.75,
+      "cny": 260045,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 39695,
+      "cny": 279850,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 41.5,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 43940.75,
+      "cny": 309782,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 45.2,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 50230.75,
+      "cny": 354127,
+      "avail": 2,
+      "total": 2
+    }
+  ]
 },
 {
   "id": "ANT-127",
@@ -7912,7 +16867,14 @@ window.PRODUCTS = [
     "dur": "21 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 14175,
+    "cnyMin": 99934,
+    "hasPrice": true
+  },
   "desc": "南大西洋游轮：从南极到南非，21 天 · Mar 2027 · +2 个班期。搭乘 月亮女神号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -7938,7 +16900,97 @@ window.PRODUCTS = [
     "ANT-004",
     "ANT-009"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "海景D4",
+      "deck": "Deck 4",
+      "area": 20,
+      "bed": "两张单人床或一张双人床",
+      "guests": 2,
+      "usd": 14175,
+      "cny": 99934,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "海景M4",
+      "deck": "Deck 4",
+      "area": 20,
+      "bed": "两张单人床或一张双人床",
+      "guests": 5,
+      "usd": 14875,
+      "cny": 104869,
+      "avail": 2,
+      "total": 0
+    },
+    {
+      "name": "阳台D5",
+      "deck": "Deck 5",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 3,
+      "usd": 15600,
+      "cny": 109980,
+      "avail": 5,
+      "total": 0
+    },
+    {
+      "name": "阳台M5",
+      "deck": "Deck 5",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 4,
+      "usd": 16300,
+      "cny": 114915,
+      "avail": 5,
+      "total": 0
+    },
+    {
+      "name": "阳台D6",
+      "deck": "Deck 6",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 3,
+      "usd": 17000,
+      "cny": 119850,
+      "avail": 7,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 5",
+      "area": 36,
+      "bed": "两张单人床或一张双人床",
+      "guests": 4,
+      "usd": 21250,
+      "cny": 149813,
+      "avail": 3,
+      "total": 0
+    },
+    {
+      "name": "套房",
+      "deck": "Deck 5",
+      "area": 41,
+      "bed": "特大号床",
+      "guests": 6,
+      "usd": 24800,
+      "cny": 174840,
+      "avail": 3,
+      "total": 0
+    },
+    {
+      "name": "尊享套房",
+      "deck": "Deck 6",
+      "area": 41,
+      "bed": "特大号床",
+      "guests": 6,
+      "usd": 28350,
+      "cny": 199868,
+      "avail": 2,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-128",
@@ -7959,7 +17011,14 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 10366,
+    "cnyMin": 73080,
+    "hasPrice": true
+  },
   "desc": "南极鲸鱼季，11 天 · Mar 2027 · +1 个班期。搭乘 发现者号、海洋信天翁号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -7985,7 +17044,42 @@ window.PRODUCTS = [
     "ANT-024",
     "ANT-039"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "舷窗客舱（D类）",
+      "deck": "Deck 3 ",
+      "area": 18,
+      "bed": "",
+      "guests": 2,
+      "usd": 10366,
+      "cny": 73080,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "三人客舱（F类）",
+      "deck": "Deck 3",
+      "area": 20,
+      "bed": "",
+      "guests": 3,
+      "usd": 10495,
+      "cny": 73990,
+      "avail": 0,
+      "total": 2
+    },
+    {
+      "name": "尊享套房（Freydis，PS）",
+      "deck": "Deck 4",
+      "area": 42,
+      "bed": "",
+      "guests": 3,
+      "usd": 16571,
+      "cny": 116826,
+      "avail": 1,
+      "total": 1
+    }
+  ]
 },
 {
   "id": "ANT-129",
@@ -8006,7 +17100,14 @@ window.PRODUCTS = [
     "dur": "22 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 17195,
+    "cnyMin": 121225,
+    "hasPrice": true
+  },
   "desc": "南极野生动物探险之旅，22 天 · Mar 2027 · +1 个班期。搭乘 海精灵号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -8032,7 +17133,97 @@ window.PRODUCTS = [
     "ANT-025",
     "ANT-040"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "三人套房",
+      "deck": "Oceanus",
+      "area": 21,
+      "bed": "两张单人床及一张舒适沙发床",
+      "guests": 3,
+      "usd": 17195,
+      "cny": 121225,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "主甲板套房",
+      "deck": "Main",
+      "area": 23,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 22695,
+      "cny": 160000,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "经典套房",
+      "deck": "Oceanus",
+      "area": 21,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 24295,
+      "cny": 171280,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "优质套房",
+      "deck": "Club",
+      "area": 20,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 24695,
+      "cny": 174100,
+      "avail": 1,
+      "total": 10
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Sports",
+      "area": 24,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 27495,
+      "cny": 193840,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "尊享套房",
+      "deck": "Sun",
+      "area": 30,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 29595,
+      "cny": 208645,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "单人套房",
+      "deck": "Oceanus",
+      "area": 21,
+      "bed": "特大号床",
+      "guests": 1,
+      "usd": 33995,
+      "cny": 239665,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "船东套房",
+      "deck": "Sun",
+      "area": 63,
+      "bed": "特大号床",
+      "guests": 3,
+      "usd": 37295,
+      "cny": 262930,
+      "avail": 0,
+      "total": 10
+    }
+  ]
 },
 {
   "id": "ANT-130",
@@ -8053,7 +17244,14 @@ window.PRODUCTS = [
     "dur": "15 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 11700,
+    "cnyMin": 82485,
+    "hasPrice": true
+  },
   "desc": "南极——象岛——威德尔海——极圈，15 天 · Mar 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -8079,7 +17277,75 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张上下铺",
+      "guests": 4,
+      "usd": 11700,
+      "cny": 82485,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "1张上/下铺 + 1张下铺",
+      "guests": 3,
+      "usd": 14350,
+      "cny": 101168,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 14350,
+      "cny": 101168,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 13,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 15000,
+      "cny": 105750,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 13.5,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 16550,
+      "cny": 116678,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 22,
+      "bed": "1张双人床，1张沙发床",
+      "guests": 2,
+      "usd": 17400,
+      "cny": 122670,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-131",
@@ -8100,7 +17366,14 @@ window.PRODUCTS = [
     "dur": "12 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 15380.75,
+    "cnyMin": 108434,
+    "hasPrice": true
+  },
   "desc": "南极之魂：鲸鱼迁徙，12 天 · Mar 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -8126,7 +17399,119 @@ window.PRODUCTS = [
     "ANT-001",
     "ANT-003"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "Aurora优质客舱",
+      "deck": "Deck 7",
+      "area": 17.2,
+      "bed": "两张单人床（可拼成一张大床）",
+      "guests": 2,
+      "usd": 15380.75,
+      "cny": 108434,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 16.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 15805.75,
+      "cny": 111431,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 18.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 16570.75,
+      "cny": 116824,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "Deck 4",
+      "area": 21,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 17845.75,
+      "cny": 125813,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱C类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 18595,
+      "cny": 131095,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱B类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 19495,
+      "cny": 137440,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 26.4,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 19545.75,
+      "cny": 137798,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 20995,
+      "cny": 148015,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 38.8,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 23200.75,
+      "cny": 163565,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 40.6,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 26515.75,
+      "cny": 186936,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-132",
@@ -8147,7 +17532,14 @@ window.PRODUCTS = [
     "dur": "17 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 15444.25,
+    "cnyMin": 108882,
+    "hasPrice": true
+  },
   "desc": "南极与福克兰群岛探险，17 天 · Mar 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -8173,7 +17565,97 @@ window.PRODUCTS = [
     "ANT-015",
     "ANT-016"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房",
+      "deck": "5,6",
+      "area": 25.1,
+      "bed": "大号床（可拆分为双人单床）",
+      "guests": 2,
+      "usd": 15444.25,
+      "cny": 108882,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "探险海洋套房",
+      "deck": "3",
+      "area": 17,
+      "bed": "大号床（可拆分为双人单床）",
+      "guests": 2,
+      "usd": 15444.25,
+      "cny": 108882,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "地平线套房",
+      "deck": "5,6",
+      "area": 25.1,
+      "bed": "大号床（可拆分为双人单床）",
+      "guests": 2,
+      "usd": 16119.25,
+      "cny": 113641,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "豪华地平线套房",
+      "deck": "6",
+      "area": 27.9,
+      "bed": "大号床（可拆分为双人单床）",
+      "guests": 2,
+      "usd": 18069.25,
+      "cny": 127388,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "6",
+      "area": 27.9,
+      "bed": "大号床（可拆分为双人单床）",
+      "guests": 3,
+      "usd": 18069.25,
+      "cny": 127388,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "旅途套房",
+      "deck": "5,6",
+      "area": 35.5,
+      "bed": "大号双人床（可拆分为两张单人床）+ WTR 上为第3位宾客提供的沙发床",
+      "guests": 3,
+      "usd": 21444.25,
+      "cny": 151182,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "探索套房",
+      "deck": "5",
+      "area": 41.3,
+      "bed": "大号床（可拆分为双人单床）",
+      "guests": 3,
+      "usd": 22344.25,
+      "cny": 157527,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "领航者套房",
+      "deck": "5,6",
+      "area": 43.2,
+      "bed": "大号双人床（可拆分为两张单人床）+ WTR 上为第3位宾客提供的沙发床",
+      "guests": 3,
+      "usd": 23469.25,
+      "cny": 165458,
+      "avail": 5,
+      "total": 5
+    }
+  ]
 },
 {
   "id": "ANT-133",
@@ -8194,7 +17676,14 @@ window.PRODUCTS = [
     "dur": "15 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 13851,
+    "cnyMin": 97650,
+    "hasPrice": true
+  },
   "desc": "巴塔哥尼亚精华：智利峡湾与百内国家公园，15 天 · Mar 2027 · +2 个班期。搭乘 无极号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -8220,7 +17709,108 @@ window.PRODUCTS = [
     "ANT-037",
     "ANT-038"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "探险三人舱",
+      "deck": "Deck 3",
+      "area": 26.5,
+      "bed": "三张单人床（其中两张可拼为双人床）",
+      "guests": 3,
+      "usd": 13851,
+      "cny": 97650,
+      "avail": 9999,
+      "total": 9999
+    },
+    {
+      "name": "探险者套房",
+      "deck": "Deck 3",
+      "area": 26.5,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 16011,
+      "cny": 112878,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台套房",
+      "deck": "Decks 4 ",
+      "area": 21,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 17531,
+      "cny": 123594,
+      "avail": 9995,
+      "total": 9995
+    },
+    {
+      "name": "豪华阳台套房",
+      "deck": "Decks 4 ",
+      "area": 27.8,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 20411,
+      "cny": 143898,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "顶层套房",
+      "deck": "Deck 7",
+      "area": 34.3,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 22651,
+      "cny": 159690,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "Solo全景舱",
+      "deck": "Deck 6",
+      "area": 12.3,
+      "bed": "一张单人床",
+      "guests": 1,
+      "usd": 23931,
+      "cny": 168714,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "露台套房",
+      "deck": "Deck 6",
+      "area": 32.5,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 26090,
+      "cny": 183935,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "Deck 6",
+      "area": 41.4,
+      "bed": "私人卧室配一张双人床或两张单人床 · 坐卧区配沙发床",
+      "guests": 2,
+      "usd": 27771,
+      "cny": 195786,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "至尊套房",
+      "deck": "Deck 6",
+      "area": 52.3,
+      "bed": "私人卧室配一张双人床或两张单人床 · 坐卧区配沙发床",
+      "guests": 2,
+      "usd": 30731,
+      "cny": 216654,
+      "avail": 1,
+      "total": 1
+    }
+  ]
 },
 {
   "id": "ANT-134",
@@ -8241,7 +17831,14 @@ window.PRODUCTS = [
     "dur": "36 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 20998,
+    "cnyMin": 148036,
+    "hasPrice": true
+  },
   "desc": "36天福克兰群岛、南美洲、加那利群岛与西班牙，36 天 · Mar 2027。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -8267,7 +17864,64 @@ window.PRODUCTS = [
     "ANT-005",
     "ANT-007"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房（V1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 20998,
+      "cny": 148036,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V2）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 22363,
+      "cny": 157659,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V3）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 24413,
+      "cny": 172112,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V4）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 25778,
+      "cny": 181735,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景顶层套房（PA）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 28673,
+      "cny": 202145,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-135",
@@ -8288,7 +17942,14 @@ window.PRODUCTS = [
     "dur": "46 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 28498,
+    "cnyMin": 200911,
+    "hasPrice": true
+  },
   "desc": "46天福克兰群岛至法国，46 天 · Mar 2027。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -8314,7 +17975,53 @@ window.PRODUCTS = [
     "ANT-005",
     "ANT-007"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房（V1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 28498,
+      "cny": 200911,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V2）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 30348,
+      "cny": 213953,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V3）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 33123,
+      "cny": 233517,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V4）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 34973,
+      "cny": 246560,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-136",
@@ -8335,7 +18042,14 @@ window.PRODUCTS = [
     "dur": "15 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 11698,
+    "cnyMin": 82471,
+    "hasPrice": true
+  },
   "desc": "15天福克兰群岛荒野与南美之旅，15 天 · Mar 2027。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -8361,7 +18075,119 @@ window.PRODUCTS = [
     "ANT-005",
     "ANT-007"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房（V1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 11698,
+      "cny": 82471,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V2）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 12298,
+      "cny": 86701,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V3）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 12898,
+      "cny": 90931,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V4）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 13658,
+      "cny": 96289,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "顶层套房（PH）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 13998,
+      "cny": 98686,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景顶层套房（PA）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 14978,
+      "cny": 105595,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房（OW）",
+      "deck": "",
+      "area": 60,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 14998,
+      "cny": 105736,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "签名套房（SS）",
+      "deck": "",
+      "area": 78,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 19998,
+      "cny": 140986,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "冬日花园套房（WG）",
+      "deck": "",
+      "area": 74,
+      "bed": "大床或双单人床",
+      "guests": 4,
+      "usd": 20998,
+      "cny": 148036,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华冬日花园套房（GR）",
+      "deck": "",
+      "area": 130,
+      "bed": "大床或双单人床",
+      "guests": 4,
+      "usd": 33698,
+      "cny": 237571,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-137",
@@ -8382,7 +18208,14 @@ window.PRODUCTS = [
     "dur": "15 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 10250,
+    "cnyMin": 72263,
+    "hasPrice": true
+  },
   "desc": "巴塔哥尼亚与狂野大西洋：福克兰群岛之旅，15 天 · Mar 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -8408,7 +18241,86 @@ window.PRODUCTS = [
     "ANT-004",
     "ANT-009"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "海景D4",
+      "deck": "Deck 4",
+      "area": 20,
+      "bed": "两张单人床或一张双人床",
+      "guests": 2,
+      "usd": 10250,
+      "cny": 72263,
+      "avail": 3,
+      "total": 0
+    },
+    {
+      "name": "海景M4",
+      "deck": "Deck 4",
+      "area": 20,
+      "bed": "两张单人床或一张双人床",
+      "guests": 3,
+      "usd": 10750,
+      "cny": 75788,
+      "avail": 10,
+      "total": 0
+    },
+    {
+      "name": "阳台D5",
+      "deck": "Deck 5",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 3,
+      "usd": 11275,
+      "cny": 79489,
+      "avail": 7,
+      "total": 0
+    },
+    {
+      "name": "阳台M5",
+      "deck": "Deck 5",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 5,
+      "usd": 11775,
+      "cny": 83014,
+      "avail": 10,
+      "total": 0
+    },
+    {
+      "name": "阳台D6",
+      "deck": "Deck 6",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 3,
+      "usd": 12300,
+      "cny": 86715,
+      "avail": 10,
+      "total": 0
+    },
+    {
+      "name": "套房",
+      "deck": "Deck 5",
+      "area": 41,
+      "bed": "特大号床",
+      "guests": 6,
+      "usd": 17925,
+      "cny": 126371,
+      "avail": 4,
+      "total": 0
+    },
+    {
+      "name": "尊享套房",
+      "deck": "Deck 6",
+      "area": 41,
+      "bed": "特大号床",
+      "guests": 6,
+      "usd": 20500,
+      "cny": 144525,
+      "avail": 1,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-138",
@@ -8429,7 +18341,14 @@ window.PRODUCTS = [
     "dur": "10 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 7050,
+    "cnyMin": 49703,
+    "hasPrice": true
+  },
   "desc": "南极洲——观鲸之旅，10 天 · Mar 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -8455,7 +18374,75 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张上下铺",
+      "guests": 4,
+      "usd": 7050,
+      "cny": 49703,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "1张上/下铺 + 1张下铺",
+      "guests": 3,
+      "usd": 8700,
+      "cny": 61335,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 8700,
+      "cny": 61335,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 13,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 9100,
+      "cny": 64155,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 13.5,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 10000,
+      "cny": 70500,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 22,
+      "bed": "1张双人床，1张沙发床",
+      "guests": 2,
+      "usd": 10500,
+      "cny": 74025,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-139",
@@ -8476,7 +18463,14 @@ window.PRODUCTS = [
     "dur": "33 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 14850,
+    "cnyMin": 104693,
+    "hasPrice": true
+  },
   "desc": "大西洋奥德赛，含南极半岛，前往圣赫勒拿，33 天 · Mar 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -8502,7 +18496,75 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张上下铺",
+      "guests": 4,
+      "usd": 14850,
+      "cny": 104693,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "1张上/下铺 + 1张下铺",
+      "guests": 3,
+      "usd": 18495,
+      "cny": 130390,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 18495,
+      "cny": 130390,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 13,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 19305,
+      "cny": 136100,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 13.5,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 21285,
+      "cny": 150059,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 22,
+      "bed": "1张双人床，1张沙发床",
+      "guests": 2,
+      "usd": 22365,
+      "cny": 157673,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-140",
@@ -8523,7 +18585,14 @@ window.PRODUCTS = [
     "dur": "43 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 17145,
+    "cnyMin": 120872,
+    "hasPrice": true
+  },
   "desc": "大西洋奥德赛,含南极半岛至佛得角，43 天 · Mar 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -8549,7 +18618,75 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张上下铺",
+      "guests": 4,
+      "usd": 17145,
+      "cny": 120872,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "1张上/下铺 + 1张下铺",
+      "guests": 3,
+      "usd": 21555,
+      "cny": 151963,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 21555,
+      "cny": 151963,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 13,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 22455,
+      "cny": 158308,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 13.5,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 24750,
+      "cny": 174488,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 22,
+      "bed": "1张双人床，1张沙发床",
+      "guests": 2,
+      "usd": 26055,
+      "cny": 183688,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-141",
@@ -8570,7 +18707,14 @@ window.PRODUCTS = [
     "dur": "24 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 9450,
+    "cnyMin": 66623,
+    "hasPrice": true
+  },
   "desc": "大西洋奥德赛(不含南极半岛)，24 天 · Apr 2027 · +1 个班期。搭乘 普兰修斯号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -8596,7 +18740,75 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张上下铺",
+      "guests": 4,
+      "usd": 9450,
+      "cny": 66623,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "1张上/下铺 + 1张下铺",
+      "guests": 3,
+      "usd": 11850,
+      "cny": 83543,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 11850,
+      "cny": 83543,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 13,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 12350,
+      "cny": 87068,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 13.5,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 13650,
+      "cny": 96233,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 22,
+      "bed": "1张双人床，1张沙发床",
+      "guests": 2,
+      "usd": 14350,
+      "cny": 101168,
+      "avail": 2,
+      "total": 2
+    }
+  ]
 },
 {
   "id": "ANT-142",
@@ -8617,7 +18829,14 @@ window.PRODUCTS = [
     "dur": "34 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 10800,
+    "cnyMin": 76140,
+    "hasPrice": true
+  },
   "desc": "大西洋奥德赛（不含南极半岛）至佛得角，34 天 · Apr 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -8643,7 +18862,75 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张上下铺",
+      "guests": 4,
+      "usd": 10800,
+      "cny": 76140,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "1张上/下铺 + 1张下铺",
+      "guests": 3,
+      "usd": 13725,
+      "cny": 96761,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 13725,
+      "cny": 96761,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 13,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 14265,
+      "cny": 100568,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 13.5,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 15750,
+      "cny": 111038,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 22,
+      "bed": "1张双人床，1张沙发床",
+      "guests": 2,
+      "usd": 16605,
+      "cny": 117065,
+      "avail": 1,
+      "total": 1
+    }
+  ]
 },
 {
   "id": "ANT-143",
@@ -8664,7 +18951,14 @@ window.PRODUCTS = [
     "dur": "94 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 104999,
+    "cnyMin": 740243,
+    "hasPrice": true
+  },
   "desc": "94天宏大探险之旅：极地到极地，94 天 · Aug 2027。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -8690,7 +18984,86 @@ window.PRODUCTS = [
     "ANT-005",
     "ANT-007"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房（V1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 104999,
+      "cny": 740243,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V2）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 111824,
+      "cny": 788359,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V3）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 122064,
+      "cny": 860551,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V4）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 128889,
+      "cny": 908667,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "顶层套房（PH）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 189999,
+      "cny": 1339493,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景顶层套房（PA）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 207099,
+      "cny": 1460048,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "冬日花园套房（WG）",
+      "deck": "",
+      "area": 74,
+      "bed": "大床或双单人床",
+      "guests": 4,
+      "usd": 316239,
+      "cny": 2229485,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-144",
@@ -8711,7 +19084,14 @@ window.PRODUCTS = [
     "dur": "82 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 88899,
+    "cnyMin": 626738,
+    "hasPrice": true
+  },
   "desc": "82天宏大探险之旅：从北极到南极，82 天 · Aug 2027 · +1 个班期。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -8737,7 +19117,42 @@ window.PRODUCTS = [
     "ANT-005",
     "ANT-007"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房（V1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 88899,
+      "cny": 626738,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V2）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 94679,
+      "cny": 667487,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V4）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 109129,
+      "cny": 769359,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-145",
@@ -8758,7 +19173,14 @@ window.PRODUCTS = [
     "dur": "49 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 38198,
+    "cnyMin": 269296,
+    "hasPrice": true
+  },
   "desc": "49 天加勒比海、南美洲与斯科舍弧(Scotia Arc)探险之旅，49 天 · Oct 2027。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -8784,7 +19206,64 @@ window.PRODUCTS = [
     "ANT-005",
     "ANT-007"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房（V1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 38198,
+      "cny": 269296,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V2）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 40683,
+      "cny": 286815,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V3）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 44413,
+      "cny": 313112,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V4）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 46898,
+      "cny": 330631,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "顶层套房（PH）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 49798,
+      "cny": 351076,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-146",
@@ -8805,7 +19284,14 @@ window.PRODUCTS = [
     "dur": "17 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 15995,
+    "cnyMin": 112765,
+    "hasPrice": true
+  },
   "desc": "福克兰群岛(马尔维纳斯)与南乔治亚岛，17 天 · Oct 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -8831,7 +19317,31 @@ window.PRODUCTS = [
     "ANT-060",
     "ANT-096"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "豪华露台舱",
+      "deck": "",
+      "area": null,
+      "bed": "两张单人床（可按需合并为特大床）",
+      "guests": 2,
+      "usd": 15995,
+      "cny": 112765,
+      "avail": 6,
+      "total": 34
+    },
+    {
+      "name": "单人露台舱",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床",
+      "guests": 1,
+      "usd": 29595,
+      "cny": 208645,
+      "avail": 2,
+      "total": 3
+    }
+  ]
 },
 {
   "id": "ANT-147",
@@ -8852,7 +19362,14 @@ window.PRODUCTS = [
     "dur": "41 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 33898,
+    "cnyMin": 238981,
+    "hasPrice": true
+  },
   "desc": "41 天南美探险之旅：斯科舍弧（Scotia Arc），41 天 · Oct 2027。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -8878,7 +19395,64 @@ window.PRODUCTS = [
     "ANT-005",
     "ANT-007"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房（V1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 33898,
+      "cny": 238981,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V2）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 36103,
+      "cny": 254526,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V3）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 39413,
+      "cny": 277862,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V4）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 41618,
+      "cny": 293407,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "顶层套房（PH）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 44098,
+      "cny": 310891,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-148",
@@ -8899,7 +19473,14 @@ window.PRODUCTS = [
     "dur": "13 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 20680,
+    "cnyMin": 145794,
+    "hasPrice": true
+  },
   "desc": "波多威廉斯至乔治王岛，13 天 · Oct 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -8925,7 +19506,75 @@ window.PRODUCTS = [
     "ANT-023",
     "ANT-026"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "豪华露台套房",
+      "deck": "6, 7, 8",
+      "area": 33.1,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 2,
+      "usd": 20680,
+      "cny": 145794,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "尊享露台套房",
+      "deck": "6, 7",
+      "area": 33.1,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 2,
+      "usd": 21890,
+      "cny": 154325,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "银色套房",
+      "deck": "8",
+      "area": 49.7,
+      "bed": "",
+      "guests": 3,
+      "usd": 31020,
+      "cny": 218691,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "签名套房",
+      "deck": "8",
+      "area": 78,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 39600,
+      "cny": 279180,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "主套房",
+      "deck": "8",
+      "area": 108,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 53075,
+      "cny": 374179,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "7",
+      "area": 173.5,
+      "bed": "",
+      "guests": 3,
+      "usd": 70675,
+      "cny": 498259,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-149",
@@ -8946,7 +19595,14 @@ window.PRODUCTS = [
     "dur": "20 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 23763,
+    "cnyMin": 167529,
+    "hasPrice": true
+  },
   "desc": "福克兰群岛与南乔治亚岛：20 天野生动物冒险，20 天 · Oct 2027 · +2 个班期。搭乘 无极号、海洋探索者号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -8972,7 +19628,108 @@ window.PRODUCTS = [
     "ANT-037",
     "ANT-038"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "探险三人舱",
+      "deck": "Deck 3",
+      "area": 26.5,
+      "bed": "三张单人床（其中两张可拼为双人床）",
+      "guests": 3,
+      "usd": 23763,
+      "cny": 167529,
+      "avail": 9999,
+      "total": 9999
+    },
+    {
+      "name": "探险者套房",
+      "deck": "Deck 3",
+      "area": 26.5,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 27800,
+      "cny": 195990,
+      "avail": 9995,
+      "total": 9995
+    },
+    {
+      "name": "阳台套房",
+      "deck": "Decks 4 ",
+      "area": 21,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 30465,
+      "cny": 214778,
+      "avail": 9995,
+      "total": 9995
+    },
+    {
+      "name": "豪华阳台套房",
+      "deck": "Decks 4 ",
+      "area": 27.8,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 35795,
+      "cny": 252355,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "露台套房",
+      "deck": "Deck 6",
+      "area": 32.5,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 37167,
+      "cny": 262027,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "顶层套房",
+      "deck": "Deck 7",
+      "area": 34.3,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 39832,
+      "cny": 280816,
+      "avail": 9995,
+      "total": 9995
+    },
+    {
+      "name": "Solo全景舱",
+      "deck": "Deck 6",
+      "area": 12.3,
+      "bed": "一张单人床",
+      "guests": 1,
+      "usd": 42255,
+      "cny": 297898,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "船东套房",
+      "deck": "Deck 6",
+      "area": 41.4,
+      "bed": "私人卧室配一张双人床或两张单人床 · 坐卧区配沙发床",
+      "guests": 2,
+      "usd": 49199,
+      "cny": 346853,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "至尊套房",
+      "deck": "Deck 6",
+      "area": 52.3,
+      "bed": "私人卧室配一张双人床或两张单人床 · 坐卧区配沙发床",
+      "guests": 2,
+      "usd": 54529,
+      "cny": 384429,
+      "avail": 1,
+      "total": 1
+    }
+  ]
 },
 {
   "id": "ANT-150",
@@ -8993,7 +19750,14 @@ window.PRODUCTS = [
     "dur": "19 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 19395,
+    "cnyMin": 136735,
+    "hasPrice": true
+  },
   "desc": "南大洋精华之旅，19 天 · Oct 2027。搭乘 M/v Sea Spirit 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -9019,7 +19783,97 @@ window.PRODUCTS = [
     "ANT-025",
     "ANT-040"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "三人套房",
+      "deck": "Oceanus",
+      "area": 21,
+      "bed": "两张单人床及一张舒适沙发床",
+      "guests": 3,
+      "usd": 19395,
+      "cny": 136735,
+      "avail": 2,
+      "total": 10
+    },
+    {
+      "name": "主甲板套房",
+      "deck": "Main",
+      "area": 23,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 22795,
+      "cny": 160705,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "经典套房",
+      "deck": "Oceanus",
+      "area": 21,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 24095,
+      "cny": 169870,
+      "avail": 0,
+      "total": 10
+    },
+    {
+      "name": "优质套房",
+      "deck": "Club",
+      "area": 20,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 24395,
+      "cny": 171985,
+      "avail": 1,
+      "total": 10
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Sports",
+      "area": 24,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 27395,
+      "cny": 193135,
+      "avail": 1,
+      "total": 10
+    },
+    {
+      "name": "尊享套房",
+      "deck": "Sun",
+      "area": 30,
+      "bed": "两张单人床或一张特大号床",
+      "guests": 2,
+      "usd": 29295,
+      "cny": 206530,
+      "avail": 1,
+      "total": 10
+    },
+    {
+      "name": "单人套房",
+      "deck": "Oceanus",
+      "area": 21,
+      "bed": "特大号床",
+      "guests": 1,
+      "usd": 33795,
+      "cny": 238255,
+      "avail": 1,
+      "total": 10
+    },
+    {
+      "name": "船东套房",
+      "deck": "Sun",
+      "area": 63,
+      "bed": "特大号床",
+      "guests": 3,
+      "usd": 36395,
+      "cny": 256585,
+      "avail": 0,
+      "total": 10
+    }
+  ]
 },
 {
   "id": "ANT-151",
@@ -9040,7 +19894,14 @@ window.PRODUCTS = [
     "dur": "25 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 27698,
+    "cnyMin": 195271,
+    "hasPrice": true
+  },
   "desc": "25 天斯科舍弧：南极洲、福克兰群岛与南乔治亚岛，25 天 · Oct 2027。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -9066,7 +19927,119 @@ window.PRODUCTS = [
     "ANT-005",
     "ANT-007"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房（V1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 27698,
+      "cny": 195271,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V2）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 29498,
+      "cny": 207961,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V3）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 32198,
+      "cny": 226996,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V4）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 33998,
+      "cny": 239686,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "顶层套房（PH）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 34998,
+      "cny": 246736,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景顶层套房（PA）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 37448,
+      "cny": 264008,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房（OW）",
+      "deck": "",
+      "area": 60,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 51998,
+      "cny": 366586,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "签名套房（SS）",
+      "deck": "",
+      "area": 78,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 52998,
+      "cny": 373636,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "冬日花园套房（WG）",
+      "deck": "",
+      "area": 74,
+      "bed": "大床或双单人床",
+      "guests": 4,
+      "usd": 53998,
+      "cny": 380686,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华冬日花园套房（GR）",
+      "deck": "",
+      "area": 130,
+      "bed": "大床或双单人床",
+      "guests": 4,
+      "usd": 87198,
+      "cny": 614746,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-152",
@@ -9087,7 +20060,14 @@ window.PRODUCTS = [
     "dur": "18 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 23495,
+    "cnyMin": 165640,
+    "hasPrice": true
+  },
   "desc": "南乔治亚岛与南极半岛：企鹅探索之旅，18 天 · Oct 2027 · +3 个班期。搭乘 世界航海家号、海洋探索者号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -9113,7 +20093,97 @@ window.PRODUCTS = [
     "ANT-037",
     "ANT-038"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "三人套房",
+      "deck": "Deck 6",
+      "area": 27.8,
+      "bed": "两间房共三张单人床",
+      "guests": 2,
+      "usd": 23495,
+      "cny": 165640,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "阳台客舱",
+      "deck": "Decks 4, 6 ",
+      "area": 25.3,
+      "bed": "一张由两张单人床拼成的双人床",
+      "guests": 2,
+      "usd": 27613,
+      "cny": 194672,
+      "avail": 9999,
+      "total": 9999
+    },
+    {
+      "name": "露台套房",
+      "deck": "Decks 4 ",
+      "area": 19,
+      "bed": "一张由两张单人床拼成的双人床 · 折叠沙发床",
+      "guests": 2,
+      "usd": 29309,
+      "cny": 206628,
+      "avail": 9995,
+      "total": 9995
+    },
+    {
+      "name": "豪华露台前向舱",
+      "deck": "Deck 4",
+      "area": 18.1,
+      "bed": "一张由两张单人床拼成的双人床",
+      "guests": 2,
+      "usd": 32495,
+      "cny": 229090,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "顶层套房",
+      "deck": "Deck 7",
+      "area": 25,
+      "bed": "两间房，各配一张双人床（两张单人床）· 折叠沙发床",
+      "guests": 2,
+      "usd": 40048,
+      "cny": 282338,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "船东套房",
+      "deck": "Deck 7",
+      "area": 41.2,
+      "bed": "两间房，各配一张双人床（两张单人床）· 折叠沙发床",
+      "guests": 2,
+      "usd": 42794,
+      "cny": 301698,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "单人工作室",
+      "deck": "Deck 3",
+      "area": 17.3,
+      "bed": "一张由两张单人床拼成的双人床",
+      "guests": 2,
+      "usd": 46995,
+      "cny": 331315,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "单人露台工作室",
+      "deck": "Deck 7",
+      "area": 15.1,
+      "bed": "一张单人床",
+      "guests": 2,
+      "usd": 50795,
+      "cny": 358105,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-153",
@@ -9134,7 +20204,14 @@ window.PRODUCTS = [
     "dur": "14 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 32770,
+    "cnyMin": 231029,
+    "hasPrice": true
+  },
   "desc": "启航前往神话般的威德尔海的冰雪世界，14 天 · Oct 2027 · +3 个班期。搭乘 Le Commandant Charcot、夏古指挥官号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -9160,7 +20237,75 @@ window.PRODUCTS = [
     "ANT-028",
     "ANT-041"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "下甲板阳台客舱",
+      "deck": "Lower deck",
+      "area": 20,
+      "bed": "大床可改为双床",
+      "guests": 2,
+      "usd": 32770,
+      "cny": 231029,
+      "avail": 2,
+      "total": 0
+    },
+    {
+      "name": "上层甲板阳台客舱",
+      "deck": "Upper decks",
+      "area": 20,
+      "bed": "大床可改为双床",
+      "guests": 2,
+      "usd": 33360,
+      "cny": 235188,
+      "avail": 7,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "—",
+      "area": 28,
+      "bed": "特大床可改为双床",
+      "guests": 3,
+      "usd": 34810,
+      "cny": 245411,
+      "avail": 27,
+      "total": 0
+    },
+    {
+      "name": "尊贵套房",
+      "deck": "—",
+      "area": 40,
+      "bed": "特大床可改为双床",
+      "guests": 4,
+      "usd": 47390,
+      "cny": 334100,
+      "avail": 2,
+      "total": 0
+    },
+    {
+      "name": "复式套房",
+      "deck": "—",
+      "area": 94,
+      "bed": "双人床",
+      "guests": 4,
+      "usd": 72210,
+      "cny": 509081,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "—",
+      "area": 115,
+      "bed": "双人床",
+      "guests": 6,
+      "usd": 94380,
+      "cny": 665379,
+      "avail": 1,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-154",
@@ -9181,7 +20326,14 @@ window.PRODUCTS = [
     "dur": "21 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 14175,
+    "cnyMin": 99934,
+    "hasPrice": true
+  },
   "desc": "南大西洋游轮：从南非到南极，21 天 · Oct 2027。搭乘 月亮女神号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -9207,7 +20359,97 @@ window.PRODUCTS = [
     "ANT-004",
     "ANT-009"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "海景D4",
+      "deck": "Deck 4",
+      "area": 20,
+      "bed": "两张单人床或一张双人床",
+      "guests": 2,
+      "usd": 14175,
+      "cny": 99934,
+      "avail": 5,
+      "total": 0
+    },
+    {
+      "name": "海景M4",
+      "deck": "Deck 4",
+      "area": 20,
+      "bed": "两张单人床或一张双人床",
+      "guests": 5,
+      "usd": 14875,
+      "cny": 104869,
+      "avail": 10,
+      "total": 0
+    },
+    {
+      "name": "阳台D5",
+      "deck": "Deck 5",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 3,
+      "usd": 15600,
+      "cny": 109980,
+      "avail": 11,
+      "total": 0
+    },
+    {
+      "name": "阳台M5",
+      "deck": "Deck 5",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 4,
+      "usd": 16300,
+      "cny": 114915,
+      "avail": 10,
+      "total": 0
+    },
+    {
+      "name": "阳台D6",
+      "deck": "Deck 6",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 3,
+      "usd": 17000,
+      "cny": 119850,
+      "avail": 10,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 5",
+      "area": 36,
+      "bed": "两张单人床或一张双人床",
+      "guests": 4,
+      "usd": 21250,
+      "cny": 149813,
+      "avail": 4,
+      "total": 0
+    },
+    {
+      "name": "套房",
+      "deck": "Deck 5",
+      "area": 41,
+      "bed": "特大号床",
+      "guests": 6,
+      "usd": 24800,
+      "cny": 174840,
+      "avail": 3,
+      "total": 0
+    },
+    {
+      "name": "尊享套房",
+      "deck": "Deck 6",
+      "area": 41,
+      "bed": "特大号床",
+      "guests": 6,
+      "usd": 28350,
+      "cny": 199868,
+      "avail": 1,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-155",
@@ -9228,7 +20470,14 @@ window.PRODUCTS = [
     "dur": "13 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 16898.95,
+    "cnyMin": 119138,
+    "hasPrice": true
+  },
   "desc": "探索最后一块大陆，13 天 · Oct 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -9254,7 +20503,97 @@ window.PRODUCTS = [
     "ANT-015",
     "ANT-016"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "探险海洋套房",
+      "deck": "3",
+      "area": 17,
+      "bed": "大号床（可拆分为双人单床）",
+      "guests": 2,
+      "usd": 16898.95,
+      "cny": 119138,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "露台套房",
+      "deck": "5,6",
+      "area": 25.1,
+      "bed": "大号床（可拆分为双人单床）",
+      "guests": 2,
+      "usd": 17398.8,
+      "cny": 122662,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "地平线套房",
+      "deck": "5,6",
+      "area": 25.1,
+      "bed": "大号床（可拆分为双人单床）",
+      "guests": 2,
+      "usd": 17998.75,
+      "cny": 126891,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "豪华地平线套房",
+      "deck": "6",
+      "area": 27.9,
+      "bed": "大号床（可拆分为双人单床）",
+      "guests": 2,
+      "usd": 20098.9,
+      "cny": 141697,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "6",
+      "area": 27.9,
+      "bed": "大号床（可拆分为双人单床）",
+      "guests": 3,
+      "usd": 20098.9,
+      "cny": 141697,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "旅途套房",
+      "deck": "5,6",
+      "area": 35.5,
+      "bed": "大号双人床（可拆分为两张单人床）+ WTR 上为第3位宾客提供的沙发床",
+      "guests": 3,
+      "usd": 20299.1,
+      "cny": 143109,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "探索套房",
+      "deck": "5",
+      "area": 41.3,
+      "bed": "大号床（可拆分为双人单床）",
+      "guests": 2,
+      "usd": 20899.05,
+      "cny": 147338,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "领航者套房",
+      "deck": "5,6",
+      "area": 43.2,
+      "bed": "大号双人床（可拆分为两张单人床）+ WTR 上为第3位宾客提供的沙发床",
+      "guests": 3,
+      "usd": 21599.1,
+      "cny": 152274,
+      "avail": 5,
+      "total": 5
+    }
+  ]
 },
 {
   "id": "ANT-156",
@@ -9275,7 +20614,14 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 9500,
+    "cnyMin": 66975,
+    "hasPrice": true
+  },
   "desc": "南极——探索与学习，11 天 · Oct 2027 · +7 个班期。搭乘 奥特陆斯号、宏迪斯号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -9301,7 +20647,75 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 13.3,
+      "bed": "2张上/下铺",
+      "guests": 4,
+      "usd": 9500,
+      "cny": 66975,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 13,
+      "bed": "1张上/下铺 + 1张下铺",
+      "guests": 3,
+      "usd": 10700,
+      "cny": 75435,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 13.3,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 11700,
+      "cny": 82485,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 17.6,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 12150,
+      "cny": 85658,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 17.7,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 13500,
+      "cny": 95175,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 18.4,
+      "bed": "1张双人床，1张单人（沙发）床",
+      "guests": 2,
+      "usd": 14100,
+      "cny": 99405,
+      "avail": 3,
+      "total": 3
+    }
+  ]
 },
 {
   "id": "ANT-157",
@@ -9322,7 +20736,14 @@ window.PRODUCTS = [
     "dur": "21 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 16150,
+    "cnyMin": 113858,
+    "hasPrice": true
+  },
   "desc": "福克兰群岛、南乔治亚岛与南极半岛——摄影特辑，21 天 · Nov 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -9348,7 +20769,75 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张上下铺",
+      "guests": 4,
+      "usd": 16150,
+      "cny": 113858,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "1张上/下铺 + 1张下铺",
+      "guests": 3,
+      "usd": 18200,
+      "cny": 128310,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 19850,
+      "cny": 139943,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 13,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 20750,
+      "cny": 146288,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 13.5,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 22950,
+      "cny": 161798,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 22,
+      "bed": "1张双人床，1张沙发床",
+      "guests": 2,
+      "usd": 23950,
+      "cny": 168848,
+      "avail": 1,
+      "total": 1
+    }
+  ]
 },
 {
   "id": "ANT-158",
@@ -9369,7 +20858,14 @@ window.PRODUCTS = [
     "dur": "21 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 16150,
+    "cnyMin": 113858,
+    "hasPrice": true
+  },
   "desc": "福克兰群岛、南乔治亚岛与南极半岛，21 天 · Nov 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -9395,7 +20891,97 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 15.7,
+      "bed": "2张上下铺",
+      "guests": 4,
+      "usd": 16150,
+      "cny": 113858,
+      "avail": 6,
+      "total": 6
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 16,
+      "bed": "1张上铺和2张下铺",
+      "guests": 3,
+      "usd": 18200,
+      "cny": 128310,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 14.7,
+      "bed": "2张单人床",
+      "guests": 2,
+      "usd": 19850,
+      "cny": 139943,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 13.2,
+      "bed": "2张单人床",
+      "guests": 2,
+      "usd": 20750,
+      "cny": 146288,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 20.4,
+      "bed": "2张单人床",
+      "guests": 2,
+      "usd": 22950,
+      "cny": 161798,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 21,
+      "bed": "1张双人床",
+      "guests": 2,
+      "usd": 23950,
+      "cny": 168848,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "豪华套房",
+      "deck": "",
+      "area": 19.6,
+      "bed": "1张双人床",
+      "guests": 2,
+      "usd": 25350,
+      "cny": 178718,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "带私人阳台的豪华套房",
+      "deck": "",
+      "area": 26.7,
+      "bed": "1张双人床",
+      "guests": 2,
+      "usd": 28900,
+      "cny": 203745,
+      "avail": 3,
+      "total": 3
+    }
+  ]
 },
 {
   "id": "ANT-159",
@@ -9416,7 +21002,14 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 8996.25,
+    "cnyMin": 63424,
+    "hasPrice": true
+  },
   "desc": "发现南极半岛：探访第七大陆的白色世界，11 天 · Nov 2027 · +2 个班期。搭乘 海神号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -9442,7 +21035,86 @@ window.PRODUCTS = [
     "ANT-035",
     "ANT-051"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "舷窗客舱",
+      "deck": "Deck 3",
+      "area": 17.5,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 8996.25,
+      "cny": 63424,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "4号甲板前向窗景舱",
+      "deck": "Deck 4",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 9821.25,
+      "cny": 69240,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "5号甲板前向窗景舱",
+      "deck": "Deck 5",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 10046.25,
+      "cny": 70826,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "4号甲板中船窗景舱",
+      "deck": "Deck 4",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 10196.25,
+      "cny": 71884,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "5号甲板中船窗景舱",
+      "deck": "Deck 5",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 10421.25,
+      "cny": 73470,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱",
+      "deck": "Deck 6",
+      "area": 21.1,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 12146.25,
+      "cny": 85631,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "Deck 7",
+      "area": 30.8,
+      "bed": "一张特大床（DeRUCCI 高端床垫）",
+      "guests": 2,
+      "usd": 15071.25,
+      "cny": 106252,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-160",
@@ -9463,7 +21135,14 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 14700,
+    "cnyMin": 103635,
+    "hasPrice": true
+  },
   "desc": "南极洲 - 帝企鹅与雪丘岛 - 直升机，11 天 · Nov 2027 · +1 个班期。搭乘 奥特陆斯号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -9489,7 +21168,75 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 13.3,
+      "bed": "2张上/下铺",
+      "guests": 4,
+      "usd": 14700,
+      "cny": 103635,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 13,
+      "bed": "1张上/下铺 + 1张下铺",
+      "guests": 3,
+      "usd": 15400,
+      "cny": 108570,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 13.3,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 16850,
+      "cny": 118793,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 17.6,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 17400,
+      "cny": 122670,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 17.7,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 19200,
+      "cny": 135360,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 18.4,
+      "bed": "1张双人床，1张单人（沙发）床",
+      "guests": 2,
+      "usd": 19600,
+      "cny": 138180,
+      "avail": 3,
+      "total": 3
+    }
+  ]
 },
 {
   "id": "ANT-161",
@@ -9510,7 +21257,14 @@ window.PRODUCTS = [
     "dur": "24 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 44210,
+    "cnyMin": 311681,
+    "hasPrice": true
+  },
   "desc": "极致智利峡湾与南极威德尔海，24 天 · Nov 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -9536,7 +21290,86 @@ window.PRODUCTS = [
     "ANT-014",
     "ANT-017"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房",
+      "deck": "Deck 5",
+      "area": 32,
+      "bed": "",
+      "guests": 2,
+      "usd": 44210,
+      "cny": 311681,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 5",
+      "area": 35,
+      "bed": "",
+      "guests": 2,
+      "usd": 47660,
+      "cny": 336003,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 5",
+      "area": 40,
+      "bed": "",
+      "guests": 2,
+      "usd": 52145,
+      "cny": 367622,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "SPA套房",
+      "deck": "Deck 8",
+      "area": 48,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 61805,
+      "cny": 435725,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景套房",
+      "deck": "Deck 8",
+      "area": 105,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 93545,
+      "cny": 659492,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华全景套房",
+      "deck": "Deck 6",
+      "area": 110,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 95040,
+      "cny": 670032,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东顶层套房",
+      "deck": "Deck 9",
+      "area": 195,
+      "bed": "特大床（可改为双床）",
+      "guests": 4,
+      "usd": 110910,
+      "cny": 781916,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-162",
@@ -9557,7 +21390,14 @@ window.PRODUCTS = [
     "dur": "20 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 29900,
+    "cnyMin": 210795,
+    "hasPrice": true
+  },
   "desc": "瓦尔帕莱索至威廉斯港，20 天 · Nov 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -9583,7 +21423,86 @@ window.PRODUCTS = [
     "ANT-023",
     "ANT-026"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房",
+      "deck": "5, 6, 7",
+      "area": 27,
+      "bed": "大床",
+      "guests": 2,
+      "usd": 29900,
+      "cny": 210795,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "5, 6, 7",
+      "area": 27,
+      "bed": "大床",
+      "guests": 2,
+      "usd": 31400,
+      "cny": 221370,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "勋章套房",
+      "deck": "5, 6, 7",
+      "area": 48,
+      "bed": "大床",
+      "guests": 3,
+      "usd": 39800,
+      "cny": 280590,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "银色套房",
+      "deck": "6, 7",
+      "area": 54,
+      "bed": "大床",
+      "guests": 3,
+      "usd": 40600,
+      "cny": 286230,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "皇家套房",
+      "deck": "6",
+      "area": 69,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 43100,
+      "cny": 303855,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "7",
+      "area": 95,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 46400,
+      "cny": 327120,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "7",
+      "area": 55,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 49700,
+      "cny": 350385,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-163",
@@ -9604,7 +21523,14 @@ window.PRODUCTS = [
     "dur": "14 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 35090,
+    "cnyMin": 247385,
+    "hasPrice": true
+  },
   "desc": "帝企鹅探寻：远征雪丘岛，14 天 · Nov 2027 · +1 个班期。搭乘 无极号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -9630,7 +21556,108 @@ window.PRODUCTS = [
     "ANT-037",
     "ANT-038"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "探险三人舱",
+      "deck": "Deck 3",
+      "area": 26.5,
+      "bed": "三张单人床（其中两张可拼为双人床）",
+      "guests": 3,
+      "usd": 35090,
+      "cny": 247385,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "探险者套房",
+      "deck": "Deck 3",
+      "area": 26.5,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 37210,
+      "cny": 262331,
+      "avail": 4,
+      "total": 4
+    },
+    {
+      "name": "阳台套房",
+      "deck": "Decks 4 ",
+      "area": 21,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 40730,
+      "cny": 287147,
+      "avail": 9995,
+      "total": 9995
+    },
+    {
+      "name": "豪华阳台套房",
+      "deck": "Decks 4 ",
+      "area": 27.8,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 47950,
+      "cny": 338048,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "顶层套房",
+      "deck": "Deck 7",
+      "area": 34.3,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 53275,
+      "cny": 375589,
+      "avail": 4,
+      "total": 4
+    },
+    {
+      "name": "露台套房",
+      "deck": "Deck 6",
+      "area": 32.5,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 54990,
+      "cny": 387680,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "Solo全景舱",
+      "deck": "Deck 6",
+      "area": 12.3,
+      "bed": "一张单人床",
+      "guests": 1,
+      "usd": 62490,
+      "cny": 440555,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "Deck 6",
+      "area": 41.4,
+      "bed": "私人卧室配一张双人床或两张单人床 · 坐卧区配沙发床",
+      "guests": 2,
+      "usd": 65820,
+      "cny": 464031,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "至尊套房",
+      "deck": "Deck 6",
+      "area": 52.3,
+      "bed": "私人卧室配一张双人床或两张单人床 · 坐卧区配沙发床",
+      "guests": 2,
+      "usd": 73040,
+      "cny": 514932,
+      "avail": 1,
+      "total": 1
+    }
+  ]
 },
 {
   "id": "ANT-164",
@@ -9651,7 +21678,14 @@ window.PRODUCTS = [
     "dur": "12 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 9896.25,
+    "cnyMin": 69769,
+    "hasPrice": true
+  },
   "desc": "寻访南极半岛：探访白色大陆与长城站，12 天 · Nov 2027 · +1 个班期。搭乘 海神号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -9677,7 +21711,86 @@ window.PRODUCTS = [
     "ANT-035",
     "ANT-051"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "舷窗客舱",
+      "deck": "Deck 3",
+      "area": 17.5,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 9896.25,
+      "cny": 69769,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "4号甲板前向窗景舱",
+      "deck": "Deck 4",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 10871.25,
+      "cny": 76642,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "5号甲板前向窗景舱",
+      "deck": "Deck 5",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 11096.25,
+      "cny": 78229,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "4号甲板中船窗景舱",
+      "deck": "Deck 4",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 11321.25,
+      "cny": 79815,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "5号甲板中船窗景舱",
+      "deck": "Deck 5",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 11546.25,
+      "cny": 81401,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱",
+      "deck": "Deck 6",
+      "area": 21.1,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 13496.25,
+      "cny": 95149,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "Deck 7",
+      "area": 30.8,
+      "bed": "一张特大床（DeRUCCI 高端床垫）",
+      "guests": 2,
+      "usd": 16721.25,
+      "cny": 117885,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-165",
@@ -9698,7 +21811,14 @@ window.PRODUCTS = [
     "dur": "12 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 9071.25,
+    "cnyMin": 63952,
+    "hasPrice": true
+  },
   "desc": "发现南极半岛：探访第七大陆的白色世界，12 天 · Nov 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -9724,7 +21844,86 @@ window.PRODUCTS = [
     "ANT-035",
     "ANT-051"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "舷窗客舱",
+      "deck": "Deck 3",
+      "area": 17.5,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 9071.25,
+      "cny": 63952,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "4号甲板前向窗景舱",
+      "deck": "Deck 4",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 9971.25,
+      "cny": 70297,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "5号甲板前向窗景舱",
+      "deck": "Deck 5",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 10196.25,
+      "cny": 71884,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "4号甲板中船窗景舱",
+      "deck": "Deck 4",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 10346.25,
+      "cny": 72941,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "5号甲板中船窗景舱",
+      "deck": "Deck 5",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 10571.25,
+      "cny": 74527,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱",
+      "deck": "Deck 6",
+      "area": 21.1,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 12296.25,
+      "cny": 86689,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "Deck 7",
+      "area": 30.8,
+      "bed": "一张特大床（DeRUCCI 高端床垫）",
+      "guests": 2,
+      "usd": 15296.25,
+      "cny": 107839,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-166",
@@ -9745,7 +21944,14 @@ window.PRODUCTS = [
     "dur": "6 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 7795,
+    "cnyMin": 54955,
+    "hasPrice": true
+  },
   "desc": "南极特快空海之旅，6 天 · Nov 2027 · +1 个班期。搭乘 麦哲伦探索者号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -9771,7 +21977,20 @@ window.PRODUCTS = [
     "ANT-060",
     "ANT-096"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "豪华露台舱",
+      "deck": "",
+      "area": null,
+      "bed": "两张单人床（可按需合并为特大床）",
+      "guests": 2,
+      "usd": 7795,
+      "cny": 54955,
+      "avail": 0,
+      "total": 21
+    }
+  ]
 },
 {
   "id": "ANT-167",
@@ -9792,7 +22011,14 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 14600,
+    "cnyMin": 102930,
+    "hasPrice": true
+  },
   "desc": "直抵南极：航行与飞越德雷克海峡，11 天 · Nov 2027 · +24 个班期。搭乘 国家地理探索者号、国家地理猎户座号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -9818,7 +22044,75 @@ window.PRODUCTS = [
     "ANT-019",
     "ANT-022"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "01类舱房",
+      "deck": "Main Deck",
+      "area": 16.7,
+      "bed": "2张可转换为大号床的下层单人床",
+      "guests": 2,
+      "usd": 14600,
+      "cny": 102930,
+      "avail": 2,
+      "total": 5
+    },
+    {
+      "name": "02类舱房",
+      "deck": "Main Deck",
+      "area": 16.7,
+      "bed": "两张下层单人床，可合并为一张大床",
+      "guests": 2,
+      "usd": 15986,
+      "cny": 112701,
+      "avail": 2,
+      "total": 14
+    },
+    {
+      "name": "03号舱房",
+      "deck": "Upper Deck",
+      "area": 27.9,
+      "bed": "两张可合并为一张大床的单人床；一张可变为单人床的沙发（401、402和418号舱除外）",
+      "guests": 3,
+      "usd": 18362,
+      "cny": 129452,
+      "avail": 9,
+      "total": 18
+    },
+    {
+      "name": "04类舱房",
+      "deck": "Bridge Deck",
+      "area": 21.4,
+      "bed": "两张可合并为一张大号床的下铺单人床；一张可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 19838,
+      "cny": 139858,
+      "avail": 0,
+      "total": 2
+    },
+    {
+      "name": "类别05",
+      "deck": "Bridge Deck",
+      "area": 21.4,
+      "bed": "两张可合并为一张双人床的单人下床；一张可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 22160,
+      "cny": 156228,
+      "avail": 3,
+      "total": 6
+    },
+    {
+      "name": "06类套房",
+      "deck": "Bridge Deck",
+      "area": 32.1,
+      "bed": "两张可合并为双人床的单人床；一张可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 24581,
+      "cny": 173296,
+      "avail": 2,
+      "total": 4
+    }
+  ]
 },
 {
   "id": "ANT-168",
@@ -9839,7 +22133,14 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 18199.1,
+    "cnyMin": 128304,
+    "hasPrice": true
+  },
   "desc": "探索最后一块大陆，11 天 · Nov 2027 · +1 个班期。搭乘 世界旅行者号、世界领航者号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -9865,7 +22166,75 @@ window.PRODUCTS = [
     "ANT-015",
     "ANT-016"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房",
+      "deck": "5,6",
+      "area": 25.1,
+      "bed": "大号床（可拆分为双人单床）",
+      "guests": 2,
+      "usd": 18199.1,
+      "cny": 128304,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "地平线套房",
+      "deck": "5,6",
+      "area": 25.1,
+      "bed": "大号床（可拆分为双人单床）",
+      "guests": 2,
+      "usd": 18599.05,
+      "cny": 131123,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "6",
+      "area": 27.9,
+      "bed": "大号床（可拆分为双人单床）",
+      "guests": 3,
+      "usd": 20899,
+      "cny": 147338,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "旅途套房",
+      "deck": "5,6",
+      "area": 35.5,
+      "bed": "大号双人床（可拆分为两张单人床）+ WTR 上为第3位宾客提供的沙发床",
+      "guests": 3,
+      "usd": 22799,
+      "cny": 160733,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "探索套房",
+      "deck": "5",
+      "area": 41.3,
+      "bed": "大号床（可拆分为双人单床）",
+      "guests": 3,
+      "usd": 24798.75,
+      "cny": 174831,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "领航者套房",
+      "deck": "5,6",
+      "area": 43.2,
+      "bed": "大号双人床（可拆分为两张单人床）+ WTR 上为第3位宾客提供的沙发床",
+      "guests": 3,
+      "usd": 26899.2,
+      "cny": 189639,
+      "avail": 5,
+      "total": 5
+    }
+  ]
 },
 {
   "id": "ANT-169",
@@ -9886,7 +22255,14 @@ window.PRODUCTS = [
     "dur": "22 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 16990.19,
+    "cnyMin": 119781,
+    "hasPrice": true
+  },
   "desc": "南极探险：亲历精华，22 天 · Nov 2027 · +2 个班期。搭乘 汉萨灵感号、汉萨精神号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -9912,7 +22288,64 @@ window.PRODUCTS = [
     "ANT-031",
     "ANT-043"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "外景舱",
+      "deck": "",
+      "area": 22,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 16990.19,
+      "cny": 119781,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "法式阳台舱",
+      "deck": "",
+      "area": 21,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 19190,
+      "cny": 135290,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台舱",
+      "deck": "",
+      "area": 27,
+      "bed": "双床或大床（可转换）+ 部分客舱配备沙发床",
+      "guests": 2,
+      "usd": 20870,
+      "cny": 147134,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "带阳台豪华套房",
+      "deck": "",
+      "area": 42,
+      "bed": "双床或大床（可转换）+ 沙发床",
+      "guests": 2,
+      "usd": 26870,
+      "cny": 189434,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "",
+      "area": 71,
+      "bed": "双床或大床（可转换）+ 沙发床",
+      "guests": 2,
+      "usd": 39340,
+      "cny": 277347,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-170",
@@ -9933,7 +22366,14 @@ window.PRODUCTS = [
     "dur": "12 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 11020,
+    "cnyMin": 77691,
+    "hasPrice": true
+  },
   "desc": "南极半岛探险邮轮之旅(含南设得兰群岛)，12 天 · Nov 2027 · +3 个班期。搭乘 传承发现者号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -9959,7 +22399,108 @@ window.PRODUCTS = [
     "ANT-008",
     "ANT-061"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "3号甲板豪华客舱",
+      "deck": "3",
+      "area": 18,
+      "bed": "",
+      "guests": 2,
+      "usd": 11020,
+      "cny": 77691,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "4号甲板豪华客舱",
+      "deck": "4",
+      "area": 18,
+      "bed": "",
+      "guests": 2,
+      "usd": 11460,
+      "cny": 80793,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "3号甲板单人客舱",
+      "deck": "3",
+      "area": 15,
+      "bed": "",
+      "guests": 1,
+      "usd": 12740,
+      "cny": 89817,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华阳台客舱",
+      "deck": "5",
+      "area": 20,
+      "bed": "",
+      "guests": 2,
+      "usd": 13340,
+      "cny": 94047,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "4号甲板豪华单人客舱",
+      "deck": "4",
+      "area": 18,
+      "bed": "",
+      "guests": 1,
+      "usd": 13620,
+      "cny": 96021,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "探索套房",
+      "deck": "5",
+      "area": 39,
+      "bed": "",
+      "guests": 2,
+      "usd": 14900,
+      "cny": 105045,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "领航者套房",
+      "deck": "7",
+      "area": 37,
+      "bed": "",
+      "guests": 2,
+      "usd": 15300,
+      "cny": 107865,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "沃斯利套房",
+      "deck": "7",
+      "area": 57,
+      "bed": "",
+      "guests": 2,
+      "usd": 18500,
+      "cny": 130425,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "遗产套房",
+      "deck": "7",
+      "area": 67,
+      "bed": "",
+      "guests": 2,
+      "usd": 18900,
+      "cny": 133245,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-171",
@@ -9980,7 +22521,14 @@ window.PRODUCTS = [
     "dur": "19 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 16450,
+    "cnyMin": 115973,
+    "hasPrice": true
+  },
   "desc": "福克兰群岛、南乔治亚岛与南极洲 - 观鸟特辑，19 天 · Nov 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -10006,7 +22554,75 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张上下铺",
+      "guests": 4,
+      "usd": 16450,
+      "cny": 115973,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "1张上/下铺 + 1张下铺",
+      "guests": 3,
+      "usd": 18450,
+      "cny": 130073,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 20100,
+      "cny": 141705,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 13,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 21400,
+      "cny": 150870,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 13.5,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 23450,
+      "cny": 165323,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 22,
+      "bed": "1张双人床，1张沙发床",
+      "guests": 2,
+      "usd": 24300,
+      "cny": 171315,
+      "avail": 3,
+      "total": 3
+    }
+  ]
 },
 {
   "id": "ANT-172",
@@ -10027,7 +22643,14 @@ window.PRODUCTS = [
     "dur": "13 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 22095,
+    "cnyMin": 155770,
+    "hasPrice": true
+  },
   "desc": "深度探访南极洲与威德尔海，13 天 · Nov 2027。搭乘 日月合朔Ⅰ号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -10053,7 +22676,86 @@ window.PRODUCTS = [
     "ANT-014",
     "ANT-017"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房",
+      "deck": "Deck 5",
+      "area": 32,
+      "bed": "",
+      "guests": 2,
+      "usd": 22095,
+      "cny": 155770,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 5",
+      "area": 35,
+      "bed": "",
+      "guests": 2,
+      "usd": 23745,
+      "cny": 167402,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 5",
+      "area": 40,
+      "bed": "",
+      "guests": 2,
+      "usd": 24753,
+      "cny": 174509,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "SPA套房",
+      "deck": "Deck 8",
+      "area": 48,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 29142,
+      "cny": 205451,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景套房",
+      "deck": "Deck 8",
+      "area": 105,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 45690,
+      "cny": 322115,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华全景套房",
+      "deck": "Deck 6",
+      "area": 110,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 46405,
+      "cny": 327155,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东顶层套房",
+      "deck": "Deck 9",
+      "area": 195,
+      "bed": "特大床（可改为双床）",
+      "guests": 4,
+      "usd": 53995,
+      "cny": 380665,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-173",
@@ -10074,7 +22776,14 @@ window.PRODUCTS = [
     "dur": "13 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 11100,
+    "cnyMin": 78255,
+    "hasPrice": true
+  },
   "desc": "Antarctica Basecamp: Ultimate Activity-Focused Adventure，13 天 · Nov 2027 · +4 个班期。搭乘 奥特陆斯号、宏迪斯号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -10100,7 +22809,97 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 15.7,
+      "bed": "2张上下铺",
+      "guests": 4,
+      "usd": 11100,
+      "cny": 78255,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 16,
+      "bed": "1张上铺和2张下铺",
+      "guests": 3,
+      "usd": 12500,
+      "cny": 88125,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 14.7,
+      "bed": "2张单人床",
+      "guests": 2,
+      "usd": 13650,
+      "cny": 96233,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 13.2,
+      "bed": "2张单人床",
+      "guests": 2,
+      "usd": 14300,
+      "cny": 100815,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 20.4,
+      "bed": "2张单人床",
+      "guests": 2,
+      "usd": 15800,
+      "cny": 111390,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 21,
+      "bed": "1张双人床",
+      "guests": 2,
+      "usd": 16400,
+      "cny": 115620,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "豪华套房",
+      "deck": "",
+      "area": 19.6,
+      "bed": "1张双人床",
+      "guests": 2,
+      "usd": 17450,
+      "cny": 123023,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "带私人阳台的豪华套房",
+      "deck": "",
+      "area": 26.7,
+      "bed": "1张双人床",
+      "guests": 2,
+      "usd": 19600,
+      "cny": 138180,
+      "avail": 3,
+      "total": 3
+    }
+  ]
 },
 {
   "id": "ANT-174",
@@ -10121,7 +22920,14 @@ window.PRODUCTS = [
     "dur": "12 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 15019,
+    "cnyMin": 105884,
+    "hasPrice": true
+  },
   "desc": "直升机游南极：冰山、群山与偏远之地，12 天 · Nov 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -10147,7 +22953,108 @@ window.PRODUCTS = [
     "ANT-037",
     "ANT-038"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "探险三人舱",
+      "deck": "Deck 3",
+      "area": 26.5,
+      "bed": "三张单人床（其中两张可拼为双人床）",
+      "guests": 3,
+      "usd": 15019,
+      "cny": 105884,
+      "avail": 9999,
+      "total": 9999
+    },
+    {
+      "name": "探险者套房",
+      "deck": "Deck 3",
+      "area": 26.5,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 17361,
+      "cny": 122395,
+      "avail": 9995,
+      "total": 9995
+    },
+    {
+      "name": "阳台套房",
+      "deck": "Decks 4 ",
+      "area": 21,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 18976,
+      "cny": 133781,
+      "avail": 9995,
+      "total": 9995
+    },
+    {
+      "name": "豪华阳台套房",
+      "deck": "Decks 4 ",
+      "area": 27.8,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 22206,
+      "cny": 156552,
+      "avail": 9995,
+      "total": 9995
+    },
+    {
+      "name": "顶层套房",
+      "deck": "Deck 7",
+      "area": 34.3,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 24628,
+      "cny": 173627,
+      "avail": 9995,
+      "total": 9995
+    },
+    {
+      "name": "Solo全景舱",
+      "deck": "Deck 6",
+      "area": 12.3,
+      "bed": "一张单人床",
+      "guests": 1,
+      "usd": 26082,
+      "cny": 183878,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "露台套房",
+      "deck": "Deck 6",
+      "area": 32.5,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 28190,
+      "cny": 198740,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "Deck 6",
+      "area": 41.4,
+      "bed": "私人卧室配一张双人床或两张单人床 · 坐卧区配沙发床",
+      "guests": 2,
+      "usd": 30200,
+      "cny": 212910,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "至尊套房",
+      "deck": "Deck 6",
+      "area": 52.3,
+      "bed": "私人卧室配一张双人床或两张单人床 · 坐卧区配沙发床",
+      "guests": 2,
+      "usd": 33430,
+      "cny": 235682,
+      "avail": 1,
+      "total": 1
+    }
+  ]
 },
 {
   "id": "ANT-175",
@@ -10168,7 +23075,14 @@ window.PRODUCTS = [
     "dur": "13 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 16599.2,
+    "cnyMin": 117024,
+    "hasPrice": true
+  },
   "desc": "跨越南极圈，13 天 · Dec 2027 · +3 个班期。搭乘 世界旅行者号、世界领航者号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -10194,7 +23108,97 @@ window.PRODUCTS = [
     "ANT-015",
     "ANT-016"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "探险海洋套房",
+      "deck": "3",
+      "area": 17,
+      "bed": "大号床（可拆分为双人单床）",
+      "guests": 2,
+      "usd": 16599.2,
+      "cny": 117024,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "露台套房",
+      "deck": "5,6",
+      "area": 25.1,
+      "bed": "大号床（可拆分为双人单床）",
+      "guests": 2,
+      "usd": 17399.05,
+      "cny": 122663,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "地平线套房",
+      "deck": "5,6",
+      "area": 25.1,
+      "bed": "大号床（可拆分为双人单床）",
+      "guests": 2,
+      "usd": 18398.65,
+      "cny": 129710,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "豪华地平线套房",
+      "deck": "6",
+      "area": 27.9,
+      "bed": "大号床（可拆分为双人单床）",
+      "guests": 2,
+      "usd": 20799.05,
+      "cny": 146633,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "6",
+      "area": 27.9,
+      "bed": "大号床（可拆分为双人单床）",
+      "guests": 3,
+      "usd": 20799.05,
+      "cny": 146633,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "旅途套房",
+      "deck": "5,6",
+      "area": 35.5,
+      "bed": "大号双人床（可拆分为两张单人床）+ WTR 上为第3位宾客提供的沙发床",
+      "guests": 3,
+      "usd": 24199.05,
+      "cny": 170603,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "探索套房",
+      "deck": "5",
+      "area": 41.3,
+      "bed": "大号床（可拆分为双人单床）",
+      "guests": 3,
+      "usd": 26098.8,
+      "cny": 183997,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "领航者套房",
+      "deck": "5,6",
+      "area": 43.2,
+      "bed": "大号双人床（可拆分为两张单人床）+ WTR 上为第3位宾客提供的沙发床",
+      "guests": 3,
+      "usd": 28098.85,
+      "cny": 198097,
+      "avail": 5,
+      "total": 5
+    }
+  ]
 },
 {
   "id": "ANT-176",
@@ -10215,7 +23219,14 @@ window.PRODUCTS = [
     "dur": "16 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 37580,
+    "cnyMin": 264939,
+    "hasPrice": true
+  },
   "desc": "跨越南极圈——追随让-巴蒂斯特·夏尔科的航迹，16 天 · Dec 2027 · +2 个班期。搭乘 夏古指挥官号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -10241,7 +23252,75 @@ window.PRODUCTS = [
     "ANT-028",
     "ANT-041"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "下甲板阳台客舱",
+      "deck": "Lower deck",
+      "area": 20,
+      "bed": "大床可改为双床",
+      "guests": 2,
+      "usd": 37580,
+      "cny": 264939,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "上层甲板阳台客舱",
+      "deck": "Upper decks",
+      "area": 20,
+      "bed": "大床可改为双床",
+      "guests": 2,
+      "usd": 38270,
+      "cny": 269804,
+      "avail": 8,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "—",
+      "area": 28,
+      "bed": "特大床可改为双床",
+      "guests": 3,
+      "usd": 39970,
+      "cny": 281789,
+      "avail": 3,
+      "total": 0
+    },
+    {
+      "name": "尊贵套房",
+      "deck": "—",
+      "area": 40,
+      "bed": "特大床可改为双床",
+      "guests": 4,
+      "usd": 54590,
+      "cny": 384860,
+      "avail": 1,
+      "total": 0
+    },
+    {
+      "name": "复式套房",
+      "deck": "—",
+      "area": 94,
+      "bed": "双人床",
+      "guests": 4,
+      "usd": 83520,
+      "cny": 588816,
+      "avail": 2,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "—",
+      "area": 115,
+      "bed": "双人床",
+      "guests": 6,
+      "usd": 98850,
+      "cny": 696893,
+      "avail": 1,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-177",
@@ -10262,7 +23341,14 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 16570.75,
+    "cnyMin": 116824,
+    "hasPrice": true
+  },
   "desc": "Spirit of Antarctica（南极精神）：与New Scientist Discovery Tours合作，11 天 · Dec 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -10288,7 +23374,108 @@ window.PRODUCTS = [
     "ANT-001",
     "ANT-003"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "Aurora优质客舱",
+      "deck": "Deck 7",
+      "area": 14,
+      "bed": "两张单人床（可拼成一张大床）",
+      "guests": 2,
+      "usd": 16570.75,
+      "cny": 116824,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 21.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 16995.75,
+      "cny": 119820,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 22.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 17845.75,
+      "cny": 125813,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "Aurora单人客舱",
+      "deck": "Deck 3",
+      "area": 9.9,
+      "bed": "一张单人床",
+      "guests": 1,
+      "usd": 18395,
+      "cny": 129685,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "",
+      "area": 23.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 19205.75,
+      "cny": 135401,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 27.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 20990.75,
+      "cny": 147985,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 22595,
+      "cny": 159295,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 41.5,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 24985.75,
+      "cny": 176150,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 45.2,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 28555.75,
+      "cny": 201318,
+      "avail": 2,
+      "total": 2
+    }
+  ]
 },
 {
   "id": "ANT-178",
@@ -10309,7 +23496,14 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 13695,
+    "cnyMin": 96550,
+    "hasPrice": true
+  },
   "desc": "寻访南极半岛：探访第七大陆的白色世界，11 天 · Dec 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -10335,7 +23529,86 @@ window.PRODUCTS = [
     "ANT-035",
     "ANT-051"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "舷窗客舱",
+      "deck": "Deck 3",
+      "area": 17.5,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 13695,
+      "cny": 96550,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "4号甲板前向窗景舱",
+      "deck": "Deck 4",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 15095,
+      "cny": 106420,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "5号甲板前向窗景舱",
+      "deck": "Deck 5",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 15395,
+      "cny": 108535,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "4号甲板中船窗景舱",
+      "deck": "Deck 4",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 15695,
+      "cny": 110650,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "5号甲板中船窗景舱",
+      "deck": "Deck 5",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 15995,
+      "cny": 112765,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱",
+      "deck": "Deck 6",
+      "area": 21.1,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 18695,
+      "cny": 131800,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "Deck 7",
+      "area": 30.8,
+      "bed": "一张特大床（DeRUCCI 高端床垫）",
+      "guests": 2,
+      "usd": 23195,
+      "cny": 163525,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-179",
@@ -10356,7 +23629,14 @@ window.PRODUCTS = [
     "dur": "12 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 12000,
+    "cnyMin": 84600,
+    "hasPrice": true
+  },
   "desc": "直抵南极：航行与飞越德雷克海峡，12 天 · Dec 2027 · +3 个班期。搭乘 国家地理猎户座号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -10382,7 +23662,75 @@ window.PRODUCTS = [
     "ANT-019",
     "ANT-022"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "01类舱房",
+      "deck": "Main Deck",
+      "area": 16.7,
+      "bed": "2张可转换为大号床的下层单人床",
+      "guests": 2,
+      "usd": 12000,
+      "cny": 84600,
+      "avail": 4,
+      "total": 5
+    },
+    {
+      "name": "02类舱房",
+      "deck": "Main Deck",
+      "area": 16.7,
+      "bed": "两张下层单人床，可合并为一张大床",
+      "guests": 2,
+      "usd": 13104,
+      "cny": 92383,
+      "avail": 9,
+      "total": 14
+    },
+    {
+      "name": "03号舱房",
+      "deck": "Upper Deck",
+      "area": 27.9,
+      "bed": "两张可合并为一张大床的单人床；一张可变为单人床的沙发（401、402和418号舱除外）",
+      "guests": 3,
+      "usd": 14992,
+      "cny": 105694,
+      "avail": 12,
+      "total": 18
+    },
+    {
+      "name": "04类舱房",
+      "deck": "Bridge Deck",
+      "area": 21.4,
+      "bed": "两张可合并为一张大号床的下铺单人床；一张可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 16160,
+      "cny": 113928,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "类别05",
+      "deck": "Bridge Deck",
+      "area": 21.4,
+      "bed": "两张可合并为一张双人床的单人下床；一张可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 18000,
+      "cny": 126900,
+      "avail": 4,
+      "total": 6
+    },
+    {
+      "name": "06类套房",
+      "deck": "Bridge Deck",
+      "area": 32.1,
+      "bed": "两张可合并为双人床的单人床；一张可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 19920,
+      "cny": 140436,
+      "avail": 2,
+      "total": 4
+    }
+  ]
 },
 {
   "id": "ANT-180",
@@ -10403,7 +23751,14 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 16570.75,
+    "cnyMin": 116824,
+    "hasPrice": true
+  },
   "desc": "南极精神，11 天 · Dec 2027 · +4 个班期。搭乘 摩森号、曦珥号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -10429,7 +23784,108 @@ window.PRODUCTS = [
     "ANT-001",
     "ANT-003"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "Aurora优质客舱",
+      "deck": "Deck 7",
+      "area": 14,
+      "bed": "两张单人床（可拼成一张大床）",
+      "guests": 2,
+      "usd": 16570.75,
+      "cny": 116824,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 21.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 16995.75,
+      "cny": 119820,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 22.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 17845.75,
+      "cny": 125813,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "Aurora单人客舱",
+      "deck": "Deck 3",
+      "area": 9.9,
+      "bed": "一张单人床",
+      "guests": 1,
+      "usd": 18395,
+      "cny": 129685,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "",
+      "area": 23.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 19205.75,
+      "cny": 135401,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 27.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 20990.75,
+      "cny": 147985,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 22595,
+      "cny": 159295,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 41.5,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 24985.75,
+      "cny": 176150,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 45.2,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 28555.75,
+      "cny": 201318,
+      "avail": 2,
+      "total": 2
+    }
+  ]
 },
 {
   "id": "ANT-181",
@@ -10450,7 +23906,14 @@ window.PRODUCTS = [
     "dur": "20 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 17990,
+    "cnyMin": 126830,
+    "hasPrice": true
+  },
   "desc": "南极洲探索之旅:威德尔海(强化版,圣诞航次)，20 天 · Dec 2027 · +3 个班期。搭乘 汉萨灵感号、汉萨精神号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -10476,7 +23939,75 @@ window.PRODUCTS = [
     "ANT-031",
     "ANT-043"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "外景舱",
+      "deck": "",
+      "area": 22,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 17990,
+      "cny": 126830,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景舱",
+      "deck": "",
+      "area": 22,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 18870,
+      "cny": 133034,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "法式阳台舱",
+      "deck": "",
+      "area": 21,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 19840,
+      "cny": 139872,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台舱",
+      "deck": "",
+      "area": 27,
+      "bed": "双床或大床（可转换）+ 部分客舱配备沙发床",
+      "guests": 2,
+      "usd": 21570,
+      "cny": 152069,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "带阳台豪华套房",
+      "deck": "",
+      "area": 42,
+      "bed": "双床或大床（可转换）+ 沙发床",
+      "guests": 2,
+      "usd": 28940,
+      "cny": 204027,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "",
+      "area": 71,
+      "bed": "双床或大床（可转换）+ 沙发床",
+      "guests": 2,
+      "usd": 40020,
+      "cny": 282141,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-182",
@@ -10497,7 +24028,14 @@ window.PRODUCTS = [
     "dur": "19 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 18146.25,
+    "cnyMin": 127931,
+    "hasPrice": true
+  },
   "desc": "史诗般的南极三岛远征：一次航程，看见最完整的南极世界，19 天 · Dec 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -10523,7 +24061,86 @@ window.PRODUCTS = [
     "ANT-035",
     "ANT-051"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "舷窗客舱",
+      "deck": "Deck 3",
+      "area": 17.5,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 18146.25,
+      "cny": 127931,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "4号甲板前向窗景舱",
+      "deck": "Deck 4",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 19946.25,
+      "cny": 140621,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "5号甲板前向窗景舱",
+      "deck": "Deck 5",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 20321.25,
+      "cny": 143265,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "4号甲板中船窗景舱",
+      "deck": "Deck 4",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 20771.25,
+      "cny": 146437,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "5号甲板中船窗景舱",
+      "deck": "Deck 5",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 21146.25,
+      "cny": 149081,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱",
+      "deck": "Deck 6",
+      "area": 21.1,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 24821.25,
+      "cny": 174990,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "Deck 7",
+      "area": 30.8,
+      "bed": "一张特大床（DeRUCCI 高端床垫）",
+      "guests": 2,
+      "usd": 30896.25,
+      "cny": 217819,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-183",
@@ -10544,7 +24161,14 @@ window.PRODUCTS = [
     "dur": "20 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 32485.5,
+    "cnyMin": 229023,
+    "hasPrice": true
+  },
   "desc": "南乔治亚岛、福克兰群岛与南极奥德赛，20 天 · Dec 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -10570,7 +24194,119 @@ window.PRODUCTS = [
     "ANT-001",
     "ANT-003"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "Aurora优质客舱",
+      "deck": "Deck 7",
+      "area": 17.2,
+      "bed": "两张单人床（可拼成一张大床）",
+      "guests": 2,
+      "usd": 32485.5,
+      "cny": 229023,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 16.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 33385.5,
+      "cny": 235368,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 18.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 35095.5,
+      "cny": 247423,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱C类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 37095,
+      "cny": 261520,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "Deck 4",
+      "area": 21,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 37795.5,
+      "cny": 266458,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱B类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 38995,
+      "cny": 274915,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 26.4,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 41305.5,
+      "cny": 291204,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 41995,
+      "cny": 296065,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 38.8,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 49135.5,
+      "cny": 346405,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 40.6,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 56155.5,
+      "cny": 395896,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-184",
@@ -10591,7 +24327,14 @@ window.PRODUCTS = [
     "dur": "12 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 15904,
+    "cnyMin": 112123,
+    "hasPrice": true
+  },
   "desc": "南极半岛：威德尔海的罕见探索，12 天 · Dec 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -10617,7 +24360,97 @@ window.PRODUCTS = [
     "ANT-037",
     "ANT-038"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "三人套房",
+      "deck": "Deck 6",
+      "area": 27.8,
+      "bed": "两间房共三张单人床",
+      "guests": 2,
+      "usd": 15904,
+      "cny": 112123,
+      "avail": 9999,
+      "total": 9999
+    },
+    {
+      "name": "阳台客舱",
+      "deck": "Decks 4, 6 ",
+      "area": 25.3,
+      "bed": "一张由两张单人床拼成的双人床",
+      "guests": 2,
+      "usd": 18730,
+      "cny": 132047,
+      "avail": 9995,
+      "total": 9995
+    },
+    {
+      "name": "露台套房",
+      "deck": "Decks 4 ",
+      "area": 19,
+      "bed": "一张由两张单人床拼成的双人床 · 折叠沙发床",
+      "guests": 2,
+      "usd": 19861,
+      "cny": 140020,
+      "avail": 9995,
+      "total": 9995
+    },
+    {
+      "name": "豪华露台前向舱",
+      "deck": "Deck 4",
+      "area": 18.1,
+      "bed": "一张由两张单人床拼成的双人床",
+      "guests": 2,
+      "usd": 21995,
+      "cny": 155065,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "单人工作室",
+      "deck": "Deck 3",
+      "area": 17.3,
+      "bed": "一张由两张单人床拼成的双人床",
+      "guests": 2,
+      "usd": 25756,
+      "cny": 181580,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "顶层套房",
+      "deck": "Deck 7",
+      "area": 25,
+      "bed": "两间房，各配一张双人床（两张单人床）· 折叠沙发床",
+      "guests": 2,
+      "usd": 27128,
+      "cny": 191252,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "船东套房",
+      "deck": "Deck 7",
+      "area": 41.2,
+      "bed": "两间房，各配一张双人床（两张单人床）· 折叠沙发床",
+      "guests": 2,
+      "usd": 28986,
+      "cny": 204351,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "单人露台工作室",
+      "deck": "Deck 7",
+      "area": 15.1,
+      "bed": "一张单人床",
+      "guests": 2,
+      "usd": 34395,
+      "cny": 242485,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-185",
@@ -10638,7 +24471,14 @@ window.PRODUCTS = [
     "dur": "16 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 26395,
+    "cnyMin": 186085,
+    "hasPrice": true
+  },
   "desc": "越过南极圈 - 圣诞与新年航程，16 天 · Dec 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -10664,7 +24504,86 @@ window.PRODUCTS = [
     "ANT-014",
     "ANT-017"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房",
+      "deck": "Deck 6",
+      "area": 32,
+      "bed": "",
+      "guests": 2,
+      "usd": 26395,
+      "cny": 186085,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 6",
+      "area": 35,
+      "bed": "",
+      "guests": 2,
+      "usd": 27227,
+      "cny": 191950,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 6",
+      "area": 40,
+      "bed": "",
+      "guests": 2,
+      "usd": 29821,
+      "cny": 210238,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "SPA套房",
+      "deck": "Deck 8",
+      "area": 48,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 35407,
+      "cny": 249619,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景套房",
+      "deck": "Deck 8",
+      "area": 105,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 53761,
+      "cny": 379015,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华全景套房",
+      "deck": "Deck 6",
+      "area": 110,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 54625,
+      "cny": 385106,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东顶层套房",
+      "deck": "Deck 9",
+      "area": 195,
+      "bed": "特大床（可改为双床）",
+      "guests": 4,
+      "usd": 63802,
+      "cny": 449804,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-186",
@@ -10685,7 +24604,14 @@ window.PRODUCTS = [
     "dur": "15 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 23370.75,
+    "cnyMin": 164764,
+    "hasPrice": true
+  },
   "desc": "南极圈深度探索，15 天 · Dec 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -10711,7 +24637,108 @@ window.PRODUCTS = [
     "ANT-001",
     "ANT-003"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "Aurora优质客舱",
+      "deck": "Deck 7",
+      "area": 14,
+      "bed": "两张单人床（可拼成一张大床）",
+      "guests": 2,
+      "usd": 23370.75,
+      "cny": 164764,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 21.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 23965.75,
+      "cny": 168959,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 22.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 25240.75,
+      "cny": 177947,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "Aurora单人客舱",
+      "deck": "Deck 3",
+      "area": 9.9,
+      "bed": "一张单人床",
+      "guests": 1,
+      "usd": 25995,
+      "cny": 183265,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "",
+      "area": 23.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 27110.75,
+      "cny": 191131,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 27.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 29660.75,
+      "cny": 209108,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 31895,
+      "cny": 224860,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 41.5,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 35355.75,
+      "cny": 249258,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 45.2,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 40370.75,
+      "cny": 284614,
+      "avail": 2,
+      "total": 2
+    }
+  ]
 },
 {
   "id": "ANT-187",
@@ -10732,7 +24759,14 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 12695,
+    "cnyMin": 89500,
+    "hasPrice": true
+  },
   "desc": "在南极欢庆新年，11 天 · Dec 2027。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -10758,7 +24792,53 @@ window.PRODUCTS = [
     "ANT-024",
     "ANT-039"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "三人客舱（F类）",
+      "deck": "Deck 3",
+      "area": 20,
+      "bed": "",
+      "guests": 3,
+      "usd": 12695,
+      "cny": 89500,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "优质阳台客舱（C SP类）",
+      "deck": "Deck 4 ",
+      "area": 23,
+      "bed": "",
+      "guests": 3,
+      "usd": 14361,
+      "cny": 101245,
+      "avail": 3,
+      "total": 4
+    },
+    {
+      "name": "豪华阳台客舱（C XL类）",
+      "deck": "Deck 4",
+      "area": 27,
+      "bed": "",
+      "guests": 2,
+      "usd": 15126,
+      "cny": 106638,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "单人客舱（G类）",
+      "deck": "Deck 3",
+      "area": 14,
+      "bed": "",
+      "guests": 1,
+      "usd": 16146,
+      "cny": 113829,
+      "avail": 4,
+      "total": 4
+    }
+  ]
 },
 {
   "id": "ANT-188",
@@ -10779,7 +24859,14 @@ window.PRODUCTS = [
     "dur": "12 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 22135.5,
+    "cnyMin": 156055,
+    "hasPrice": true
+  },
   "desc": "穿越南极圈，12 天 · Jan 2028 · +1 个班期。搭乘 曦珥号、阁默号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -10805,7 +24892,119 @@ window.PRODUCTS = [
     "ANT-001",
     "ANT-003"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "Aurora优质客舱",
+      "deck": "Deck 7",
+      "area": 17.2,
+      "bed": "两张单人床（可拼成一张大床）",
+      "guests": 2,
+      "usd": 22135.5,
+      "cny": 156055,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 16.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 22675.5,
+      "cny": 159862,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 18.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 23845.5,
+      "cny": 168111,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱C类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 25195,
+      "cny": 177625,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "Deck 4",
+      "area": 21,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 25645.5,
+      "cny": 180801,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱B类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 26495,
+      "cny": 186790,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 26.4,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 28075.5,
+      "cny": 197932,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 28495,
+      "cny": 200890,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 38.8,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 33385.5,
+      "cny": 235368,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 40.6,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 38155.5,
+      "cny": 268996,
+      "avail": 2,
+      "total": 2
+    }
+  ]
 },
 {
   "id": "ANT-189",
@@ -10826,7 +25025,14 @@ window.PRODUCTS = [
     "dur": "10 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 17545.5,
+    "cnyMin": 123696,
+    "hasPrice": true
+  },
   "desc": "南极探险者，10 天 · Jan 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -10852,7 +25058,108 @@ window.PRODUCTS = [
     "ANT-001",
     "ANT-003"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "Aurora优质客舱",
+      "deck": "Deck 7",
+      "area": 14,
+      "bed": "两张单人床（可拼成一张大床）",
+      "guests": 2,
+      "usd": 17545.5,
+      "cny": 123696,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 21.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 17995.5,
+      "cny": 126868,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "Aurora单人客舱",
+      "deck": "Deck 3",
+      "area": 9.9,
+      "bed": "一张单人床",
+      "guests": 1,
+      "usd": 18395,
+      "cny": 129685,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 22.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 18895.5,
+      "cny": 133213,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "",
+      "area": 23.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 20335.5,
+      "cny": 143365,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 27.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 22225.5,
+      "cny": 156690,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 22595,
+      "cny": 159295,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 41.5,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 26455.5,
+      "cny": 186511,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 45.2,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 30235.5,
+      "cny": 213160,
+      "avail": 2,
+      "total": 2
+    }
+  ]
 },
 {
   "id": "ANT-190",
@@ -10873,7 +25180,14 @@ window.PRODUCTS = [
     "dur": "14 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 14390,
+    "cnyMin": 101450,
+    "hasPrice": true
+  },
   "desc": "南极探险：南乔治亚与南极半岛，14 天 · Jan 2028 · +2 个班期。搭乘 汉萨灵感号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -10899,7 +25213,42 @@ window.PRODUCTS = [
     "ANT-031",
     "ANT-043"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "全景舱",
+      "deck": "",
+      "area": 21,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 14390,
+      "cny": 101450,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台舱",
+      "deck": "",
+      "area": 27,
+      "bed": "双床或大床（可转换）+ 部分客舱配备沙发床",
+      "guests": 2,
+      "usd": 16390,
+      "cny": 115550,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "",
+      "area": 71,
+      "bed": "双床或大床（可转换）+ 沙发床",
+      "guests": 2,
+      "usd": 30390,
+      "cny": 214250,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-191",
@@ -10920,7 +25269,14 @@ window.PRODUCTS = [
     "dur": "120 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 77999,
+    "cnyMin": 549893,
+    "hasPrice": true
+  },
   "desc": "120天海角至海角环球邮轮之旅：从迈阿密到南安普敦，120 天 · Jan 2028。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -10946,7 +25302,53 @@ window.PRODUCTS = [
     "ANT-005",
     "ANT-007"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "海景套房（A）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 77999,
+      "cny": 549893,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "海景套房（A1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 80649,
+      "cny": 568575,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 105999,
+      "cny": 747293,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房（O1）",
+      "deck": "",
+      "area": 60,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 198999,
+      "cny": 1402943,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-192",
@@ -10967,7 +25369,14 @@ window.PRODUCTS = [
     "dur": "82 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 50998,
+    "cnyMin": 359536,
+    "hasPrice": true
+  },
   "desc": "82 天南美洲、南极洲、南大西洋与非洲之旅，82 天 · Jan 2028。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -10993,7 +25402,53 @@ window.PRODUCTS = [
     "ANT-005",
     "ANT-007"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "海景套房（A）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 50998,
+      "cny": 359536,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "海景套房（A1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 52733,
+      "cny": 371768,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 66998,
+      "cny": 472336,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V2）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 71353,
+      "cny": 503039,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-193",
@@ -11014,7 +25469,14 @@ window.PRODUCTS = [
     "dur": "112 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 73799,
+    "cnyMin": 520283,
+    "hasPrice": true
+  },
   "desc": "112天海角至海角环球航行：迈阿密至里斯本，112 天 · Jan 2028。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -11040,7 +25502,31 @@ window.PRODUCTS = [
     "ANT-005",
     "ANT-007"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "海景套房（A）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 73799,
+      "cny": 520283,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "海景套房（A1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 76309,
+      "cny": 537978,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-194",
@@ -11061,7 +25547,14 @@ window.PRODUCTS = [
     "dur": "57 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 36998,
+    "cnyMin": 260836,
+    "hasPrice": true
+  },
   "desc": "57天巴拿马运河、智利峡湾、南极与福克兰群岛之旅，57 天 · Jan 2028。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -11087,7 +25580,75 @@ window.PRODUCTS = [
     "ANT-005",
     "ANT-007"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "海景套房（A）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 36998,
+      "cny": 260836,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "海景套房（A1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 38258,
+      "cny": 269719,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 44998,
+      "cny": 317236,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V2）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 47923,
+      "cny": 337857,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V3）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 52313,
+      "cny": 368807,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V4）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 55238,
+      "cny": 389428,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-195",
@@ -11108,7 +25669,14 @@ window.PRODUCTS = [
     "dur": "8 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 19715.75,
+    "cnyMin": 138996,
+    "hasPrice": true
+  },
   "desc": "南极半岛：飞越德雷克海峡，8 天 · Jan 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -11134,7 +25702,108 @@ window.PRODUCTS = [
     "ANT-001",
     "ANT-003"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "Aurora优质客舱",
+      "deck": "Deck 7",
+      "area": 14,
+      "bed": "两张单人床（可拼成一张大床）",
+      "guests": 2,
+      "usd": 19715.75,
+      "cny": 138996,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 21.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 20225.75,
+      "cny": 142592,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 22.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 21245.75,
+      "cny": 149783,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "Aurora单人客舱",
+      "deck": "Deck 3",
+      "area": 9.9,
+      "bed": "一张单人床",
+      "guests": 1,
+      "usd": 21895,
+      "cny": 154360,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "",
+      "area": 23.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 22860.75,
+      "cny": 161168,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 27.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 24985.75,
+      "cny": 176150,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 26895,
+      "cny": 189610,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 41.5,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 29745.75,
+      "cny": 209708,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 45.2,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 33995.75,
+      "cny": 239670,
+      "avail": 2,
+      "total": 2
+    }
+  ]
 },
 {
   "id": "ANT-196",
@@ -11155,7 +25824,14 @@ window.PRODUCTS = [
     "dur": "31 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 78840,
+    "cnyMin": 555822,
+    "hasPrice": true
+  },
   "desc": "两大洲之间未经探索的西南极洲，31 天 · Jan 2028 · +1 个班期。搭乘 夏古指挥官号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -11181,7 +25857,75 @@ window.PRODUCTS = [
     "ANT-028",
     "ANT-041"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "下甲板阳台客舱",
+      "deck": "Lower deck",
+      "area": 20,
+      "bed": "大床可改为双床",
+      "guests": 2,
+      "usd": 78840,
+      "cny": 555822,
+      "avail": 3,
+      "total": 0
+    },
+    {
+      "name": "上层甲板阳台客舱",
+      "deck": "Upper decks",
+      "area": 20,
+      "bed": "大床可改为双床",
+      "guests": 2,
+      "usd": 80360,
+      "cny": 566538,
+      "avail": 7,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "—",
+      "area": 28,
+      "bed": "特大床可改为双床",
+      "guests": 3,
+      "usd": 84130,
+      "cny": 593117,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "尊贵套房",
+      "deck": "—",
+      "area": 40,
+      "bed": "特大床可改为双床",
+      "guests": 4,
+      "usd": 142400,
+      "cny": 1003920,
+      "avail": 1,
+      "total": 0
+    },
+    {
+      "name": "复式套房",
+      "deck": "—",
+      "area": 94,
+      "bed": "双人床",
+      "guests": 4,
+      "usd": 180990,
+      "cny": 1275980,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "—",
+      "area": 115,
+      "bed": "双人床",
+      "guests": 6,
+      "usd": 215040,
+      "cny": 1516032,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-197",
@@ -11202,7 +25946,14 @@ window.PRODUCTS = [
     "dur": "20 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 39460,
+    "cnyMin": 278193,
+    "hasPrice": true
+  },
   "desc": "巴塔哥尼亚与南极洲奇观 - 邮轮与陆地之旅，20 天 · Jan 2028 · +1 个班期。搭乘 圣境艾肯号、日月合朔Ⅰ号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -11228,7 +25979,86 @@ window.PRODUCTS = [
     "ANT-014",
     "ANT-017"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房",
+      "deck": "Deck 5",
+      "area": 32,
+      "bed": "",
+      "guests": 2,
+      "usd": 39460,
+      "cny": 278193,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 5",
+      "area": 35,
+      "bed": "",
+      "guests": 2,
+      "usd": 40806,
+      "cny": 287682,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 5",
+      "area": 40,
+      "bed": "",
+      "guests": 2,
+      "usd": 42164,
+      "cny": 297256,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "SPA套房",
+      "deck": "Deck 8",
+      "area": 48,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 47875,
+      "cny": 337519,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景套房",
+      "deck": "Deck 8",
+      "area": 105,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 61131,
+      "cny": 430974,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华全景套房",
+      "deck": "Deck 6",
+      "area": 110,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 64162,
+      "cny": 452342,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东顶层套房",
+      "deck": "Deck 9",
+      "area": 195,
+      "bed": "特大床（可改为双床）",
+      "guests": 4,
+      "usd": 68707,
+      "cny": 484384,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-198",
@@ -11249,7 +26079,14 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 10796,
+    "cnyMin": 76112,
+    "hasPrice": true
+  },
   "desc": "完整南极：航海入、飞机出，11 天 · Jan 2028。搭乘 发现者号、海洋新星号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -11275,7 +26112,42 @@ window.PRODUCTS = [
     "ANT-024",
     "ANT-039"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "经典双床舱房",
+      "deck": "Deck 3",
+      "area": null,
+      "bed": "",
+      "guests": 2,
+      "usd": 10796,
+      "cny": 76112,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "探险者双床舱房",
+      "deck": "Deck 3 ",
+      "area": null,
+      "bed": "",
+      "guests": 2,
+      "usd": 11996,
+      "cny": 84572,
+      "avail": 11,
+      "total": 12
+    },
+    {
+      "name": "舒适双床舱房",
+      "deck": "Deck 3",
+      "area": null,
+      "bed": "",
+      "guests": 2,
+      "usd": 13036,
+      "cny": 91904,
+      "avail": 2,
+      "total": 2
+    }
+  ]
 },
 {
   "id": "ANT-199",
@@ -11296,7 +26168,14 @@ window.PRODUCTS = [
     "dur": "9 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 17295,
+    "cnyMin": 121930,
+    "hasPrice": true
+  },
   "desc": "南极探险者，9 天 · Jan 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -11322,7 +26201,108 @@ window.PRODUCTS = [
     "ANT-001",
     "ANT-003"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "Aurora单人客舱",
+      "deck": "Deck 3",
+      "area": 9.9,
+      "bed": "一张单人床",
+      "guests": 1,
+      "usd": 17295,
+      "cny": 121930,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "Aurora优质客舱",
+      "deck": "Deck 7",
+      "area": 14,
+      "bed": "两张单人床（可拼成一张大床）",
+      "guests": 2,
+      "usd": 18295,
+      "cny": 128980,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 21.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 18795,
+      "cny": 132505,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 22.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 19695,
+      "cny": 138850,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "",
+      "area": 23.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 21195,
+      "cny": 149425,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 21195,
+      "cny": 149425,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 27.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 23195,
+      "cny": 163525,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 41.5,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 27595,
+      "cny": 194545,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 45.2,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 31595,
+      "cny": 222745,
+      "avail": 2,
+      "total": 2
+    }
+  ]
 },
 {
   "id": "ANT-200",
@@ -11343,7 +26323,14 @@ window.PRODUCTS = [
     "dur": "10 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 12675,
+    "cnyMin": 89359,
+    "hasPrice": true
+  },
   "desc": "从乌斯怀亚往返的南极巡航，10 天 · Jan 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -11369,7 +26356,86 @@ window.PRODUCTS = [
     "ANT-004",
     "ANT-009"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "海景D4",
+      "deck": "Deck 4",
+      "area": 20,
+      "bed": "两张单人床或一张双人床",
+      "guests": 2,
+      "usd": 12675,
+      "cny": 89359,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "海景M4",
+      "deck": "Deck 4",
+      "area": 20,
+      "bed": "两张单人床或一张双人床",
+      "guests": 2,
+      "usd": 13325,
+      "cny": 93941,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台D5",
+      "deck": "Deck 5",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 2,
+      "usd": 13950,
+      "cny": 98348,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台M5",
+      "deck": "Deck 5",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 3,
+      "usd": 14575,
+      "cny": 102754,
+      "avail": 1,
+      "total": 0
+    },
+    {
+      "name": "阳台D6",
+      "deck": "Deck 6",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 4,
+      "usd": 15225,
+      "cny": 107336,
+      "avail": 10,
+      "total": 0
+    },
+    {
+      "name": "套房",
+      "deck": "Deck 5",
+      "area": 41,
+      "bed": "特大号床",
+      "guests": 6,
+      "usd": 22200,
+      "cny": 156510,
+      "avail": 3,
+      "total": 0
+    },
+    {
+      "name": "尊享套房",
+      "deck": "Deck 6",
+      "area": 41,
+      "bed": "特大号床",
+      "guests": 6,
+      "usd": 25375,
+      "cny": 178894,
+      "avail": 2,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-201",
@@ -11390,7 +26456,14 @@ window.PRODUCTS = [
     "dur": "9 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 13496,
+    "cnyMin": 95147,
+    "hasPrice": true
+  },
   "desc": "南极：飞越德雷克海峡，9 天 · Jan 2028 · +1 个班期。搭乘 发现者号、海洋新星号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -11416,7 +26489,31 @@ window.PRODUCTS = [
     "ANT-024",
     "ANT-039"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "探险者双床舱房",
+      "deck": "Deck 3 ",
+      "area": null,
+      "bed": "",
+      "guests": 2,
+      "usd": 13496,
+      "cny": 95147,
+      "avail": 6,
+      "total": 6
+    },
+    {
+      "name": "舒适双床舱房",
+      "deck": "Deck 3",
+      "area": null,
+      "bed": "",
+      "guests": 2,
+      "usd": 14666,
+      "cny": 103395,
+      "avail": 4,
+      "total": 4
+    }
+  ]
 },
 {
   "id": "ANT-202",
@@ -11437,7 +26534,14 @@ window.PRODUCTS = [
     "dur": "21 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 21270,
+    "cnyMin": 149954,
+    "hasPrice": true
+  },
   "desc": "南极探险:南极圈(深度探索)，21 天 · Jan 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -11463,7 +26567,42 @@ window.PRODUCTS = [
     "ANT-031",
     "ANT-043"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "全景舱",
+      "deck": "",
+      "area": 21,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 21270,
+      "cny": 149954,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台舱",
+      "deck": "",
+      "area": 27,
+      "bed": "双床或大床（可转换）+ 部分客舱配备沙发床",
+      "guests": 2,
+      "usd": 25340,
+      "cny": 178647,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "",
+      "area": 42,
+      "bed": "双床或大床（可转换）+ 沙发床",
+      "guests": 2,
+      "usd": 32190,
+      "cny": 226940,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-203",
@@ -11484,7 +26623,14 @@ window.PRODUCTS = [
     "dur": "31 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 28870,
+    "cnyMin": 203534,
+    "hasPrice": true
+  },
   "desc": "南极洲半环航探索之旅:极少人完成的航线，31 天 · Jan 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -11510,7 +26656,53 @@ window.PRODUCTS = [
     "ANT-031",
     "ANT-043"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "外景舱",
+      "deck": "",
+      "area": 22,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 28870,
+      "cny": 203534,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景舱",
+      "deck": "",
+      "area": 22,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 30420,
+      "cny": 214461,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "法式阳台舱",
+      "deck": "",
+      "area": 21,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 32970,
+      "cny": 232439,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台舱",
+      "deck": "",
+      "area": 27,
+      "bed": "双床或大床（可转换）+ 部分客舱配备沙发床",
+      "guests": 2,
+      "usd": 35690,
+      "cny": 251615,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-204",
@@ -11531,7 +26723,14 @@ window.PRODUCTS = [
     "dur": "21 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 17850,
+    "cnyMin": 125843,
+    "hasPrice": true
+  },
   "desc": "利马（卡亚俄）至布宜诺斯艾利斯，21 天 · Jan 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -11557,7 +26756,20 @@ window.PRODUCTS = [
     "ANT-023",
     "ANT-026"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "经典露台套房",
+      "deck": "6, 7, 8, 9",
+      "area": 33,
+      "bed": "大床",
+      "guests": 2,
+      "usd": 17850,
+      "cny": 125843,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-205",
@@ -11578,7 +26790,14 @@ window.PRODUCTS = [
     "dur": "17 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 14195,
+    "cnyMin": 100075,
+    "hasPrice": true
+  },
   "desc": "瓦尔帕莱索至布宜诺斯艾利斯，17 天 · Jan 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -11604,7 +26823,86 @@ window.PRODUCTS = [
     "ANT-023",
     "ANT-026"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "美景套房",
+      "deck": "4, 5, 7",
+      "area": 27,
+      "bed": "大床",
+      "guests": 2,
+      "usd": 14195,
+      "cny": 100075,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "经典露台套房",
+      "deck": "5, 6",
+      "area": 32,
+      "bed": "大床",
+      "guests": 2,
+      "usd": 15895,
+      "cny": 112060,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "5, 6, 7, 8",
+      "area": 32,
+      "bed": "大床",
+      "guests": 2,
+      "usd": 16575,
+      "cny": 116854,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华阳台套房",
+      "deck": "6, 8, 9",
+      "area": 32,
+      "bed": "大号床",
+      "guests": 2,
+      "usd": 17425,
+      "cny": 122846,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "皇家套房",
+      "deck": "6, 7",
+      "area": 94,
+      "bed": "两张单人床可合并为一张特大床",
+      "guests": 3,
+      "usd": 39780,
+      "cny": 280449,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "6, 7, 8",
+      "area": 101,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 42925,
+      "cny": 302621,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "7",
+      "area": 85,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 47685,
+      "cny": 336179,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-206",
@@ -11625,7 +26923,14 @@ window.PRODUCTS = [
     "dur": "10 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 17545.5,
+    "cnyMin": 123696,
+    "hasPrice": true
+  },
   "desc": "南极探险之旅：与New Scientist Discovery Tours合作，10 天 · Jan 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -11651,7 +26956,108 @@ window.PRODUCTS = [
     "ANT-001",
     "ANT-003"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "Aurora优质客舱",
+      "deck": "Deck 7",
+      "area": 14,
+      "bed": "两张单人床（可拼成一张大床）",
+      "guests": 2,
+      "usd": 17545.5,
+      "cny": 123696,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 21.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 17995.5,
+      "cny": 126868,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "Aurora单人客舱",
+      "deck": "Deck 3",
+      "area": 9.9,
+      "bed": "一张单人床",
+      "guests": 1,
+      "usd": 18395,
+      "cny": 129685,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 22.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 18895.5,
+      "cny": 133213,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "",
+      "area": 23.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 20335.5,
+      "cny": 143365,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 27.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 22225.5,
+      "cny": 156690,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 22595,
+      "cny": 159295,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 41.5,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 26455.5,
+      "cny": 186511,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 45.2,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 30235.5,
+      "cny": 213160,
+      "avail": 2,
+      "total": 2
+    }
+  ]
 },
 {
   "id": "ANT-207",
@@ -11672,7 +27078,14 @@ window.PRODUCTS = [
     "dur": "9 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 10796,
+    "cnyMin": 76112,
+    "hasPrice": true
+  },
   "desc": "完整南极：飞入航出，9 天 · Feb 2028。搭乘 发现者号、海洋新星号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -11698,7 +27111,53 @@ window.PRODUCTS = [
     "ANT-024",
     "ANT-039"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "经典双床舱房",
+      "deck": "Deck 3",
+      "area": null,
+      "bed": "",
+      "guests": 2,
+      "usd": 10796,
+      "cny": 76112,
+      "avail": 1,
+      "total": 2
+    },
+    {
+      "name": "探险者双床舱房",
+      "deck": "Deck 3 ",
+      "area": null,
+      "bed": "",
+      "guests": 2,
+      "usd": 11996,
+      "cny": 84572,
+      "avail": 21,
+      "total": 23
+    },
+    {
+      "name": "探索者双人客舱",
+      "deck": "Deck 3",
+      "area": null,
+      "bed": "",
+      "guests": 2,
+      "usd": 11996,
+      "cny": 84572,
+      "avail": 4,
+      "total": 4
+    },
+    {
+      "name": "舒适双床舱房",
+      "deck": "Deck 3",
+      "area": null,
+      "bed": "",
+      "guests": 2,
+      "usd": 13036,
+      "cny": 91904,
+      "avail": 4,
+      "total": 4
+    }
+  ]
 },
 {
   "id": "ANT-208",
@@ -11719,7 +27178,14 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 27195.75,
+    "cnyMin": 191730,
+    "hasPrice": true
+  },
   "desc": "穿越南极圈，11 天 · Feb 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -11745,7 +27211,108 @@ window.PRODUCTS = [
     "ANT-001",
     "ANT-003"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "Aurora优质客舱",
+      "deck": "Deck 7",
+      "area": 14,
+      "bed": "两张单人床（可拼成一张大床）",
+      "guests": 2,
+      "usd": 27195.75,
+      "cny": 191730,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 21.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 27875.75,
+      "cny": 196524,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 22.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 29320.75,
+      "cny": 206711,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "Aurora单人客舱",
+      "deck": "Deck 3",
+      "area": 9.9,
+      "bed": "一张单人床",
+      "guests": 1,
+      "usd": 30195,
+      "cny": 212875,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "",
+      "area": 23.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 31530.75,
+      "cny": 222292,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 27.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 34505.75,
+      "cny": 243266,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 37095,
+      "cny": 261520,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 41.5,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 41050.75,
+      "cny": 289408,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 45.2,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 46915.75,
+      "cny": 330756,
+      "avail": 2,
+      "total": 2
+    }
+  ]
 },
 {
   "id": "ANT-209",
@@ -11766,7 +27333,14 @@ window.PRODUCTS = [
     "dur": "31 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 84570,
+    "cnyMin": 596219,
+    "hasPrice": true
+  },
   "desc": "穿越两大洲之间的未探索东南极洲 (Eastern Antarctica)，31 天 · Feb 2028 · +1 个班期。搭乘 夏古指挥官号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -11792,7 +27366,75 @@ window.PRODUCTS = [
     "ANT-028",
     "ANT-041"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "下甲板阳台客舱",
+      "deck": "Lower deck",
+      "area": 20,
+      "bed": "大床可改为双床",
+      "guests": 2,
+      "usd": 84570,
+      "cny": 596219,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "上层甲板阳台客舱",
+      "deck": "Upper decks",
+      "area": 20,
+      "bed": "大床可改为双床",
+      "guests": 2,
+      "usd": 86200,
+      "cny": 607710,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "—",
+      "area": 28,
+      "bed": "特大床可改为双床",
+      "guests": 3,
+      "usd": 90310,
+      "cny": 636686,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "尊贵套房",
+      "deck": "—",
+      "area": 40,
+      "bed": "特大床可改为双床",
+      "guests": 4,
+      "usd": 153500,
+      "cny": 1082175,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "复式套房",
+      "deck": "—",
+      "area": 94,
+      "bed": "双人床",
+      "guests": 4,
+      "usd": 195360,
+      "cny": 1377288,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "—",
+      "area": 115,
+      "bed": "双人床",
+      "guests": 6,
+      "usd": 232300,
+      "cny": 1637715,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-210",
@@ -11813,7 +27455,14 @@ window.PRODUCTS = [
     "dur": "12 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 11550,
+    "cnyMin": 81428,
+    "hasPrice": true
+  },
   "desc": "南极——威德尔海探索者，12 天 · Feb 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -11839,7 +27488,75 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张上下铺",
+      "guests": 4,
+      "usd": 11550,
+      "cny": 81428,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "1张上/下铺 + 1张下铺",
+      "guests": 3,
+      "usd": 13100,
+      "cny": 92355,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 14300,
+      "cny": 100815,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 13,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 14800,
+      "cny": 104340,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 13.5,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 16500,
+      "cny": 116325,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 22,
+      "bed": "1张双人床，1张沙发床",
+      "guests": 2,
+      "usd": 17200,
+      "cny": 121260,
+      "avail": 3,
+      "total": 3
+    }
+  ]
 },
 {
   "id": "ANT-211",
@@ -11860,7 +27577,14 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 9446.25,
+    "cnyMin": 66596,
+    "hasPrice": true
+  },
   "desc": "探秘南极鲸鱼季：在鲸鱼活跃的季节探访第七大陆，11 天 · Feb 2028 · +1 个班期。搭乘 海神号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -11886,7 +27610,86 @@ window.PRODUCTS = [
     "ANT-035",
     "ANT-051"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "舷窗客舱",
+      "deck": "Deck 3",
+      "area": 17.5,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 9446.25,
+      "cny": 66596,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "4号甲板前向窗景舱",
+      "deck": "Deck 4",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 10346.25,
+      "cny": 72941,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "5号甲板前向窗景舱",
+      "deck": "Deck 5",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 10571.25,
+      "cny": 74527,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "4号甲板中船窗景舱",
+      "deck": "Deck 4",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 10796.25,
+      "cny": 76114,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "5号甲板中船窗景舱",
+      "deck": "Deck 5",
+      "area": 18.6,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 10946.25,
+      "cny": 77171,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱",
+      "deck": "Deck 6",
+      "area": 21.1,
+      "bed": "两张单人床可拼合为一张特大床",
+      "guests": 2,
+      "usd": 12821.25,
+      "cny": 90390,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "Deck 7",
+      "area": 30.8,
+      "bed": "一张特大床（DeRUCCI 高端床垫）",
+      "guests": 2,
+      "usd": 15896.25,
+      "cny": 112069,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-212",
@@ -11907,7 +27710,14 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 18355.5,
+    "cnyMin": 129406,
+    "hasPrice": true
+  },
   "desc": "野性南极：威德尔海之旅，11 天 · Feb 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -11933,7 +27743,108 @@ window.PRODUCTS = [
     "ANT-001",
     "ANT-003"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "Aurora优质客舱",
+      "deck": "Deck 7",
+      "area": 14,
+      "bed": "两张单人床（可拼成一张大床）",
+      "guests": 2,
+      "usd": 18355.5,
+      "cny": 129406,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 21.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 18805.5,
+      "cny": 132579,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "Aurora单人客舱",
+      "deck": "Deck 3",
+      "area": 9.9,
+      "bed": "一张单人床",
+      "guests": 1,
+      "usd": 19295,
+      "cny": 136030,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 22.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 19795.5,
+      "cny": 139558,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "",
+      "area": 23.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 21325.5,
+      "cny": 150345,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 27.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 23305.5,
+      "cny": 164304,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 23695,
+      "cny": 167050,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 41.5,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 27715.5,
+      "cny": 195394,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 45.2,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 31675.5,
+      "cny": 223312,
+      "avail": 2,
+      "total": 2
+    }
+  ]
 },
 {
   "id": "ANT-213",
@@ -11954,7 +27865,14 @@ window.PRODUCTS = [
     "dur": "13 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 12650,
+    "cnyMin": 89183,
+    "hasPrice": true
+  },
   "desc": "Weddell Sea Basecamp: Activity-Focused Antarctic Expedition，13 天 · Feb 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -11980,7 +27898,75 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 13.3,
+      "bed": "2张上/下铺",
+      "guests": 4,
+      "usd": 12650,
+      "cny": 89183,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 13,
+      "bed": "1张上/下铺 + 1张下铺",
+      "guests": 3,
+      "usd": 14250,
+      "cny": 100463,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 13.3,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 15500,
+      "cny": 109275,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 17.6,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 16250,
+      "cny": 114563,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 17.7,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 17950,
+      "cny": 126548,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 18.4,
+      "bed": "1张双人床，1张单人（沙发）床",
+      "guests": 2,
+      "usd": 18800,
+      "cny": 132540,
+      "avail": 3,
+      "total": 3
+    }
+  ]
 },
 {
   "id": "ANT-214",
@@ -12001,7 +27987,14 @@ window.PRODUCTS = [
     "dur": "23 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 20100,
+    "cnyMin": 141705,
+    "hasPrice": true
+  },
   "desc": "福克兰群岛、南乔治亚、象岛、南极——极圈，23 天 · Feb 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -12027,7 +28020,97 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 15.7,
+      "bed": "2张上下铺",
+      "guests": 4,
+      "usd": 20100,
+      "cny": 141705,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 16,
+      "bed": "1张上铺和2张下铺",
+      "guests": 3,
+      "usd": 22500,
+      "cny": 158625,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 14.7,
+      "bed": "2张单人床",
+      "guests": 2,
+      "usd": 24600,
+      "cny": 173430,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 13.2,
+      "bed": "2张单人床",
+      "guests": 2,
+      "usd": 25700,
+      "cny": 181185,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 20.4,
+      "bed": "2张单人床",
+      "guests": 2,
+      "usd": 28650,
+      "cny": 201983,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 21,
+      "bed": "1张双人床",
+      "guests": 2,
+      "usd": 29850,
+      "cny": 210443,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "豪华套房",
+      "deck": "",
+      "area": 19.6,
+      "bed": "1张双人床",
+      "guests": 2,
+      "usd": 31750,
+      "cny": 223838,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "带私人阳台的豪华套房",
+      "deck": "",
+      "area": 26.7,
+      "bed": "1张双人床",
+      "guests": 2,
+      "usd": 36350,
+      "cny": 256268,
+      "avail": 3,
+      "total": 3
+    }
+  ]
 },
 {
   "id": "ANT-215",
@@ -12048,7 +28131,14 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 21930,
+    "cnyMin": 154607,
+    "hasPrice": true
+  },
   "desc": "波多威廉斯（Puerto Williams）至波多威廉斯（Puerto Williams），11 天 · Feb 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -12074,7 +28164,75 @@ window.PRODUCTS = [
     "ANT-023",
     "ANT-026"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "豪华露台套房",
+      "deck": "5, 6, 7",
+      "area": 27,
+      "bed": "大床",
+      "guests": 2,
+      "usd": 21930,
+      "cny": 154607,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "勋章套房",
+      "deck": "5, 6, 7",
+      "area": 48,
+      "bed": "大床",
+      "guests": 3,
+      "usd": 31280,
+      "cny": 220524,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "银色套房",
+      "deck": "6, 7",
+      "area": 54,
+      "bed": "大床",
+      "guests": 3,
+      "usd": 32215,
+      "cny": 227116,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "皇家套房",
+      "deck": "6",
+      "area": 69,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 34850,
+      "cny": 245693,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "7",
+      "area": 95,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 38420,
+      "cny": 270861,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "7",
+      "area": 55,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 41990,
+      "cny": 296030,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-216",
@@ -12095,7 +28253,14 @@ window.PRODUCTS = [
     "dur": "15 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 12750,
+    "cnyMin": 89888,
+    "hasPrice": true
+  },
   "desc": "南极——象岛、威德尔海、南极圈，15 天 · Feb 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -12121,7 +28286,75 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张上下铺",
+      "guests": 4,
+      "usd": 12750,
+      "cny": 89888,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "1张上/下铺 + 1张下铺",
+      "guests": 3,
+      "usd": 14350,
+      "cny": 101168,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 15700,
+      "cny": 110685,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 13,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 16350,
+      "cny": 115268,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 13.5,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 18250,
+      "cny": 128663,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 22,
+      "bed": "1张双人床，1张沙发床",
+      "guests": 2,
+      "usd": 19000,
+      "cny": 133950,
+      "avail": 3,
+      "total": 3
+    }
+  ]
 },
 {
   "id": "ANT-217",
@@ -12142,7 +28375,14 @@ window.PRODUCTS = [
     "dur": "17 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 25410.75,
+    "cnyMin": 179146,
+    "hasPrice": true
+  },
   "desc": "南极南部之境：南极圈与威德尔海，17 天 · Feb 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -12168,7 +28408,108 @@ window.PRODUCTS = [
     "ANT-001",
     "ANT-003"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "Aurora优质客舱",
+      "deck": "Deck 7",
+      "area": 14,
+      "bed": "两张单人床（可拼成一张大床）",
+      "guests": 2,
+      "usd": 25410.75,
+      "cny": 179146,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 21.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 26090.75,
+      "cny": 183940,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 22.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 27450.75,
+      "cny": 193528,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "Aurora单人客舱",
+      "deck": "Deck 3",
+      "area": 9.9,
+      "bed": "一张单人床",
+      "guests": 1,
+      "usd": 28295,
+      "cny": 199480,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "",
+      "area": 23.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 29575.75,
+      "cny": 208509,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 27.8,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 32295.75,
+      "cny": 227685,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 34795,
+      "cny": 245305,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 41.5,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 38415.75,
+      "cny": 270831,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 45.2,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 43940.75,
+      "cny": 309782,
+      "avail": 2,
+      "total": 2
+    }
+  ]
 },
 {
   "id": "ANT-218",
@@ -12189,7 +28530,14 @@ window.PRODUCTS = [
     "dur": "20 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 33295.5,
+    "cnyMin": 234733,
+    "hasPrice": true
+  },
   "desc": "南乔治亚与南极洲：透过镜头，20 天 · Feb 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -12215,7 +28563,108 @@ window.PRODUCTS = [
     "ANT-001",
     "ANT-003"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "阳台客舱C类",
+      "deck": "",
+      "area": 20.9,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 33295.5,
+      "cny": 234733,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱B类",
+      "deck": "",
+      "area": 23.6,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 35095.5,
+      "cny": 247423,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "阳台客舱C类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 36995,
+      "cny": 260815,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱A类",
+      "deck": "",
+      "area": 24.1,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 37705.5,
+      "cny": 265824,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱B类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 38995,
+      "cny": 274915,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台客舱优质版",
+      "deck": "",
+      "area": 28.2,
+      "bed": "两张单人床（可拼成一张大床）；私人阳台",
+      "guests": 2,
+      "usd": 41215.5,
+      "cny": 290569,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "阳台客舱A类单人",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床；私人阳台——单人入住专享价",
+      "guests": 1,
+      "usd": 41895,
+      "cny": 295360,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "Deck 7",
+      "area": 38.9,
+      "bed": "特大床（或两张单人床）；独立起居区；私人阳台",
+      "guests": 2,
+      "usd": 49135.5,
+      "cny": 346405,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "船长套房",
+      "deck": "Deck 4",
+      "area": 44.5,
+      "bed": "特大床；带沙发床的独立休息区；私人阳台",
+      "guests": 2,
+      "usd": 56155.5,
+      "cny": 395896,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-219",
@@ -12236,7 +28685,14 @@ window.PRODUCTS = [
     "dur": "20 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 20770,
+    "cnyMin": 146429,
+    "hasPrice": true
+  },
   "desc": "福克兰群岛、南乔治亚岛与瓦尔德斯半岛：荒野之心，20 天 · Mar 2028 · +1 个班期。搭乘 北风号、天琴号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -12262,7 +28718,86 @@ window.PRODUCTS = [
     "ANT-028",
     "ANT-041"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "窗景或舷窗客舱",
+      "deck": "—",
+      "area": 21,
+      "bed": "大床可改为双床",
+      "guests": 3,
+      "usd": 20770,
+      "cny": 146429,
+      "avail": 5,
+      "total": 0
+    },
+    {
+      "name": "下甲板阳台客舱",
+      "deck": "Lower deck",
+      "area": 18,
+      "bed": "大床可改为双床",
+      "guests": 2,
+      "usd": 22190,
+      "cny": 156440,
+      "avail": 4,
+      "total": 0
+    },
+    {
+      "name": "上层甲板阳台客舱",
+      "deck": "Upper decks",
+      "area": 18,
+      "bed": "大床可改为双床",
+      "guests": 2,
+      "usd": 23220,
+      "cny": 163701,
+      "avail": 31,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "—",
+      "area": 27,
+      "bed": "特大床可改为双床",
+      "guests": 3,
+      "usd": 34460,
+      "cny": 242943,
+      "avail": 3,
+      "total": 0
+    },
+    {
+      "name": "尊贵套房",
+      "deck": "—",
+      "area": 37,
+      "bed": "双人床",
+      "guests": 4,
+      "usd": 35890,
+      "cny": 253025,
+      "avail": 7,
+      "total": 0
+    },
+    {
+      "name": "豪华特权套房",
+      "deck": "—",
+      "area": 55,
+      "bed": "双人床",
+      "guests": 4,
+      "usd": 48970,
+      "cny": 345239,
+      "avail": 1,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "—",
+      "area": 55,
+      "bed": "双人床",
+      "guests": 6,
+      "usd": 62090,
+      "cny": 437735,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-220",
@@ -12283,7 +28818,14 @@ window.PRODUCTS = [
     "dur": "37 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 34000,
+    "cnyMin": 239700,
+    "hasPrice": true
+  },
   "desc": "Puerto Williams (威廉姆斯港) 至 Dakar (达喀尔)，37 天 · Mar 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -12309,7 +28851,64 @@ window.PRODUCTS = [
     "ANT-023",
     "ANT-026"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "经典露台套房",
+      "deck": "5, 6",
+      "area": 33.1,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 2,
+      "usd": 34000,
+      "cny": 239700,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "6, 7, 8",
+      "area": 33.1,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 2,
+      "usd": 35400,
+      "cny": 249570,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "尊享露台套房",
+      "deck": "6, 7",
+      "area": 33.1,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 2,
+      "usd": 37500,
+      "cny": 264375,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "银色套房",
+      "deck": "8",
+      "area": 49.7,
+      "bed": "",
+      "guests": 3,
+      "usd": 60900,
+      "cny": 429345,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "签名套房",
+      "deck": "8",
+      "area": 78,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 71400,
+      "cny": 503370,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-221",
@@ -12330,7 +28929,14 @@ window.PRODUCTS = [
     "dur": "25 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 24905,
+    "cnyMin": 175580,
+    "hasPrice": true
+  },
   "desc": "威廉姆斯港至特马(阿克拉)，25 天 · Mar 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -12356,7 +28962,75 @@ window.PRODUCTS = [
     "ANT-023",
     "ANT-026"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "经典露台套房",
+      "deck": "5, 6",
+      "area": 33.1,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 2,
+      "usd": 24905,
+      "cny": 175580,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "6, 7, 8",
+      "area": 33.1,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 2,
+      "usd": 25925,
+      "cny": 182771,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "尊享露台套房",
+      "deck": "6, 7",
+      "area": 33.1,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 2,
+      "usd": 27625,
+      "cny": 194756,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "银色套房",
+      "deck": "8",
+      "area": 49.7,
+      "bed": "",
+      "guests": 3,
+      "usd": 32895,
+      "cny": 231910,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "签名套房",
+      "deck": "8",
+      "area": 78,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 43435,
+      "cny": 306217,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "7",
+      "area": 173.5,
+      "bed": "",
+      "guests": 3,
+      "usd": 49895,
+      "cny": 351760,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-222",
@@ -12377,7 +29051,14 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 9150,
+    "cnyMin": 64508,
+    "hasPrice": true
+  },
   "desc": "南极洲——观鲸之旅，11 天 · Mar 2028 · +3 个班期。搭乘 奥特陆斯号、宏迪斯号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -12403,7 +29084,97 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 15.7,
+      "bed": "2张上下铺",
+      "guests": 4,
+      "usd": 9150,
+      "cny": 64508,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 16,
+      "bed": "1张上铺和2张下铺",
+      "guests": 3,
+      "usd": 10250,
+      "cny": 72263,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 14.7,
+      "bed": "2张单人床",
+      "guests": 2,
+      "usd": 11150,
+      "cny": 78608,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 13.2,
+      "bed": "2张单人床",
+      "guests": 2,
+      "usd": 11650,
+      "cny": 82133,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 20.4,
+      "bed": "2张单人床",
+      "guests": 2,
+      "usd": 13050,
+      "cny": 92003,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 21,
+      "bed": "1张双人床",
+      "guests": 2,
+      "usd": 13600,
+      "cny": 95880,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "豪华套房",
+      "deck": "",
+      "area": 19.6,
+      "bed": "1张双人床",
+      "guests": 2,
+      "usd": 14400,
+      "cny": 101520,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "带私人阳台的豪华套房",
+      "deck": "",
+      "area": 26.7,
+      "bed": "1张双人床",
+      "guests": 2,
+      "usd": 16500,
+      "cny": 116325,
+      "avail": 3,
+      "total": 3
+    }
+  ]
 },
 {
   "id": "ANT-223",
@@ -12424,7 +29195,14 @@ window.PRODUCTS = [
     "dur": "13 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 10950,
+    "cnyMin": 77198,
+    "hasPrice": true
+  },
   "desc": "南极洲与南极圈——深入南方探索之旅，13 天 · Mar 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -12450,7 +29228,75 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张上下铺",
+      "guests": 4,
+      "usd": 10950,
+      "cny": 77198,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "1张上/下铺 + 1张下铺",
+      "guests": 3,
+      "usd": 12250,
+      "cny": 86363,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 13400,
+      "cny": 94470,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 13,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 14050,
+      "cny": 99053,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 13.5,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 15600,
+      "cny": 109980,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 22,
+      "bed": "1张双人床，1张沙发床",
+      "guests": 2,
+      "usd": 16300,
+      "cny": 114915,
+      "avail": 3,
+      "total": 3
+    }
+  ]
 },
 {
   "id": "ANT-224",
@@ -12471,7 +29317,14 @@ window.PRODUCTS = [
     "dur": "13 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 12000,
+    "cnyMin": 84600,
+    "hasPrice": true
+  },
   "desc": "南极洲——穿越南极圈——观鲸之旅，13 天 · Mar 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -12497,7 +29350,75 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 13.3,
+      "bed": "2张上/下铺",
+      "guests": 4,
+      "usd": 12000,
+      "cny": 84600,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 13,
+      "bed": "1张上/下铺 + 1张下铺",
+      "guests": 3,
+      "usd": 13550,
+      "cny": 95528,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 13.3,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 14800,
+      "cny": 104340,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 17.6,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 15350,
+      "cny": 108218,
+      "avail": 3,
+      "total": 3
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 17.7,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 17100,
+      "cny": 120555,
+      "avail": 2,
+      "total": 2
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 18.4,
+      "bed": "1张双人床，1张单人（沙发）床",
+      "guests": 2,
+      "usd": 17950,
+      "cny": 126548,
+      "avail": 3,
+      "total": 3
+    }
+  ]
 },
 {
   "id": "ANT-225",
@@ -12518,7 +29439,14 @@ window.PRODUCTS = [
     "dur": "44 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 37198,
+    "cnyMin": 262246,
+    "hasPrice": true
+  },
   "desc": "44 天南极洲、南乔治亚、中大西洋群岛与西班牙，44 天 · Mar 2028。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -12544,7 +29472,64 @@ window.PRODUCTS = [
     "ANT-005",
     "ANT-007"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房（V1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 37198,
+      "cny": 262246,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V2）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 39618,
+      "cny": 279307,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V3）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 43248,
+      "cny": 304898,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V4）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 45668,
+      "cny": 321959,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景顶层套房（PA）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 51678,
+      "cny": 364330,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-226",
@@ -12565,7 +29550,14 @@ window.PRODUCTS = [
     "dur": "18 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 17000,
+    "cnyMin": 119850,
+    "hasPrice": true
+  },
   "desc": "南方壮丽航道：世界尽头至布宜诺斯艾利斯，18 天 · Mar 2028 · +1 个班期。搭乘 织女星号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -12591,7 +29583,86 @@ window.PRODUCTS = [
     "ANT-004",
     "ANT-009"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "海景D4",
+      "deck": "Deck 4",
+      "area": 20,
+      "bed": "两张单人床或一张双人床",
+      "guests": 2,
+      "usd": 17000,
+      "cny": 119850,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "海景M4",
+      "deck": "Deck 4",
+      "area": 20,
+      "bed": "两张单人床或一张双人床",
+      "guests": 3,
+      "usd": 17850,
+      "cny": 125843,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台D5",
+      "deck": "Deck 5",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 3,
+      "usd": 18700,
+      "cny": 131835,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台M5",
+      "deck": "Deck 5",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 5,
+      "usd": 19550,
+      "cny": 137828,
+      "avail": 10,
+      "total": 0
+    },
+    {
+      "name": "阳台D6",
+      "deck": "Deck 6",
+      "area": 25,
+      "bed": "两张单人床或一张双人床",
+      "guests": 3,
+      "usd": 20400,
+      "cny": 143820,
+      "avail": 10,
+      "total": 0
+    },
+    {
+      "name": "套房",
+      "deck": "Deck 5",
+      "area": 41,
+      "bed": "特大号床",
+      "guests": 6,
+      "usd": 29750,
+      "cny": 209738,
+      "avail": 4,
+      "total": 0
+    },
+    {
+      "name": "尊享套房",
+      "deck": "Deck 6",
+      "area": 41,
+      "bed": "特大号床",
+      "guests": 6,
+      "usd": 34000,
+      "cny": 239700,
+      "avail": 2,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-227",
@@ -12612,7 +29683,14 @@ window.PRODUCTS = [
     "dur": "34 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 17505,
+    "cnyMin": 123410,
+    "hasPrice": true
+  },
   "desc": "大西洋奥德赛,含南极半岛至圣赫勒拿岛，34 天 · Mar 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -12638,7 +29716,75 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张上下铺",
+      "guests": 4,
+      "usd": 17505,
+      "cny": 123410,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "1张上/下铺 + 1张下铺",
+      "guests": 3,
+      "usd": 19890,
+      "cny": 140225,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 21690,
+      "cny": 152915,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 13,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 22635,
+      "cny": 159577,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 13.5,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 25245,
+      "cny": 177977,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 22,
+      "bed": "1张双人床，1张沙发床",
+      "guests": 2,
+      "usd": 26370,
+      "cny": 185909,
+      "avail": 1,
+      "total": 1
+    }
+  ]
 },
 {
   "id": "ANT-228",
@@ -12659,7 +29805,14 @@ window.PRODUCTS = [
     "dur": "44 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 19980,
+    "cnyMin": 140859,
+    "hasPrice": true
+  },
   "desc": "大西洋奥德赛之旅，含南极半岛至佛得角，44 天 · Mar 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -12685,7 +29838,75 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张上下铺",
+      "guests": 4,
+      "usd": 19980,
+      "cny": 140859,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "1张上/下铺 + 1张下铺",
+      "guests": 3,
+      "usd": 22950,
+      "cny": 161798,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 25020,
+      "cny": 176391,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 13,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 26055,
+      "cny": 183688,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 13.5,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 29070,
+      "cny": 204944,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 22,
+      "bed": "1张双人床，1张沙发床",
+      "guests": 2,
+      "usd": 30375,
+      "cny": 214144,
+      "avail": 1,
+      "total": 1
+    }
+  ]
 },
 {
   "id": "ANT-229",
@@ -12706,7 +29927,14 @@ window.PRODUCTS = [
     "dur": "71 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 58098,
+    "cnyMin": 409591,
+    "hasPrice": true
+  },
   "desc": "71天史诗大西洋：南乔治亚岛、不列颠群岛与冰岛，71 天 · Mar 2028。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -12732,7 +29960,53 @@ window.PRODUCTS = [
     "ANT-005",
     "ANT-007"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房（V1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 58098,
+      "cny": 409591,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V2）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 61873,
+      "cny": 436205,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V4）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 71313,
+      "cny": 502757,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景顶层套房（PA）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 85168,
+      "cny": 600434,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-230",
@@ -12753,7 +30027,14 @@ window.PRODUCTS = [
     "dur": "57 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 43198,
+    "cnyMin": 304546,
+    "hasPrice": true
+  },
   "desc": "57 天史诗大西洋：从南乔治亚到不列颠群岛，57 天 · Mar 2028。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -12779,7 +30060,64 @@ window.PRODUCTS = [
     "ANT-005",
     "ANT-007"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房（V1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 43198,
+      "cny": 304546,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V2）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 46008,
+      "cny": 324356,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V3）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 50223,
+      "cny": 354072,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V4）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 53033,
+      "cny": 373883,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景顶层套房（PA）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 65483,
+      "cny": 461655,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-231",
@@ -12800,7 +30138,14 @@ window.PRODUCTS = [
     "dur": "34 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 24598,
+    "cnyMin": 173416,
+    "hasPrice": true
+  },
   "desc": "34天南乔治亚岛、中大西洋群岛及马德拉之旅，34 天 · Mar 2028。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -12826,7 +30171,108 @@ window.PRODUCTS = [
     "ANT-005",
     "ANT-007"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房（V1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 24598,
+      "cny": 173416,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V2）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 26198,
+      "cny": 184696,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V3）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 28598,
+      "cny": 201616,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V4）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 30198,
+      "cny": 212896,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "顶层套房（PH）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 32998,
+      "cny": 232636,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景顶层套房（PA）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 35308,
+      "cny": 248921,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房（OW）",
+      "deck": "",
+      "area": 60,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 35998,
+      "cny": 253786,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "冬日花园套房（WG）",
+      "deck": "",
+      "area": 74,
+      "bed": "大床或双单人床",
+      "guests": 4,
+      "usd": 47198,
+      "cny": 332746,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华冬日花园套房（GR）",
+      "deck": "",
+      "area": 130,
+      "bed": "大床或双单人床",
+      "guests": 4,
+      "usd": 76498,
+      "cny": 539311,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-232",
@@ -12847,7 +30293,14 @@ window.PRODUCTS = [
     "dur": "86 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 73698,
+    "cnyMin": 519571,
+    "hasPrice": true
+  },
   "desc": "86天大西洋中部群岛、格陵兰与拉布拉多海岸之旅，86 天 · Mar 2028。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -12873,7 +30326,53 @@ window.PRODUCTS = [
     "ANT-005",
     "ANT-007"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房（V1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 73698,
+      "cny": 519571,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V2）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 78488,
+      "cny": 553340,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V3）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 85673,
+      "cny": 603995,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V4）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 90463,
+      "cny": 637764,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-233",
@@ -12894,7 +30393,14 @@ window.PRODUCTS = [
     "dur": "46 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 32898,
+    "cnyMin": 231931,
+    "hasPrice": true
+  },
   "desc": "46天荒野岛屿探索：从南乔治亚岛到爱尔兰，46 天 · Mar 2028。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -12920,7 +30426,75 @@ window.PRODUCTS = [
     "ANT-005",
     "ANT-007"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房（V1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 32898,
+      "cny": 231931,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V2）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 35038,
+      "cny": 247018,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V4）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 40388,
+      "cny": 284735,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景顶层套房（PA）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 46223,
+      "cny": 325872,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "冬日花园套房（WG）",
+      "deck": "",
+      "area": 74,
+      "bed": "大床或双单人床",
+      "guests": 4,
+      "usd": 67968,
+      "cny": 479174,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华冬日花园套房（GR）",
+      "deck": "",
+      "area": 130,
+      "bed": "大床或双单人床",
+      "guests": 4,
+      "usd": 106998,
+      "cny": 754336,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-234",
@@ -12941,7 +30515,14 @@ window.PRODUCTS = [
     "dur": "48 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 33198,
+    "cnyMin": 234046,
+    "hasPrice": true
+  },
   "desc": "48 天斯科舍弧探险与加那利群岛跨越，48 天 · Mar 2028。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -12967,7 +30548,119 @@ window.PRODUCTS = [
     "ANT-005",
     "ANT-007"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房（V1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 33198,
+      "cny": 234046,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V2）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 35358,
+      "cny": 249274,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V3）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 38598,
+      "cny": 272116,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V4）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 40758,
+      "cny": 287344,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "顶层套房（PH）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 44098,
+      "cny": 310891,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景顶层套房（PA）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 47183,
+      "cny": 332640,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房（OW）",
+      "deck": "",
+      "area": 60,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 65698,
+      "cny": 463171,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "签名套房（SS）",
+      "deck": "",
+      "area": 78,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 74698,
+      "cny": 526621,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "冬日花园套房（WG）",
+      "deck": "",
+      "area": 74,
+      "bed": "大床或双单人床",
+      "guests": 4,
+      "usd": 88148,
+      "cny": 621443,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华冬日花园套房（GR）",
+      "deck": "",
+      "area": 130,
+      "bed": "大床或双单人床",
+      "guests": 4,
+      "usd": 127198,
+      "cny": 896746,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-235",
@@ -12988,7 +30681,14 @@ window.PRODUCTS = [
     "dur": "26 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 25998,
+    "cnyMin": 183286,
+    "hasPrice": true
+  },
   "desc": "26 天斯科舍弧：南极洲、福克兰群岛与南乔治亚岛，26 天 · Mar 2028。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -13014,7 +30714,119 @@ window.PRODUCTS = [
     "ANT-005",
     "ANT-007"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房（V1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 25998,
+      "cny": 183286,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V2）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 27688,
+      "cny": 195200,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V3）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 30223,
+      "cny": 213072,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V4）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 31913,
+      "cny": 224987,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "顶层套房（PH）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 33998,
+      "cny": 239686,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景顶层套房（PA）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 36378,
+      "cny": 256465,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房（OW）",
+      "deck": "",
+      "area": 60,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 54998,
+      "cny": 387736,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "签名套房（SS）",
+      "deck": "",
+      "area": 78,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 56998,
+      "cny": 401836,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "冬日花园套房（WG）",
+      "deck": "",
+      "area": 74,
+      "bed": "大床或双单人床",
+      "guests": 4,
+      "usd": 67258,
+      "cny": 474169,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华冬日花园套房（GR）",
+      "deck": "",
+      "area": 130,
+      "bed": "大床或双单人床",
+      "guests": 4,
+      "usd": 97898,
+      "cny": 690181,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-236",
@@ -13035,7 +30847,14 @@ window.PRODUCTS = [
     "dur": "17 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 12390,
+    "cnyMin": 87350,
+    "hasPrice": true
+  },
   "desc": "南极洲与福克兰群岛探险巡航，17 天 · Mar 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -13061,7 +30880,152 @@ window.PRODUCTS = [
     "ANT-002",
     "ANT-235"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "RR | 外景舱",
+      "deck": "Lower Deck",
+      "area": 21,
+      "bed": "双人床 | 可选双单人床",
+      "guests": 4,
+      "usd": 12390,
+      "cny": 87350,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "TT | 外景舱",
+      "deck": "Lower Deck",
+      "area": 27,
+      "bed": "双人床 | 可选双单人床",
+      "guests": 4,
+      "usd": 13623,
+      "cny": 96042,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "TY | 无障碍外景舱",
+      "deck": "Lower Deck",
+      "area": 25,
+      "bed": "双人床 | 可选双单人床",
+      "guests": 2,
+      "usd": 13623,
+      "cny": 96042,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "XTJ | 带阳台外景舱",
+      "deck": "Upper Deck",
+      "area": 18,
+      "bed": "双人床 | 可选双单人床",
+      "guests": 4,
+      "usd": 14969,
+      "cny": 105531,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "XT | 带阳台外景舱",
+      "deck": "Upper Deck",
+      "area": 18,
+      "bed": "双人床 | 可选双单人床",
+      "guests": 4,
+      "usd": 15306,
+      "cny": 107907,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "XTD | 带阳台外景舱",
+      "deck": "Upper Deck",
+      "area": 17,
+      "bed": "双人床",
+      "guests": 2,
+      "usd": 15306,
+      "cny": 107907,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "XY | 带阳台无障碍外景舱",
+      "deck": "Upper Deck",
+      "area": 19,
+      "bed": "双人床",
+      "guests": 2,
+      "usd": 15306,
+      "cny": 107907,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "MF | 转角套房",
+      "deck": "Upper Deck",
+      "area": 22,
+      "bed": "双人床 | 可选双单人床",
+      "guests": 2,
+      "usd": 17773,
+      "cny": 125300,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "ME | 带阳台套房",
+      "deck": "Upper Deck",
+      "area": 25,
+      "bed": "双人床 | 可选双单人床",
+      "guests": 4,
+      "usd": 18109,
+      "cny": 127668,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "MD | 大型套房",
+      "deck": "Upper Deck",
+      "area": 35,
+      "bed": "双人床 | 可选双单人床",
+      "guests": 4,
+      "usd": 21137,
+      "cny": 149016,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "MB | 超大型套房",
+      "deck": "Lower Deck",
+      "area": 44,
+      "bed": "双人床 | 可选双单人床",
+      "guests": 4,
+      "usd": 25175,
+      "cny": 177484,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "MC | 转角套房",
+      "deck": "Upper Deck",
+      "area": 25,
+      "bed": "双人床 | 可选双单人床",
+      "guests": 4,
+      "usd": 25847,
+      "cny": 182221,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "MA | 超大型套房",
+      "deck": "Upper Deck",
+      "area": 47,
+      "bed": "双人床 | 可选双单人床",
+      "guests": 4,
+      "usd": 33025,
+      "cny": 232826,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-237",
@@ -13082,7 +31046,14 @@ window.PRODUCTS = [
     "dur": "34 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 11745,
+    "cnyMin": 82802,
+    "hasPrice": true
+  },
   "desc": "大西洋奥德赛，不含南极半岛，至佛得角，34 天 · Mar 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -13108,7 +31079,75 @@ window.PRODUCTS = [
     "ANT-010",
     "ANT-011"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "四人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张上下铺",
+      "guests": 4,
+      "usd": 11745,
+      "cny": 82802,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "三人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "1张上/下铺 + 1张下铺",
+      "guests": 3,
+      "usd": 13725,
+      "cny": 96761,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人舷窗",
+      "deck": "",
+      "area": 12,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 14985,
+      "cny": 105644,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人方窗",
+      "deck": "",
+      "area": 13,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 15570,
+      "cny": 109769,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "双人高级",
+      "deck": "",
+      "area": 13.5,
+      "bed": "2张下铺",
+      "guests": 2,
+      "usd": 17325,
+      "cny": 122141,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "双人豪华",
+      "deck": "",
+      "area": 22,
+      "bed": "1张双人床，1张沙发床",
+      "guests": 2,
+      "usd": 18135,
+      "cny": 127852,
+      "avail": 1,
+      "total": 1
+    }
+  ]
 },
 {
   "id": "ANT-238",
@@ -13129,7 +31168,14 @@ window.PRODUCTS = [
     "dur": "10 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 6795,
+    "cnyMin": 47905,
+    "hasPrice": true
+  },
   "desc": "福克兰群岛探险，10 天 · Apr 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -13155,7 +31201,75 @@ window.PRODUCTS = [
     "ANT-060",
     "ANT-096"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "舷窗舱",
+      "deck": "",
+      "area": null,
+      "bed": "两张单人床（可按需合并为特大床）",
+      "guests": 2,
+      "usd": 6795,
+      "cny": 47905,
+      "avail": 4,
+      "total": 4
+    },
+    {
+      "name": "露台舱",
+      "deck": "",
+      "area": null,
+      "bed": "两张单人床（可按需合并为特大床）",
+      "guests": 2,
+      "usd": 7495,
+      "cny": 52840,
+      "avail": 9,
+      "total": 9
+    },
+    {
+      "name": "豪华露台舱",
+      "deck": "",
+      "area": null,
+      "bed": "两张单人床（可按需合并为特大床）",
+      "guests": 2,
+      "usd": 7995,
+      "cny": 56365,
+      "avail": 24,
+      "total": 24
+    },
+    {
+      "name": "顶层套房",
+      "deck": "",
+      "area": null,
+      "bed": "特大床（可按需改为两张单人床）",
+      "guests": 2,
+      "usd": 9495,
+      "cny": 66940,
+      "avail": 2,
+      "total": 3
+    },
+    {
+      "name": "单人露台舱",
+      "deck": "",
+      "area": null,
+      "bed": "一张单人床",
+      "guests": 1,
+      "usd": 13795,
+      "cny": 97255,
+      "avail": 1,
+      "total": 2
+    },
+    {
+      "name": "豪华套房",
+      "deck": "",
+      "area": null,
+      "bed": "特大床（可按需改为两张单人床）",
+      "guests": 2,
+      "usd": 14995,
+      "cny": 105715,
+      "avail": 1,
+      "total": 1
+    }
+  ]
 },
 {
   "id": "ANT-239",
@@ -13176,7 +31290,14 @@ window.PRODUCTS = [
     "dur": "96 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 109999,
+    "cnyMin": 775493,
+    "hasPrice": true
+  },
   "desc": "96 天宏大探险：从极地到极地，96 天 · Aug 2028。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -13202,7 +31323,108 @@ window.PRODUCTS = [
     "ANT-005",
     "ANT-007"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房（V1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 109999,
+      "cny": 775493,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V2）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 117149,
+      "cny": 825900,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V3）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 127874,
+      "cny": 901512,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V4）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 135024,
+      "cny": 951919,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "顶层套房（PH）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 159999,
+      "cny": 1127993,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房（OW）",
+      "deck": "",
+      "area": 60,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 219999,
+      "cny": 1550993,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "签名套房（SS）",
+      "deck": "",
+      "area": 78,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 259999,
+      "cny": 1832993,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "冬日花园套房（WG）",
+      "deck": "",
+      "area": 74,
+      "bed": "大床或双单人床",
+      "guests": 4,
+      "usd": 306799,
+      "cny": 2162933,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华冬日花园套房（GR）",
+      "deck": "",
+      "area": 130,
+      "bed": "大床或双单人床",
+      "guests": 4,
+      "usd": 436899,
+      "cny": 3080138,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-240",
@@ -13223,7 +31445,14 @@ window.PRODUCTS = [
     "dur": "41 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 33098,
+    "cnyMin": 233341,
+    "hasPrice": true
+  },
   "desc": "41天南美洲与斯科舍弧探险之旅，41 天 · Oct 2028。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -13249,7 +31478,75 @@ window.PRODUCTS = [
     "ANT-005",
     "ANT-007"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房（V1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 33098,
+      "cny": 233341,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V2）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 35248,
+      "cny": 248498,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V3）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 38473,
+      "cny": 271235,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V4）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 40623,
+      "cny": 286392,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "顶层套房（PH）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 49498,
+      "cny": 348961,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景顶层套房（PA）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 52963,
+      "cny": 373389,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-241",
@@ -13270,7 +31567,14 @@ window.PRODUCTS = [
     "dur": "44 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 33000,
+    "cnyMin": 232650,
+    "hasPrice": true
+  },
   "desc": "Papeete (帕皮提，塔希提) 至 Puerto Williams (威廉姆斯港)，44 天 · Oct 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -13296,7 +31600,86 @@ window.PRODUCTS = [
     "ANT-023",
     "ANT-026"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "美景套房",
+      "deck": "4",
+      "area": 22,
+      "bed": "大床",
+      "guests": 2,
+      "usd": 33000,
+      "cny": 232650,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房",
+      "deck": "5, 6, 7",
+      "area": 27,
+      "bed": "大床",
+      "guests": 2,
+      "usd": 38700,
+      "cny": 272835,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "5, 6, 7",
+      "area": 27,
+      "bed": "大床",
+      "guests": 2,
+      "usd": 42500,
+      "cny": 299625,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "勋章套房",
+      "deck": "5, 6, 7",
+      "area": 48,
+      "bed": "大床",
+      "guests": 3,
+      "usd": 54800,
+      "cny": 386340,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "银色套房",
+      "deck": "6, 7",
+      "area": 54,
+      "bed": "大床",
+      "guests": 3,
+      "usd": 56700,
+      "cny": 399735,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "7",
+      "area": 55,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 82000,
+      "cny": 578100,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房（双卧室）",
+      "deck": "",
+      "area": 122,
+      "bed": "",
+      "guests": 4,
+      "usd": 109350,
+      "cny": 770918,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-242",
@@ -13317,7 +31700,14 @@ window.PRODUCTS = [
     "dur": "21 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 30000,
+    "cnyMin": 211500,
+    "hasPrice": true
+  },
   "desc": "南极洲、南乔治亚岛和福克兰群岛，21 天 · Oct 2028 · +1 个班期。搭乘 国家地理探索者号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -13343,7 +31733,86 @@ window.PRODUCTS = [
     "ANT-019",
     "ANT-022"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "01类舱房",
+      "deck": "Main Deck",
+      "area": 17.5,
+      "bed": "两张单人床或一张大床",
+      "guests": 2,
+      "usd": 30000,
+      "cny": 211500,
+      "avail": 6,
+      "total": 8
+    },
+    {
+      "name": "类别02",
+      "deck": "Main Deck",
+      "area": 15.9,
+      "bed": "2张下铺单人床",
+      "guests": 2,
+      "usd": 32100,
+      "cny": 226305,
+      "avail": 1,
+      "total": 6
+    },
+    {
+      "name": "类别 03",
+      "deck": "Main Deck",
+      "area": 29,
+      "bed": "两张可合并为一张大床的下层单人床；一张可变为单人沙发的沙发床（仅限341和343号舱房）",
+      "guests": 3,
+      "usd": 33710,
+      "cny": 237656,
+      "avail": 16,
+      "total": 23
+    },
+    {
+      "name": "04类",
+      "deck": "Upper Deck, Veranda Deck",
+      "area": 17.8,
+      "bed": "2张单人床或1张大号床",
+      "guests": 2,
+      "usd": 35400,
+      "cny": 249570,
+      "avail": 13,
+      "total": 15
+    },
+    {
+      "name": "05类",
+      "deck": "Upper Deck",
+      "area": 16,
+      "bed": "两张下层单人床或一张大号双人床",
+      "guests": 2,
+      "usd": 37170,
+      "cny": 262049,
+      "avail": 3,
+      "total": 9
+    },
+    {
+      "name": "06类舱房",
+      "deck": "Upper Deck, Veranda Deck",
+      "area": 33,
+      "bed": "可转换为单人床的沙发",
+      "guests": 3,
+      "usd": 40890,
+      "cny": 288275,
+      "avail": 1,
+      "total": 3
+    },
+    {
+      "name": "07类套房",
+      "deck": "Upper Deck",
+      "area": 36,
+      "bed": "2张可合并为一张大床的下铺单人床；可变为单人床的沙发",
+      "guests": 3,
+      "usd": 44980,
+      "cny": 317109,
+      "avail": 0,
+      "total": 3
+    }
+  ]
 },
 {
   "id": "ANT-243",
@@ -13364,7 +31833,14 @@ window.PRODUCTS = [
     "dur": "14 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 30090,
+    "cnyMin": 212135,
+    "hasPrice": true
+  },
   "desc": "Puerto Williams (威廉姆斯港) to King George Island (乔治王岛)，14 天 · Oct 2028 · +1 个班期。搭乘 银海奋进号、银风号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -13390,7 +31866,64 @@ window.PRODUCTS = [
     "ANT-023",
     "ANT-026"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "尊享露台套房",
+      "deck": "6, 7",
+      "area": 33.1,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 2,
+      "usd": 30090,
+      "cny": 212135,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "银色套房",
+      "deck": "8",
+      "area": 49.7,
+      "bed": "",
+      "guests": 3,
+      "usd": 39865,
+      "cny": 281048,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "签名套房",
+      "deck": "8",
+      "area": 78,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 51935,
+      "cny": 366142,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "主套房",
+      "deck": "8",
+      "area": 108,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 67065,
+      "cny": 472808,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "7",
+      "area": 173.5,
+      "bed": "",
+      "guests": 3,
+      "usd": 87720,
+      "cny": 618426,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-244",
@@ -13411,7 +31944,14 @@ window.PRODUCTS = [
     "dur": "25 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 26198,
+    "cnyMin": 184696,
+    "hasPrice": true
+  },
   "desc": "25 天斯科舍弧:南极洲、福克兰群岛与南乔治亚岛，25 天 · Oct 2028。搭乘 Seabourn Encore、Seabourn Ovation 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -13437,7 +31977,75 @@ window.PRODUCTS = [
     "ANT-005",
     "ANT-007"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房（V1）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 26198,
+      "cny": 184696,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V2）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 27903,
+      "cny": 196716,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V3）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 30463,
+      "cny": 214764,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房（V4）",
+      "deck": "",
+      "area": 28,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 32168,
+      "cny": 226784,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "顶层套房（PH）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 39998,
+      "cny": 281986,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景顶层套房（PA）",
+      "deck": "",
+      "area": 41,
+      "bed": "大床或双单人床",
+      "guests": 3,
+      "usd": 43598,
+      "cny": 307366,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-245",
@@ -13458,7 +32066,14 @@ window.PRODUCTS = [
     "dur": "18 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 31467,
+    "cnyMin": 221842,
+    "hasPrice": true
+  },
   "desc": "从雪丘岛到南极半岛：沙克尔顿的帝企鹅，18 天 · Oct 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -13484,7 +32099,108 @@ window.PRODUCTS = [
     "ANT-037",
     "ANT-038"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "探险三人舱",
+      "deck": "Deck 3",
+      "area": 26.5,
+      "bed": "三张单人床（其中两张可拼为双人床）",
+      "guests": 3,
+      "usd": 31467,
+      "cny": 221842,
+      "avail": 9999,
+      "total": 9999
+    },
+    {
+      "name": "探险者套房",
+      "deck": "Deck 3",
+      "area": 26.5,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 36768,
+      "cny": 259214,
+      "avail": 9995,
+      "total": 9995
+    },
+    {
+      "name": "阳台套房",
+      "deck": "Decks 4 ",
+      "area": 21,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 40274,
+      "cny": 283932,
+      "avail": 9995,
+      "total": 9995
+    },
+    {
+      "name": "豪华阳台套房",
+      "deck": "Decks 4 ",
+      "area": 27.8,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 47370,
+      "cny": 333959,
+      "avail": 5,
+      "total": 5
+    },
+    {
+      "name": "顶层套房",
+      "deck": "Deck 7",
+      "area": 34.3,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 52671,
+      "cny": 371331,
+      "avail": 9995,
+      "total": 9995
+    },
+    {
+      "name": "露台套房",
+      "deck": "Deck 6",
+      "area": 32.5,
+      "bed": "一张双人床或两张单人床 · 沙发床",
+      "guests": 2,
+      "usd": 57270,
+      "cny": 403754,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "Deck 6",
+      "area": 41.4,
+      "bed": "私人卧室配一张双人床或两张单人床 · 坐卧区配沙发床",
+      "guests": 2,
+      "usd": 65069,
+      "cny": 458736,
+      "avail": 1,
+      "total": 1
+    },
+    {
+      "name": "Solo全景舱",
+      "deck": "Deck 6",
+      "area": 12.3,
+      "bed": "一张单人床",
+      "guests": 1,
+      "usd": 65070,
+      "cny": 458744,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "至尊套房",
+      "deck": "Deck 6",
+      "area": 52.3,
+      "bed": "私人卧室配一张双人床或两张单人床 · 坐卧区配沙发床",
+      "guests": 2,
+      "usd": 72080,
+      "cny": 508164,
+      "avail": 1,
+      "total": 1
+    }
+  ]
 },
 {
   "id": "ANT-246",
@@ -13505,7 +32221,14 @@ window.PRODUCTS = [
     "dur": "28 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 36695,
+    "cnyMin": 258700,
+    "hasPrice": true
+  },
   "desc": "终极大西洋奥德赛：从非洲到南极洲，28 天 · Nov 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -13531,7 +32254,86 @@ window.PRODUCTS = [
     "ANT-014",
     "ANT-017"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 5",
+      "area": 22,
+      "bed": "",
+      "guests": 2,
+      "usd": 36695,
+      "cny": 258700,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 5",
+      "area": 32,
+      "bed": "",
+      "guests": 2,
+      "usd": 39860,
+      "cny": 281013,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华单卧室套房",
+      "deck": "Deck 5",
+      "area": 45,
+      "bed": "",
+      "guests": 2,
+      "usd": 43220,
+      "cny": 304701,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "签名SPA套房",
+      "deck": "Deck 9",
+      "area": 30,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 55610,
+      "cny": 392051,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "地平线套房",
+      "deck": "Deck 9",
+      "area": 24,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 65720,
+      "cny": 463326,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "Scenic游艇套房",
+      "deck": "Deck 9",
+      "area": 30,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 97475,
+      "cny": 687199,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "Ikon顶层套房",
+      "deck": "Deck 9",
+      "area": 70,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 121205,
+      "cny": 854495,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-247",
@@ -13552,7 +32354,14 @@ window.PRODUCTS = [
     "dur": "25 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 36415,
+    "cnyMin": 256726,
+    "hasPrice": true
+  },
   "desc": "南极、福克兰群岛、阿根廷与巴西 - 邮轮与陆地之旅，25 天 · Nov 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -13578,7 +32387,86 @@ window.PRODUCTS = [
     "ANT-014",
     "ANT-017"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 5",
+      "area": 22,
+      "bed": "",
+      "guests": 2,
+      "usd": 36415,
+      "cny": 256726,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 5",
+      "area": 32,
+      "bed": "",
+      "guests": 2,
+      "usd": 37362,
+      "cny": 263402,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华单卧室套房",
+      "deck": "Deck 5",
+      "area": 45,
+      "bed": "",
+      "guests": 2,
+      "usd": 39357,
+      "cny": 277467,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "签名SPA套房",
+      "deck": "Deck 9",
+      "area": 30,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 47480,
+      "cny": 334734,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "地平线套房",
+      "deck": "Deck 9",
+      "area": 24,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 53607,
+      "cny": 377929,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "Scenic游艇套房",
+      "deck": "Deck 9",
+      "area": 30,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 75623,
+      "cny": 533142,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "Ikon顶层套房",
+      "deck": "Deck 9",
+      "area": 70,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 91441,
+      "cny": 644659,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-248",
@@ -13599,7 +32487,15 @@ window.PRODUCTS = [
     "dur": "18 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "reference",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": null,
+    "cnyMin": null,
+    "hasPrice": false,
+    "note": "历史参考价，具体以详询为准"
+  },
   "desc": "Antarctica, the Falklands and South Georgia，18 天 · Nov 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -13625,7 +32521,8 @@ window.PRODUCTS = [
     "ANT-004",
     "ANT-009"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": []
 },
 {
   "id": "ANT-249",
@@ -13646,7 +32543,14 @@ window.PRODUCTS = [
     "dur": "16 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 27700,
+    "cnyMin": 195285,
+    "hasPrice": true
+  },
   "desc": "南极洲与福克兰群岛，16 天 · Nov 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -13672,7 +32576,86 @@ window.PRODUCTS = [
     "ANT-014",
     "ANT-017"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 5",
+      "area": 22,
+      "bed": "",
+      "guests": 2,
+      "usd": 27700,
+      "cny": 195285,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 5",
+      "area": 32,
+      "bed": "",
+      "guests": 2,
+      "usd": 28647,
+      "cny": 201961,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华单卧室套房",
+      "deck": "Deck 5",
+      "area": 45,
+      "bed": "",
+      "guests": 2,
+      "usd": 30642,
+      "cny": 216026,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "签名SPA套房",
+      "deck": "Deck 9",
+      "area": 30,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 38765,
+      "cny": 273293,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "地平线套房",
+      "deck": "Deck 9",
+      "area": 24,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 44892,
+      "cny": 316489,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "Scenic游艇套房",
+      "deck": "Deck 9",
+      "area": 30,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 66908,
+      "cny": 471701,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "Ikon顶层套房",
+      "deck": "Deck 9",
+      "area": 70,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 82726,
+      "cny": 583218,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-250",
@@ -13693,7 +32676,14 @@ window.PRODUCTS = [
     "dur": "21 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 19500,
+    "cnyMin": 137475,
+    "hasPrice": true
+  },
   "desc": "Valparaiso (瓦尔帕莱索) to Puerto Williams (威廉斯港)，21 天 · Nov 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -13719,7 +32709,97 @@ window.PRODUCTS = [
     "ANT-023",
     "ANT-026"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "美景套房",
+      "deck": "4",
+      "area": 22,
+      "bed": "大床",
+      "guests": 2,
+      "usd": 19500,
+      "cny": 137475,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房",
+      "deck": "5, 6, 7",
+      "area": 27,
+      "bed": "大床",
+      "guests": 2,
+      "usd": 21525,
+      "cny": 151751,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "5, 6, 7",
+      "area": 27,
+      "bed": "大床",
+      "guests": 2,
+      "usd": 23925,
+      "cny": 168671,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "勋章套房",
+      "deck": "5, 6, 7",
+      "area": 48,
+      "bed": "大床",
+      "guests": 3,
+      "usd": 32325,
+      "cny": 227891,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "银色套房",
+      "deck": "6, 7",
+      "area": 54,
+      "bed": "大床",
+      "guests": 3,
+      "usd": 33300,
+      "cny": 234765,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "皇家套房",
+      "deck": "6",
+      "area": 69,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 37575,
+      "cny": 264904,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "7",
+      "area": 55,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 46200,
+      "cny": 325710,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房（双卧室）",
+      "deck": "",
+      "area": 122,
+      "bed": "",
+      "guests": 4,
+      "usd": 61313,
+      "cny": 432257,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-251",
@@ -13740,7 +32820,14 @@ window.PRODUCTS = [
     "dur": "29 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 43290,
+    "cnyMin": 305195,
+    "hasPrice": true
+  },
   "desc": "南方远征：南极洲与马丘比丘——巡游与陆上之旅，29 天 · Nov 2028。搭乘 日月合朔Ⅰ号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -13766,7 +32853,86 @@ window.PRODUCTS = [
     "ANT-014",
     "ANT-017"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房",
+      "deck": "Deck 5",
+      "area": 32,
+      "bed": "",
+      "guests": 2,
+      "usd": 43290,
+      "cny": 305195,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 5",
+      "area": 35,
+      "bed": "",
+      "guests": 2,
+      "usd": 43924,
+      "cny": 309664,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 5",
+      "area": 40,
+      "bed": "",
+      "guests": 2,
+      "usd": 46111,
+      "cny": 325083,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "SPA套房",
+      "deck": "Deck 9",
+      "area": 48,
+      "bed": "",
+      "guests": 2,
+      "usd": 53725,
+      "cny": 378761,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华全景套房",
+      "deck": "Deck 6",
+      "area": 110,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 79888,
+      "cny": 563210,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景套房",
+      "deck": "Deck 8",
+      "area": 105,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 86220,
+      "cny": 607851,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东顶层套房",
+      "deck": "Deck 9",
+      "area": 195,
+      "bed": "特大床（可改为双床）",
+      "guests": 4,
+      "usd": 100530,
+      "cny": 708737,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-252",
@@ -13787,7 +32953,14 @@ window.PRODUCTS = [
     "dur": "28 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 45290,
+    "cnyMin": 319295,
+    "hasPrice": true
+  },
   "desc": "南极洲、南乔治亚、阿根廷与巴西 - 巡游与陆地之旅，28 天 · Nov 2028。搭乘 日月合朔Ⅰ号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -13813,7 +32986,86 @@ window.PRODUCTS = [
     "ANT-014",
     "ANT-017"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房",
+      "deck": "Deck 5",
+      "area": 32,
+      "bed": "",
+      "guests": 2,
+      "usd": 45290,
+      "cny": 319295,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 5",
+      "area": 35,
+      "bed": "",
+      "guests": 2,
+      "usd": 47990,
+      "cny": 338330,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 5",
+      "area": 40,
+      "bed": "",
+      "guests": 2,
+      "usd": 51500,
+      "cny": 363075,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "SPA套房",
+      "deck": "Deck 8",
+      "area": 48,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 59060,
+      "cny": 416373,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景套房",
+      "deck": "Deck 8",
+      "area": 105,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 83900,
+      "cny": 591495,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华全景套房",
+      "deck": "Deck 6",
+      "area": 110,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 85070,
+      "cny": 599744,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东顶层套房",
+      "deck": "Deck 9",
+      "area": 195,
+      "bed": "特大床（可改为双床）",
+      "guests": 4,
+      "usd": 97490,
+      "cny": 687305,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-253",
@@ -13834,7 +33086,14 @@ window.PRODUCTS = [
     "dur": "20 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 17990,
+    "cnyMin": 126830,
+    "hasPrice": true
+  },
   "desc": "南极洲探索之旅:近距离体验精华，20 天 · Nov 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -13860,7 +33119,75 @@ window.PRODUCTS = [
     "ANT-031",
     "ANT-043"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "外景舱",
+      "deck": "",
+      "area": 22,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 17990,
+      "cny": 126830,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景舱",
+      "deck": "",
+      "area": 22,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 18940,
+      "cny": 133527,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "法式阳台舱",
+      "deck": "",
+      "area": 21,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 19920,
+      "cny": 140436,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台舱",
+      "deck": "",
+      "area": 27,
+      "bed": "双床或大床（可转换）+ 部分客舱配备沙发床",
+      "guests": 2,
+      "usd": 21590,
+      "cny": 152210,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "带阳台豪华套房",
+      "deck": "",
+      "area": 42,
+      "bed": "双床或大床（可转换）+ 沙发床",
+      "guests": 2,
+      "usd": 27590,
+      "cny": 194510,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "",
+      "area": 71,
+      "bed": "双床或大床（可转换）+ 沙发床",
+      "guests": 2,
+      "usd": 40070,
+      "cny": 282494,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-254",
@@ -13881,7 +33208,14 @@ window.PRODUCTS = [
     "dur": "22 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 29680,
+    "cnyMin": 209244,
+    "hasPrice": true
+  },
   "desc": "秘鲁与南极洲的绚丽奇观——邮轮与陆地之旅，22 天 · Dec 2028 · +3 个班期。搭乘 圣境艾肯号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -13907,7 +33241,86 @@ window.PRODUCTS = [
     "ANT-014",
     "ANT-017"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 5",
+      "area": 22,
+      "bed": "",
+      "guests": 2,
+      "usd": 29680,
+      "cny": 209244,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 5",
+      "area": 32,
+      "bed": "",
+      "guests": 2,
+      "usd": 31300,
+      "cny": 220665,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华单卧室套房",
+      "deck": "Deck 5",
+      "area": 45,
+      "bed": "",
+      "guests": 2,
+      "usd": 32763,
+      "cny": 230979,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "签名SPA套房",
+      "deck": "Deck 9",
+      "area": 30,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 38720,
+      "cny": 272976,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "地平线套房",
+      "deck": "Deck 9",
+      "area": 24,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 43213,
+      "cny": 304652,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "Scenic游艇套房",
+      "deck": "Deck 9",
+      "area": 30,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 59358,
+      "cny": 418474,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "Ikon顶层套房",
+      "deck": "Deck 9",
+      "area": 70,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 70958,
+      "cny": 500254,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-255",
@@ -13928,7 +33341,14 @@ window.PRODUCTS = [
     "dur": "27 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 37217,
+    "cnyMin": 262380,
+    "hasPrice": true
+  },
   "desc": "南极罗斯海、库克山与基督城 - 邮轮与陆地之旅，27 天 · Dec 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -13954,7 +33374,86 @@ window.PRODUCTS = [
     "ANT-014",
     "ANT-017"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房",
+      "deck": "Deck 8",
+      "area": 32,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 37217,
+      "cny": 262380,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 6",
+      "area": 35,
+      "bed": "",
+      "guests": 2,
+      "usd": 40011,
+      "cny": 282078,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 6",
+      "area": 40,
+      "bed": "",
+      "guests": 2,
+      "usd": 42702,
+      "cny": 301049,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "SPA套房",
+      "deck": "Deck 8",
+      "area": 48,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 51707,
+      "cny": 364534,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华全景套房",
+      "deck": "Deck 6",
+      "area": 110,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 85344,
+      "cny": 601675,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景套房",
+      "deck": "Deck 8",
+      "area": 105,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 92880,
+      "cny": 654804,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东顶层套房",
+      "deck": "Deck 9",
+      "area": 195,
+      "bed": "特大床（可改为双床）",
+      "guests": 4,
+      "usd": 101076,
+      "cny": 712586,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-256",
@@ -13975,7 +33474,14 @@ window.PRODUCTS = [
     "dur": "24 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 35382,
+    "cnyMin": 249443,
+    "hasPrice": true
+  },
   "desc": "南极洲罗斯海：雄伟冰川与野生动物，24 天 · Dec 2028 · +1 个班期。搭乘 日月合朔Ⅱ号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -14001,7 +33507,86 @@ window.PRODUCTS = [
     "ANT-014",
     "ANT-017"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房",
+      "deck": "Deck 8",
+      "area": 32,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 35382,
+      "cny": 249443,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 6",
+      "area": 35,
+      "bed": "",
+      "guests": 2,
+      "usd": 38176,
+      "cny": 269141,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 6",
+      "area": 40,
+      "bed": "",
+      "guests": 2,
+      "usd": 40867,
+      "cny": 288112,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "SPA套房",
+      "deck": "Deck 8",
+      "area": 48,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 49872,
+      "cny": 351598,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华全景套房",
+      "deck": "Deck 6",
+      "area": 110,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 83509,
+      "cny": 588738,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景套房",
+      "deck": "Deck 8",
+      "area": 105,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 91045,
+      "cny": 641867,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东顶层套房",
+      "deck": "Deck 9",
+      "area": 195,
+      "bed": "特大床（可改为双床）",
+      "guests": 4,
+      "usd": 99241,
+      "cny": 699649,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-257",
@@ -14022,7 +33607,14 @@ window.PRODUCTS = [
     "dur": "14 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 29780,
+    "cnyMin": 209949,
+    "hasPrice": true
+  },
   "desc": "威德尔海与拉森冰架，14 天 · Dec 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -14048,7 +33640,75 @@ window.PRODUCTS = [
     "ANT-028",
     "ANT-041"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "下甲板阳台客舱",
+      "deck": "Lower deck",
+      "area": 20,
+      "bed": "大床可改为双床",
+      "guests": 2,
+      "usd": 29780,
+      "cny": 209949,
+      "avail": 16,
+      "total": 0
+    },
+    {
+      "name": "上层甲板阳台客舱",
+      "deck": "Upper decks",
+      "area": 20,
+      "bed": "大床可改为双床",
+      "guests": 2,
+      "usd": 30300,
+      "cny": 213615,
+      "avail": 26,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "—",
+      "area": 28,
+      "bed": "特大床可改为双床",
+      "guests": 3,
+      "usd": 31590,
+      "cny": 222710,
+      "avail": 44,
+      "total": 0
+    },
+    {
+      "name": "尊贵套房",
+      "deck": "—",
+      "area": 40,
+      "bed": "特大床可改为双床",
+      "guests": 4,
+      "usd": 42680,
+      "cny": 300894,
+      "avail": 6,
+      "total": 0
+    },
+    {
+      "name": "复式套房",
+      "deck": "—",
+      "area": 94,
+      "bed": "双人床",
+      "guests": 4,
+      "usd": 64620,
+      "cny": 455571,
+      "avail": 3,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "—",
+      "area": 115,
+      "bed": "双人床",
+      "guests": 6,
+      "usd": 100140,
+      "cny": 705987,
+      "avail": 1,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-258",
@@ -14069,7 +33729,15 @@ window.PRODUCTS = [
     "dur": "11 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "reference",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": null,
+    "cnyMin": null,
+    "hasPrice": false,
+    "note": "历史参考价，具体以详询为准"
+  },
   "desc": "南极半岛奥德赛之旅，11 天 · Dec 2028 · +5 个班期。搭乘 智慧女神号、织女星号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -14095,7 +33763,8 @@ window.PRODUCTS = [
     "ANT-004",
     "ANT-009"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": []
 },
 {
   "id": "ANT-259",
@@ -14116,7 +33785,14 @@ window.PRODUCTS = [
     "dur": "16 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 28045,
+    "cnyMin": 197717,
+    "hasPrice": true
+  },
   "desc": "越过南极圈：圣诞与新年航程，16 天 · Dec 2028。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -14142,7 +33818,86 @@ window.PRODUCTS = [
     "ANT-014",
     "ANT-017"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 5",
+      "area": 22,
+      "bed": "",
+      "guests": 2,
+      "usd": 28045,
+      "cny": 197717,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 5",
+      "area": 32,
+      "bed": "",
+      "guests": 2,
+      "usd": 30107,
+      "cny": 212254,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华单卧室套房",
+      "deck": "Deck 5",
+      "area": 45,
+      "bed": "",
+      "guests": 2,
+      "usd": 31969,
+      "cny": 225381,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "签名SPA套房",
+      "deck": "Deck 9",
+      "area": 30,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 39550,
+      "cny": 278828,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "地平线套房",
+      "deck": "Deck 9",
+      "area": 24,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 47465,
+      "cny": 334628,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "Scenic游艇套房",
+      "deck": "Deck 9",
+      "area": 30,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 69095,
+      "cny": 487120,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "Ikon顶层套房",
+      "deck": "Deck 9",
+      "area": 70,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 84635,
+      "cny": 596677,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-260",
@@ -14163,7 +33918,14 @@ window.PRODUCTS = [
     "dur": "20 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 19990,
+    "cnyMin": 140930,
+    "hasPrice": true
+  },
   "desc": "Expedition Antarctica: Antarctic Circle in depth，20 天 · Jan 2029。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -14189,7 +33951,75 @@ window.PRODUCTS = [
     "ANT-031",
     "ANT-043"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "外景舱",
+      "deck": "",
+      "area": 22,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 19990,
+      "cny": 140930,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景舱",
+      "deck": "",
+      "area": 22,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 21070,
+      "cny": 148544,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "法式阳台舱",
+      "deck": "",
+      "area": 21,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 22120,
+      "cny": 155946,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台舱",
+      "deck": "",
+      "area": 27,
+      "bed": "双床或大床（可转换）+ 部分客舱配备沙发床",
+      "guests": 2,
+      "usd": 23990,
+      "cny": 169130,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "带阳台豪华套房",
+      "deck": "",
+      "area": 42,
+      "bed": "双床或大床（可转换）+ 沙发床",
+      "guests": 2,
+      "usd": 30690,
+      "cny": 216365,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "",
+      "area": 71,
+      "bed": "双床或大床（可转换）+ 沙发床",
+      "guests": 2,
+      "usd": 44590,
+      "cny": 314360,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-261",
@@ -14210,7 +34040,14 @@ window.PRODUCTS = [
     "dur": "17 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 30312,
+    "cnyMin": 213700,
+    "hasPrice": true
+  },
   "desc": "南极洲与伊瓜苏瀑布之悦——邮轮与陆地之旅，17 天 · Jan 2029 · +2 个班期。搭乘 圣境艾肯号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -14236,7 +34073,86 @@ window.PRODUCTS = [
     "ANT-014",
     "ANT-017"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 5",
+      "area": 22,
+      "bed": "",
+      "guests": 2,
+      "usd": 30312,
+      "cny": 213700,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 5",
+      "area": 32,
+      "bed": "",
+      "guests": 2,
+      "usd": 31932,
+      "cny": 225121,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华单卧室套房",
+      "deck": "Deck 5",
+      "area": 45,
+      "bed": "",
+      "guests": 2,
+      "usd": 33395,
+      "cny": 235435,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "签名SPA套房",
+      "deck": "Deck 9",
+      "area": 30,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 39352,
+      "cny": 277432,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "地平线套房",
+      "deck": "Deck 9",
+      "area": 24,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 43845,
+      "cny": 309107,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "Scenic游艇套房",
+      "deck": "Deck 9",
+      "area": 30,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 59990,
+      "cny": 422930,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "Ikon顶层套房",
+      "deck": "Deck 9",
+      "area": 70,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 71590,
+      "cny": 504710,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-262",
@@ -14257,7 +34173,14 @@ window.PRODUCTS = [
     "dur": "14 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 14670,
+    "cnyMin": 103424,
+    "hasPrice": true
+  },
   "desc": "Expedition Antarctica: South Georgia and the Antarctic Peninsula，14 天 · Jan 2029。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -14283,7 +34206,53 @@ window.PRODUCTS = [
     "ANT-031",
     "ANT-043"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "全景舱",
+      "deck": "",
+      "area": 21,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 14670,
+      "cny": 103424,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "法式阳台舱",
+      "deck": "",
+      "area": 23,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 15390,
+      "cny": 108500,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台舱",
+      "deck": "",
+      "area": 27,
+      "bed": "双床或大床（可转换）+ 部分客舱配备沙发床",
+      "guests": 2,
+      "usd": 16690,
+      "cny": 117665,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "",
+      "area": 42,
+      "bed": "双床或大床（可转换）+ 沙发床",
+      "guests": 2,
+      "usd": 21340,
+      "cny": 150447,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-263",
@@ -14304,7 +34273,14 @@ window.PRODUCTS = [
     "dur": "31 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 47262,
+    "cnyMin": 333197,
+    "hasPrice": true
+  },
   "desc": "终极之旅：秘鲁、阿根廷、巴西与南极洲，31 天 · Jan 2029。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -14330,7 +34306,86 @@ window.PRODUCTS = [
     "ANT-014",
     "ANT-017"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 5",
+      "area": 22,
+      "bed": "",
+      "guests": 2,
+      "usd": 47262,
+      "cny": 333197,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 5",
+      "area": 32,
+      "bed": "",
+      "guests": 2,
+      "usd": 48882,
+      "cny": 344618,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华单卧室套房",
+      "deck": "Deck 5",
+      "area": 45,
+      "bed": "",
+      "guests": 2,
+      "usd": 50345,
+      "cny": 354932,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "签名SPA套房",
+      "deck": "Deck 9",
+      "area": 30,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 56302,
+      "cny": 396929,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "地平线套房",
+      "deck": "Deck 9",
+      "area": 24,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 62680,
+      "cny": 441894,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "Scenic游艇套房",
+      "deck": "Deck 9",
+      "area": 30,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 76940,
+      "cny": 542427,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "Ikon顶层套房",
+      "deck": "Deck 9",
+      "area": 70,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 88540,
+      "cny": 624207,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-264",
@@ -14351,7 +34406,14 @@ window.PRODUCTS = [
     "dur": "20 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 37195,
+    "cnyMin": 262225,
+    "hasPrice": true
+  },
   "desc": "南极洲、南乔治亚岛与福克兰群岛，20 天 · Jan 2029 · +1 个班期。搭乘 日月合朔Ⅰ号 等探险邮轮；航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -14377,7 +34439,86 @@ window.PRODUCTS = [
     "ANT-014",
     "ANT-017"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房",
+      "deck": "Deck 5",
+      "area": 32,
+      "bed": "",
+      "guests": 2,
+      "usd": 37195,
+      "cny": 262225,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 5",
+      "area": 35,
+      "bed": "",
+      "guests": 2,
+      "usd": 37739,
+      "cny": 266060,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 5",
+      "area": 40,
+      "bed": "",
+      "guests": 2,
+      "usd": 39926,
+      "cny": 281478,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "SPA套房",
+      "deck": "Deck 9",
+      "area": 48,
+      "bed": "",
+      "guests": 2,
+      "usd": 47540,
+      "cny": 335157,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华全景套房",
+      "deck": "Deck 6",
+      "area": 110,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 73703,
+      "cny": 519606,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景套房",
+      "deck": "Deck 8",
+      "area": 105,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 80125,
+      "cny": 564881,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东顶层套房",
+      "deck": "Deck 9",
+      "area": 195,
+      "bed": "特大床（可改为双床）",
+      "guests": 4,
+      "usd": 94435,
+      "cny": 665767,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-265",
@@ -14398,7 +34539,14 @@ window.PRODUCTS = [
     "dur": "28 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 54025,
+    "cnyMin": 380876,
+    "hasPrice": true
+  },
   "desc": "巴塔哥尼亚冒险，含南极洲、南乔治亚 - 巡游与陆地之旅，28 天 · Jan 2029。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -14424,7 +34572,86 @@ window.PRODUCTS = [
     "ANT-014",
     "ANT-017"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房",
+      "deck": "Deck 5",
+      "area": 32,
+      "bed": "",
+      "guests": 2,
+      "usd": 54025,
+      "cny": 380876,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 5",
+      "area": 35,
+      "bed": "",
+      "guests": 2,
+      "usd": 54429,
+      "cny": 383724,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 5",
+      "area": 40,
+      "bed": "",
+      "guests": 2,
+      "usd": 56616,
+      "cny": 399143,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "SPA套房",
+      "deck": "Deck 8",
+      "area": 48,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 63825,
+      "cny": 449966,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景套房",
+      "deck": "Deck 8",
+      "area": 105,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 96955,
+      "cny": 683533,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华全景套房",
+      "deck": "Deck 6",
+      "area": 110,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 98305,
+      "cny": 693050,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东顶层套房",
+      "deck": "Deck 9",
+      "area": 195,
+      "bed": "特大床（可改为双床）",
+      "guests": 4,
+      "usd": 111265,
+      "cny": 784418,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-266",
@@ -14445,7 +34672,14 @@ window.PRODUCTS = [
     "dur": "22 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 14790,
+    "cnyMin": 104270,
+    "hasPrice": true
+  },
   "desc": "Expedition Antarctica with Chile's fjord world，22 天 · Jan 2029。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -14471,7 +34705,64 @@ window.PRODUCTS = [
     "ANT-031",
     "ANT-043"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "外景舱",
+      "deck": "",
+      "area": 22,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 14790,
+      "cny": 104270,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景舱",
+      "deck": "",
+      "area": 21,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 15620,
+      "cny": 110121,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "法式阳台舱",
+      "deck": "",
+      "area": 23,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 16820,
+      "cny": 118581,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台舱",
+      "deck": "",
+      "area": 27,
+      "bed": "双床或大床（可转换）+ 部分客舱配备沙发床",
+      "guests": 2,
+      "usd": 18240,
+      "cny": 128592,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "",
+      "area": 42,
+      "bed": "双床或大床（可转换）+ 沙发床",
+      "guests": 2,
+      "usd": 23720,
+      "cny": 167226,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-267",
@@ -14492,7 +34783,14 @@ window.PRODUCTS = [
     "dur": "36 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 23260,
+    "cnyMin": 163983,
+    "hasPrice": true
+  },
   "desc": "Expedition Antarctica and South America: Between Ice and the Tropics，36 天 · Jan 2029。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -14518,7 +34816,64 @@ window.PRODUCTS = [
     "ANT-031",
     "ANT-043"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "外景舱",
+      "deck": "",
+      "area": 22,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 23260,
+      "cny": 163983,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景舱",
+      "deck": "",
+      "area": 21,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 24610,
+      "cny": 173501,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "法式阳台舱",
+      "deck": "",
+      "area": 23,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 26860,
+      "cny": 189363,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台舱",
+      "deck": "",
+      "area": 27,
+      "bed": "双床或大床（可转换）+ 部分客舱配备沙发床",
+      "guests": 2,
+      "usd": 29210,
+      "cny": 205931,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "",
+      "area": 42,
+      "bed": "双床或大床（可转换）+ 沙发床",
+      "guests": 2,
+      "usd": 39290,
+      "cny": 276995,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-268",
@@ -14539,7 +34894,14 @@ window.PRODUCTS = [
     "dur": "25 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 34482,
+    "cnyMin": 243098,
+    "hasPrice": true
+  },
   "desc": "秘鲁的绚丽奇观及南极圈之外——巡游与陆上之旅，25 天 · Jan 2029。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -14565,7 +34927,86 @@ window.PRODUCTS = [
     "ANT-014",
     "ANT-017"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房",
+      "deck": "Deck 5",
+      "area": 32,
+      "bed": "",
+      "guests": 2,
+      "usd": 34482,
+      "cny": 243098,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 5",
+      "area": 35,
+      "bed": "",
+      "guests": 2,
+      "usd": 37506,
+      "cny": 264417,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 5",
+      "area": 40,
+      "bed": "",
+      "guests": 2,
+      "usd": 39207,
+      "cny": 276409,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "SPA套房",
+      "deck": "Deck 8",
+      "area": 48,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 44814,
+      "cny": 315939,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景套房",
+      "deck": "Deck 8",
+      "area": 105,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 64533,
+      "cny": 454958,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华全景套房",
+      "deck": "Deck 6",
+      "area": 110,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 65478,
+      "cny": 461620,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东顶层套房",
+      "deck": "Deck 9",
+      "area": 195,
+      "bed": "特大床（可改为双床）",
+      "guests": 4,
+      "usd": 74550,
+      "cny": 525578,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-269",
@@ -14586,7 +35027,14 @@ window.PRODUCTS = [
     "dur": "31 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 28940,
+    "cnyMin": 204027,
+    "hasPrice": true
+  },
   "desc": "Expedition Semi-Circumnavigation of Antarctica: a legendary route through the Southern Ocean，31 天 · Jan 2029。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -14612,7 +35060,64 @@ window.PRODUCTS = [
     "ANT-031",
     "ANT-043"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "外景舱",
+      "deck": "",
+      "area": 22,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 28940,
+      "cny": 204027,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景舱",
+      "deck": "",
+      "area": 22,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 30540,
+      "cny": 215307,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "法式阳台舱",
+      "deck": "",
+      "area": 21,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 32920,
+      "cny": 232086,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台舱",
+      "deck": "",
+      "area": 27,
+      "bed": "双床或大床（可转换）+ 部分客舱配备沙发床",
+      "guests": 2,
+      "usd": 35690,
+      "cny": 251615,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "带阳台豪华套房",
+      "deck": "",
+      "area": 42,
+      "bed": "双床或大床（可转换）+ 沙发床",
+      "guests": 2,
+      "usd": 46420,
+      "cny": 327261,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-270",
@@ -14633,7 +35138,14 @@ window.PRODUCTS = [
     "dur": "18 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 30430,
+    "cnyMin": 214532,
+    "hasPrice": true
+  },
   "desc": "波多威廉斯（Puerto Williams）至波多威廉斯（Puerto Williams），18 天 · Jan 2029。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -14659,7 +35171,86 @@ window.PRODUCTS = [
     "ANT-023",
     "ANT-026"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "美景套房",
+      "deck": "4",
+      "area": 22,
+      "bed": "大床",
+      "guests": 2,
+      "usd": 30430,
+      "cny": 214532,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "露台套房",
+      "deck": "5, 6, 7",
+      "area": 27,
+      "bed": "大床",
+      "guests": 2,
+      "usd": 35020,
+      "cny": 246891,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "5, 6, 7",
+      "area": 27,
+      "bed": "大床",
+      "guests": 2,
+      "usd": 38080,
+      "cny": 268464,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "勋章套房",
+      "deck": "5, 6, 7",
+      "area": 48,
+      "bed": "大床",
+      "guests": 3,
+      "usd": 49130,
+      "cny": 346367,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "银色套房",
+      "deck": "6, 7",
+      "area": 54,
+      "bed": "大床",
+      "guests": 3,
+      "usd": 50490,
+      "cny": 355955,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "皇家套房",
+      "deck": "6",
+      "area": 69,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 57970,
+      "cny": 408689,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "7",
+      "area": 95,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 64005,
+      "cny": 451235,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-271",
@@ -14680,7 +35271,14 @@ window.PRODUCTS = [
     "dur": "16 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 27487,
+    "cnyMin": 193783,
+    "hasPrice": true
+  },
   "desc": "穿越南极圈之外，16 天 · Jan 2029。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -14706,7 +35304,86 @@ window.PRODUCTS = [
     "ANT-014",
     "ANT-017"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房",
+      "deck": "Deck 5",
+      "area": 32,
+      "bed": "",
+      "guests": 2,
+      "usd": 27487,
+      "cny": 193783,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 5",
+      "area": 35,
+      "bed": "",
+      "guests": 2,
+      "usd": 30511,
+      "cny": 215103,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 5",
+      "area": 40,
+      "bed": "",
+      "guests": 2,
+      "usd": 32212,
+      "cny": 227095,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "SPA套房",
+      "deck": "Deck 8",
+      "area": 48,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 37819,
+      "cny": 266624,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景套房",
+      "deck": "Deck 8",
+      "area": 105,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 57538,
+      "cny": 405643,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华全景套房",
+      "deck": "Deck 6",
+      "area": 110,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 58483,
+      "cny": 412305,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东顶层套房",
+      "deck": "Deck 9",
+      "area": 195,
+      "bed": "特大床（可改为双床）",
+      "guests": 4,
+      "usd": 67555,
+      "cny": 476263,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-272",
@@ -14727,7 +35404,14 @@ window.PRODUCTS = [
     "dur": "15 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 39525,
+    "cnyMin": 278651,
+    "hasPrice": true
+  },
   "desc": "King George Island (乔治王岛) to Puerto Williams (威廉姆斯港)，15 天 · Feb 2029。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -14753,7 +35437,86 @@ window.PRODUCTS = [
     "ANT-023",
     "ANT-026"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "经典露台套房",
+      "deck": "5, 6",
+      "area": 33.1,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 2,
+      "usd": 39525,
+      "cny": 278651,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "6, 7, 8",
+      "area": 33.1,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 2,
+      "usd": 41225,
+      "cny": 290636,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "尊享露台套房",
+      "deck": "6, 7",
+      "area": 33.1,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 2,
+      "usd": 43520,
+      "cny": 306816,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "银色套房",
+      "deck": "8",
+      "area": 49.7,
+      "bed": "",
+      "guests": 3,
+      "usd": 68340,
+      "cny": 481797,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "签名套房",
+      "deck": "8",
+      "area": 78,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 84915,
+      "cny": 598651,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "主套房",
+      "deck": "8",
+      "area": 108,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 112880,
+      "cny": 795804,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "7",
+      "area": 173.5,
+      "bed": "",
+      "guests": 3,
+      "usd": 149005,
+      "cny": 1050485,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-273",
@@ -14774,7 +35537,14 @@ window.PRODUCTS = [
     "dur": "26 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 33616,
+    "cnyMin": 236993,
+    "hasPrice": true
+  },
   "desc": "马丘比丘、亚马逊与南极奇观 - 巡航与陆上之旅，26 天 · Feb 2029。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -14800,7 +35570,86 @@ window.PRODUCTS = [
     "ANT-014",
     "ANT-017"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "露台套房",
+      "deck": "Deck 5",
+      "area": 32,
+      "bed": "",
+      "guests": 2,
+      "usd": 33616,
+      "cny": 236993,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "Deck 5",
+      "area": 35,
+      "bed": "",
+      "guests": 2,
+      "usd": 35992,
+      "cny": 253744,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华大露台套房",
+      "deck": "Deck 5",
+      "area": 40,
+      "bed": "",
+      "guests": 2,
+      "usd": 37329,
+      "cny": 263169,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "SPA套房",
+      "deck": "Deck 8",
+      "area": 48,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 41734,
+      "cny": 294225,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景套房",
+      "deck": "Deck 8",
+      "area": 105,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 57228,
+      "cny": 403457,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华全景套房",
+      "deck": "Deck 6",
+      "area": 110,
+      "bed": "特大床（可改为双床）",
+      "guests": 2,
+      "usd": 57970,
+      "cny": 408689,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东顶层套房",
+      "deck": "Deck 9",
+      "area": 195,
+      "bed": "特大床（可改为双床）",
+      "guests": 4,
+      "usd": 65098,
+      "cny": 458941,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-274",
@@ -14821,7 +35670,15 @@ window.PRODUCTS = [
     "dur": "12 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "reference",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": null,
+    "cnyMin": null,
+    "hasPrice": false,
+    "note": "历史参考价，具体以详询为准"
+  },
   "desc": "Expedition to Antarctica: Weddell Sea，12 天 · Feb 2029。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -14847,7 +35704,8 @@ window.PRODUCTS = [
     "ANT-004",
     "ANT-009"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": []
 },
 {
   "id": "ANT-275",
@@ -14868,7 +35726,14 @@ window.PRODUCTS = [
     "dur": "18 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 15470,
+    "cnyMin": 109064,
+    "hasPrice": true
+  },
   "desc": "布宜诺斯艾利斯至瓦尔帕莱索，18 天 · Feb 2029。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -14894,7 +35759,130 @@ window.PRODUCTS = [
     "ANT-023",
     "ANT-026"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "经典露台套房",
+      "deck": "6, 7, 8, 9",
+      "area": 33,
+      "bed": "大床",
+      "guests": 2,
+      "usd": 15470,
+      "cny": 109064,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华露台套房",
+      "deck": "6, 7, 8, 9",
+      "area": 33,
+      "bed": "大床",
+      "guests": 2,
+      "usd": 16065,
+      "cny": 113258,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "尊享露台套房",
+      "deck": "6, 7, 8, 9",
+      "area": 33,
+      "bed": "大床",
+      "guests": 2,
+      "usd": 17000,
+      "cny": 119850,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "勋章套房",
+      "deck": "6, 7, 8, 9",
+      "area": 49,
+      "bed": "大床",
+      "guests": 3,
+      "usd": 22950,
+      "cny": 161798,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "尊享勋章套房",
+      "deck": "7, 8, 9",
+      "area": 49,
+      "bed": "大床",
+      "guests": 3,
+      "usd": 24480,
+      "cny": 172584,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "初级豪华套房",
+      "deck": "6, 9",
+      "area": 58,
+      "bed": "大床",
+      "guests": 3,
+      "usd": 27540,
+      "cny": 194157,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "银色套房",
+      "deck": "6, 7, 8",
+      "area": 63,
+      "bed": "大床",
+      "guests": 3,
+      "usd": 30600,
+      "cny": 215730,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "签名套房",
+      "deck": "6, 7, 8, 9",
+      "area": 65,
+      "bed": "大床",
+      "guests": 3,
+      "usd": 32130,
+      "cny": 226517,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "主套房",
+      "deck": "6, 7, 8, 9",
+      "area": 77,
+      "bed": "大床",
+      "guests": 3,
+      "usd": 33660,
+      "cny": 237303,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "7",
+      "area": 85,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 44370,
+      "cny": 312809,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "船东套房",
+      "deck": "8",
+      "area": 98,
+      "bed": "两张单人床，可合并为特大床",
+      "guests": 3,
+      "usd": 48960,
+      "cny": 345168,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-276",
@@ -14915,7 +35903,14 @@ window.PRODUCTS = [
     "dur": "34 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 20740,
+    "cnyMin": 146217,
+    "hasPrice": true
+  },
   "desc": "From the Atlantic to the icy realms of Antarctica，34 天 · Nov 2029。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -14941,7 +35936,64 @@ window.PRODUCTS = [
     "ANT-031",
     "ANT-043"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "外景舱",
+      "deck": "",
+      "area": 22,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 20740,
+      "cny": 146217,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景舱",
+      "deck": "",
+      "area": 22,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 22180,
+      "cny": 156369,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "法式阳台舱",
+      "deck": "",
+      "area": 21,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 23610,
+      "cny": 166451,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台舱",
+      "deck": "",
+      "area": 27,
+      "bed": "双床或大床（可转换）+ 部分客舱配备沙发床",
+      "guests": 2,
+      "usd": 25690,
+      "cny": 181115,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "",
+      "area": 42,
+      "bed": "双床或大床（可转换）+ 沙发床",
+      "guests": 2,
+      "usd": 33710,
+      "cny": 237656,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-277",
@@ -14962,7 +36014,14 @@ window.PRODUCTS = [
     "dur": "22 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "start",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": 18070,
+    "cnyMin": 127394,
+    "hasPrice": true
+  },
   "desc": "Expedition Antarctica: Highlights in Depth，22 天 · Nov 2029。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -14988,7 +36047,64 @@ window.PRODUCTS = [
     "ANT-031",
     "ANT-043"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": [
+    {
+      "name": "外景舱",
+      "deck": "",
+      "area": 22,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 18070,
+      "cny": 127394,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "全景舱",
+      "deck": "",
+      "area": 22,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 19290,
+      "cny": 135995,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "法式阳台舱",
+      "deck": "",
+      "area": 21,
+      "bed": "双床或大床（可转换）",
+      "guests": 2,
+      "usd": 20270,
+      "cny": 142904,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "阳台舱",
+      "deck": "",
+      "area": 27,
+      "bed": "双床或大床（可转换）+ 部分客舱配备沙发床",
+      "guests": 2,
+      "usd": 21970,
+      "cny": 154889,
+      "avail": 0,
+      "total": 0
+    },
+    {
+      "name": "豪华套房",
+      "deck": "",
+      "area": 42,
+      "bed": "双床或大床（可转换）+ 沙发床",
+      "guests": 2,
+      "usd": 28070,
+      "cny": 197894,
+      "avail": 0,
+      "total": 0
+    }
+  ]
 },
 {
   "id": "ANT-278",
@@ -15009,7 +36125,15 @@ window.PRODUCTS = [
     "dur": "20 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "reference",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": null,
+    "cnyMin": null,
+    "hasPrice": false,
+    "note": "历史参考价，具体以详询为准"
+  },
   "desc": "南极探险：威德尔海深度探险（圣诞航程），20 天 · Dec 2029。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -15035,7 +36159,8 @@ window.PRODUCTS = [
     "ANT-031",
     "ANT-043"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": []
 },
 {
   "id": "ANT-279",
@@ -15056,7 +36181,15 @@ window.PRODUCTS = [
     "dur": "20 天",
     "slot": "allday"
   },
-  "price": {},
+  "price": {
+    "mode": "reference",
+    "currency": "USD",
+    "rate": 7.05,
+    "usdMin": null,
+    "cnyMin": null,
+    "hasPrice": false,
+    "note": "历史参考价，具体以详询为准"
+  },
   "desc": "Expedition Antarctica: Highlights in Depth (Christmas voyage)，20 天 · Dec 2029。航线以南美门户港为起点，深入南极半岛与周边极地海域，沿途可见漂浮冰山、层叠冰川与覆雪半岛，安排冲锋舟巡游与海岸登陆探访，随队探险专家进行极地讲解，船上亦设观景休息区与主题分享；全程节奏围绕极地景观、海岸野生动物与登陆体验展开，适合想一次性体验南极旷野与海上巡航的旅行者。具体出发日期、舱位与报价，以咨询确认结果为准。",
   "included": [
     "邮轮舱位住宿",
@@ -15082,8 +36215,10 @@ window.PRODUCTS = [
     "ANT-031",
     "ANT-043"
   ],
-  "standalone": false
+  "standalone": false,
+  "cabins": []
 }
+
 ];
 
 /* ============================================================
