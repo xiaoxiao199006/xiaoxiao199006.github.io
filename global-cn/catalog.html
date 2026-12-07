@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>全部目的地 · 经纬易行全球行程定制</title>
-<meta name="description" content="按大洲、国家、城市与服务品类浏览全球用车、酒店、景点项目、企业院校参访及加项服务，收藏后组合成自己的行程。">
+<meta name="description" content="按大洲、国家、城市与主题场景浏览全球用车、酒店、景点项目、企业院校参访及加项服务，收藏后组合成自己的行程。">
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@500;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css?v=20261207">
 </head>
 <body data-page="destinations">
 
@@ -49,34 +49,20 @@
   <div class="cont-hero-dots" id="cont-hero-dots"></div>
 </section>
 
-<!-- 主题 / 场景入口 -->
-<section class="section section--soft" style="padding:36px 0;">
-  <div class="wrap">
-    <div class="sec-head" style="margin-bottom:0;">
-      <div class="kicker">按主题挑线路</div>
-      <h2>带娃、蜜月、探险还是顺访，都有对应入口</h2>
-    </div>
-    <div class="theme-grid" id="theme-grid"></div>
-  </div>
-</section>
-
 <section class="section section--paper">
   <div class="wrap">
     <nav class="crumb" id="crumb"></nav>
     <div class="step-guide">
       <span class="step-pill">① 选大洲</span>
       <span class="step-pill">② 选国家</span>
-      <span class="step-pill">③ 看产品</span>
+      <span class="step-pill">③ 选城市 / 区域</span>
+      <span class="step-pill">④ 看产品</span>
     </div>
     <div class="filters">
       <div class="filters-search">
         <input id="f-q" type="text" placeholder="搜索目的地、体验、用车、酒店、参访…" aria-label="关键词搜索">
       </div>
       <div class="active-bar" id="active-bar"></div>
-      <div class="fgroup fgroup--always-open" data-key="theme">
-        <button class="fgroup-head" type="button"><span class="f-title">主题 / 场景</span><span class="f-active"></span><span class="f-arrow" aria-hidden="true">▾</span></button>
-        <div class="chip-row" id="chips-theme"></div>
-      </div>
       <div class="fgroup" data-key="continent">
         <button class="fgroup-head" type="button"><span class="f-title">大洲</span><span class="f-active"></span><span class="f-arrow" aria-hidden="true">▾</span></button>
         <div class="chip-row" id="chips-continent"></div>
@@ -89,13 +75,30 @@
         <button class="fgroup-head" type="button"><span class="f-title">城市 / 区域</span><span class="f-active"></span><span class="f-arrow" aria-hidden="true">▾</span></button>
         <div class="chip-row" id="chips-city"></div>
       </div>
-      <div class="fgroup" data-key="cat">
-        <button class="fgroup-head" type="button"><span class="f-title">服务品类</span><span class="f-active"></span><span class="f-arrow" aria-hidden="true">▾</span></button>
-        <div class="chip-row" id="chips-cat"></div>
+      <div class="fgroup fgroup--always-open" data-key="theme">
+        <button class="fgroup-head" type="button"><span class="f-title">主题 / 场景</span><span class="f-active"></span><span class="f-arrow" aria-hidden="true">▾</span></button>
+        <div class="chip-row" id="chips-theme"></div>
       </div>
-      <div class="fgroup" data-key="age">
-        <button class="fgroup-head" type="button"><span class="f-title">适合人群</span><span class="f-active"></span><span class="f-arrow" aria-hidden="true">▾</span></button>
-        <div class="chip-row" id="chips-age"></div>
+      <!-- 南极邮轮专属筛选：公司 / 邮轮（船名）/ 航线区域 / 行程天数 / 出发季节，仅在进入南极时显示 -->
+      <div class="fgroup fgroup--always-open" data-key="op" hidden>
+        <button class="fgroup-head" type="button"><span class="f-title">邮轮公司</span><span class="f-active"></span><span class="f-arrow" aria-hidden="true">▾</span></button>
+        <div class="chip-row" id="chips-op"></div>
+      </div>
+      <div class="fgroup fgroup--always-open" data-key="ship" hidden>
+        <button class="fgroup-head" type="button"><span class="f-title">邮轮（船名）</span><span class="f-active"></span><span class="f-arrow" aria-hidden="true">▾</span></button>
+        <div class="chip-row" id="chips-ship"></div>
+      </div>
+      <div class="fgroup fgroup--always-open" data-key="zone" hidden>
+        <button class="fgroup-head" type="button"><span class="f-title">航线区域</span><span class="f-active"></span><span class="f-arrow" aria-hidden="true">▾</span></button>
+        <div class="chip-row" id="chips-zone"></div>
+      </div>
+      <div class="fgroup fgroup--always-open" data-key="durBand" hidden>
+        <button class="fgroup-head" type="button"><span class="f-title">行程天数</span><span class="f-active"></span><span class="f-arrow" aria-hidden="true">▾</span></button>
+        <div class="chip-row" id="chips-durBand"></div>
+      </div>
+      <div class="fgroup fgroup--always-open" data-key="season" hidden>
+        <button class="fgroup-head" type="button"><span class="f-title">出发季节</span><span class="f-active"></span><span class="f-arrow" aria-hidden="true">▾</span></button>
+        <div class="chip-row" id="chips-season"></div>
       </div>
     </div>
     <p class="filter-count" id="filter-count"></p>
@@ -153,8 +156,8 @@
   </div>
 </footer>
 
-<script src="assets/js/products.js"></script>
-<script src="assets/js/app.js"></script>
+<script src="assets/js/products.js?v=20261207"></script>
+<script src="assets/js/app.js?v=20261207"></script>
 <script>
 (function(){
   var P = window.PRODUCTS, JW = window.JW;
@@ -165,20 +168,30 @@
   var rowCt = document.getElementById('chips-continent');
   var rowCo = document.getElementById('chips-country');
   var rowCi = document.getElementById('chips-city');
-  var rowC = document.getElementById('chips-cat');
-  var rowA = document.getElementById('chips-age');
+  var rowOp = document.getElementById('chips-op');
+  var rowShip = document.getElementById('chips-ship');
+  var rowZone = document.getElementById('chips-zone');
+  var rowDur = document.getElementById('chips-durBand');
+  var rowSeason = document.getElementById('chips-season');
   var q = document.getElementById('f-q');
   var count = document.getElementById('filter-count');
 
-  var state = { theme: '', continent: '', country: '', city: '', cat: '', age: '' };
+  var state = { theme: '', continent: '', country: '', city: '', op: '', ship: '', zone: '', durBand: '', season: '' };
+
+  var ZONE_ORDER = ['南极半岛', '三岛环线', '穿越南极圈', '威德尔海', '飞越德雷克', '罗斯海深南', '跨洋长航'];
+  var DUR_BANDS = ['≤10天', '11–15天', '16–21天', '≥22天'];
+  var SEASONS = ['10–12月', '1–3月', '4–9月长航'];
+  function durBandOf(d){ d = d || 0; return d <= 10 ? '≤10天' : d <= 15 ? '11–15天' : d <= 21 ? '16–21天' : '≥22天'; }
 
   /* 各洲已核验封面/轮播素材（自由授权图库）；北美、南美以本洲产品实拍图为主 */
   var CONT_IMG = {
-    '亚洲':   ['assets/images/commons/asia/asia01.jpg','assets/images/commons/asia/asia02.jpg','assets/images/commons/asia/asia06.jpg'],
-    '欧洲':   ['assets/images/commons/europe/eu02.jpg','assets/images/commons/europe/eu03.jpg','assets/images/commons/europe/eu01.jpg'],
-    '非洲':   ['assets/images/commons/africa/af01.jpg'],
-    '大洋洲': ['assets/images/commons/oceania/oc05.jpg','assets/images/commons/oceania/oc02.jpg','assets/images/commons/oceania/oc04.jpg'],
-    '南极':   ['assets/images/commons/antarctica/an02.jpg','assets/images/commons/antarctica/an03.jpg','assets/images/commons/antarctica/an04.jpg','assets/images/commons/antarctica/an05.jpg','assets/images/commons/antarctica/an06.jpg','assets/images/commons/antarctica/an07.jpg']
+    '北美':   ['assets/images/na/us03.jpg','assets/images/na/us02.jpg','assets/images/na/us06.jpg','assets/images/na/us07.jpg','assets/images/na/us08.jpg','assets/images/na/us09.jpg','assets/images/na/us10.jpg'],
+    '南美':   ['assets/images/pe/pe01.jpg','assets/images/pe/pe02.jpg','assets/images/sa/ar03.jpg','assets/images/sa/co01.jpg','assets/images/sa/cl01.jpg','assets/images/manaus/br05.jpg','assets/images/sa/br21.jpg','assets/images/sa/ar04.jpg'],
+    '欧洲':   ['assets/images/commons/europe/eu02.jpg','assets/images/commons/europe/eu03.jpg','assets/images/commons/europe/eu01.jpg','assets/images/commons/europe/eu04.jpg','assets/images/commons/europe/eu05.jpg','assets/images/commons/europe/eu06.jpg','assets/images/commons/europe/eu07.jpg'],
+    '非洲':   ['assets/images/commons/africa/af01.jpg','assets/images/commons/africa/af02.jpg','assets/images/commons/africa/af03.jpg','assets/images/commons/africa/af04.jpg','assets/images/commons/africa/af05.jpg','assets/images/commons/africa/af06.jpg','assets/images/commons/africa/af07.jpg'],
+    '亚洲':   ['assets/images/commons/asia/asia01.jpg','assets/images/commons/asia/asia02.jpg','assets/images/commons/asia/asia06.jpg','assets/images/jp/jp06.jpg','assets/images/commons/asia/asia03.jpg','assets/images/commons/asia/asia04.jpg','assets/images/commons/asia/asia05.jpg'],
+    '大洋洲': ['assets/images/commons/oceania/oc05.jpg','assets/images/commons/oceania/oc02.jpg','assets/images/commons/oceania/oc04.jpg','assets/images/commons/oceania/oc01.jpg','assets/images/commons/oceania/oc03.jpg','assets/images/au/au02.jpg','assets/images/commons/oceania/oc06.jpg'],
+    '南极':   ['assets/images/commons/antarctica/an02.jpg','assets/images/commons/antarctica/an03.jpg','assets/images/commons/antarctica/an04.jpg','assets/images/commons/antarctica/an05.jpg','assets/images/commons/antarctica/an06.jpg','assets/images/commons/antarctica/an07.jpg','assets/images/commons/antarctica/an08.jpg']
   };
   var CONT_LEAD = {
     '北美':   '西海岸都市、名校与企业园区，衔接加勒比海岸与海岛慢旅。',
@@ -195,26 +208,31 @@
   function syncActive(){
     var thEl = fgroupByKey('theme').querySelector('.f-active');
     if (thEl) thEl.textContent = state.theme ? (themeLabel(state.theme) || state.theme) : '';
-    [['continent', state.continent], ['country', state.country], ['city', state.city]].forEach(function(pair){
+    [['continent', state.continent], ['country', state.country], ['city', state.city],
+     ['op', state.op], ['ship', state.ship], ['zone', state.zone], ['durBand', state.durBand], ['season', state.season]].forEach(function(pair){
       var g = fgroupByKey(pair[0]); if (!g) return;
       var el = g.querySelector('.f-active'); if (el) el.textContent = pair[1] || '';
     });
-    var catEl = fgroupByKey('cat').querySelector('.f-active');
-    if (catEl) catEl.textContent = state.cat ? (catLabels[state.cat] || state.cat) : '';
-    var ageEl = fgroupByKey('age').querySelector('.f-active');
-    if (ageEl) ageEl.textContent = state.age ? (JW.AGE[state.age] || state.age) : '';
   }
   function revealActive(){
-    [['theme', state.theme], ['continent', state.continent], ['country', state.country], ['city', state.city], ['cat', state.cat], ['age', state.age]].forEach(function(p){
+    [['theme', state.theme], ['continent', state.continent], ['country', state.country], ['city', state.city],
+     ['op', state.op], ['ship', state.ship], ['zone', state.zone], ['durBand', state.durBand], ['season', state.season]].forEach(function(p){
       if (p[1]) { var g = fgroupByKey(p[0]); if (g) g.classList.add('open'); }
     });
   }
-  /* 已选定大洲后，大洲/国家/城市层级筛选不再展示，避免在洲页面重复层层选择 */
+  /* 进入某洲后，大洲组不再重复选择；国家 → 城市两级保留，供逐步缩小目的地。
+     南极为邮轮批次，改用公司 / 邮轮 / 航线区域 / 天数 / 季节专属筛选，隐藏国家城市两级。 */
   function syncGeoVisibility(){
-    ['continent', 'country', 'city'].forEach(function(k){
+    var ct = fgroupByKey('continent');
+    if (ct) ct.style.display = state.continent ? 'none' : '';
+    var isAnt = state.continent === '南极';
+    ['country', 'city'].forEach(function(k){
       var g = fgroupByKey(k); if (!g) return;
-      var hide = state.continent ? true : (k !== 'continent');
-      g.style.display = hide ? 'none' : '';
+      if (isAnt) { g.hidden = true; g.style.display = 'none'; } else { g.hidden = false; g.style.display = ''; }
+    });
+    ['op', 'ship', 'zone', 'durBand', 'season'].forEach(function(k){
+      var g = fgroupByKey(k); if (!g) return;
+      if (isAnt) { g.hidden = false; g.style.display = ''; } else { g.hidden = true; g.style.display = 'none'; }
     });
     var step = document.querySelector('.step-guide');
     if (step) step.style.display = state.continent ? 'none' : '';
@@ -276,7 +294,8 @@
   function renderGeoRows(){
     renderRow(rowCt, distinct(ALL, function(p){ return p.continent; }), null, state.continent, '全部大洲', function(v){
       state.continent = v; state.country = ''; state.city = '';
-      renderGeoRows(); apply();
+      state.op = ''; state.ship = ''; state.zone = ''; state.durBand = ''; state.season = '';
+      renderGeoRows(); renderAntRows(); apply();
     });
     renderRow(rowCo, distinct(countryPool(), function(p){ return p.country; }), null, state.country, '全部国家', function(v){
       state.country = v; state.city = '';
@@ -287,40 +306,29 @@
     });
   }
 
+  function antPool(){ return P.filter(function(p){ return p.cat === 'cruise' && inScope(p); }); }
+  function renderAntRows(){
+    var pool = antPool();
+    renderRow(rowOp, distinct(pool, function(p){ return p.op; }), null, state.op, '全部公司', function(v){ state.op = v; apply(); });
+    renderRow(rowShip, distinct(pool, function(p){ return p.ship; }), null, state.ship, '全部邮轮', function(v){ state.ship = v; apply(); });
+    renderRow(rowZone, ZONE_ORDER.filter(function(z){ return pool.some(function(p){ return p.zone === z; }); }), null, state.zone, '全部航线', function(v){ state.zone = v; apply(); });
+    renderRow(rowDur, DUR_BANDS.filter(function(b){ return pool.some(function(p){ return durBandOf(p.durDays) === b; }); }), null, state.durBand, '全部天数', function(v){ state.durBand = v; apply(); });
+    renderRow(rowSeason, SEASONS.filter(function(s){ return pool.some(function(p){ return p.season === s; }); }), null, state.season, '全部季节', function(v){ state.season = v; apply(); });
+  }
+
   renderGeoRows();
+  renderAntRows();
   renderRow(rowT, JW.THEMES.map(function(t){ return t.key; }), themeLabels, state.theme, '全部主题', function(v){
     state.theme = v; apply();
   });
-  renderRow(rowC, MODULES.map(function(m){ return m.id; }), catLabels, state.cat, '全部品类', function(v){
-    state.cat = v; apply();
-  });
-  renderRow(rowA, Object.keys(JW.AGE), JW.AGE, state.age, '全部人群', function(v){
-    state.age = v; apply();
-  });
-
-  /* 主题 / 场景磁贴入口 */
-  var tg = document.getElementById('theme-grid');
-  if (tg){
-    var themeHref = function(key){
-      var qs = 'theme=' + encodeURIComponent(key);
-      if (state.continent) qs += '&continent=' + encodeURIComponent(state.continent);
-      return 'catalog.html?' + qs;
-    };
-    tg.innerHTML = JW.THEMES.map(function(t){
-      return '<a class="theme-tile' + (t.orange ? ' orange' : '') + '" href="' + themeHref(t.key) + '">' +
-        '<span class="tt-ic">' + JW.catIcon('attraction') + '</span>' +
-        '<span><h3>' + JW.esc(t.label) + '</h3><p>' + JW.esc(t.desc) + '</p></span>' +
-      '</a>';
-    }).join('');
-  }
 
   /* 热门推荐轮播：每月可换主推名单；留空时回退有图代表性条目 */
   var FEATURED_MONTH = [];
   function pickFeatured(){
     var byId = {}; P.forEach(function(p){ byId[p.id] = p; });
-    var list = FEATURED_MONTH.map(function(id){ return byId[id]; }).filter(function(p){ return p && inScope(p); });
+    var list = FEATURED_MONTH.map(function(id){ return byId[id]; }).filter(function(p){ return p && p.img; });
     if (list.length < 4){
-      var fb = P.filter(function(p){ return p.img && inScope(p); })
+      var fb = P.filter(function(p){ return p.img; })
         .sort(function(a,b){ return ((b.featured?1:0)-(a.featured?1:0)) || ((b.tags.stars||0)-(a.tags.stars||0)); });
       var seen = {}, mix = [];
       fb.forEach(function(p){ if(!seen[p.city]){ seen[p.city] = 1; mix.push(p); } });
@@ -346,15 +354,12 @@
   }
   if (mask){ autoRail(); mask.addEventListener('mouseenter', function(){ clearInterval(railTimer); }); mask.addEventListener('mouseleave', autoRail); }
 
-  /* URL 参数：continent / country / city / cat / theme；兼容旧的 region=国家 · 城市 */
+  /* URL 参数：continent / country / city / theme；兼容旧的 region=国家 · 城市 */
   var params = new URLSearchParams(location.search);
   function applyParams(){
     if (params.get('continent')) state.continent = params.get('continent');
     if (params.get('country')) state.country = params.get('country');
     if (params.get('city')) state.city = params.get('city');
-    var legacyCat = params.get('cat');
-    state.cat = (legacyCat === 'transfer' || legacyCat === 'car') ? 'vehicle' : (legacyCat || '');
-    if (params.get('age')) state.age = params.get('age');
     if (params.get('theme')) state.theme = params.get('theme');
     var region = params.get('region');
     if (region && region.indexOf(' · ') > -1){
@@ -363,7 +368,7 @@
     }
   }
 
-  /* 洲二级页全屏封面轮播：本洲素材池 + 本洲有图产品实拍，至多 7 张自动滚动 */
+  /* 洲二级页全屏封面轮播：本洲素材池 + 本洲有图产品实拍，至多 8 张自动滚动 */
   var heroTimer = null;
   function renderContHero(){
     var gh = document.getElementById('global-hero');
@@ -374,7 +379,7 @@
     ch.hidden = false;
     var pool = (CONT_IMG[state.continent] || []).slice();
     P.forEach(function(p){ if (inScope(p) && p.img && pool.indexOf(p.img) < 0) pool.push(p.img); });
-    pool = pool.slice(0, 7);
+    pool = pool.slice(0, 8);
     var slides = document.getElementById('cont-hero-slides');
     var dots = document.getElementById('cont-hero-dots');
     document.getElementById('cont-hero-title').textContent = state.continent + ' · 定制旅程';
@@ -410,26 +415,24 @@
   renderRow(rowT, JW.THEMES.map(function(t){ return t.key; }), themeLabels, state.theme, '全部主题', function(v){
     state.theme = v; apply();
   });
-  renderRow(rowC, MODULES.map(function(m){ return m.id; }), catLabels, state.cat, '全部品类', function(v){
-    state.cat = v; apply();
-  });
-  renderRow(rowA, Object.keys(JW.AGE), JW.AGE, state.age, '全部人群', function(v){
-    state.age = v; apply();
-  });
 
   function filtered(){
     var kw = q.value.trim().toLowerCase();
     return P.filter(function(p){
       if (state.theme && !JW.matchTheme(p, state.theme)) return false;
       if (!inScope(p)) return false;
-      if (state.country && p.country !== state.country) return false;
-      if (state.city && !isOrg(p) && p.city !== state.city) return false;
-      if (state.cat){
-        var mod = moduleById[state.cat];
-        if (!mod || mod.keys.indexOf(p.cat) < 0) return false;
+      if (p.cat === 'cruise'){
+        if (state.op && p.op !== state.op) return false;
+        if (state.ship && p.ship !== state.ship) return false;
+        if (state.zone && p.zone !== state.zone) return false;
+        if (state.durBand && durBandOf(p.durDays) !== state.durBand) return false;
+        if (state.season && p.season !== state.season) return false;
+      } else {
+        if (state.country && p.country !== state.country) return false;
+        if (state.city && !isOrg(p) && p.city !== state.city) return false;
       }
-      if (state.age && p.tags.age !== state.age) return false;
-      if (kw && (p.name + ' ' + p.desc + ' ' + p.city + ' ' + p.country).toLowerCase().indexOf(kw) < 0) return false;
+      var hay = (p.name + ' ' + p.desc + ' ' + p.city + ' ' + p.country + ' ' + (p.op || '') + ' ' + (p.ship || '') + ' ' + (p.zone || ''));
+      if (kw && hay.toLowerCase().indexOf(kw) < 0) return false;
       return true;
     });
   }
@@ -441,13 +444,15 @@
         '<p style="margin-top:14px;"><a class="btn btn--gold" href="inquiry.html">发送需求</a></p>';
       return;
     }
-    /* 普通条目按 大洲 → 国家 → 城市 分组；企业/院校参访按国家聚合，不落城市 */
+    /* 普通条目按 大洲 → 国家 → 城市 分组；企业/院校参访按国家聚合，不落城市。
+       南极邮轮按航线区域分组。 */
+    var isAnt = state.continent === '南极';
     var groups = [], gmap = {};
     list.forEach(function(p){
       var org = isOrg(p);
-      var key = p.continent + '||' + p.country + '||' + (org ? '@org' : p.city);
+      var key = isAnt ? ('ant||' + p.zone) : (p.continent + '||' + p.country + '||' + (org ? '@org' : p.city));
       if (!gmap[key]){
-        gmap[key] = { continent: p.continent, country: p.country, city: p.city, org: org, items: [] };
+        gmap[key] = { continent: p.continent, country: p.country, city: p.city, org: org, zone: p.zone, items: [] };
         groups.push(gmap[key]);
       }
       gmap[key].items.push(p);
@@ -455,9 +460,10 @@
 
     var html = '';
     groups.forEach(function(g){
+      var title = isAnt ? (g.zone ? JW.esc(g.zone) : JW.esc(g.country)) : (g.org ? JW.esc(g.country) : JW.esc(g.country) + ' · ' + JW.esc(g.city));
       html += '<div class="dest-group">';
       html += '<div class="dest-geo"><span class="geo-crumb">' + JW.esc(g.continent) + '</span>' +
-        '<h2>' + (g.org ? JW.esc(g.country) : JW.esc(g.country) + ' · ' + JW.esc(g.city)) + '</h2>' +
+        '<h2>' + title + '</h2>' +
         '<span class="geo-count">共 ' + g.items.length + ' 项</span></div>';
       MODULES.forEach(function(m){
         var items = g.items.filter(function(x){ return m.keys.indexOf(x.cat) >= 0; })
@@ -475,19 +481,23 @@
     root.innerHTML = html;
   }
 
+  function clearAnt(){ state.op=''; state.ship=''; state.zone=''; state.durBand=''; state.season=''; }
   function clearKey(k){
     if (k === 'theme'){ state.theme=''; }
-    else if (k === 'continent'){ state.continent=''; state.country=''; state.city=''; renderGeoRows(); }
+    else if (k === 'continent'){ state.continent=''; state.country=''; state.city=''; clearAnt(); renderGeoRows(); renderAntRows(); }
     else if (k === 'country'){ state.country=''; state.city=''; renderGeoRows(); }
     else if (k === 'city'){ state.city=''; }
-    else if (k === 'cat'){ state.cat=''; }
-    else if (k === 'age'){ state.age=''; }
+    else if (k === 'op'){ state.op=''; }
+    else if (k === 'ship'){ state.ship=''; }
+    else if (k === 'zone'){ state.zone=''; }
+    else if (k === 'durBand'){ state.durBand=''; }
+    else if (k === 'season'){ state.season=''; }
     else if (k === 'q'){ q.value=''; }
     apply();
   }
   function clearAll(){
-    state.theme=''; state.continent=''; state.country=''; state.city=''; state.cat=''; state.age='';
-    q.value=''; renderGeoRows(); apply();
+    state.theme=''; state.continent=''; state.country=''; state.city=''; clearAnt();
+    q.value=''; renderGeoRows(); renderAntRows(); apply();
   }
   function renderActiveBar(){
     var bar = document.getElementById('active-bar');
@@ -497,8 +507,11 @@
     if (state.continent) items.push({k:'continent', label:'大洲：' + state.continent});
     if (state.country) items.push({k:'country', label:'国家：' + state.country});
     if (state.city) items.push({k:'city', label:'城市：' + state.city});
-    if (state.cat){ var m = moduleById[state.cat]; items.push({k:'cat', label:'品类：' + (m ? m.label : state.cat)}); }
-    if (state.age) items.push({k:'age', label:'人群：' + (JW.AGE[state.age] || state.age)});
+    if (state.op) items.push({k:'op', label:'公司：' + state.op});
+    if (state.ship) items.push({k:'ship', label:'邮轮：' + state.ship});
+    if (state.zone) items.push({k:'zone', label:'航线：' + state.zone});
+    if (state.durBand) items.push({k:'durBand', label:'天数：' + state.durBand});
+    if (state.season) items.push({k:'season', label:'季节：' + state.season});
     var kw = q.value.trim();
     if (kw) items.push({k:'q', label:'关键词：' + kw});
     if (!items.length){ bar.innerHTML=''; return; }
@@ -522,10 +535,11 @@
     var html = '<a href="catalog.html">全球</a>';
     if (state.continent) html += '<span class="sep">/</span><a href="catalog.html?continent=' + encodeURIComponent(state.continent) + '">' + JW.esc(state.continent) + '</a>';
     if (state.country) html += '<span class="sep">/</span><span>' + JW.esc(state.country) + '</span>';
+    if (state.city) html += '<span class="sep">/</span><span>' + JW.esc(state.city) + '</span>';
     crumb.innerHTML = html;
   }
 
-  function apply(){ renderContHero(); syncActive(); syncGeoVisibility(); renderActiveBar(); renderCrumb(); render(filtered()); }
+  function apply(){ renderContHero(); syncActive(); syncGeoVisibility(); renderAntRows(); renderActiveBar(); renderCrumb(); render(filtered()); }
 
   q.addEventListener('input', apply);
   apply();
