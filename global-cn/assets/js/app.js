@@ -39,7 +39,8 @@
     { key: 'island',  label: '邮轮海岛',   desc: '海岛、海滨与邮轮航线体验。', orange: true },
     { key: 'food',    label: '美食文化',   desc: '当地料理、市集与饮食文化体验。', orange: true },
     { key: 'business',label: '会展商务顺访', desc: '参展参会间隙的景点、用车与商务接待。', orange: false },
-    { key: 'univ',    label: '校队交流参访', desc: '院校校园拜访、交流与赛事城市顺访。', orange: false }
+    { key: 'univ',    label: '校队交流参访', desc: '院校校园拜访、交流与赛事城市顺访。', orange: false },
+    { key: 'senior',  label: '长者慢游',     desc: '节奏舒缓、行程从容，适合中老年与银发家庭结伴出行。', orange: false }
   ];
 
   var THEME_KW = {
@@ -61,6 +62,7 @@
     switch (key) {
       case 'family':   return (p.tags && p.tags.age) === 'family';
       case 'couple':   return (p.tags && p.tags.age) === 'couple';
+      case 'senior':   return (p.tags && p.tags.age) === 'senior';
       case 'business':return (p.tags && p.tags.age) === 'business' || p.cat === 'corp';
       case 'univ':     return p.cat === 'univ';
       case 'polar':    return p.continent === '南极';
@@ -175,7 +177,9 @@
     var mediaInner = p.img
       ? '<img src="' + esc(p.img) + '" alt="' + esc(p.name) + '" loading="lazy">'
       : '<span class="media-icon">' + catIcon(p.cat) + '</span>';
-    var place = [p.country, p.city].filter(Boolean).join(' · ');
+    var place = (p.cat === 'cruise' && p.op)
+      ? [p.op, p.ship].filter(Boolean).join(' · ')
+      : [p.country, p.city].filter(Boolean).join(' · ');
     return '<article class="card prod" data-id="' + esc(p.id) + '">' +
       '<a class="media ph--' + p.cat + (p.img ? ' has-img' : '') + '" href="product.html?id=' + esc(p.id) + '">' +
         mediaInner +
