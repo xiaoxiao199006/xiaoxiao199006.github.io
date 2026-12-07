@@ -31,9 +31,9 @@
 
 <header class="hero hero--sm" id="global-hero">
   <div class="wrap">
-    <span class="kicker">目的地清单 · 洲 → 国家 → 产品</span>
-    <h1>先选大洲和国家，再挑对应产品</h1>
-    <p class="lead" style="margin-top:14px;">进入某个大洲后，该洲所有国家会全部铺开；点选国家即可查看当地的用车、酒店、景点项目、企业与院校参访等产品，收藏后再到搭建器里组合成自己的行程。</p>
+    <span class="kicker">全球目的地产品库</span>
+    <h1>按目的地浏览全球定制行程</h1>
+    <p class="lead" style="margin-top:14px;">选择大洲进入当地产品清单，用车、酒店、景点项目、参访与邮轮航线均可按需组合；收藏喜欢的产品，再由管家对接行程与报价。</p>
   </div>
 </header>
 
@@ -178,7 +178,7 @@
     '欧洲':   ['assets/images/commons/europe/eu02.jpg','assets/images/commons/europe/eu03.jpg','assets/images/commons/europe/eu01.jpg'],
     '非洲':   ['assets/images/commons/africa/af01.jpg'],
     '大洋洲': ['assets/images/commons/oceania/oc05.jpg','assets/images/commons/oceania/oc02.jpg','assets/images/commons/oceania/oc04.jpg'],
-    '南极':   ['assets/images/commons/antarctica/an02.jpg']
+    '南极':   ['assets/images/commons/antarctica/an02.jpg','assets/images/commons/antarctica/an03.jpg','assets/images/commons/antarctica/an04.jpg','assets/images/commons/antarctica/an05.jpg','assets/images/commons/antarctica/an06.jpg','assets/images/commons/antarctica/an07.jpg']
   };
   var CONT_LEAD = {
     '北美':   '西海岸都市、名校与企业园区，衔接加勒比海岸与海岛慢旅。',
@@ -208,6 +208,16 @@
     [['theme', state.theme], ['continent', state.continent], ['country', state.country], ['city', state.city], ['cat', state.cat], ['age', state.age]].forEach(function(p){
       if (p[1]) { var g = fgroupByKey(p[0]); if (g) g.classList.add('open'); }
     });
+  }
+  /* 已选定大洲后，大洲/国家/城市层级筛选不再展示，避免在洲页面重复层层选择 */
+  function syncGeoVisibility(){
+    ['continent', 'country', 'city'].forEach(function(k){
+      var g = fgroupByKey(k); if (!g) return;
+      var hide = state.continent ? true : (k !== 'continent');
+      g.style.display = hide ? 'none' : '';
+    });
+    var step = document.querySelector('.step-guide');
+    if (step) step.style.display = state.continent ? 'none' : '';
   }
   Array.prototype.forEach.call(document.querySelectorAll('.fgroup-head'), function(head){
     head.addEventListener('click', function(){ head.closest('.fgroup').classList.toggle('open'); });
@@ -254,10 +264,8 @@
   }
 
   function isOrg(p){ return p.cat === 'corp' || p.cat === 'univ'; }
-  /* 七大洲独立；南美与南极同属一个旅行区域，互相打通 */
-  var LINKED = { '南美':['南美','南极'], '南极':['南极','南美'] };
-  function contScope(c){ return LINKED[c] || [c]; }
-  function inScope(p){ return !state.continent || contScope(state.continent).indexOf(p.continent) >= 0; }
+  /* 主列表严格按本洲过滤，不跨洲混入；南极与南美仅在详情页相关推荐层互通 */
+  function inScope(p){ return !state.continent || p.continent === state.continent; }
   function countryPool(){
     return ALL.filter(inScope);
   }
@@ -517,7 +525,7 @@
     crumb.innerHTML = html;
   }
 
-  function apply(){ syncActive(); renderActiveBar(); renderCrumb(); render(filtered()); }
+  function apply(){ renderContHero(); syncActive(); syncGeoVisibility(); renderActiveBar(); renderCrumb(); render(filtered()); }
 
   q.addEventListener('input', apply);
   apply();
