@@ -214,6 +214,22 @@
     return imgs.slice(0, 6);
   }
 
+  /* ---------- 内核短名：仅取数据中逐条拟定的 short 字段；未补前沿用原名 ---------- */
+  function shortTitle(p) {
+    return p.short ? p.short : p.name;
+  }
+
+  /* ---------- 内核导语：剥掉开头与标题重复的“原名，天数 · 班期。”前缀 ---------- */
+  function leadDesc(p) {
+    var d = String(p.desc == null ? '' : p.desc);
+    var nm = String(p.name == null ? '' : p.name);
+    if (nm && d.indexOf(nm) === 0) {
+      var dot = d.indexOf('。');
+      if (dot > -1) d = d.slice(dot + 1).trim();
+    }
+    return d;
+  }
+
   /* ---------- 核心卖点（规则化本土化，后续可按条目细化） ---------- */
   function highlights(p) {
     var out = [];
@@ -409,6 +425,7 @@
     conflictOnDay: conflictOnDay, planSummary: planSummary,
     cardHTML: cardHTML, renderCards: renderCards, priceHTML: priceHTML, fmtCny: fmtCny,
     galleryImages: galleryImages, highlights: highlights, prepInfo: prepInfo, shareLinks: shareLinks,
+    shortTitle: shortTitle, leadDesc: leadDesc,
     starsHTML: starsHTML, metaHTML: metaHTML, catIcon: catIcon, updateFavBadge: updateFavBadge,
     PRICE_APPROVED: PRICE_APPROVED, REVIEWS_APPROVED: REVIEWS_APPROVED
   };
