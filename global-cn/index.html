@@ -40,6 +40,11 @@
         <a class="btn btn--navy" href="catalog.html">浏览全部产品</a>
         <a class="btn btn--line" href="inquiry.html">咨询管家生成定制路书</a>
       </div>
+      <div class="mc-quick">
+        <a class="mc-quick-item" href="catalog.html"><b>探索全球目的地</b><span>按大洲、国家与城市挑选线路</span></a>
+        <a class="mc-quick-item" href="catalog.html?cat=sight"><b>发现特色体验</b><span>自然、人文、美食与极地项目</span></a>
+        <a class="mc-quick-item" href="catalog.html?cat=service"><b>寻找当地服务</b><span>用车、住宿、地陪翻译与加项</span></a>
+      </div>
       <div class="mc-index" id="mc-index"></div>
     </div>
     <figure class="mc-photo" id="mc-slider">
@@ -72,6 +77,18 @@
   </div>
 </section>
 
+<!-- ③ 热门体验专题 -->
+<section class="section section--soft" id="themes">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">按兴趣挑线路</div>
+      <h2>热门体验专题</h2>
+      <p>从极地探险到城市人文，选一个感兴趣的方向，直接查看对应项目。</p>
+    </div>
+    <div class="cat-row" id="theme-row"></div>
+  </div>
+</section>
+
 <!-- ③ 定制服务内容与流程 -->
 <section class="section section--soft" id="service-flow">
   <div class="wrap">
@@ -100,10 +117,23 @@
 <section class="section section--soft">
   <div class="wrap">
     <div class="sec-head center">
-      <div class="kicker">下单前讲清楚的事</div>
+      <div class="kicker">预订前讲清楚的事</div>
       <h2>不打包虚高，包含什么逐项写明</h2>
     </div>
     <div class="trust-row" id="trust-row"></div>
+  </div>
+</section>
+
+<!-- ⑥ 找不到产品 → 定制需求入口 -->
+<section class="section">
+  <div class="wrap">
+    <div class="panel ask-panel">
+      <div>
+        <h3>清单里没找到想要的？</h3>
+        <p>告诉我们出行日期、目的地与具体需求——场地、向导、用车、商务与院校参访等各类资源，均可全球代找对接。</p>
+      </div>
+      <a class="btn btn--gold" href="inquiry.html">提交定制需求</a>
+    </div>
   </div>
 </section>
 
@@ -112,7 +142,7 @@
     <div class="cols">
       <div>
         <h4>经纬易行 · 全球出境定制</h4>
-        <p>长沙经纬易行科技有限公司<br>行程规划与预订对接服务（非旅行社资质）。</p>
+        <p>长沙经纬易行科技有限公司<br>行程规划咨询与资源预订对接服务，非旅行社组团业务。</p>
       </div>
       <div>
         <h4>页面导航</h4>
@@ -126,7 +156,7 @@
         邮箱：wil@jingweiyixing.com
       </div>
     </div>
-    <div class="bottom">© 2026 长沙经纬易行科技有限公司 · 本站为演示站点，所列产品与价格均为占位样例；最终产品、资源与报价以咨询确认为准。</div>
+    <div class="bottom">© 2026 长沙经纬易行科技有限公司 · 所列线路与价格为参考展示，最终资源、舱位与报价以预订前确认为准。</div>
   </div>
 </footer>
 
@@ -245,9 +275,25 @@
       '<h3>' + JW.esc(s.name) + '</h3><p>' + JW.esc(s.desc) + '</p></a>';
   }).join('');
 
+  /* ===== 热门体验专题 ===== */
+  var THEME_HOME = [
+    { href:'catalog.html?theme=polar', icon:'cruise', name:'极地探险', desc:'南极半岛、极地邮轮与冰原探险项目。' },
+    { href:'catalog.html?theme=nature', icon:'attraction', name:'自然野奢', desc:'雨林、火山、峡湾、冰川与旷野风光。' },
+    { href:'catalog.html?theme=city', icon:'attraction', name:'城市人文', desc:'古城、街区、博物馆与地标漫步。' },
+    { href:'catalog.html?theme=food', icon:'other', name:'美食文化', desc:'当地料理、市集与饮食文化体验。' },
+    { href:'catalog.html?cat=transport', icon:'car', name:'私人观光交通', desc:'专车接送与包车，按人数与行程安排。' },
+    { href:'catalog.html?theme=univ', icon:'univ', name:'院校参访', desc:'知名大学校园拜访与交流顺访。' }
+  ];
+  var thRow = document.getElementById('theme-row');
+  if (thRow) thRow.innerHTML = THEME_HOME.map(function(s){
+    return '<a class="cat-card reveal" href="' + JW.esc(s.href) + '">' +
+      '<span class="ic">' + JW.catIcon(s.icon) + '</span>' +
+      '<h3>' + JW.esc(s.name) + '</h3><p>' + JW.esc(s.desc) + '</p></a>';
+  }).join('');
+
   /* ===== 信任条 ===== */
   var TRUST = [
-    { t:'源头直采比价', d:'直接对接供应商逐项比价，不靠单一渠道报价。' },
+    { t:'多方供应商比价', d:'对接多家供应商逐项比价，不依赖单一渠道报价。' },
     { t:'包含/不含写明', d:'行程包含什么、不含什么，清单逐项列清楚。' },
     { t:'中文地陪可选', d:'中文向导、地陪按需安排，沟通无障碍。' },
     { t:'7×24 管家跟进', d:'行前行中随时联系，行程调整与预订对接在线跟进。' },
