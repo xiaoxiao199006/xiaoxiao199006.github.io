@@ -183,6 +183,46 @@
     return '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="' + m.icon + '"/></svg>';
   }
 
+  /* ---------- 第二层：产品类别分组（前端映射，不改产品数据结构） ---------- */
+  var CAT_GROUP = [
+    { key: 'sight',     label: '景点 · 体验', cats: ['attraction'] },
+    { key: 'transport', label: '交通 · 用车', cats: ['transfer', 'car'] },
+    { key: 'stay',      label: '住宿',         cats: ['hotel'] },
+    { key: 'business',  label: '商旅 · 参访', cats: ['corp', 'univ'] },
+    { key: 'service',   label: '当地服务',    cats: ['other'] },
+    { key: 'cruise',    label: '邮轮',        cats: ['cruise'] }
+  ];
+  function catGroupKey(p) {
+    for (var i = 0; i < CAT_GROUP.length; i++) {
+      if (CAT_GROUP[i].cats.indexOf(p.cat) > -1) return CAT_GROUP[i].key;
+    }
+    return 'service';
+  }
+
+  /* ---------- 第三层：条件筛选（家庭 / 全天 / 半日由字段判定；中文 / 私人按描述与包含项关键词匹配） ---------- */
+  var COND_KW = {
+    chinese: ['中文', '向导', '地陪', '导游', '翻译', '陪同'],
+    private: ['私人', '专车', '专属', '定制', '包车']
+  };
+  var COND_LIST = [
+    { key: 'family',  label: '家庭适用' },
+    { key: 'allday',  label: '全天游' },
+    { key: 'halfday', label: '半日游' },
+    { key: 'chinese', label: '中文服务' },
+    { key: 'private', label: '私人服务' }
+  ];
+  function condMatch(p, key) {
+    var t = p.tags || {};
+    if (key === 'family') return t.age === 'family';
+    if (key === 'allday') return t.slot === 'allday';
+    if (key === 'halfday') return ['morning', 'afternoon', 'evening'].indexOf(t.slot) > -1;
+    if (key === 'chinese' || key === 'private') {
+      var hay = [p.name, p.desc].concat(p.included || []).join(' ');
+      return COND_KW[key].some(function (k) { return hay.indexOf(k) > -1; });
+    }
+    return false;
+  }
+
   /* ---------- 图集：按大洲本地素材池派生多图（后续 AI 生图替换 p.gallery） ---------- */
   var IMG_POOL = {
     '南极': ['assets/images/commons/antarctica/an02.jpg','assets/images/commons/antarctica/an03.jpg','assets/images/commons/antarctica/an04.jpg','assets/images/commons/antarctica/an05.jpg','assets/images/commons/antarctica/an06.jpg','assets/images/commons/antarctica/an07.jpg','assets/images/commons/antarctica/an08.jpg'],
@@ -491,7 +531,7 @@
   function standardNotes(p) {
     var n = [];
     if (p.cat === 'cruise') {
-      n.push('单人房附加费、儿童登船年龄限制及舱位余位，以下单时确认结果为准。');
+      n.push('单人房附加费、儿童登船年龄限制及舱位余位，以预订前确认结果为准。');
       n.push('报价未含国际往返机票、港务税、船上小费与旅行保险。');
       n.push('极地天气与海况可能影响登陆安排，行程顺序以船上探险队长现场安排为准。');
     } else if (p.cat === 'transfer' || p.cat === 'car') {
@@ -530,6 +570,9 @@
     var place = (p.cat === 'cruise' && p.op)
       ? [p.op, p.ship].filter(Boolean).join(' · ')
       : [p.country, p.city].filter(Boolean).join(' · ');
+    var hl = highlights(p);
+    var sell = hl[0] ? (hl[0].length > 40 ? hl[0].slice(0, 40) + '…' : hl[0]) : '';
+    var sellHTML = sell ? '<p class="card-sell">' + esc(sell) + '</p>' : '';
     return '<article class="card prod" data-id="' + esc(p.id) + '">' +
       '<a class="media ph--' + p.cat + (cover ? ' has-img' : '') + '" href="product.html?id=' + esc(p.id) + '">' +
         mediaInner +
@@ -537,10 +580,11 @@
         '<span class="media-cat">' + esc((CAT[p.cat] || CAT.other).label) + '</span>' +
       '</a>' +
       '<div class="body">' +
-        '<div class="row-top">' + showStars + badge + '</div>' +
+        '<div class="row-top">' + showStars + badge + '<span class="card-id">' + esc(p.id) + '</span></div>' +
         '<h3><a href="product.html?id=' + esc(p.id) + '">' + esc(p.name) + '</a></h3>' +
         '<div class="card-place">' + esc(place) + '</div>' +
         metaHTML(p) +
+        sellHTML +
         '<p class="desc">' + esc(p.desc.length > 92 ? p.desc.slice(0, 92) + '…' : p.desc) + '</p>' +
         priceHTML(p) +
         '<div class="card-actions">' +
@@ -593,7 +637,7 @@
       lines.push(d.date ? d.date : '第 ' + (di + 1) + ' 天');
       d.items.forEach(function (it) {
         var prod = byId(it.id);
-        if (prod) { lines.push('  · [' + (SLOT[prod.tags.slot] || prod.tags.slot) + '] ' + prod.name + ' — ' + prod.city); booked++; }
+        if (prod) { lines.push('  · [' + (SLOT[prod.tags.slot] || prod.tags.slot) + '] [' + prod.id + '] ' + prod.name + ' — ' + prod.city); booked++; }
       });
     });
     if ((p.hotels || []).length) {
@@ -601,7 +645,7 @@
       lines.push('酒店：');
       p.hotels.forEach(function (h) {
         var prod = byId(h.id);
-        if (prod) lines.push('  · ' + prod.name + ' — ' + (h.night ? '晚入住 ' + h.night : '晚入住日期待定'));
+        if (prod) lines.push('  · [' + prod.id + '] ' + prod.name + ' — ' + (h.night ? '晚入住 ' + h.night : '晚入住日期待定'));
       });
     }
     if (!booked && !(p.hotels || []).length) lines.push('（暂未添加产品。）');
@@ -657,6 +701,7 @@
   /* ---------- 对外暴露 ---------- */
   window.JW = {
     CAT: CAT, AGE: AGE, SLOT: SLOT, CONTACT: CONTACT, THEMES: THEMES,
+    CAT_GROUP: CAT_GROUP, catGroupKey: catGroupKey, COND_LIST: COND_LIST, condMatch: condMatch,
     matchTheme: matchTheme,
     byId: byId, esc: esc, getFavs: getFavs, isFav: isFav, toggleFav: toggleFav,
     getPlan: getPlan, savePlan: savePlan, defaultPlan: defaultPlan,
