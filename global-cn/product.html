@@ -44,12 +44,14 @@
   </div>
 </section>
 
+<div class="p-cta-bar" id="p-cta-bar" hidden></div>
+
 <footer class="footer">
   <div class="wrap">
     <div class="cols">
       <div>
         <h4>经纬易行 · 全球行程定制</h4>
-        <p>长沙经纬易行科技有限公司<br>行程规划与预订对接服务（非旅行社资质）。</p>
+        <p>长沙经纬易行科技有限公司<br>行程规划咨询与资源预订对接服务，非旅行社组团业务。</p>
       </div>
       <div>
         <h4>页面导航</h4>
@@ -63,7 +65,7 @@
         邮箱：wil@jingweiyixing.com
       </div>
     </div>
-    <div class="bottom">© 2026 长沙经纬易行科技有限公司 · 本站为演示站点，所列产品与价格均为占位样例；最终产品、资源与报价以咨询确认为准。</div>
+    <div class="bottom">© 2026 长沙经纬易行科技有限公司 · 所列线路与价格为参考展示，最终资源、舱位与报价以预订前确认为准。</div>
   </div>
 </footer>
 
@@ -132,10 +134,14 @@
   var hl = JW.highlights(p);
   var hlHTML = '<ul class="hl-list">' + hl.map(function(h){ return '<li>' + JW.esc(h) + '</li>'; }).join('') + '</ul>';
 
-  /* 行程流程：优先已有 itinerary；其余品类按场景分段（JW.itinerary） */
+  /* 行程流程：优先已有 itinerary；其余品类按场景分段（JW.itinerary）；超过 5 段默认折叠 */
   var steps = JW.itinerary(p);
+  var foldable = steps.length > 5;
   var itinHTML = steps.length
-    ? '<div class="panel itin-panel"><h3>行程流程</h3><ol class="tl">' + steps.map(function(s){ return '<li><span class="tl-phase">' + JW.esc(s.phase) + '</span><span class="tl-text">' + JW.esc(s.text) + '</span></li>'; }).join('') + '</ol></div>'
+    ? '<div class="panel itin-panel' + (foldable ? ' collapsible' : '') + '"><h3>行程流程</h3>' +
+      '<ol class="tl' + (foldable ? ' tl--folded' : '') + '">' + steps.map(function(s){ return '<li><span class="tl-phase">' + JW.esc(s.phase) + '</span><span class="tl-text">' + JW.esc(s.text) + '</span></li>'; }).join('') + '</ol>' +
+      (foldable ? '<button type="button" class="fold-toggle" data-fold>展开全部 ' + steps.length + ' 段行程</button>' : '') +
+      '</div>'
     : '';
 
   /* 行前准备 */
@@ -173,6 +179,7 @@
     '<div class="detail">' +
       '<div class="p-head">' +
         '<span class="p-kicker">' + kickerHTML + '</span>' +
+        '<span class="p-id">编号 ' + JW.esc(p.id) + '</span>' +
         '<h1>' + JW.esc(short) + '</h1>' +
         subHTML +
         (p.cat === 'cruise' && p.op ? '<div class="op-line">' + JW.esc(p.op) + (p.ship ? ' · ' + JW.esc(p.ship) : '') + '</div>' : '') +
@@ -215,6 +222,15 @@
     '</ul></div>' : '') +
     reviewsHTML;
 
+  /* 移动端底部固定咨询栏：自动带编号、名称与目的地 */
+  var ctaBar = document.getElementById('p-cta-bar');
+  if (ctaBar){
+    var ctaDest = [p.country, p.city].filter(Boolean).join(' · ');
+    ctaBar.innerHTML = '<div class="p-cta-info"><b>' + JW.esc(p.name) + '</b><span>' + JW.esc(p.id) + (ctaDest ? ' · ' + JW.esc(ctaDest) : '') + '</span></div>' +
+      '<a class="btn btn--gold p-cta-btn" href="inquiry.html?id=' + JW.esc(p.id) + '">咨询管家</a>';
+    ctaBar.hidden = false;
+  }
+
   /* 图集轮播初始化 */
   var dg = document.getElementById('detail-hero-box');
   if (dg && imgs.length > 1) {
@@ -243,6 +259,16 @@
 
   /* 分享动作 */
   root.addEventListener('click', function(e){
+    var foldBtn = e.target.closest('[data-fold]');
+    if (foldBtn){
+      var panel = foldBtn.closest('.itin-panel');
+      var ol = panel && panel.querySelector('.tl');
+      if (ol){
+        var folded = ol.classList.toggle('tl--folded');
+        foldBtn.textContent = folded ? '展开全部 ' + steps.length + ' 段行程' : '收起行程';
+      }
+      return;
+    }
     var btn = e.target.closest('[data-share]');
     if (!btn) return;
     var kind = btn.getAttribute('data-share');
@@ -266,12 +292,17 @@
     }
   });
 
-  /* 相关推荐：同区优先打分，同档内随机打乱，横向滚动展示 6 条 */
+  /* 相关推荐：同目的地优先，跨类型混合（景点+用车+服务搭配），同地不足放宽到同区/同洲；组内随机，横向 6 条 */
   var CROSS_OK = { '南极': '南美', '南美': '南极' };
   function sameZone(a, b){ return a === b || CROSS_OK[a] === b; }
   var scored = P.filter(function(x){ return x.id !== p.id; })
     .map(function(x){
-      var score = (x.continent === p.continent ? 1 : 0) + (x.region === p.region ? 2 : 0) + (x.tags.age === p.tags.age ? 1 : 0) + (x.cat === p.cat ? 1 : 0);
+      var score = 0;
+      if (x.city && p.city && x.city === p.city) score += 4;
+      if (x.region === p.region) score += 2;
+      if (x.continent === p.continent) score += 1;
+      if (x.tags.age === p.tags.age) score += 1;
+      if (x.cat !== p.cat) score += 1;
       return { x: x, score: score };
     })
     .filter(function(r){ return sameZone(p.continent, r.x.continent) && r.score > 0; });
@@ -289,6 +320,13 @@
   Object.keys(groups).sort(function(a,b){ return b - a; }).forEach(function(k){
     rels = rels.concat(groups[k]);
   });
+  /* 同地/同区不足 6 条时，放宽到同洲（含南美—南极互通）随机补齐 */
+  if (rels.length < 6){
+    var rest = P.filter(function(x){
+      return x.id !== p.id && rels.indexOf(x) < 0 && sameZone(p.continent, x.continent);
+    }).sort(function(){ return Math.random() - 0.5; });
+    rels = rels.concat(rest);
+  }
   rels = rels.slice(0, 6);
   JW.renderCards(rel, rels, '');
 })();
