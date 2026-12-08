@@ -83,7 +83,7 @@
         <label for="f-msg">行程或需求说明</label>
         <textarea id="f-msg" placeholder="可粘贴行程摘要、收藏的产品、兴趣偏好、预算区间及特殊需求。"></textarea>
       </div>
-      <p class="hint" style="margin-top:10px;">本站为演示站点，表单不会发送到后台。提交后请复制您的信息，通过上方微信、WhatsApp 或邮箱联系我们，管家将回复定制报价。</p>
+      <p class="hint" style="margin-top:10px;">表单不直连后台。提交后请复制您的信息，通过上方微信、WhatsApp 或邮箱联系我们，管家将回复定制报价。</p>
       <button class="btn btn--gold" type="submit">整理我的询价</button>
       <div class="msg" id="form-msg"></div>
     </form>
@@ -95,7 +95,7 @@
     <div class="cols">
       <div>
         <h4>经纬易行 · 全球行程定制</h4>
-        <p>长沙经纬易行科技有限公司<br>行程规划与预订对接服务（非旅行社资质）。</p>
+        <p>长沙经纬易行科技有限公司<br>行程规划咨询与资源预订对接服务，非旅行社组团业务。</p>
       </div>
       <div>
         <h4>页面导航</h4>
@@ -109,7 +109,7 @@
         邮箱：wil@jingweiyixing.com
       </div>
     </div>
-    <div class="bottom">© 2026 长沙经纬易行科技有限公司 · 本站为演示站点，所列产品与价格均为占位样例；最终产品、资源与报价以咨询确认为准。</div>
+    <div class="bottom">© 2026 长沙经纬易行科技有限公司 · 所列线路与价格为参考展示，最终资源、舱位与报价以预订前确认为准。</div>
   </div>
 </footer>
 
@@ -130,7 +130,8 @@
   if (pid) {
     var p = JW.byId(pid);
     if (p) {
-      msg.value += (msg.value ? '\n\n' : '') + '我想咨询：' + p.name + '（' + p.city + '）。 请为该项服务报价。';
+      var dest = [p.country, p.city].filter(Boolean).join(' · ');
+      msg.value += (msg.value ? '\n\n' : '') + '我想咨询：[' + p.id + '] ' + p.name + (dest ? '（' + dest + '）' : '') + '。 请为该项服务报价。';
     }
   }
 
