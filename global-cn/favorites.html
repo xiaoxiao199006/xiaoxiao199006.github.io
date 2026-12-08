@@ -81,7 +81,7 @@
       <a class="btn-share" id="m-wa" target="_blank" rel="noopener">WhatsApp 发送</a>
       <a class="btn-share" id="m-mail">邮件发送</a>
     </div>
-    <p class="modal-hint">本站为静态演示，发送通过您本机的 WhatsApp / 邮件 / 微信打开；清单含各项目直达链接，管家点开即可查看。</p>
+    <p class="modal-hint">清单通过您本机的 WhatsApp / 邮件 / 微信打开；含各项目直达链接，管家点开即可查看。</p>
   </div>
 </div>
 
@@ -90,7 +90,7 @@
     <div class="cols">
       <div>
         <h4>经纬易行 · 全球行程定制</h4>
-        <p>长沙经纬易行科技有限公司<br>行程规划与预订对接服务（非旅行社资质）。</p>
+        <p>长沙经纬易行科技有限公司<br>行程规划咨询与资源预订对接服务，非旅行社组团业务。</p>
       </div>
       <div>
         <h4>页面导航</h4>
@@ -104,7 +104,7 @@
         邮箱：wil@jingweiyixing.com
       </div>
     </div>
-    <div class="bottom">© 2026 长沙经纬易行科技有限公司 · 本站为演示站点，所列产品与价格均为占位样例；最终产品、资源与报价以咨询确认为准。</div>
+    <div class="bottom">© 2026 长沙经纬易行科技有限公司 · 所列线路与价格为参考展示，最终资源、舱位与报价以预订前确认为准。</div>
   </div>
 </footer>
 
@@ -162,7 +162,8 @@
   function buildText(items){
     var lines = ['你好，我在经纬易行收藏了以下项目，希望据此为我出具定制报价：'];
     items.forEach(function(p, i){
-      lines.push((i + 1) + '. [' + p.id + '] ' + p.name + ' — ' + absUrl(p.id));
+      var meta = [p.country, p.city].filter(Boolean).join(' · ');
+      lines.push((i + 1) + '. [' + p.id + '] ' + p.name + (meta ? '（' + meta + '）' : '') + ' — ' + absUrl(p.id));
     });
     var name = document.getElementById('m-name').value.trim();
     var contact = document.getElementById('m-contact').value.trim();
@@ -177,7 +178,8 @@
     var items = checkedItems();
     if (!items.length) return;
     modalList.innerHTML = items.map(function(p){
-      return '<div class="modal-item"><span class="fav-id">' + JW.esc(p.id) + '</span><span>' + JW.esc(p.name) + '</span></div>';
+      var meta = [p.country, p.city].filter(Boolean).join(' · ');
+      return '<div class="modal-item"><span class="fav-id">' + JW.esc(p.id) + '</span><span>' + JW.esc(p.name) + (meta ? '（' + JW.esc(meta) + '）' : '') + '</span></div>';
     }).join('');
     modal.hidden = false;
     refreshSendLinks();
