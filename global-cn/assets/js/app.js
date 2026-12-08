@@ -83,9 +83,9 @@
   var FAV_KEY = 'jwcn_favs';
   var PLAN_KEY = 'jwcn_plan';
 
-  /* 价格 / 评价展示审核开关：未完成来源、币种、适用条件、核实日期（评价为真实来源与使用依据）审核前，
-     前端不展示固定价格与客户评价；products.js 内原始 price / reviews 数据保留不删，审核通过后再按条目恢复。 */
-  var PRICE_APPROVED = false;
+  /* 价格 / 评价展示审核开关：价格已按供应商公开报价 ×1.30 ×7.05 折人民币录入并对外展示；
+     评价（外文真实评论）仍未完成来源与使用依据审核，前端暂不展示客户评价。 */
+  var PRICE_APPROVED = true;
   var REVIEWS_APPROVED = false;
 
   /* ---------- 存储 ---------- */
