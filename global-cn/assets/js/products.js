@@ -42144,7 +42144,7 @@ window.PRODUCTS = [
   {
     id: "US-76", name: "斯诺夸尔米瀑布半日瀑布徒步小团",
     city: "西雅图", region: "美国 · 西雅图", country: "美国", continent: "北美", cat: "attraction",
-    tags: { stars: 5, age: "adult", dur: "半日", slot: "morning" },
+    tags: { stars: 5, age: "young", dur: "半日", slot: "morning" },
     price: { fixed: 580, unit: "每人", range: "¥420–980 / 人" },
     desc: "小团半日徒步路线，沿瀑布周边步道穿行雨林与河谷，近距离观赏斯诺夸尔米瀑布水态与周边山林景观，向导讲解本地水文与植被。徒步段有上下坡与湿滑路段；行程含向导与列明步道，不含交通接驳、餐饮与小费。",
     included: ["向导徒步", "列明步道停留", "安全提示"],
@@ -42192,7 +42192,7 @@ window.PRODUCTS = [
   {
     id: "US-80", name: "西雅图咖啡文化步行导览",
     city: "西雅图", region: "美国 · 西雅图", country: "美国", continent: "北美", cat: "attraction",
-    tags: { stars: 5, age: "adult", dur: "约2小时", slot: "afternoon" },
+    tags: { stars: 5, age: "young", dur: "约2小时", slot: "afternoon" },
     price: { fixed: 680, unit: "每人", range: "¥520–1,180 / 人" },
     desc: "沿西雅图咖啡街区步行，探访本地咖啡馆与烘焙老店，向导讲解西岸咖啡起源、烘焙风味与街头咖啡文化。步行段结合街区停留；行程含导览与列明门店，杯中饮品、餐食与小费不含在内。",
     included: ["步行导览", "列明门店停留", "咖啡文化讲解"],
@@ -42252,7 +42252,7 @@ window.PRODUCTS = [
   {
     id: "US-85", name: "西雅图出海赏鲸与野生动物观赏之旅",
     city: "西雅图", region: "美国 · 西雅图", country: "美国", continent: "北美", cat: "attraction",
-    tags: { stars: 5, age: "adult", dur: "3至5小时", slot: "allday" },
+    tags: { stars: 5, age: "young", dur: "3至5小时", slot: "allday" },
     price: { fixed: 760, unit: "每人", range: "¥580–1,380 / 人" },
     desc: "从港口出海进入普吉特海湾及外海海域，追随居留型虎鲸与灰鲸等鲸类活动，同时观察海狮、海豹与海鸟，船上讲解海洋生态与鲸类习性。行程含船票与列明航线；海上餐饮、保暖装备租赁与小费不含在内。",
     included: ["赏鲸船票", "列明海域航线", "生态讲解"],
@@ -42324,7 +42324,7 @@ window.PRODUCTS = [
   {
     id: "US-91", name: "丹佛山麓山地小团",
     city: "丹佛", region: "美国 · 丹佛", country: "美国", continent: "北美", cat: "attraction",
-    tags: { stars: 5, age: "adult", dur: "约4小时", slot: "afternoon" },
+    tags: { stars: 5, age: "young", dur: "约4小时", slot: "afternoon" },
     price: { fixed: 580, unit: "每人", range: "¥420–980 / 人" },
     desc: "小团沿丹佛东郊山麓丘陵行驶，探访红岩剧场方向与山地观景台，俯瞰城市铺展到平原的视野，向导介绍山麓地质与户外文化。行程含陪同交通与列明停留；景点门票、餐饮与小费不含在内。",
     included: ["小团交通", "列明山麓停留", "山地讲解"],
@@ -42348,7 +42348,7 @@ window.PRODUCTS = [
   {
     id: "US-93", name: "丹佛市中心美食步行导览",
     city: "丹佛", region: "美国 · 丹佛", country: "美国", continent: "北美", cat: "attraction",
-    tags: { stars: 5, age: "adult", dur: "约3小时", slot: "afternoon" },
+    tags: { stars: 5, age: "couple", dur: "约3小时", slot: "afternoon" },
     price: { fixed: 680, unit: "每人", range: "¥520–1,180 / 人" },
     desc: "沿丹佛市中心餐饮街区步行，探访本地餐厅与特色食铺，向导介绍科罗拉多饮食文化、农场食材与街头美食脉络。步行段结合门店停留；行程含导览与列明餐点，额外酒水、餐费与小费按规则另计。",
     included: ["步行导览", "列明餐点停留", "饮食文化讲解"],
@@ -42372,7 +42372,7 @@ window.PRODUCTS = [
   {
     id: "US-95", name: "红岩剧场及山麓探索小团",
     city: "丹佛", region: "美国 · 丹佛", country: "美国", continent: "北美", cat: "attraction",
-    tags: { stars: 5, age: "adult", dur: "约4小时", slot: "afternoon" },
+    tags: { stars: 5, age: "young", dur: "约4小时", slot: "afternoon" },
     price: { fixed: 580, unit: "每人", range: "¥420–980 / 人" },
     desc: "小团探访红岩剧场天然红砂岩环形剧场，沿周边步道观察岩层纹理与山地植被，在观景台俯瞰丹佛城市方向，向导介绍剧场历史与落基山麓地质。行程含陪同交通与列明停留；剧场演出票、餐饮与小费不含在内。",
     included: ["小团交通", "列明剧场与步道停留", "地质讲解"],
@@ -42384,7 +42384,7 @@ window.PRODUCTS = [
   {
     id: "US-96", name: "RiNo 艺术区美食与精酿步行",
     city: "丹佛", region: "美国 · 丹佛", country: "美国", continent: "北美", cat: "attraction",
-    tags: { stars: 5, age: "adult", dur: "约3小时", slot: "afternoon" },
+    tags: { stars: 5, age: "couple", dur: "约3小时", slot: "afternoon" },
     price: { fixed: 680, unit: "每人", range: "¥520–1,180 / 人" },
     desc: "穿行里诺艺术区的涂鸦墙、旧厂房改造空间与本地精酿酒馆，向导讲解丹佛当代艺术、街区再生与啤酒文化。步行段结合门店停留；行程含导览与列明餐酒，额外消费、餐费与小费按规则另计。",
     included: ["步行导览", "列明艺术区与酒馆停留", "街区文化讲解"],
@@ -42420,7 +42420,7 @@ window.PRODUCTS = [
   {
     id: "US-99", name: "丹佛市中心鬼故事主题步行团",
     city: "丹佛", region: "美国 · 丹佛", country: "美国", continent: "北美", cat: "attraction",
-    tags: { stars: 5, age: "adult", dur: "约2小时30分钟", slot: "evening" },
+    tags: { stars: 5, age: "couple", dur: "约2小时30分钟", slot: "evening" },
     price: { fixed: 580, unit: "每人", range: "¥420–980 / 人" },
     desc: "入夜后沿市中心历史街区步行，向导讲述丹佛西部传说、旧旅馆与街区轶闻，串联几处知名老建筑故事点位。步行段以听讲解为主；行程含导览与列明停留，酒吧消费、门票与小费不含在内。",
     included: ["主题步行导览", "列明历史点位", "故事讲解"],
@@ -42444,7 +42444,7 @@ window.PRODUCTS = [
   {
     id: "US-101", name: "科罗拉多落基山向导徒步",
     city: "丹佛", region: "美国 · 丹佛", country: "美国", continent: "北美", cat: "attraction",
-    tags: { stars: 5, age: "adult", dur: "约4小时", slot: "allday" },
+    tags: { stars: 5, age: "young", dur: "约4小时", slot: "allday" },
     price: { fixed: 680, unit: "每人", range: "¥520–1,180 / 人" },
     desc: "由持证向导带领进入落基山郊野步道，沿林线以下路径穿越松林与溪流，远眺蓝天顶山方向山体，途中讲解高山植物、地貌与户外安全要点。行程含向导与列明步道；交通接驳、登山装备租赁与小费不含在内。",
     included: ["向导徒步", "列明步道停留", "安全与生态讲解"],
@@ -42468,7 +42468,7 @@ window.PRODUCTS = [
   {
     id: "US-103", name: "红岩公园 · 大陆分水岭 · 布雷肯里奇长线一日游",
     city: "丹佛", region: "美国 · 丹佛", country: "美国", continent: "北美", cat: "attraction",
-    tags: { stars: 5, age: "adult", dur: "约8小时", slot: "allday" },
+    tags: { stars: 5, age: "young", dur: "约8小时", slot: "allday" },
     price: { fixed: 760, unit: "每人", range: "¥580–1,380 / 人" },
     desc: "长线团由丹佛翻越落基山脊，经红岩公园与大陆分水岭垭口，抵达高山小镇布雷肯里奇漫步主街与河畔步道，向导讲解分水岭水系、矿业历史与山地度假文化。行程含往返交通与列明停留；镇上餐饮、门票与小费不含在内。",
     included: ["往返交通", "列明垭口与小镇停留", "向导讲解"],
@@ -42480,7 +42480,7 @@ window.PRODUCTS = [
   {
     id: "US-104", name: "落基山国家公园徒步探险",
     city: "丹佛", region: "美国 · 丹佛", country: "美国", continent: "北美", cat: "attraction",
-    tags: { stars: 5, age: "adult", dur: "约8小时", slot: "allday" },
+    tags: { stars: 5, age: "young", dur: "约8小时", slot: "allday" },
     price: { fixed: 820, unit: "每人", range: "¥620–1,480 / 人" },
     desc: "全日徒步探险进入落基山国家公园纵深路径，穿过松林、河谷与高山草甸，在湖畔与岩架观景段停留，向导带队识别野生动物痕迹并讲解山地生态。行程含向导与列明步道；交通接驳、登山装备、路餐与小费不含在内。",
     included: ["全日向导徒步", "列明纵深步道", "生态与安全讲解"],
@@ -42516,7 +42516,7 @@ window.PRODUCTS = [
   {
     id: "US-107", name: "BEYOND 激光光影秀与冥想体验",
     city: "丹佛", region: "美国 · 丹佛", country: "美国", continent: "北美", cat: "attraction",
-    tags: { stars: 5, age: "adult", dur: "约1小时", slot: "evening" },
+    tags: { stars: 5, age: "couple", dur: "约1小时", slot: "evening" },
     price: { fixed: 480, unit: "每人", range: "¥360–760 / 人" },
     desc: "室内沉浸式空间内观看激光光影装置展演，并跟随引导进行短暂冥想放松，画面随音乐在墙面与地面延展，适合晚间休闲与感官体验。门票含展演与列明环节；饮品、纪念品与额外体验不含在内。",
     included: ["光影秀入场", "列明冥想引导环节"],
@@ -42528,7 +42528,7 @@ window.PRODUCTS = [
   {
     id: "US-108", name: "丹佛鸡尾酒与历史步行团",
     city: "丹佛", region: "美国 · 丹佛", country: "美国", continent: "北美", cat: "attraction",
-    tags: { stars: 5, age: "adult", dur: "约2小时", slot: "evening" },
+    tags: { stars: 5, age: "couple", dur: "约2小时", slot: "evening" },
     price: { nego: true, unit: "按需定制", range: "报价待详情页核对后补录" },
     desc: "傍晚沿市中心街区步行，探访本地鸡尾酒吧与老店，向导介绍丹佛禁酒令时代、西部酒吧文化与经典调酒脉络。步行段结合门店停留；行程含导览与列明酒饮，额外酒水、餐费与小费按规则另计。",
     included: ["步行导览", "列明酒吧停留", "酒文化讲解"],
@@ -42552,7 +42552,7 @@ window.PRODUCTS = [
   {
     id: "US-110", name: "马塔努斯卡冰川徒步一日游",
     city: "安克雷奇", region: "美国 · 安克雷奇", country: "美国", continent: "北美", cat: "attraction",
-    tags: { stars: 5, age: "adult", dur: "全日", slot: "allday" },
+    tags: { stars: 5, age: "young", dur: "全日", slot: "allday" },
     price: { fixed: 820, unit: "每人", range: "¥620–1,480 / 人" },
     desc: "安克雷奇出发驱车前往马塔努斯卡河谷，由向导带队踏上蓝白冰川表面，穿越冰洞、冰裂与融水河段，观察冰川纹理与冰蚀地貌，途中讲解阿拉斯加冰川形成与退缩现状。行程含往返交通、冰川向导与列明徒步；冰爪等装备租赁、路餐与小费不含在内。",
     included: ["往返交通", "冰川向导徒步", "列明冰面停留", "安全提示"],
