@@ -40785,6 +40785,43 @@ window.PRODUCTS = [
     guide: { "location": "乌斯怀亚 ↔ 藏湖 / 法尼亚诺湖线路。", "audience": "家庭与湖区观光客人。", "arrival": "市区接送出发，全日游览后返回乌斯怀亚。" },
     related: ["AR-34", "AR-99", "AQ-01"], standalone: false
   }
+,
+  {
+    id: "UY-01", name: "蒙得维的亚半日常规城市游",
+    city: "蒙得维的亚", region: "乌拉圭 · 蒙得维的亚", country: "乌拉圭", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "3.5小时", slot: "morning" },
+    price: { fixed: 230, unit: "每人", range: "" },
+    desc: "半日常规城市小团，串联蒙得维的亚老城区、独立广场、海港与滨海大道等地标，由英/西/葡三语向导介绍城市沿革与风土；含小团团费与向导，午餐、门票及小费以行程单为准。",
+    included: ["小团团费", "英/西/葡三语向导", "市区观光路线"],
+    excluded: ["午餐", "列明外门票", "小费"],
+    note: "半日游程含步行段，穿舒适鞋服；停靠点与顺序以当日确认单为准。",
+    guide: { "location": "蒙得维的亚市区环线。", "audience": "初次到访与城市观光客人。", "arrival": "酒店或约定点接送出发，半日游览后送返。" },
+    related: ["UY-02", "UY-03"], standalone: false
+  },
+  {
+    id: "UY-02", name: "蒙得维的亚邮轮客专线城市游",
+    city: "蒙得维的亚", region: "乌拉圭 · 蒙得维的亚", country: "乌拉圭", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "4至5小时", slot: "morning" },
+    price: { fixed: 570, unit: "每人", range: "" },
+    desc: "面向邮轮到港客人的共享城市游，串联蒙得维的亚老城、广场、海港与滨海景点，向导介绍城市历史与风情；含共享团费与向导，餐食、门票及小费以行程单为准。",
+    included: ["共享团费", "本地向导", "市区观光路线"],
+    excluded: ["餐食", "列明外门票", "小费"],
+    note: "班次配合邮轮到港时间；行程顺序与停靠点以当日确认单为准。",
+    guide: { "location": "蒙得维的亚市区环线（含邮轮港接驳）。", "audience": "邮轮到港与城市观光客人。", "arrival": "港口或酒店约定点集合，游程后送返。" },
+    related: ["UY-01", "UY-03"], standalone: false
+  },
+  {
+    id: "UY-03", name: "蒙得维的亚机场至酒店私人接送",
+    city: "蒙得维的亚", region: "乌拉圭 · 蒙得维的亚", country: "乌拉圭", continent: "南美", cat: "transfer",
+    tags: { stars: 5, age: "all", dur: "30分钟", slot: "flexible" },
+    price: { fixed: 270, unit: "每车", range: "" },
+    desc: "蒙得维的亚机场至市区酒店私人接送，专车送至下榻酒店，含车辆与驾驶安排；不含超时等候、行李额外费用及小费，以行程单为准。",
+    included: ["机场至酒店专车接送", "车辆与驾驶"],
+    excluded: ["超时等候费", "行李额外费用", "小费"],
+    note: "提供航班号以便衔接；车型与可载人数以确认单为准。",
+    guide: { "location": "蒙得维的亚机场 ↔ 市区酒店。", "audience": "抵达蒙得维的亚的散客与家庭。", "arrival": "机场接机后送至酒店，单程送达。" },
+    related: ["UY-01", "UY-02"], standalone: false
+  }
 ];
 
 
