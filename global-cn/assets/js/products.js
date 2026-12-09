@@ -41101,6 +41101,139 @@ window.PRODUCTS = [
     guide: { "location": "布拉格机场 T1/T2 ↔ Florenc 汽车站/中央汽车站。", "audience": "抵达或离开布拉格的散客。", "arrival": "凭电子票在有效班次直接上下车。" },
     related: ["CZ-02", "CZ-01", "CZ-03"], standalone: false
   }
+,
+  {
+    id: "GB-03", name: "巨石阵一日游（可选温莎/巴斯）",
+    city: "伦敦", region: "英国 · 伦敦", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "10–12小时", slot: "morning" },
+    price: { fixed: 740, unit: "每人", range: "" },
+    desc: "伦敦出发拼团一日游，前往索尔兹伯里平原上拥有 5,000 年历史的巨石阵；可选路线串联温莎城堡与巴斯罗马浴场，由中文、英文等多语言现场向导带队，大团 10–55 人，行程约 10–12 小时，自行前往市区集合点。",
+    included: ["往返拼团巴士", "多语言现场导游", "巨石阵门票", "巴斯罗马浴场门票", "车上现场解说"],
+    excluded: ["午餐", "小费", "列明外自费项目", "个人消费"],
+    note: "自行前往指定集合点；路线与停留时间以当日团队安排为准，天气退改保障见出票条款。",
+    guide: { "location": "伦敦格罗夫纳花园 50 号 Z6 站（SW1W 0DH）集合，乘车往返巨石阵一带。", "audience": "历史古迹与一日游客人。", "arrival": "按时到指定集合点集合，乘车往返游览后散团。" },
+    related: ["GB-10", "GB-12", "GB-04"], standalone: false
+  },
+  {
+    id: "GB-04", name: "威斯敏斯特与白金汉宫徒步",
+    city: "伦敦", region: "英国 · 伦敦", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "3小时", slot: "morning" },
+    price: { fixed: 260, unit: "每人", range: "" },
+    desc: "伦敦威斯敏斯特小团徒步，串联白金汉宫、议会广场、大本钟、威斯敏斯特教堂、圣詹姆斯公园、格林公园、特拉法加广场等 15 处以上地标；英文向导带队，小团 10–15 人，行程约 3 小时，部分日期可观卫兵换岗仪式。",
+    included: ["英文导游", "15+处城市地标徒步", "小团导览", "白金汉宫门票"],
+    excluded: ["小费", "饮品小吃", "列明外自费项目"],
+    note: "出发时间 10:00/13:00/15:00；换岗仪式仅特定日期举行，评论样本偏少，以当日安排为准。",
+    guide: { "location": "伦敦丽兹酒店（The Ritz London, W1J 9BR）外集合，近绿园站。", "audience": "城市观光散客。", "arrival": "提前 10 分钟到集合点，随向导步行游览后威斯敏斯特散团。" },
+    related: ["GB-11", "GB-03", "GB-09"], standalone: false
+  },
+  {
+    id: "GB-05", name: "希思罗机场快线列车票（往返帕丁顿）",
+    city: "伦敦", region: "英国 · 伦敦", country: "英国", continent: "欧洲", cat: "transfer",
+    tags: { stars: 5, age: "all", dur: "约15分钟", slot: "flexible" },
+    price: { fixed: 310, unit: "每人", range: "" },
+    desc: "希思罗机场快线列车票，往返希思罗机场 2/3/5 号航站楼与伦敦帕丁顿站，车程约 15 分钟，每 15 分钟一班；车厢配舒适座椅、免费 WiFi、充电插座，可选升级头等舱，凭电子凭证直接乘车。",
+    included: ["机场↔帕丁顿列车票", "免费WiFi", "充电插座", "舒适座椅"],
+    excluded: ["座位预订", "行李超件", "餐食", "市区接驳"],
+    note: "0–15 岁儿童免费；班次时刻以出票为准，4 号航站楼需换乘免费接驳。",
+    guide: { "location": "希思罗机场 2/3/5 号航站楼 ↔ 伦敦帕丁顿站。", "audience": "抵达或离开伦敦的航空散客。", "arrival": "凭电子凭证在有效班次直接上下车。" },
+    related: ["GB-09", "GB-03", "GB-13"], standalone: false
+  },
+  {
+    id: "GB-06", name: "伦敦景点通行证",
+    city: "伦敦", region: "英国 · 伦敦", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "60天内激活/90天有效", slot: "flexible" },
+    price: { fixed: 750, unit: "每人", range: "" },
+    desc: "伦敦景点通票，一张票任选 2–7 个热门活动，覆盖伦敦海洋生物水族馆、杜莎夫人蜡像馆、伦敦塔、伦敦桥体验、温莎城堡、圣保罗大教堂等 30 余处适用产品；订单确认后 60 天内激活，兑换后 90 天内有效，可按需加购巨石阵或温莎巴斯之旅。",
+    included: ["任选2–7个景点门票", "30+适用产品灵活组合", "有效期内按景点规则入场"],
+    excluded: ["加购活动", "列明外自费项目", "个人消费"],
+    note: "部分景点需提前预约时段；适用清单与开放时间以通票页面为准。",
+    guide: { "location": "伦敦市区各通票适用景点。", "audience": "多日游览与自由行客人。", "arrival": "先在 App 选活动并预约时段，凭电子凭证入场。" },
+    related: ["GB-13", "GB-07", "GB-09"], standalone: false
+  },
+  {
+    id: "GB-07", name: "华纳兄弟哈利波特影城门票",
+    city: "伦敦", region: "英国 · 伦敦", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "3–5小时", slot: "flexible" },
+    price: { fixed: 540, unit: "每人", range: "" },
+    desc: "伦敦华纳兄弟工作室之旅（Leavesden），走进《哈利波特》八部系列电影的真实拍摄场景，参观大厅、禁忌森林、9¾ 月台、斜角巷、芽菜教授温室与魔药学教室，可品尝奶油啤酒；建议游览 3–5 小时，凭门票按时段入场。",
+    included: ["影城入场门票", "全部常设场景参观", "9¾月台合影", "互动体验项目"],
+    excluded: ["奶油啤酒餐饮", "纪念品消费", "往返交通", "列明外自费项目"],
+    note: "建议时长 3–5 小时；入场时段与开放时间以影城公告为准。",
+    guide: { "location": "华纳兄弟伦敦摄影棚（Leavesden, Watford）。", "audience": "影迷与亲子家庭。", "arrival": "凭电子凭证在所选时段直接入场参观。" },
+    related: ["GB-06", "GB-13", "GB-08"], standalone: false
+  },
+  {
+    id: "GB-08", name: "大英博物馆中文讲解（含门票）",
+    city: "伦敦", region: "英国 · 伦敦", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "2–3小时", slot: "morning" },
+    price: { fixed: 210, unit: "每人", range: "" },
+    desc: "大英博物馆中文深度小团讲解，聚焦罗塞塔石碑、帕特农神庙等十大镇馆之宝，由中文讲师讲解文物背景与艺术价值；含博物馆入场门票，小团控制人数，行程约 2–3 小时，集合于馆内石狮子处。",
+    included: ["中文导游", "大英博物馆入场门票", "镇馆之宝深度讲解", "小团讲解"],
+    excluded: ["餐饮", "其他个人消费", "列明外自费项目"],
+    note: "出发时间 10:15/13:15；馆内部分展厅可能因布展临时调整。",
+    guide: { "location": "大英博物馆石狮子处（Great Russell St, WC1B 3DG）。", "audience": "历史文化与博物馆游客。", "arrival": "提前到集合点随中文讲师入馆，结束后原地散团。" },
+    related: ["GB-04", "GB-11", "GB-13"], standalone: false
+  },
+  {
+    id: "GB-09", name: "Big Bus 随上随下巴士",
+    city: "伦敦", region: "英国 · 伦敦", country: "英国", continent: "欧洲", cat: "car",
+    tags: { stars: 4, age: "all", dur: "2–4小时", slot: "flexible" },
+    price: { fixed: 360, unit: "每人", range: "" },
+    desc: "伦敦 Big Bus 随上随下巴士，蓝、红、绿三条路线覆盖 50 余个站点，串联大本钟、威斯敏斯特教堂、圣保罗大教堂、伦敦眼、伦敦塔、塔桥、白金汉宫等地标；巴士每 10–20 分钟一班，免费提供耳机与 7 种语言语音解说，套餐可选加游船、徒步或夜间游。",
+    included: ["随上随下巴士车票", "三条路线50+站点", "耳机与7语言语音解说"],
+    excluded: ["游船", "徒步导览", "夜间游加购", "车上餐饮"],
+    note: "套餐档位不同所含项目有别；班次与路线以当日运营为准。",
+    guide: { "location": "伦敦市区各 Big Bus 观光站点。", "audience": "城市观光散客与家庭。", "arrival": "凭电子凭证在任意站点上下车，按自身节奏游览。" },
+    related: ["GB-05", "GB-03", "GB-13"], standalone: false
+  },
+  {
+    id: "GB-10", name: "格林威治天文台与剑桥大学一日游",
+    city: "伦敦", region: "英国 · 伦敦", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "约11小时", slot: "morning" },
+    price: { fixed: 970, unit: "每人", range: "" },
+    desc: "伦敦出发中文拼团一日游，上午前往格林威治皇家天文台，脚跨本初子午线打卡东西半球分界；午后转赴剑桥大学，配蓝牙耳机徒步讲解国王学院、徐志摩诗碑、牛顿苹果树等，含往返交通与午餐套餐；可选升级国王学院入内或剑河泛舟。",
+    included: ["往返拼团交通", "中文导游", "午餐套餐", "蓝牙耳机讲解", "剑桥大学精讲"],
+    excluded: ["天文台门票", "剑河游船", "国王学院入内", "个人消费", "小费"],
+    note: "08:30 维多利亚站集合，19:30 返程；天文台、游船与国王学院门票为可选加购。",
+    guide: { "location": "伦敦维多利亚火车站外 11 号公交站台（SW1W 9LN）集合。", "audience": "文化游览与亲子家庭。", "arrival": "按时到集合点乘车，往返格林威治与剑桥游览后散团。" },
+    related: ["GB-03", "GB-12", "GB-08"], standalone: false
+  },
+  {
+    id: "GB-11", name: "伦敦市中心半日小团游",
+    city: "伦敦", region: "英国 · 伦敦", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "3小时", slot: "morning" },
+    price: { fixed: 370, unit: "每人", range: "" },
+    desc: "伦敦市中心中文小团半日游，串联 35 处经典景点，配蓝牙耳机讲解，可选白金汉宫卫兵换岗观礼；小团 1–16 人，行程约 3 小时（09:30–12:30），自行前往市区集合点。",
+    included: ["中文导游", "蓝牙耳机讲解设备", "市区交通", "景点门票概览"],
+    excluded: ["列明外自费项目", "个人消费", "小费"],
+    note: "评论样本偏少；白金汉宫入内与换岗安排以当日场次为准。",
+    guide: { "location": "伦敦威斯敏斯特市区集合点（预订后确认）。", "audience": "城市观光散客。", "arrival": "按时到集合点集合，随中文小团步行游览后散团。" },
+    related: ["GB-04", "GB-08", "GB-09"], standalone: false
+  },
+  {
+    id: "GB-12", name: "科茨沃尔德乡村小团一日游",
+    city: "伦敦", region: "英国 · 伦敦", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "10.3小时", slot: "morning" },
+    price: { fixed: 1200, unit: "每人", range: "" },
+    desc: "伦敦出发中文 8 人小团，前往科茨沃尔德乡村，游览水上伯顿、拜伯里等经典村庄，观赏石砌村舍、河畔街巷与田园风光；配讲解设备，行程约 10.3 小时（08:10–18:30），含往返交通与餐食安排，自行前往市区集合点。",
+    included: ["往返拼团汽车", "中文导游", "讲解服务设备", "餐食安排", "景点门票"],
+    excluded: ["住宿", "列明外自费项目", "个人消费", "小费"],
+    note: "小团 1–8 人；乡村停留与行程顺序以当日团队安排为准。",
+    guide: { "location": "伦敦市区集合点（预订后确认），乘车前往科茨沃尔德。", "audience": "乡村风光与慢游客人。", "arrival": "按时到集合点集合，乘车往返科茨沃尔德游览后散团。" },
+    related: ["GB-10", "GB-03", "GB-13"], standalone: false
+  },
+  {
+    id: "GB-13", name: "伦敦塔门票",
+    city: "伦敦", region: "英国 · 伦敦", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "2–4小时", slot: "flexible" },
+    price: { fixed: 450, unit: "每人", range: "" },
+    desc: "伦敦塔入场门票，参观建于 1066 年的白塔、国王专线军械展、王室珠宝珍藏、中世纪宫殿与城墙；跟随伦敦塔卫士了解要塞历史，建议游览 2–4 小时，开放时段 09:00–17:30，最迟 15:00 入场。",
+    included: ["伦敦塔入场门票", "白塔与国王专线参观", "王室珠宝珍藏", "城墙与中世纪宫殿区域"],
+    excluded: ["导游讲解", "餐饮", "纪念品消费", "列明外自费项目"],
+    note: "最迟入场 15:00；开放时间与部分展区以景点公告为准。",
+    guide: { "location": "伦敦塔（Tower of London, EC3N 4AB）。", "audience": "历史文化与古迹游客。", "arrival": "凭电子凭证在有效时段自行入内参观。" },
+    related: ["GB-06", "GB-07", "GB-09"], standalone: false
+  }
 ];
 
 
