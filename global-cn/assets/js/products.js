@@ -41040,6 +41040,67 @@ window.PRODUCTS = [
     guide: { "location": "利瑟库肯霍夫花园，阿姆斯特丹以南约 40 分钟车程。", "audience": "家庭与自然花卉游客。", "arrival": "乘随上随下巴士往返花园，凭门票免排队入园。" },
     related: ["NL-06", "NL-03", "NL-05"], standalone: false
   }
+,
+  {
+    id: "CZ-01", name: "布拉格城堡门票",
+    city: "布拉格", region: "捷克 · 布拉格", country: "捷克", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "2–4小时", slot: "flexible" },
+    price: { fixed: 250, unit: "每人", range: "" },
+    desc: "布拉格城堡区门票，参观圣维特大教堂、圣乔治大教堂、黄金巷与达利博尔塔等；了解城堡作为波西米亚国王、神圣罗马帝国皇帝居所的历史背景，感受哥特式与文艺复兴建筑风貌；建议游览 2–4 小时，地址位于城堡第三庭院。",
+    included: ["城堡区主要景点入场", "圣维特大教堂", "圣乔治大教堂", "黄金巷", "达利博尔塔"],
+    excluded: ["导游讲解", "语音导览", "餐饮", "纪念品消费"],
+    note: "开放时段以景点公告为准；部分区域可能因活动或修缮临时关闭。",
+    guide: { "location": "布拉格城堡第三庭院（Třetí nádvoří Pražského hradu）。", "audience": "历史文化与建筑游客。", "arrival": "凭电子凭证在有效时段自行入内参观。" },
+    related: ["CZ-02", "CZ-04", "CZ-03"], standalone: false
+  },
+  {
+    id: "CZ-02", name: "布拉格游客通票",
+    city: "布拉格", region: "捷克 · 布拉格", country: "捷克", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "48/72/120小时", slot: "flexible" },
+    price: { fixed: 1120, unit: "每人", range: "" },
+    desc: "布拉格游客通票（Prague Visitor Pass），可选 48/72/120 小时，含 70 余处古迹、博物馆与美术馆免费入场或折扣；有效期内无限次搭乘地铁、电车、巴士、无轨电车与渡轮，含往返机场交通；另可按需加购城市导览或伏尔塔瓦河游船。",
+    included: ["70+景点免费入场或折扣", "市内公交无限搭乘", "往返机场交通", "渡轮搭乘"],
+    excluded: ["列明外自费项目", "加购导览与游船", "餐饮", "指定付费体验"],
+    note: "有效期自首次激活起算；部分景点需提前预约，适用清单以通票为准。",
+    guide: { "location": "布拉格市区各通票景点与公共交通网络（Staroměstské nám. 1）。", "audience": "多日游览与自由行客人。", "arrival": "激活卡片后在有效时长内凭电子凭证入场、乘车与乘船。" },
+    related: ["CZ-01", "CZ-04", "CZ-05"], standalone: false
+  },
+  {
+    id: "CZ-03", name: "克鲁姆洛夫一日游",
+    city: "布拉格", region: "捷克 · 布拉格", country: "捷克", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "11小时", slot: "morning" },
+    price: { fixed: 850, unit: "每人", range: "" },
+    desc: "布拉格出发捷克克鲁姆洛夫拼团一日游，前往南波西米亚联合国教科文组织历史中心，步行导览中世纪老城与捷克第二大城堡，含城堡门票与布拉格铁路王国门票；配多语言现场向导，大团 1–25 人，行程约 11 小时（08:45–19:45），自行前往市区集合点。",
+    included: ["往返拼团巴士", "多语言现场导游", "UNESCO历史中心徒步导览", "城堡门票", "铁路王国门票（游览后可用）"],
+    excluded: ["午餐", "小费", "列明外自费项目", "个人消费"],
+    note: "自行前往指定集合点；行程顺序与停留时间以当日团队安排为准，天气退改保障见出票条款。",
+    guide: { "location": "布拉格市区集合点，乘车前往捷克克鲁姆洛夫。", "audience": "历史古城与一日游客人。", "arrival": "按时到指定集合点集合，乘车往返克鲁姆洛夫游览后散团。" },
+    related: ["CZ-01", "CZ-04", "CZ-02"], standalone: false
+  },
+  {
+    id: "CZ-04", name: "查理大桥河上巡游",
+    city: "布拉格", region: "捷克 · 布拉格", country: "捷克", continent: "欧洲", cat: "cruise",
+    tags: { stars: 4, age: "all", dur: "约1小时", slot: "flexible" },
+    price: { fixed: 190, unit: "每人", range: "" },
+    desc: "布拉格伏尔塔瓦河拼团游船，行程约 0.9 小时，多个出发时间可选，穿行查理大桥与城堡沿岸水域，饱览老城与城堡区全景；提供 24 种语言在线语音导览，大团 1–45 人，自行前往码头登船。",
+    included: ["游船船票", "24语言在线语音导览"],
+    excluded: ["导游讲解", "船上餐饮", "酒店接送", "私人包船"],
+    note: "班次与登船点以确认单为准；遇天气或水位原因可能调整或停航。",
+    guide: { "location": "布拉格伏尔塔瓦河各游船出发码头。", "audience": "城市观光散客与家庭。", "arrival": "自行前往指定码头登船，航程约 1 小时后散团。" },
+    related: ["CZ-01", "CZ-03", "CZ-02"], standalone: false
+  },
+  {
+    id: "CZ-05", name: "机场—市区城际巴士",
+    city: "布拉格", region: "捷克 · 布拉格", country: "捷克", continent: "欧洲", cat: "transfer",
+    tags: { stars: 4, age: "all", dur: "约45分钟", slot: "flexible" },
+    price: { fixed: 40, unit: "每人", range: "" },
+    desc: "布拉格瓦茨拉夫·哈维尔国际机场与市区之间单程城际巴士，往返机场 T1/T2 航站楼与 Florenc 汽车站或中央汽车站，车程约 45 分钟，每 45–60 分钟一班；车上配免费 WiFi、USB 充电端口、皮革座椅与个人娱乐屏，凭电子票直接乘车。",
+    included: ["机场↔市区单程巴士", "免费WiFi", "USB充电端口"],
+    excluded: ["座位预订", "行李超件", "餐食", "市区接驳"],
+    note: "凭电子票乘车；请预留航班与班次余量，时刻表以出票为准。",
+    guide: { "location": "布拉格机场 T1/T2 ↔ Florenc 汽车站/中央汽车站。", "audience": "抵达或离开布拉格的散客。", "arrival": "凭电子票在有效班次直接上下车。" },
+    related: ["CZ-02", "CZ-01", "CZ-03"], standalone: false
+  }
 ];
 
 
