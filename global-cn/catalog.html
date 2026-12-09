@@ -288,7 +288,7 @@
     track.querySelectorAll('.contact-card').forEach(function(el){ el.remove(); });
     var c = CONTACT_MAP[state.continent];
     if (!c) return;
-    track.insertAdjacentHTML('beforeend', contactCardHTML(c));
+    track.insertAdjacentHTML('afterbegin', contactCardHTML(c));
   }
   /* 二维码大图弹窗 */
   function bindLightbox(){
