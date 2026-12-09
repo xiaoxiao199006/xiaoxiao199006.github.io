@@ -34,6 +34,44 @@
     email: 'wil@jingweiyixing.com'
   };
 
+  /* ---------- themes / scenes ---------- */
+  var THEMES = [
+    { key: 'family',   label: 'Family-friendly', desc: 'Relaxed pace for families with children, city and nature routes.', orange: false },
+    { key: 'couple',   label: 'Couples & Friends', desc: 'Slow-paced, romantic arrangements for couples and friends traveling together.', orange: false },
+    { key: 'city',     label: 'City & Culture', desc: 'Old towns, streets, museums and landmark walks with a cultural guide.', orange: false },
+    { key: 'nature',   label: 'Nature & Scenery', desc: 'Mountains, rivers, caves, lakes and countryside landscapes.', orange: false },
+    { key: 'food',     label: 'Food & Cuisine', desc: 'Local dishes, food streets, markets and cooking experiences.', orange: true },
+    { key: 'business', label: 'Business & Meetings', desc: 'Sightseeing, transfers and business hosting between exhibitions and meetings.', orange: false },
+    { key: 'univ',     label: 'University Visits', desc: 'Campus orientation and exchange visits at renowned universities.', orange: false }
+  ];
+
+  var THEME_KW = {
+    city:    ['old town', 'city', 'museum', 'landmark', 'temple', 'pagoda', 'palace', 'square', 'history', 'culture', 'street', 'walk', 'historic', 'fort', 'park'],
+    nature:  ['mountain', 'river', 'lake', 'cave', 'karst', 'peak', 'countryside', 'village', 'nature', 'scenery', 'forest', 'island', 'gorge', 'raff', 'raft'],
+    food:    ['food', 'cuisine', 'dining', 'tea', 'market', 'snack', 'restaurant', 'cooking', 'dim sum', 'stew', 'tart', 'bite']
+  };
+
+  function themeText(p) {
+    return [p.name, p.desc, p.city, p.country, p.cat].join(' ').toLowerCase();
+  }
+  function hasKw(p, list) {
+    var t = themeText(p);
+    for (var i = 0; i < list.length; i++) if (t.indexOf(list[i].toLowerCase()) > -1) return true;
+    return false;
+  }
+  function matchTheme(p, key) {
+    switch (key) {
+      case 'family':   return (p.tags && p.tags.age) === 'family';
+      case 'couple':   return (p.tags && p.tags.age) === 'couple';
+      case 'business': return (p.tags && p.tags.age) === 'business' || p.cat === 'corp';
+      case 'univ':     return p.cat === 'univ';
+      case 'city':     return p.cat === 'attraction' && hasKw(p, THEME_KW.city);
+      case 'nature':   return p.cat === 'attraction' && hasKw(p, THEME_KW.nature);
+      case 'food':     return p.cat === 'other' || hasKw(p, THEME_KW.food);
+      default: return true;
+    }
+  }
+
   var FAV_KEY = 'jwce_favs';
   var PLAN_KEY = 'jwce_plan';
 
@@ -239,11 +277,12 @@
 
   /* ---------- expose ---------- */
   window.JW = {
-    CAT: CAT, AGE: AGE, SLOT: SLOT, CONTACT: CONTACT,
+    CAT: CAT, AGE: AGE, SLOT: SLOT, CONTACT: CONTACT, THEMES: THEMES,
     byId: byId, esc: esc, getFavs: getFavs, isFav: isFav, toggleFav: toggleFav,
     getPlan: getPlan, savePlan: savePlan, defaultPlan: defaultPlan,
     conflictOnDay: conflictOnDay, planSummary: planSummary,
     cardHTML: cardHTML, renderCards: renderCards, priceHTML: priceHTML,
-    starsHTML: starsHTML, metaHTML: metaHTML, catIcon: catIcon, updateFavBadge: updateFavBadge
+    starsHTML: starsHTML, metaHTML: metaHTML, catIcon: catIcon, updateFavBadge: updateFavBadge,
+    matchTheme: matchTheme
   };
 })();
