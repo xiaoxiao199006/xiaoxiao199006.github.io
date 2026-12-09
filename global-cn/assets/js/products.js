@@ -40349,6 +40349,163 @@ window.PRODUCTS = [
     guide: { "location": "布宜诺斯艾利斯马德罗港码头往返科洛尼亚港。", "audience": "希望跨城一日游的游客。", "arrival": "码头提前办理登船，当日往返布宜诺斯艾利斯。" },
     related: ["AR-87", "AR-80", "AR-79"], standalone: false
   }
+,
+  {
+    id: "CO-39", name: "锡帕基拉盐大教堂＋瓜塔维塔湖一日游",
+    city: "波哥大", region: "哥伦比亚 · 波哥大", country: "哥伦比亚", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "11 to 12 hours", slot: "allday" },
+    price: { fixed: 540, unit: "每人", range: "" },
+    desc: "从波哥大出发前往锡帕基拉盐大教堂，探访建于地下盐矿中的教堂与盐雕空间；随后前往瓜塔维塔湖，俯瞰环形火山湖并了解本地传说。全天含往返交通与本地向导，教堂与湖区门票、午餐及小费以行程单为准。车程较长，备防晒、饮水与舒适步行鞋。",
+    included: ["往返交通", "本地向导", "盐大教堂参观"],
+    excluded: ["教堂/湖区门票（未列明时）", "午餐与酒水", "小费"],
+    note: "行程顺序与停靠节奏随当日团队安排；湖区风大，建议备外套。",
+    guide: { "location": "波哥大 ↔ 锡帕基拉 / 瓜塔维塔湖线路。", "audience": "家庭与历史地质观光客人，全天近郊行程。", "arrival": "市区接送出发，全天游览后返回波哥大。" },
+    related: ["CO-48", "CO-49", "CO-50"], standalone: false
+  },
+  {
+    id: "CO-40", name: "坎德拉里亚美食徒步·十四样品尝与 Tejo 游戏",
+    city: "波哥大", region: "哥伦比亚 · 波哥大", country: "哥伦比亚", continent: "南美", cat: "other",
+    tags: { stars: 5, age: "family", dur: "4 hours", slot: "afternoon" },
+    price: { fixed: 600, unit: "每人", range: "" },
+    desc: "在老城坎德拉里亚跟随美食向导走访本地店家，一路品尝十余种哥伦比亚小食与饮品，并体验传统掷铁饼游戏 Tejo；含列明品尝项，额外点餐、酒水与小费另计。步行强度适中，建议穿着舒适便鞋。",
+    included: ["本地美食向导", "列明十余种品尝", "Tejo 体验"],
+    excluded: ["额外点餐与酒水", "接送（未列明）", "小费"],
+    note: "品尝品类与店家按当日安排调整；如有饮食禁忌请提前告知。",
+    guide: { "location": "坎德拉里亚历史街区。", "audience": "美食爱好者与家庭。", "arrival": "约定集合点出发，徒步结束后解散。" },
+    related: ["CO-51", "CO-49", "CO-50"], standalone: false
+  },
+  {
+    id: "CO-41", name: "咖啡农场一日游·种植园到杯中品鉴",
+    city: "波哥大", region: "哥伦比亚 · 波哥大", country: "哥伦比亚", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "8 hours", slot: "allday" },
+    price: { fixed: 860, unit: "每人", range: "" },
+    desc: "前往波哥大周边咖啡农场，走访种植园，了解咖啡从采摘、去皮、晾晒到烘焙的过程，安排咖啡品鉴；含往返交通、向导与列明品鉴，可选含午餐档位，酒水与小费另计。",
+    included: ["往返交通", "本地向导", "咖啡品鉴", "列明行程安排"],
+    excluded: ["午餐（可选档位）", "酒水与个人消费", "小费"],
+    note: "农场开放与采摘季节随物候调整；行程节奏以确认单为准。",
+    guide: { "location": "波哥大近郊咖啡产区。", "audience": "咖啡爱好者与家庭。", "arrival": "市区接送出发，午后返回市区。" },
+    related: ["CO-40", "CO-44", "CO-49"], standalone: false
+  },
+  {
+    id: "CO-42", name: "缆车街区导览·El Paraíso 社会项目",
+    city: "波哥大", region: "哥伦比亚 · 波哥大", country: "哥伦比亚", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "4 to 5 hours", slot: "afternoon" },
+    price: { fixed: 730, unit: "每人", range: "" },
+    desc: "乘缆车俯瞰城市与山坡街区，走访 El Paraíso 社区，了解本地社会项目与居民生活；小团出行，含向导讲解、私人交通与列明小食，门票税费与额外消费以行程单为准。",
+    included: ["本地向导", "私人交通", "列明小食", "税费"],
+    excluded: ["额外消费", "酒水", "小费"],
+    note: "街区行程请跟随向导路线，注意随身物品；参观节奏以当日安排为准。",
+    guide: { "location": "波哥大山坡缆车沿线及 El Paraíso 街区。", "audience": "对城市社会文化感兴趣的游客。", "arrival": "约定集合点出发，游览后返回市区。" },
+    related: ["CO-49", "CO-50", "CO-40"], standalone: false
+  },
+  {
+    id: "CO-43", name: "安第斯山骑马半日·山间小道",
+    city: "波哥大", region: "哥伦比亚 · 波哥大", country: "哥伦比亚", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "young", dur: "5 hours", slot: "morning" },
+    price: { fixed: 920, unit: "每人", range: "" },
+    desc: "沿安第斯山间小道骑马出行，在本地马夫带领下穿行山野风光，安排传统甘蔗茶小歇；含马匹、马夫、头盔、私人交通与列明饮品，个人装备与小费另计。骑马强度适中，建议穿长裤与封闭鞋。",
+    included: ["马匹与头盔", "本地马夫", "私人交通", "列明饮品小食"],
+    excluded: ["个人装备", "酒水", "小费"],
+    note: "骑马按经验分组；山路天气多变，请备防晒与外套。",
+    guide: { "location": "波哥大近郊安第斯山小道。", "audience": "喜欢户外活动的年轻游客。", "arrival": "市区接送出发，半日行程后返回。" },
+    related: ["CO-44", "CO-46", "CO-49"], standalone: false
+  },
+  {
+    id: "CO-44", name: "拉乔雷拉最高瀑布徒步·Chiflon 峡谷",
+    city: "波哥大", region: "哥伦比亚 · 波哥大", country: "哥伦比亚", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "young", dur: "8 to 9 hours", slot: "allday" },
+    price: { fixed: 1150, unit: "每人", range: "" },
+    desc: "徒步前往哥伦比亚最高瀑布之一拉乔雷拉（La Chorrera）与 Chiflon 峡谷，穿行云雾林与山涧，抵达瀑布观景段；含往返交通与向导，徒步强度较高，需自备饮水、防滑鞋与雨具，餐食另计。",
+    included: ["往返交通", "本地向导", "徒步路线"],
+    excluded: ["餐点与酒水", "个人徒步装备", "小费"],
+    note: "徒步里程与坡度较大，量力而行；雨天路滑，以当日团队安排为准。",
+    guide: { "location": "波哥大近郊 Choachí 山谷瀑布线路。", "audience": "有徒步基础的年轻客人。", "arrival": "市区接送出发，全天徒步后返回。" },
+    related: ["CO-43", "CO-46", "CO-41"], standalone: false
+  },
+  {
+    id: "CO-45", name: "翡翠戒指手作工坊·亲手打造哥伦比亚绿宝石",
+    city: "波哥大", region: "哥伦比亚 · 波哥大", country: "哥伦比亚", continent: "南美", cat: "other",
+    tags: { stars: 5, age: "couple", dur: "3 hours", slot: "afternoon" },
+    price: { fixed: 1370, unit: "每人", range: "" },
+    desc: "在珠宝工坊跟随导师挑选翡翠宝石、参与戒托成型与镶嵌，亲手打造一枚哥伦比亚绿宝石戒指；含工坊工具、指导与列明体验，18K 金等高级材质另付现金，成品与附加石料以现场为准。",
+    included: ["工坊工具与指导", "列明翡翠材料", "手作体验"],
+    excluded: ["18K 金等高级材质（另付）", "额外石料", "接送（未列明）"],
+    note: "成品款式与石料成色以工坊当日展示为准；贵重材料付款方式提前确认。",
+    guide: { "location": "波哥大市区珠宝工坊。", "audience": "情侣与手作珠宝爱好者。", "arrival": "工坊集合，课程结束后解散。" },
+    related: ["CO-40", "CO-51", "CO-49"], standalone: false
+  },
+  {
+    id: "CO-46", name: "青加扎荒原野生探险·高海拔云雾林",
+    city: "波哥大", region: "哥伦比亚 · 波哥大", country: "哥伦比亚", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "young", dur: "10 to 11 hours", slot: "allday" },
+    price: { fixed: 1790, unit: "每人", range: "" },
+    desc: "前往青加扎（Chingaza）保护区，经四驱车深入高海拔荒原与云雾林，跟随双语自然向导观察高原生态与野生动物；含往返交通、私人四驱车、向导与税费，饮用水未列明时自备，餐食与小费另计。",
+    included: ["往返私人交通", "四驱车", "双语自然向导", "税费"],
+    excluded: ["餐点与酒水", "饮用水（未列明时）", "小费"],
+    note: "海拔较高、气温偏低，需备保暖分层衣物；保护区路线与天气相关，以当日安排为准。",
+    guide: { "location": "波哥大东北青加扎荒原保护区。", "audience": "自然生态与荒野徒步爱好者。", "arrival": "市区接送出发，全天探险后返回。" },
+    related: ["CO-44", "CO-43", "CO-41"], standalone: false
+  },
+  {
+    id: "CO-47", name: "坎德拉里亚自行车骑行·老城半日",
+    city: "波哥大", region: "哥伦比亚 · 波哥大", country: "哥伦比亚", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "young", dur: "3 hours 30 minutes", slot: "morning" },
+    price: { fixed: 160, unit: "每人", range: "" },
+    desc: "骑自行车穿行坎德拉里亚老城与市中心，在向导带领下看历史街区、广场与城市生活；含自行车、头盔、向导、小食与保险，酒店接送未列明，额外消费与小费另计。",
+    included: ["自行车与头盔", "本地向导", "列明小食", "保险"],
+    excluded: ["酒店接送（未列明）", "个人消费", "小费"],
+    note: "骑行强度适中；老城路段请遵守交通规则，备防晒与舒适鞋服。",
+    guide: { "location": "坎德拉里亚及市中心街区。", "audience": "喜欢骑行的年轻游客。", "arrival": "集合点取车出发，骑行后返回集合点。" },
+    related: ["CO-50", "CO-40", "CO-49"], standalone: false
+  },
+  {
+    id: "CO-48", name: "锡帕基拉盐大教堂私人游·含午餐",
+    city: "波哥大", region: "哥伦比亚 · 波哥大", country: "哥伦比亚", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "7 hours", slot: "allday" },
+    price: { fixed: 530, unit: "每人", range: "" },
+    desc: "私人团队前往锡帕基拉盐大教堂，深入地下盐矿空间了解教堂历史与盐雕艺术，安排午餐与市区接送；含私人交通、向导与列明午餐，酒水与额外消费另计。",
+    included: ["往返交通", "私人向导", "盐大教堂参观", "列明午餐"],
+    excluded: ["酒水", "个人消费", "小费"],
+    note: "私人团人数与节奏可按团队安排；午餐档位以确认单为准。",
+    guide: { "location": "波哥大 ↔ 锡帕基拉盐大教堂。", "audience": "家庭与私人小团。", "arrival": "市区酒店接送出发，午后返回波哥大。" },
+    related: ["CO-39", "CO-49", "CO-41"], standalone: false
+  },
+  {
+    id: "CO-49", name: "私人城市博物馆导览·蒙塞拉特＋黄金博物馆＋博特罗",
+    city: "波哥大", region: "哥伦比亚 · 波哥大", country: "哥伦比亚", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "6 hours 15 minutes", slot: "afternoon" },
+    price: { fixed: 500, unit: "每人", range: "" },
+    desc: "专属向导陪同游览波哥大：登蒙塞拉特山俯瞰城市，参观黄金博物馆与博特罗博物馆，穿行坎德拉里亚老城；含私人往返交通与向导，博物馆门票（如黄金博物馆门票）与餐食另计。",
+    included: ["私人往返交通", "专属向导", "城市景点路线"],
+    excluded: ["博物馆门票（未列明时）", "餐点与酒水", "小费"],
+    note: "博特罗博物馆周一闭馆等开放安排以现场为准；私人团节奏可按兴趣调整。",
+    guide: { "location": "波哥大市区：蒙塞拉特、黄金博物馆、博特罗博物馆、坎德拉里亚。", "audience": "初次到访与文化观光家庭。", "arrival": "市区酒店接送出发，游览后送返。" },
+    related: ["CO-39", "CO-50", "CO-40"], standalone: false
+  },
+  {
+    id: "CO-50", name: "坎德拉里亚历史步行导览·共享小团",
+    city: "波哥大", region: "哥伦比亚 · 波哥大", country: "哥伦比亚", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "3 hours", slot: "morning" },
+    price: { fixed: 120, unit: "每人", range: "" },
+    desc: "跟随持证专业向导步行走访坎德拉里亚历史中心，看广场、教堂与老建筑，了解波哥大殖民时期至今的城市脉络；含向导讲解与步行地图，午餐、小费与接送未列明，另计。",
+    included: ["持证本地向导", "步行地图", "老城路线讲解"],
+    excluded: ["午餐与小费", "接送（未列明）", "个人消费"],
+    note: "步行约三小时，建议穿舒适便鞋；集合地点与出发时间以确认单为准。",
+    guide: { "location": "坎德拉里亚历史中心。", "audience": "各类初次到访游客。", "arrival": "约定集合点出发，步行结束后解散。" },
+    related: ["CO-47", "CO-40", "CO-49"], standalone: false
+  },
+  {
+    id: "CO-51", name: "热带水果市场之旅·鲜榨果汁与本地小食",
+    city: "波哥大", region: "哥伦比亚 · 波哥大", country: "哥伦比亚", continent: "南美", cat: "other",
+    tags: { stars: 5, age: "family", dur: "3 hours", slot: "morning" },
+    price: { fixed: 450, unit: "每人", range: "" },
+    desc: "走进本地农贸市场，认识哥伦比亚热带水果，品尝鲜榨果汁与经典本地小食，由向导讲解食材与市井生活；含列明品尝项，额外购买与接送未列明，另计。",
+    included: ["本地向导", "列明果汁与小食品尝", "市场路线"],
+    excluded: ["额外购买", "接送（未列明）", "小费"],
+    note: "水果品类随季节变化；如有饮食禁忌请提前告知。",
+    guide: { "location": "波哥大市区农贸市场。", "audience": "家庭与美食游客。", "arrival": "市场集合，游览结束后解散。" },
+    related: ["CO-40", "CO-45", "CO-50"], standalone: false
+  }
 ];
 
 
