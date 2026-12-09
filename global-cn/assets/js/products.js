@@ -40919,6 +40919,127 @@ window.PRODUCTS = [
     guide: { "location": "维也纳市区各通行证景点。", "audience": "弹性行程与自由行客人。", "arrival": "首次使用起 60 天内凭电子凭证选搭景点。" },
     related: ["AT-07", "AT-04", "AT-06"], standalone: false
   }
+,
+  {
+    id: "NL-01", name: "梵高博物馆门票",
+    city: "阿姆斯特丹", region: "荷兰 · 阿姆斯特丹", country: "荷兰", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "1–3小时", slot: "flexible" },
+    price: { fixed: 270, unit: "每人", range: "" },
+    desc: "阿姆斯特丹梵高博物馆门票，藏全球最大规模梵高作品收藏，含 200 余幅画作、约 500 幅素描与几乎全部书信，可近距离欣赏《向日葵》《杏花盛开》《在亚尔的卧室》等名作；建议游览 1–3 小时，入场时段以场馆公告为准。",
+    included: ["博物馆入场", "常设展览参观"],
+    excluded: ["特展门票", "语音导览", "餐饮"],
+    note: "开放时段与可预约场次以场馆公告为准；特展与导览需另购。",
+    guide: { "location": "阿姆斯特丹梵高博物馆（Van Gogh Museum）。", "audience": "艺术爱好者与初次到访游客。", "arrival": "凭电子凭证按所选时段入馆参观。" },
+    related: ["NL-07", "NL-02", "NL-03"], standalone: false
+  },
+  {
+    id: "NL-02", name: "国家博物馆门票",
+    city: "阿姆斯特丹", region: "荷兰 · 阿姆斯特丹", country: "荷兰", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "2–4小时", slot: "flexible" },
+    price: { fixed: 270, unit: "每人", range: "" },
+    desc: "阿姆斯特丹国家博物馆门票，收藏荷兰黄金时代名作，林布兰《夜巡》《犹太新娘》及哈尔斯、梵高画作，另有代尔夫特陶器、雕塑、历史文物、服饰与亚洲艺术品等；建议 2–4 小时，当日开放 09:00–17:00（以场馆公告为准）。",
+    included: ["博物馆入场", "常设展览参观"],
+    excluded: ["特展门票", "导览讲解", "餐饮"],
+    note: "开放时间以场馆公告为准；部分展厅修复计划可能临时调整。",
+    guide: { "location": "阿姆斯特丹国家博物馆（Rijksmuseum）。", "audience": "艺术与历史游客。", "arrival": "凭证入馆，按开放时间自行安排参观。" },
+    related: ["NL-01", "NL-04", "NL-03"], standalone: false
+  },
+  {
+    id: "NL-03", name: "阿姆斯特丹城市卡",
+    city: "阿姆斯特丹", region: "荷兰 · 阿姆斯特丹", country: "荷兰", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "24/48/72/96/120小时", slot: "flexible" },
+    price: { fixed: 670, unit: "每人", range: "" },
+    desc: "阿姆斯特丹城市卡（I amsterdam City Card），可选 24/48/72/96/120 小时，首次使用起算；免费进入 70+ 博物馆与景点，有效期内无限次搭乘市内公共交通，含免费运河游船与 24 小时自行车租借；部分景点需提前预约时段，适用清单以通票为准。",
+    included: ["70+景点免费入场", "市内公交无限搭乘", "免费运河游船", "24h自行车租借"],
+    excluded: ["列明外自费项目", "船上餐饮", "指定付费体验"],
+    note: "有效期自首次激活起算；部分景点需预约，适用景点与场次以通票清单为准。",
+    guide: { "location": "阿姆斯特丹市区各通票景点与公共交通网络。", "audience": "多日游览与自由行客人。", "arrival": "激活卡片后在有效时长内凭电子凭证入场、乘车与乘船。" },
+    related: ["NL-01", "NL-02", "NL-05"], standalone: false
+  },
+  {
+    id: "NL-04", name: "阿姆斯特丹王宫门票",
+    city: "阿姆斯特丹", region: "荷兰 · 阿姆斯特丹", country: "荷兰", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "1–2小时", slot: "flexible" },
+    price: { fixed: 130, unit: "每人", range: "" },
+    desc: "阿姆斯特丹王宫门票，坐落水坝广场，17 世纪建筑杰作，原为市政厅，1808 年改建为王宫，至今用于国事访问与皇家活动；欣赏壁画、吊灯、拿破仑风格家具与林布兰弟子画作，提供 8 种语言语音导览；开放 10:00–17:00，最迟入场 16:30，建议 1–2 小时。",
+    included: ["王宫入场", "8种语言语音导览", "常设展厅参观"],
+    excluded: ["导览讲解", "餐饮", "纪念品消费"],
+    note: "最迟入场 16:30；开放时段以场馆公告为准。",
+    guide: { "location": "阿姆斯特丹水坝广场王宫（Royal Palace Amsterdam）。", "audience": "历史文化游客。", "arrival": "凭证入馆，按开放时间自行参观。" },
+    related: ["NL-02", "NL-05", "NL-03"], standalone: false
+  },
+  {
+    id: "NL-05", name: "阿姆斯特丹运河游船",
+    city: "阿姆斯特丹", region: "荷兰 · 阿姆斯特丹", country: "荷兰", continent: "欧洲", cat: "cruise",
+    tags: { stars: 5, age: "all", dur: "1小时", slot: "flexible" },
+    price: { fixed: 120, unit: "每人", range: "" },
+    desc: "阿姆斯特丹运河拼团游船，多种套餐与多地出发可选，行程约 1 小时，穿梭联合国教科文组织世界遗产运河区；多语言船上导览（含普通话），自行前往指定会合点登船；套餐与出发地以出票为准。",
+    included: ["运河游船船票", "船上多语言导览"],
+    excluded: ["船上餐饮", "酒店接送", "私人包船"],
+    note: "多套餐/出发地可选，班次与登船点以确认单为准。",
+    guide: { "location": "阿姆斯特丹运河各游船出发码头。", "audience": "城市观光散客与家庭。", "arrival": "自行前往指定会合点登船，航程约 1 小时后散团。" },
+    related: ["NL-03", "NL-07", "NL-04"], standalone: false
+  },
+  {
+    id: "NL-06", name: "风车村一日游",
+    city: "阿姆斯特丹", region: "荷兰 · 阿姆斯特丹", country: "荷兰", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "6小时", slot: "morning" },
+    price: { fixed: 400, unit: "每人", range: "" },
+    desc: "阿姆斯特丹近郊风车村拼团一日游，前往赞瑟斯汉斯、佛伦丹与马肯一带，参观传统风车与渔村，在沃伦丹芝士工厂品尝荷兰风味芝士，观看传统木屐制作展示，配 16 种语言语音导览；英文/西班牙语向导，行程约 6 小时，自行前往会合点集合。",
+    included: ["拼团巴士导览", "芝士工厂品尝", "木屐制作展示", "语音导览"],
+    excluded: ["午餐", "小费", "私人交通", "列明外自费项目"],
+    note: "自行前往指定会合点；行程顺序与停留时间以当日团队安排为准。",
+    guide: { "location": "阿姆斯特丹近郊赞瑟斯汉斯风车村及周边渔村。", "audience": "乡村风光与民俗体验游客。", "arrival": "自行前往市区会合点集合，乘车前往近郊游览后返程。" },
+    related: ["NL-10", "NL-03", "NL-05"], standalone: false
+  },
+  {
+    id: "NL-07", name: "梵高博物馆+运河游船套票",
+    city: "阿姆斯特丹", region: "荷兰 · 阿姆斯特丹", country: "荷兰", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "含1小时游船", slot: "flexible" },
+    price: { fixed: 270, unit: "每人", range: "" },
+    desc: "梵高博物馆快速通关门票加 1 小时运河游船套票；免排队入馆欣赏 200 余幅画作、400 幅素描与 700 封书信，随后乘游船穿行世界遗产运河区，配 18 语言 GPS 语音导览。",
+    included: ["梵高博物馆快速通关入场", "1小时运河游船", "18语言GPS语音导览"],
+    excluded: ["特展门票", "船上餐饮", "酒店接送"],
+    note: "博物馆与游船场次需分别确认；开放时段以场馆公告为准。",
+    guide: { "location": "阿姆斯特丹梵高博物馆及运河码头。", "audience": "艺术与城市观光客人。", "arrival": "凭证先入馆参观，再按时段登船游览运河。" },
+    related: ["NL-01", "NL-05", "NL-03"], standalone: false
+  },
+  {
+    id: "NL-08", name: "中央车站—史基浦机场火车票",
+    city: "阿姆斯特丹", region: "荷兰 · 阿姆斯特丹", country: "荷兰", continent: "欧洲", cat: "transfer",
+    tags: { stars: 5, age: "all", dur: "约17分钟", slot: "flexible" },
+    price: { fixed: 50, unit: "每人", range: "" },
+    desc: "阿姆斯特丹中央车站与史基浦机场之间 NS 火车票，车程约 17 分钟，每 10 分钟一班（00:02–23:32），车厢配免费 WiFi、无障碍设施与车上厕所；行李三边均不超过 85 厘米，12 岁以上儿童与成人同价，凭二维码或凭证直接搭乘。",
+    included: ["机场↔市区单程火车票", "免费WiFi", "车上厕所"],
+    excluded: ["座位预订", "餐食", "行李超件"],
+    note: "凭电子凭证扫码乘车；请预先查询车次时刻与延误信息。",
+    guide: { "location": "阿姆斯特丹中央车站 ↔ 史基浦机场火车站。", "audience": "抵达或离开阿姆斯特丹的散客。", "arrival": "凭二维码或凭证在有效车次直接上下车。" },
+    related: ["NL-01", "NL-03", "NL-06"], standalone: false
+  },
+  {
+    id: "NL-09", name: "光之工坊门票",
+    city: "阿姆斯特丹", region: "荷兰 · 阿姆斯特丹", country: "荷兰", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "1–2小时", slot: "flexible" },
+    price: { fixed: 140, unit: "每人", range: "" },
+    desc: "阿姆斯特丹光之工坊（Fabrique des Lumières）沉浸式数字展览门票，可走进两个大型投影展厅之一：荷兰大师（维米尔、伦勃朗、梵高 325 幅名作）或文艺复兴大师（达芬奇、拉斐尔、米开朗基罗）；艺术、历史、音乐与科技多感官融合，建议 1–2 小时，馆址 Pazzanistraat 37。",
+    included: ["光之工坊入场", "沉浸式数字展览参观"],
+    excluded: ["另一场展览门票", "导览讲解", "餐饮"],
+    note: "一张门票可参观其中一个展览；开放时段以场馆公告为准。",
+    guide: { "location": "阿姆斯特丹 Pazzanistraat 37 光之工坊。", "audience": "艺术与沉浸式体验游客。", "arrival": "凭证入馆，按开放时间自行安排参观。" },
+    related: ["NL-01", "NL-02", "NL-03"], standalone: false
+  },
+  {
+    id: "NL-10", name: "库肯霍夫花园门票+随上随下巴士",
+    city: "阿姆斯特丹", region: "荷兰 · 阿姆斯特丹", country: "荷兰", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "3–4小时", slot: "allday" },
+    price: { fixed: 370, unit: "每人", range: "" },
+    desc: "库肯霍夫花园门票含阿姆斯特丹往返随上随下巴士，花园位于利瑟，距市区约 40 分钟车程；32 公顷花海、700 万株郁金香、风信子、水仙等春季球茎花卉，免排队入园；返程巴士每 30 分钟一班，建议游览 3–4 小时，花季约 3–5 月（以园区公告为准）。",
+    included: ["库肯霍夫花园门票", "阿姆斯特丹往返随上随下巴士", "免排队入园"],
+    excluded: ["园内餐饮", "导览讲解", "列明外自费项目"],
+    note: "花季开放期较短（约 3–5 月），开放日期与班次以园区及出票为准。",
+    guide: { "location": "利瑟库肯霍夫花园，阿姆斯特丹以南约 40 分钟车程。", "audience": "家庭与自然花卉游客。", "arrival": "乘随上随下巴士往返花园，凭门票免排队入园。" },
+    related: ["NL-06", "NL-03", "NL-05"], standalone: false
+  }
 ];
 
 
