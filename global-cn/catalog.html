@@ -5,46 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>全部目的地 · 经纬易行全球行程定制</title>
 <meta name="description" content="按大洲、国家、城市与主题场景浏览全球用车、酒店、景点项目、企业院校参访及加项服务，收藏后组合成自己的行程。">
-<link rel="canonical" href="https://jingweiyixing.com/global-cn/catalog.html">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="经纬易行">
-<meta property="og:locale" content="zh_CN">
-<meta property="og:title" content="全部目的地 · 经纬易行全球行程定制">
-<meta property="og:description" content="按大洲、国家、城市与主题场景浏览全球用车、酒店、景点项目、企业院校参访及加项服务，收藏后组合成自己的行程。">
-<meta property="og:url" content="https://jingweiyixing.com/global-cn/catalog.html">
-<meta property="og:image" content="https://jingweiyixing.com/global-cn/assets/images/hero.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="全部目的地 · 经纬易行全球行程定制">
-<meta name="twitter:description" content="按大洲、国家、城市与主题场景浏览全球用车、酒店、景点项目、企业院校参访及加项服务，收藏后组合成自己的行程。">
-<meta name="twitter:image" content="https://jingweiyixing.com/global-cn/assets/images/hero.jpg">
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@500;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="assets/css/style.css?v=20261209">
-<style>
-  #region-contact{background:var(--paper);}
-  .rc-card{max-width:430px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:34px 28px 30px;text-align:center;}
-  .rc-kicker{display:inline-block;font-size:12px;letter-spacing:3px;color:var(--orange);border:1px solid var(--gold-soft);padding:5px 16px;border-radius:999px;margin-bottom:16px;}
-  .rc-card h2{font-size:22px;margin-bottom:8px;}
-  .rc-card p{font-size:13.5px;color:var(--ink-soft);}
-  .rc-qr{margin-top:22px;}
-  .rc-qr img{width:230px;max-width:100%;margin:0 auto;border:1px solid var(--line);border-radius:12px;}
-  .rc-qr figcaption{margin-top:14px;font-size:12.5px;color:var(--muted);}
-  @media (max-width:520px){ .rc-card{padding:26px 18px 24px;} .rc-qr img{width:200px;} }
-</style>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "全部目的地 · 经纬易行全球行程定制",
-  "url": "https://jingweiyixing.com/global-cn/catalog.html",
-  "description": "按大洲、国家、城市与主题场景浏览全球用车、酒店、景点项目、企业院校参访及加项服务，收藏后组合成自己的行程。",
-  "inLanguage": "zh_CN",
-  "publisher": {
-    "@type": "Organization",
-    "name": "长沙经纬易行科技有限公司",
-    "url": "https://jingweiyixing.com/"
-  }
-}
-</script>
 </head>
 <body data-page="destinations">
 
@@ -182,23 +144,6 @@
   </div>
 </section>
 
-<!-- 地区负责人二维码：进入某洲视图后显示该洲对接负责人 -->
-<section class="section" id="region-contact" hidden>
-  <div class="wrap">
-    <div class="rc-card">
-      <div class="rc-head">
-        <span class="kicker rc-kicker">当地对接</span>
-        <h2 id="rc-title"></h2>
-        <p id="rc-sub"></p>
-      </div>
-      <figure class="rc-qr">
-        <img id="rc-img" src="" alt="地区负责人微信二维码">
-        <figcaption>扫码添加微信，对接当地资源、行程与报价</figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
 <footer class="footer">
   <div class="wrap">
     <div class="cols">
@@ -211,11 +156,13 @@
         <a href="index.html">首页</a> · <a href="catalog.html">目的地</a> · <a href="favorites.html">收藏</a><br>
         <a href="planner.html">我的行程</a> · <a href="inquiry.html">咨询管家</a>
       </div>
-      <div>
+      <div class="contact-col">
+        <div class="contact-text">
         <h4>联系渠道</h4>
         微信 / 电话：+86 199 1883 8887<br>
         WhatsApp：+86 151 1645 6929<br>
         邮箱：wil@jingweiyixing.com
+        </div>
         <div class="footer-qrs">
           <span class="fqr"><img src="assets/images/contact/wechat.jpg?v=20261209" alt="微信二维码"><em>微信</em></span>
           <a class="fqr" href="https://wa.me/8615116456929" target="_blank" rel="noopener"><img src="assets/images/contact/wa.jpg?v=20261209" alt="WhatsApp 二维码"><em>WhatsApp</em></a>
@@ -225,6 +172,16 @@
     <div class="bottom">© 2026 长沙经纬易行科技有限公司 · 所列线路与价格为参考展示，最终资源、舱位与报价以预订前确认为准。</div>
   </div>
 </footer>
+
+<!-- 负责人二维码大图弹窗 -->
+<div class="qr-lightbox" id="qr-lightbox" hidden>
+  <div class="qr-lb-mask" data-lb-close></div>
+  <figure class="qr-lb-box">
+    <button class="qr-lb-close" type="button" data-lb-close aria-label="关闭">×</button>
+    <img id="qr-lb-img" src="" alt="负责人微信二维码">
+    <figcaption id="qr-lb-cap"></figcaption>
+  </figure>
+</div>
 
 <script src="assets/js/products.js?v=20261207"></script>
 <script src="assets/js/app.js?v=20261207"></script>
@@ -275,25 +232,55 @@
     '南极':   '经南美门户驶向南极半岛，冰原、冰川与极地邮轮的深度探险。'
   };
 
-  /* 各洲对接负责人二维码：仅在进入对应洲视图后于尾页展示 */
+  /* 各洲对接负责人：以产品卡形式追加进“当下值得先看”轮播末尾，仅在进入对应洲视图后展示 */
   var CONTACT_MAP = {
-    '欧洲': { img:'assets/images/contact/eu.jpg',     title:'欧洲地区负责人',           sub:'当地资源对接 · 行程与报价咨询', name:'Cc' },
-    '北美': { img:'assets/images/contact/na.jpg',     title:'行程总负责人 · 北美区域负责人', sub:'统筹全球定制行程 · 北美资源对接', name:'A萧骏(will)' },
-    '南美': { img:'assets/images/contact/sa.jpg',     title:'南美地区负责人',           sub:'当地资源对接 · 行程与报价咨询', name:'彭亮（Quit）' },
-    '亚洲': { img:'assets/images/contact/asia.jpg',   title:'亚洲地区负责人',           sub:'当地资源对接 · 行程与报价咨询', name:'Mary' },
-    '非洲': { img:'assets/images/contact/africa.jpg', title:'非洲地区负责人',           sub:'当地资源对接 · 行程与报价咨询', name:'A0杨安馨' }
+    '欧洲': { img:'assets/images/contact/eu.jpg',     title:'欧洲地区负责人',           sub:'当地资源对接 · 行程与报价咨询', name:'Cc',            region:'上海 · 普陀' },
+    '北美': { img:'assets/images/contact/na.jpg',     title:'行程总负责人 · 北美区域负责人', sub:'统筹全球定制行程 · 北美资源对接', name:'A萧骏(will)', region:'中国香港 · 大埔' },
+    '南美': { img:'assets/images/contact/sa.jpg',     title:'南美地区负责人',           sub:'当地资源对接 · 行程与报价咨询', name:'彭亮（Quit）',  region:'上海 · 黄浦' },
+    '亚洲': { img:'assets/images/contact/asia.jpg',   title:'亚洲地区负责人',           sub:'当地资源对接 · 行程与报价咨询', name:'Mary',          region:'阿联酋 · 阿吉曼' },
+    '非洲': { img:'assets/images/contact/africa.jpg', title:'非洲地区负责人',           sub:'当地资源对接 · 行程与报价咨询', name:'A0杨安馨',      region:'湖南 · 长沙' }
   };
-  function renderContact(){
-    var box = document.getElementById('region-contact');
-    if (!box) return;
+  function contactCardHTML(c){
+    return '<article class="card prod contact-card">' +
+      '<button class="media ph--other has-img" type="button" data-qr="' + JW.esc(c.img) + '" aria-label="查看 ' + JW.esc(c.name) + ' 微信二维码">' +
+        '<img src="' + JW.esc(c.img) + '" alt="' + JW.esc(c.title) + ' ' + JW.esc(c.name) + ' 微信二维码" loading="lazy">' +
+        '<span class="media-city">' + JW.esc(state.continent) + '</span>' +
+        '<span class="media-cat">当地对接</span>' +
+      '</button>' +
+      '<div class="body">' +
+        '<div class="row-top"><span class="card-id">对接负责人</span></div>' +
+        '<h3>' + JW.esc(c.title) + '</h3>' +
+        '<div class="card-place">' + JW.esc(c.name) + ' · ' + JW.esc(c.region) + '</div>' +
+        '<p class="desc">' + JW.esc(c.sub) + '；扫码添加微信，对接当地资源、行程与报价。</p>' +
+        '<div class="card-actions"><button class="btn-line-sm" type="button" data-qr-open="' + JW.esc(c.img) + '">扫码添加微信</button></div>' +
+      '</div>' +
+    '</article>';
+  }
+  function renderContactCard(){
+    if (!track) return;
+    track.querySelectorAll('.contact-card').forEach(function(el){ el.remove(); });
     var c = CONTACT_MAP[state.continent];
-    if (!c){ box.hidden = true; return; }
-    box.hidden = false;
-    document.getElementById('rc-title').textContent = c.title;
-    document.getElementById('rc-sub').textContent = c.sub;
-    var img = document.getElementById('rc-img');
-    img.src = c.img;
-    img.alt = c.title + ' ' + c.name + ' 微信二维码';
+    if (!c) return;
+    track.insertAdjacentHTML('beforeend', contactCardHTML(c));
+  }
+  /* 二维码大图弹窗 */
+  function bindLightbox(){
+    var lb = document.getElementById('qr-lightbox');
+    if (!lb || !track) return;
+    function open(src, cap){
+      document.getElementById('qr-lb-img').src = src;
+      document.getElementById('qr-lb-cap').textContent = cap || '';
+      lb.hidden = false;
+      document.body.style.overflow = 'hidden';
+    }
+    function close(){ lb.hidden = true; document.body.style.overflow = ''; }
+    track.addEventListener('click', function(e){
+      var btn = e.target.closest('[data-qr-open],[data-qr]');
+      if (!btn) return;
+      open(btn.getAttribute('data-qr-open') || btn.getAttribute('data-qr'), '扫码添加微信，对接当地资源、行程与报价');
+    });
+    lb.addEventListener('click', function(e){ if (e.target.closest('[data-lb-close]')) close(); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape') close(); });
   }
 
   /* 筛选手风琴：默认收起，点击分类头展开；已选条件在标题旁标注并自动展开 */
@@ -441,13 +428,21 @@
     state.theme = v; apply();
   });
 
-  /* 热门推荐轮播：每月可换主推名单；留空时回退有图代表性条目 */
+  /* 热门推荐轮播：主推名单可按月/周轮换；进入某洲后只取本洲有图条目，全局视图才跨洲混合 */
   var FEATURED_MONTH = [];
+  function hasCover(p){
+    return !!(p.img || (p.gallery && p.gallery.length) || JW.galleryImages(p).length);
+  }
+  function featuredPool(){
+    return P.filter(function(p){ return hasCover(p) && (!state.continent || p.continent === state.continent); });
+  }
   function pickFeatured(){
     var byId = {}; P.forEach(function(p){ byId[p.id] = p; });
-    var list = FEATURED_MONTH.map(function(id){ return byId[id]; }).filter(function(p){ return p && p.img; });
+    var list = FEATURED_MONTH.map(function(id){ return byId[id]; }).filter(function(p){
+      return p && hasCover(p) && (!state.continent || p.continent === state.continent);
+    });
     if (list.length < 4){
-      var fb = P.filter(function(p){ return p.img; })
+      var fb = featuredPool()
         .sort(function(a,b){ return ((b.featured?1:0)-(a.featured?1:0)) || ((b.tags.stars||0)-(a.tags.stars||0)); });
       var seen = {}, mix = [];
       fb.forEach(function(p){ if(!seen[p.city]){ seen[p.city] = 1; mix.push(p); } });
@@ -531,6 +526,8 @@
   applyParams();
   renderContHero();
   if (track) JW.renderCards(track, pickFeatured());
+  renderContactCard();
+  bindLightbox();
   revealActive();
   renderGeoRows();
   renderCatRows();
@@ -680,7 +677,7 @@
 
   function apply(){
     if (filtersBox && (state.theme || state.cond)) filtersBox.classList.add('show-more');
-    renderContHero(); syncActive(); syncGeoVisibility(); renderAntRows(); renderActiveBar(); renderCrumb(); renderContact(); render(filtered());
+    renderContHero(); syncActive(); syncGeoVisibility(); renderAntRows(); renderActiveBar(); renderCrumb(); renderContactCard(); render(filtered());
   }
 
   q.addEventListener('input', apply);
