@@ -59,6 +59,7 @@
       <a href="china-tours.html" data-nav="china" class="i18n"><span data-lang="zh">发现中国</span><span data-lang="en">Discover China</span></a>
       <a href="global-services.html" data-nav="global" class="i18n"><span data-lang="zh">全球出行服务</span><span data-lang="en">Global Travel Services</span></a>
       <a href="business-groups.html" data-nav="business" class="i18n"><span data-lang="zh">企业与团队</span><span data-lang="en">Business &amp; Groups</span></a>
+      <a href="news.html" data-nav="news" class="i18n"><span data-lang="zh">资讯</span><span data-lang="en">Insights</span></a>
       <a href="about.html" data-nav="about" class="i18n"><span data-lang="zh">关于我们</span><span data-lang="en">About &amp; Trust</span></a>
       <a href="contact.html" data-nav="contact" class="i18n"><span data-lang="zh">联系我们</span><span data-lang="en">Contact</span></a>
     </div>
@@ -256,6 +257,21 @@
   </div>
 </section>
 
+<!-- ===== 最新资讯（SEO 内容栏目） ===== -->
+<section class="section section--soft" id="news">
+  <div class="wrap">
+    <div class="sec-head center">
+      <div class="kicker i18n"><span data-lang="zh">TRAVEL INSIGHTS</span><span data-lang="en">TRAVEL INSIGHTS</span></div>
+      <h2 class="i18n"><span data-lang="zh">最新旅行资讯</span><span data-lang="en">Latest Travel Insights</span></h2>
+      <p class="i18n"><span data-lang="zh">目的地攻略、出行提示与团队出行服务解读，持续更新。</span><span data-lang="en">Destination guides, travel tips and service notes, updated regularly.</span></p>
+    </div>
+    <div class="grid grid--3" id="home-news"></div>
+    <div class="cta-row" style="justify-content:center;">
+      <a class="btn btn--line i18n" href="news.html"><span data-lang="zh">查看全部资讯</span><span data-lang="en">All Insights</span></a>
+    </div>
+  </div>
+</section>
+
 <!-- ===== 第六屏：企业与团队项目 ===== -->
 <section class="section section--navy">
   <div class="wrap">
@@ -372,7 +388,7 @@
       <div>
         <h4>导航 · Pages</h4>
         <a href="index.html">Home</a> · <a href="china-tours.html">Discover China</a> · <a href="global-services.html">Global Travel Services</a><br>
-        <a href="business-groups.html">Business &amp; Groups</a> · <a href="about.html">About &amp; Trust</a> · <a href="contact.html">Contact</a>
+        <a href="business-groups.html">Business &amp; Groups</a> · <a href="news.html">Insights</a> · <a href="about.html">About &amp; Trust</a> · <a href="contact.html">Contact</a>
       </div>
       <div>
         <h4>联系 · Contact</h4>
@@ -390,6 +406,33 @@
   </div>
 </footer>
 
+<script src="assets/js/news.js"></script>
 <script src="assets/js/main.js"></script>
+<script>
+(function () {
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  var box = document.getElementById('home-news');
+  if (!box) return;
+  var list = (window.NEWS || []).slice().sort(function (a, b) { return b.date.localeCompare(a.date); }).slice(0, 3);
+  if (!list.length) { box.style.display = 'none'; return; }
+  box.innerHTML = list.map(function (n) {
+    var href = 'news-detail.html?id=' + encodeURIComponent(n.id);
+    return '<article class="card news-card">' +
+      '<a class="news-cover" href="' + href + '"><img src="' + n.cover + '" alt="' + esc(n.title) + '" loading="lazy"></a>' +
+      '<div class="news-body">' +
+        '<div class="news-meta"><span class="news-tag">' + esc(n.tag) + '</span><span class="news-date">' + esc(n.date) + '</span></div>' +
+        '<h3><a href="' + href + '">' + esc(n.title) + '</a></h3>' +
+        '<p class="news-dest">' + esc(n.dest) + '</p>' +
+        '<p class="news-summary">' + esc(n.summary) + '</p>' +
+        '<a class="link" href="' + href + '">阅读全文 →</a>' +
+      '</div>' +
+    '</article>';
+  }).join('');
+})();
+</script>
 </body>
 </html>
