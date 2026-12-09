@@ -40822,6 +40822,103 @@ window.PRODUCTS = [
     guide: { "location": "蒙得维的亚机场 ↔ 市区酒店。", "audience": "抵达蒙得维的亚的散客与家庭。", "arrival": "机场接机后送至酒店，单程送达。" },
     related: ["UY-01", "UY-02"], standalone: false
   }
+,
+  {
+    id: "AT-01", name: "维也纳城市交通卡",
+    city: "维也纳", region: "奥地利 · 维也纳", country: "奥地利", continent: "欧洲", cat: "other",
+    tags: { stars: 5, age: "all", dur: "有效期内不限次", slot: "flexible" },
+    price: { fixed: 190, unit: "每人", range: "" },
+    desc: "维也纳城市交通卡，有效期内无限次搭乘 Wiener Linien 市内公共交通，另含 200 余项导览、景点与餐饮购物折扣；卡种与有效时长以出票为准。",
+    included: ["无限次市内公交", "200+项景点/导览优惠"],
+    excluded: ["列明外餐饮消费", "购物消费", "单独门票"],
+    note: "卡种与有效天数以出票确认单为准；儿童政策按票面规定。",
+    guide: { "location": "维也纳市区公共交通网络。", "audience": "自由行与城市观光客人。", "arrival": "领卡后在有效期内自行搭乘市内公交。" },
+    related: ["AT-02", "AT-05", "AT-07"], standalone: false
+  },
+  {
+    id: "AT-02", name: "美泉宫和花园导览",
+    city: "维也纳", region: "奥地利 · 维也纳", country: "奥地利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "2小时", slot: "morning" },
+    price: { fixed: 650, unit: "每人", range: "" },
+    desc: "美泉宫拼团导览，免排队进入联合国教科文组织世界遗产美泉宫，参观宫殿内部与花园，了解哈布斯堡皇室与茜茜皇后历史，漫步凯旋门与海神喷泉；英文/德语向导，自行前往会合点集合。",
+    included: ["拼团导览", "英文/德语向导", "美泉宫免排队入场"],
+    excluded: ["宫殿内额外展览", "餐食", "小费"],
+    note: "自行前往指定会合点；宫殿参观动线与开放时间以场馆公告为准。",
+    guide: { "location": "维也纳美泉宫。", "audience": "家庭与历史文化爱好者。", "arrival": "自行前往指定会合点与导游集合，导览后散团。" },
+    related: ["AT-04", "AT-05", "AT-07"], standalone: false
+  },
+  {
+    id: "AT-03", name: "机场快线 CAT 市区车票",
+    city: "维也纳", region: "奥地利 · 维也纳", country: "奥地利", continent: "欧洲", cat: "transfer",
+    tags: { stars: 5, age: "all", dur: "约21分钟", slot: "flexible" },
+    price: { fixed: 120, unit: "每人", range: "" },
+    desc: "维也纳机场与市区之间的机场快线接驳票，直达约 21 分钟，每日 05:30–23:30 定时发车，车厢配空调、免费 WiFi 与行李空间；0–14 岁儿童免费（需出示证件），具体班次以出票为准。",
+    included: ["机场↔市区单程车票", "免费WiFi", "行李空间"],
+    excluded: ["座位升级", "餐食", "行李超件"],
+    note: "凭电子凭证在有效班次上车；轮椅上下不便，禁烟。",
+    guide: { "location": "维也纳机场 ↔ 市区 Landstraße 站。", "audience": "抵达或离开维也纳的散客与家庭。", "arrival": "凭电子凭证搭乘有效班次单程接驳。" },
+    related: ["AT-01", "AT-05", "AT-07"], standalone: false
+  },
+  {
+    id: "AT-04", name: "上美景宫门票",
+    city: "维也纳", region: "奥地利 · 维也纳", country: "奥地利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "1–3小时", slot: "flexible" },
+    price: { fixed: 230, unit: "每人", range: "" },
+    desc: "上美景宫门票，巴洛克宫殿与花园庭院，馆藏克林姆《吻》及梵高、席勒等名作；建议游览 1–3 小时，当日开放 09:00–19:00（以场馆公告为准）。",
+    included: ["上美景宫入场", "常设展览参观"],
+    excluded: ["特展门票", "导览讲解", "餐饮"],
+    note: "开放时间以场馆公告为准；特展与导览需另购票。",
+    guide: { "location": "维也纳丽城（Belvedere）上美景宫。", "audience": "艺术与历史游客。", "arrival": "凭证入馆，按开放时间自行安排参观。" },
+    related: ["AT-06", "AT-02", "AT-08"], standalone: false
+  },
+  {
+    id: "AT-05", name: "市中心步行导览",
+    city: "维也纳", region: "奥地利 · 维也纳", country: "奥地利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "2小时", slot: "morning" },
+    price: { fixed: 310, unit: "每人", range: "" },
+    desc: "维也纳市中心拼团步行导览，串联英雄广场、霍夫堡宫、圣斯蒂芬大教堂、阿尔贝蒂娜博物馆、奥地利国家图书馆与西班牙骑术学校等地标，英文/德语向导讲解帝国历史；自行前往利奥波德·菲格尔纪念碑集合。",
+    included: ["拼团步行导览", "英文/德语向导", "市中心地标讲解"],
+    excluded: ["场馆内部门票", "餐食", "小费"],
+    note: "步行段较多，请穿舒适鞋服；集合点以确认单为准。",
+    guide: { "location": "维也纳市中心步行环线。", "audience": "初次到访与城市漫步客人。", "arrival": "利奥波德·菲格尔纪念碑集合，步行游览后散团。" },
+    related: ["AT-02", "AT-01", "AT-06"], standalone: false
+  },
+  {
+    id: "AT-06", name: "艺术史博物馆门票",
+    city: "维也纳", region: "奥地利 · 维也纳", country: "奥地利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "2–3小时", slot: "flexible" },
+    price: { fixed: 220, unit: "每人", range: "" },
+    desc: "维也纳艺术史博物馆门票，免排队入馆，参观古埃及与希腊罗马雕像、巴洛克及文艺复兴珍宝，以及布鲁盖尔《巴别塔》、拉斐尔《草地上的圣母》等绘画名作；开放 10:00–18:00（以场馆公告为准）。",
+    included: ["博物馆入场", "常设展览参观", "免排队"],
+    excluded: ["特展", "导览讲解", "餐饮"],
+    note: "开放时间以场馆公告为准；特展与讲解需另购。",
+    guide: { "location": "维也纳玛丽亚·特蕾西亚广场艺术史博物馆。", "audience": "艺术与历史游客。", "arrival": "凭证入馆，按开放时间自行参观。" },
+    related: ["AT-04", "AT-05", "AT-08"], standalone: false
+  },
+  {
+    id: "AT-07", name: "维也纳 90 景点通票",
+    city: "维也纳", region: "奥地利 · 维也纳", country: "奥地利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "1/2/3/6日", slot: "flexible" },
+    price: { fixed: 1090, unit: "每人", range: "" },
+    desc: "维也纳城市通票，可选 1/2/3/6 连续日，免费进入 90 个景点，含美泉宫、霍夫堡皇宫、美景宫、阿尔贝蒂娜、艺术史博物馆、多瑙塔、莫扎特故居等，并含无限次随上随下观光巴士与商家折扣；套餐与有效天数以出票为准。",
+    included: ["90景点免费入场", "随上随下观光巴士", "商家折扣"],
+    excluded: ["列明外自费项目", "餐食", "交通卡附加项"],
+    note: "套餐天数与适用景点以通票清单为准；部分景点需预约。",
+    guide: { "location": "维也纳市区各通票景点。", "audience": "多日游览与城市观光客人。", "arrival": "首次激活后在有效天数内使用通票入场与乘车。" },
+    related: ["AT-02", "AT-04", "AT-08"], standalone: false
+  },
+  {
+    id: "AT-08", name: "弹性景点通行证",
+    city: "维也纳", region: "奥地利 · 维也纳", country: "奥地利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "60日内有效", slot: "flexible" },
+    price: { fixed: 590, unit: "每人", range: "" },
+    desc: "维也纳弹性景点通行证，电子票，70+ 景点自由选搭，含 24 小时随上随下观光巴士，门票最高 7 折；首次使用起 60 天内有效，涵盖美泉宫动物园、上美景宫、霍夫堡、艺术史博物馆、维也纳摩天轮、多瑙河游船等；适用景点以通票清单为准。",
+    included: ["70+景点任选", "24h观光巴士", "门票折扣"],
+    excluded: ["列明外自费项目", "餐食", "指定付费体验"],
+    note: "有效期自首次使用起算；适用景点与场次以通票清单为准。",
+    guide: { "location": "维也纳市区各通行证景点。", "audience": "弹性行程与自由行客人。", "arrival": "首次使用起 60 天内凭电子凭证选搭景点。" },
+    related: ["AT-07", "AT-04", "AT-06"], standalone: false
+  }
 ];
 
 
