@@ -40180,6 +40180,175 @@ window.PRODUCTS = [
     guide: { "location": "萨尔瓦多市区主要地标与观景线路。", "audience": "家庭与城市观光客人，半日或全日城市行程。", "arrival": "市区或酒店集合出发，游览后返回市区。" },
     related: ["BR-88","BR-94","BR-80"], standalone: false
   }
+,
+  {
+    id: "AR-79", name: "城市亮点导览游（含接送）",
+    city: "布宜诺斯艾利斯", region: "阿根廷 · 布宜诺斯艾利斯", country: "阿根廷", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "3 to 5 hours", slot: "allday" },
+    price: { fixed: 350, unit: "每人", range: "" },
+    desc: "跟随本地向导走访布宜诺斯艾利斯的主要街区与地标，市容、街区风情与城市脉络一次看清；含市区接送与向导讲解，列明景点以行程单为准。步行与乘车结合，建议穿着舒适便鞋，大件行李请勿携带。",
+    included: ["市区接送", "本地向导", "列明城市景点"],
+    excluded: ["景点门票（未列明）", "餐点与酒水", "小费"],
+    note: "行程时段与开放安排随季节调整；列明包含项以确认单为准。",
+    guide: { "location": "布宜诺斯艾利斯市区主要街区。", "audience": "初次到访、希望快速了解城市的游客。", "arrival": "市区酒店接送出发，游览后返回市区。" },
+    related: ["AR-80", "AR-81", "AR-88"], standalone: false
+  },
+  {
+    id: "AR-80", name: "随上随下巴士观光",
+    city: "布宜诺斯艾利斯", region: "阿根廷 · 布宜诺斯艾利斯", country: "阿根廷", continent: "南美", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "1 to 3 days", slot: "allday" },
+    price: { fixed: 340, unit: "每人", range: "" },
+    desc: "乘坐随上随下巴士环线穿行布宜诺斯艾利斯，在主要站点自由上下，按自己的节奏浏览市容；通票含环线乘车，语音导览与可选权益以票面为准。",
+    included: ["观光巴士环线乘车", "通票有效期内上下车"],
+    excluded: ["景点门票", "餐点与酒水", "语音导览（未列明时）"],
+    note: "通票档位与班次随季节调整；以票面包含项为准。",
+    guide: { "location": "布宜诺斯艾利斯主要观光站点。", "audience": "自助游览、时间灵活的游客。", "arrival": "就近站点上车，按环线班次乘车。" },
+    related: ["AR-79", "AR-82", "AR-87"], standalone: false
+  },
+  {
+    id: "AR-81", name: "雷科莱塔公墓徒步导览",
+    city: "布宜诺斯艾利斯", region: "阿根廷 · 布宜诺斯艾利斯", country: "阿根廷", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "2 hours", slot: "morning" },
+    price: { fixed: 110, unit: "每人", range: "" },
+    desc: "在向导带领下游览雷科莱塔公墓，解读墓园建筑、家族故事与城市历史，步行讲解约两小时；含本地向导，公墓内其他展馆与消费另计。",
+    included: ["本地向导", "公墓步行讲解"],
+    excluded: ["其他展馆门票", "餐点与酒水", "小费"],
+    note: "墓园区内请保持安静，跟随导览路线参观；开放时间以现场为准。",
+    guide: { "location": "雷科莱塔区公墓。", "audience": "历史与建筑爱好者。", "arrival": "公墓入口集合，步行游览后原路解散。" },
+    related: ["AR-79", "AR-84", "AR-88"], standalone: false
+  },
+  {
+    id: "AR-82", name: "北城或南城自行车之旅",
+    city: "布宜诺斯艾利斯", region: "阿根廷 · 布宜诺斯艾利斯", country: "阿根廷", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "young", dur: "4 hours", slot: "allday" },
+    price: { fixed: 380, unit: "每人", range: "" },
+    desc: "骑自行车穿行北城或南城街区，在向导带领下看市井街区、街角与城市生活；含车辆与向导讲解，骑行强度适中，建议备防晒与舒适着装。",
+    included: ["自行车", "本地向导", "街区骑行路线"],
+    excluded: ["餐点与酒水", "接送（未列明）", "小费"],
+    note: "骑行强度与路线按天气和团队情况调整；请自备防晒与舒适鞋服。",
+    guide: { "location": "布宜诺斯艾利斯北城或南城街区。", "audience": "喜欢户外活动的年轻游客。", "arrival": "集合点取车出发，骑行后返回集合点。" },
+    related: ["AR-80", "AR-87", "AR-91"], standalone: false
+  },
+  {
+    id: "AR-83", name: "高乔牧场一日游（烤肉与民俗表演）",
+    city: "布宜诺斯艾利斯", region: "阿根廷 · 布宜诺斯艾利斯", country: "阿根廷", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "9 hours", slot: "allday" },
+    price: { fixed: 1540, unit: "每人", range: "" },
+    desc: "前往郊外牧场体验高乔文化：草原风光、传统烤肉与民俗表演，全天行程含交通与向导；午餐烤肉与表演安排以行程单为准，酒水与小费另计。",
+    included: ["往返交通", "本地向导", "牧场民俗体验", "列明烤肉午餐"],
+    excluded: ["酒水", "小费", "个人消费"],
+    note: "郊外行程车程较长，牧场活动与餐食安排以确认单为准。",
+    guide: { "location": "布宜诺斯艾利斯郊外圣安东尼奥德阿雷科一带牧场。", "audience": "家庭与民俗文化爱好者。", "arrival": "市区接送出发，全天游览后返回。" },
+    related: ["AR-86", "AR-87", "AR-90"], standalone: false
+  },
+  {
+    id: "AR-84", name: "巴勒莫美食徒步之旅",
+    city: "布宜诺斯艾利斯", region: "阿根廷 · 布宜诺斯艾利斯", country: "阿根廷", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "couple", dur: "3.5 hours", slot: "afternoon" },
+    price: { fixed: 850, unit: "每人", range: "" },
+    desc: "在巴勒莫街区跟随美食向导边走边尝，走访本地店家与风味小食，了解阿根廷饮食文化；含列明品尝项，饮品与额外点餐另计。",
+    included: ["本地向导", "列明风味品尝", "街区徒步路线"],
+    excluded: ["饮品与额外点餐", "接送（未列明）", "小费"],
+    note: "品尝品类与店家按当日安排调整；如有饮食禁忌请提前告知。",
+    guide: { "location": "巴勒莫街区。", "audience": "美食爱好者与情侣。", "arrival": "约定集合点出发，徒步结束后解散。" },
+    related: ["AR-81", "AR-85", "AR-90"], standalone: false
+  },
+  {
+    id: "AR-85", name: "肉馅卷饼与阿尔法霍尔斯烹饪课",
+    city: "布宜诺斯艾利斯", region: "阿根廷 · 布宜诺斯艾利斯", country: "阿根廷", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "3 hours", slot: "afternoon" },
+    price: { fixed: 340, unit: "每人", range: "" },
+    desc: "跟本地导师学习制作阿根廷肉馅卷饼与阿尔法霍尔斯甜点，了解食材与做法，课程后品尝自己的成品；含课程食材与指导，饮品另计。",
+    included: ["课程食材", "本地指导", "列明成品品尝"],
+    excluded: ["饮品", "接送（未列明）", "小费"],
+    note: "课程菜单与成品随当日安排调整；饮食禁忌请提前说明。",
+    guide: { "location": "布宜诺斯艾利斯市区烹饪工作室。", "audience": "家庭与烹饪爱好者。", "arrival": "工作室集合，课程结束后解散。" },
+    related: ["AR-84", "AR-91", "AR-89"], standalone: false
+  },
+  {
+    id: "AR-86", name: "近郊酒庄品酒午餐",
+    city: "布宜诺斯艾利斯", region: "阿根廷 · 布宜诺斯艾利斯", country: "阿根廷", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "couple", dur: "7 hours", slot: "allday" },
+    price: { fixed: 1550, unit: "每人", range: "" },
+    desc: "前往近郊酒庄，走访葡萄园与酒窖，由向导讲解本地品种并安排品鉴，佐以午餐；含交通、向导与列明品鉴，午餐酒水与小费以确认单为准。",
+    included: ["往返交通", "本地向导", "列明酒庄品鉴", "佐餐午餐"],
+    excluded: ["额外酒水", "小费", "个人消费"],
+    note: "酒庄开放与品鉴套餐随季节调整；驾车者请勿贪杯。",
+    guide: { "location": "布宜诺斯艾利斯近郊酒庄产区。", "audience": "葡萄酒爱好者与情侣。", "arrival": "市区接送出发，午后返回市区。" },
+    related: ["AR-83", "AR-89", "AR-90"], standalone: false
+  },
+  {
+    id: "AR-87", name: "老虎三角洲与弗鲁托斯港一日游",
+    city: "布宜诺斯艾利斯", region: "阿根廷 · 布宜诺斯艾利斯", country: "阿根廷", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "5 to 6 hours", slot: "allday" },
+    price: { fixed: 440, unit: "每人", range: "" },
+    desc: "前往老虎河三角洲，乘船游览河网与小岛，走访弗鲁托斯港，了解三角洲居民生活与水乡风光；含交通与行程安排，船上消费与小费另计。",
+    included: ["往返交通", "三角洲乘船", "弗鲁托斯港参观"],
+    excluded: ["餐点与酒水", "小费", "个人消费"],
+    note: "河上船班与天气相关，行程顺序可能调整；请备好防晒与饮水。",
+    guide: { "location": "老虎三角洲及弗鲁托斯港。", "audience": "家庭与自然景观爱好者。", "arrival": "市区接送出发，午后返回市区。" },
+    related: ["AR-80", "AR-82", "AR-83"], standalone: false
+  },
+  {
+    id: "AR-88", name: "私人城市之旅（当地导游陪同）",
+    city: "布宜诺斯艾利斯", region: "阿根廷 · 布宜诺斯艾利斯", country: "阿根廷", continent: "南美", cat: "other",
+    tags: { stars: 5, age: "business", dur: "4 hours", slot: "flexible" },
+    price: { fixed: 1240, unit: "每团", range: "" },
+    desc: "专属本地导游陪同的私人城市行程，按团队兴趣安排景点与节奏，小团出行更灵活；按每团计价，含向导服务，门票与餐食另计。",
+    included: ["专属本地向导", "私人行程安排", "市区交通陪同"],
+    excluded: ["景点门票", "餐点与酒水", "小费"],
+    note: "私人团人数与行程可按需求定制；出发时间与路线以确认为准。",
+    guide: { "location": "布宜诺斯艾利斯市区。", "audience": "商务客与定制小团。", "arrival": "约定地点出发，行程结束后送返。" },
+    related: ["AR-79", "AR-81", "AR-89"], standalone: false
+  },
+  {
+    id: "AR-89", name: "皮亚佐拉探戈表演（可选晚餐）",
+    city: "布宜诺斯艾利斯", region: "阿根廷 · 布宜诺斯艾利斯", country: "阿根廷", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "couple", dur: "75 minutes to 7 hours", slot: "evening" },
+    price: { fixed: 550, unit: "每人", range: "" },
+    desc: "在经典剧院观看探戈表演，感受阿根廷探戈的舞步与氛围，可选择含晚餐档位；票价为演出门票，晚餐档位、接送与酒水另计，着装建议休闲得体。",
+    included: ["探戈演出门票", "场馆座位"],
+    excluded: ["晚餐（可选档位另计）", "接送", "酒水与小费"],
+    note: "演出场次与晚餐档位随日期调整；请按开场时间提前到场。",
+    guide: { "location": "布宜诺斯艾利斯市中心剧院。", "audience": "情侣与文化演出爱好者。", "arrival": "开场前到场入场，演出结束后散场。" },
+    related: ["AR-86", "AR-90", "AR-88"], standalone: false
+  },
+  {
+    id: "AR-90", name: "9 道菜阿根廷烤肉品尝",
+    city: "布宜诺斯艾利斯", region: "阿根廷 · 布宜诺斯艾利斯", country: "阿根廷", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "couple", dur: "2 hours", slot: "evening" },
+    price: { fixed: 960, unit: "每人", range: "" },
+    desc: "在本地烤肉餐厅品尝多道阿根廷炭火烤肉，体验阿萨多风味与餐酒搭配；为小团用餐体验，含列明菜品，饮品与小费另计。",
+    included: ["列明烤肉菜品", "餐厅座位", "本地风味介绍"],
+    excluded: ["饮品", "接送（未列明）", "小费"],
+    note: "菜品档位与上桌顺序以餐厅当日安排为准；忌口请提前说明。",
+    guide: { "location": "布宜诺斯艾利斯市区烤肉餐厅。", "audience": "美食爱好者与情侣。", "arrival": "餐厅集合入座，用餐结束后解散。" },
+    related: ["AR-83", "AR-84", "AR-89"], standalone: false
+  },
+  {
+    id: "AR-91", name: "高乔风格马黛茶传统体验",
+    city: "布宜诺斯艾利斯", region: "阿根廷 · 布宜诺斯艾利斯", country: "阿根廷", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "1.5 hours", slot: "afternoon" },
+    price: { fixed: 270, unit: "每人", range: "" },
+    desc: "在高乔风格场所了解马黛茶的传统礼仪与冲泡方式，跟随讲解体验这一阿根廷日常饮品文化；含体验讲解，饮品续杯与小食以现场为准。",
+    included: ["马黛茶体验讲解", "列明茶品品尝"],
+    excluded: ["额外小食与饮品", "接送（未列明）", "小费"],
+    note: "体验场次与茶品搭配随当日安排调整。",
+    guide: { "location": "布宜诺斯艾利斯市区马黛茶体验场所。", "audience": "对本地文化感兴趣的各类游客。", "arrival": "场所集合，体验结束后解散。" },
+    related: ["AR-85", "AR-82", "AR-81"], standalone: false
+  },
+  {
+    id: "AR-92", name: "科洛尼亚轮渡一日游（乌拉圭）",
+    city: "布宜诺斯艾利斯", region: "阿根廷 · 布宜诺斯艾利斯", country: "阿根廷", continent: "南美", cat: "other",
+    tags: { stars: 4, age: "all", dur: "1 day", slot: "allday" },
+    price: { fixed: 810, unit: "每人", range: "" },
+    desc: "从布宜诺斯艾利斯乘轮渡横渡拉普拉塔河，前往乌拉圭科洛尼亚德尔萨克拉门托古城，自由漫步历史街区、灯塔与滨海步道；含往返船票与税费，岸上餐点与导览另计。",
+    included: ["往返轮渡票", "税费", "约数小时自由游览时间"],
+    excluded: ["餐点与饮料", "岸上导览（未列明）", "小费"],
+    note: "跨境行程需携带有效身份证件；船班与登船时间以确认单为准。",
+    guide: { "location": "布宜诺斯艾利斯马德罗港码头往返科洛尼亚港。", "audience": "希望跨城一日游的游客。", "arrival": "码头提前办理登船，当日往返布宜诺斯艾利斯。" },
+    related: ["AR-87", "AR-80", "AR-79"], standalone: false
+  }
 ];
 
 
@@ -40255,7 +40424,7 @@ window.DESTINATIONS = [
 
   /* ---- 南美 ---- */
   ["南美", "巴西", "圣保罗"], ["南美", "巴西", "伊瓜苏"], ["南美", "巴西", "萨尔瓦多"],
-  ["南美", "阿根廷", "门多萨"], ["南美", "阿根廷", "埃尔卡拉法特"], ["南美", "阿根廷", "巴里洛切"], ["南美", "阿根廷", "伊瓜苏港"],
+  ["南美", "阿根廷", "门多萨"], ["南美", "阿根廷", "埃尔卡拉法特"], ["南美", "阿根廷", "巴里洛切"], ["南美", "阿根廷", "伊瓜苏港"], ["南美", "阿根廷", "布宜诺斯艾利斯"],
   ["南美", "秘鲁", "利马"], ["南美", "秘鲁", "库斯科"], ["南美", "秘鲁", "普诺"], ["南美", "秘鲁", "阿雷基帕"],
   ["南美", "智利", "圣地亚哥"], ["南美", "智利", "瓦尔帕莱索"], ["南美", "智利", "蓬塔阿雷纳斯"], ["南美", "智利", "复活节岛"],
   ["南美", "厄瓜多尔", "基多"], ["南美", "厄瓜多尔", "加拉帕戈斯"],
