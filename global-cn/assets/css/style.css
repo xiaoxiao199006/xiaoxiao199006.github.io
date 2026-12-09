@@ -383,10 +383,25 @@ body[data-page="home"] .topbar.scrolled .nav-toggle{color:var(--ink);}
 .footer a{color:#DCE5E1;text-decoration:none;}
 .footer .cols{display:grid;grid-template-columns:1fr;gap:22px;}
 .footer .bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:18px;font-size:12px;color:#93A79F;}
-.footer-qrs{display:flex;gap:16px;margin-top:14px;}
+.contact-col{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;}
+.footer-qrs{display:flex;gap:12px;margin-top:0;flex:none;}
 .fqr{display:inline-flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;}
 .fqr img{width:76px;height:76px;object-fit:cover;background:#fff;border-radius:10px;padding:6px;display:block;}
 .fqr em{font-style:normal;font-size:11px;color:#CBD8D2;}
+
+/* 对接负责人卡（并入推荐轮播，沿用产品卡尺寸与结构） */
+.contact-card .media{cursor:pointer;}
+.contact-card .media img{object-fit:contain;padding:12px;background:#fff;}
+.contact-card .card-actions{margin-top:2px;}
+
+/* 负责人二维码大图弹窗 */
+.qr-lightbox{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;}
+.qr-lb-mask{position:absolute;inset:0;background:rgba(20,34,30,.62);}
+.qr-lb-box{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;max-width:320px;width:86%;box-shadow:var(--shadow-hover);text-align:center;}
+.qr-lb-box img{width:100%;max-width:250px;border-radius:10px;}
+.qr-lb-box figcaption{margin-top:12px;font-size:12.5px;color:var(--ink-soft);line-height:1.7;}
+.qr-lb-close{position:absolute;top:10px;right:10px;width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:18px;line-height:1;color:var(--ink-soft);cursor:pointer;}
+.qr-lb-close:hover{color:var(--orange);border-color:var(--orange);}
 
 /* ---------- 图片与时间线 ---------- */
 .media.has-img .media-icon{display:none;}
@@ -510,6 +525,8 @@ body[data-page="home"] .topbar.scrolled .nav-toggle{color:var(--ink);}
   body[data-page="home"] .topbar{position:sticky;}
   .hero--full{min-height:auto;}
   .theme-grid{grid-template-columns:1fr;}
+  .contact-col{flex-direction:column;gap:12px;}
+  .footer-qrs{margin-top:0;}
 }
 
 /* ---------- 降级：减弱动态效果 / 移动端 ---------- */
