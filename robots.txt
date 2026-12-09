@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+Disallow: /global-cn/favorites.html
+Disallow: /global-cn/inquiry.html
+Disallow: /global-cn/planner.html
+Disallow: /global-cn/product.html
+Disallow: /china-en/favorites.html
+Disallow: /china-en/inquiry.html
+Disallow: /china-en/planner.html
+Disallow: /china-en/product.html
+
+Sitemap: https://jingweiyixing.com/sitemap.xml
