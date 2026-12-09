@@ -41234,6 +41234,103 @@ window.PRODUCTS = [
     guide: { "location": "伦敦塔（Tower of London, EC3N 4AB）。", "audience": "历史文化与古迹游客。", "arrival": "凭电子凭证在有效时段自行入内参观。" },
     related: ["GB-06", "GB-07", "GB-09"], standalone: false
   }
+,
+  {
+    id: "GB-14", name: "格伦芬南与格伦科高地一日游",
+    city: "爱丁堡", region: "英国 · 爱丁堡", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "12小时", slot: "morning" },
+    price: { fixed: 540, unit: "每人", range: "" },
+    desc: "爱丁堡出发拼团一日游，途经卡兰德小镇，前往格伦科峡谷与格伦芬南高架桥——著名的“哈利·波特大桥”，并到本尼维斯山脚下的威廉堡与格伦芬南纪念碑一带停留；英文司机兼导游带队，配多语言数字导览，行程约 12 小时，自行前往市区集合点。",
+    included: ["往返拼团空调巴士", "英文司机/导游", "多语言数字导览", "运营商责任险"],
+    excluded: ["景点门票（当日另购）", "餐饮", "个人消费", "小费"],
+    note: "出发场次 07:15/08:15；景点门票当日现场购买，停留与行程顺序以当日团队安排为准。",
+    guide: { "location": "爱丁堡 Castle Terrace 停车场外（EH1 2EW）集合，乘车往返苏格兰高地。", "audience": "高地风光与亲子家庭。", "arrival": "提前 15 分钟到集合点，乘车往返高地游览后散团。" },
+    related: ["GB-18", "GB-20", "GB-17"], standalone: false
+  },
+  {
+    id: "GB-15", name: "爱丁堡城市通票",
+    city: "爱丁堡", region: "英国 · 爱丁堡", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "有效期内自选", slot: "flexible" },
+    price: { fixed: 620, unit: "每人", range: "" },
+    desc: "爱丁堡城市通票，一张票可选 2、3、4、5 或 6 项活动，覆盖爱丁堡城堡、荷里路德宫、爱丁堡地窖等热门景点普通门票；通票使用灵活，可按自身节奏安排游览，部分套餐可升级高级附加项。",
+    included: ["通票内所选景点普通门票", "2–6项活动灵活组合", "有效期内按景点规则入场"],
+    excluded: ["高级附加项", "列明外自费项目", "餐饮", "个人消费"],
+    note: "可选项数量与适用景点范围以套餐详情为准；部分景点需提前预约时段。",
+    guide: { "location": "爱丁堡市区各通票合作景点。", "audience": "多景点自由行游客。", "arrival": "凭通票在有效期内自行选用，按各景点规则入场。" },
+    related: ["GB-19", "GB-21", "GB-16"], standalone: false
+  },
+  {
+    id: "GB-16", name: "爱丁堡城堡导览步行游（含门票）",
+    city: "爱丁堡", region: "英国 · 爱丁堡", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "1.5小时", slot: "morning" },
+    price: { fixed: 490, unit: "每人", range: "" },
+    desc: "爱丁堡城堡内部导览步行游，含城堡入场门票，由英文导游带领参观宏伟大厅、中世纪监狱、王室居所与博物馆，顺道了解联合国教科文组织老城区历史；集合于皇家英里大道，行程约 1.5 小时。",
+    included: ["爱丁堡城堡入场门票", "英文导游", "城堡景点导览"],
+    excluded: ["交通", "个人消费", "小费"],
+    note: "集合点在圣吉尔斯大教堂对面，并非城堡入口；场次 10:00/12:15/13:30/14:30，迟到未到恕不退款。",
+    guide: { "location": "皇家英里大道 351 号（Royal Mile）集合，圣吉尔斯大教堂对面。", "audience": "历史文化与城堡游客。", "arrival": "提前 15 分钟到集合点，随英文导游入城堡游览后散团。" },
+    related: ["GB-15", "GB-17", "GB-21"], standalone: false
+  },
+  {
+    id: "GB-17", name: "爱丁堡哈利波特徒步之旅",
+    city: "爱丁堡", region: "英国 · 爱丁堡", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "2小时", slot: "morning" },
+    price: { fixed: 170, unit: "每人", range: "" },
+    desc: "爱丁堡旧城区哈利波特主题徒步，由知识渊博的导游带领探寻电影场景背后的真实灵感，途中参与银幕问答与霍格沃茨分院仪式，设游戏与小奖品；英文/荷兰语小团，行程约 2 小时，集合于威廉·钱伯斯纪念碑。",
+    included: ["英文导游", "旧城区徒步", "哈利波特知识问答", "分院仪式游戏与奖品"],
+    excluded: ["餐饮", "个人消费", "小费"],
+    note: "集合点在钱伯斯街雕像处；场次含 10:30/12:30/14:30/18:00，晚场以当日安排为准。",
+    guide: { "location": "威廉·钱伯斯纪念碑（Chambers Street 雕像处）集合。", "audience": "影迷与城市徒步游客。", "arrival": "提前到集合点，随导游步行游览后旧城区散团。" },
+    related: ["GB-16", "GB-14", "GB-19"], standalone: false
+  },
+  {
+    id: "GB-18", name: "尼斯湖与苏格兰高地一日游",
+    city: "爱丁堡", region: "英国 · 爱丁堡", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "12.25小时", slot: "morning" },
+    price: { fixed: 490, unit: "每人", range: "" },
+    desc: "爱丁堡出发拼团一日游，前往尼斯湖乘坐约 1 小时游船探寻水怪传说，沿途欣赏本尼维斯山与湖泊高地风光，由当地英文导游讲述苏格兰历史故事；配手机下载语音导览（含中文），行程约 12.25 小时，自行前往集合点。",
+    included: ["往返拼团交通", "英文导游", "集合点往返接送", "手机语音导览（含中文）"],
+    excluded: ["个人消费", "小费", "保险", "尼斯湖游船门票（现场另购）"],
+    note: "07:30 出发，19:45 预计返程；游船门票现场视情况购买，返程时间受道路与天气影响。",
+    guide: { "location": "爱丁堡市区集合点（预订后确认），乘车往返尼斯湖高地。", "audience": "高地风光与亲子家庭。", "arrival": "提前 30 分钟到集合点，乘车往返游览后散团。" },
+    related: ["GB-14", "GB-20", "GB-16"], standalone: false
+  },
+  {
+    id: "GB-19", name: "爱丁堡随上随下观光巴士通票",
+    city: "爱丁堡", region: "英国 · 爱丁堡", country: "英国", continent: "欧洲", cat: "car",
+    tags: { stars: 5, age: "all", dur: "24小时", slot: "flexible" },
+    price: { fixed: 240, unit: "每人", range: "" },
+    desc: "爱丁堡随上随下城市观光巴士通票，覆盖市区主要观光站点，串联城堡、皇家英里、老城与新区地标；巴士按线路循环发车，车上配讲解，套餐激活后 24 小时内有效，有效期自购买起 365 天。",
+    included: ["24小时随上随下巴士车票", "车上讲解", "线路循环乘车"],
+    excluded: ["列明外自费项目", "个人消费", "小费"],
+    note: "通票购买后 365 天内可激活，激活后 24 小时有效；班次与路线以当日运营为准。",
+    guide: { "location": "爱丁堡市区各观光巴士站点。", "audience": "城市观光散客与家庭。", "arrival": "凭电子凭证在任意站点上下车，按自身节奏游览。" },
+    related: ["GB-15", "GB-21", "GB-16"], standalone: false
+  },
+  {
+    id: "GB-20", name: "圣安德鲁斯与法夫渔村一日游",
+    city: "爱丁堡", region: "英国 · 爱丁堡", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "8.75小时", slot: "morning" },
+    price: { fixed: 580, unit: "每人", range: "" },
+    desc: "爱丁堡出发拼团一日游，穿越“法夫王国”，途经福斯桥，在安斯特拉瑟、皮滕威姆、克雷尔等沿海渔村停留，了解海事遗产与古朴贸易村庄风貌，并前往圣安德鲁斯；英文司机兼导游带队，配多语言数字导览，行程约 8.75 小时。",
+    included: ["往返拼团空调巴士", "英文司机/导游", "多语言数字导览", "运营商责任险"],
+    excluded: ["景点门票（当日另购）", "餐饮", "个人消费", "小费"],
+    note: "09:00 Castle Terrace 停车场外集合；评论样本偏少，渔村停留与行程顺序以当日团队安排为准。",
+    guide: { "location": "爱丁堡 Castle Terrace 停车场外（EH1 2EW）集合，乘车往返法夫地区。", "audience": "海岸乡村与慢游客人。", "arrival": "提前 15 分钟到集合点，乘车往返游览后散团。" },
+    related: ["GB-18", "GB-14", "GB-19"], standalone: false
+  },
+  {
+    id: "GB-21", name: "荷里路德宫门票",
+    city: "爱丁堡", region: "英国 · 爱丁堡", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "1–3小时", slot: "flexible" },
+    price: { fixed: 260, unit: "每人", range: "" },
+    desc: "荷里路德宫入场门票，参观爱丁堡皇家宅邸、国家公寓、壁画厅堂与周边园林，了解苏格兰王室历史；所选日期当日有效，建议游览 1–3 小时，凭电子凭证自行入内参观。",
+    included: ["荷里路德宫一般门票", "国家公寓与常设展区", "园林区域"],
+    excluded: ["导游讲解", "餐饮", "纪念品消费", "列明外自费项目"],
+    note: "门票所选日期当日有效；开放时间与部分展区以景点公告为准。",
+    guide: { "location": "圣十字架宫（Palace of Holyroodhouse, EH8 8DX）。", "audience": "历史文化与古迹游客。", "arrival": "凭电子凭证在有效时段自行入内参观。" },
+    related: ["GB-15", "GB-16", "GB-19"], standalone: false
+  }
 ];
 
 
