@@ -40506,6 +40506,163 @@ window.PRODUCTS = [
     guide: { "location": "波哥大市区农贸市场。", "audience": "家庭与美食游客。", "arrival": "市场集合，游览结束后解散。" },
     related: ["CO-40", "CO-45", "CO-50"], standalone: false
   }
+,
+  {
+    id: "PE-77", name: "帕拉卡斯＋瓦卡奇纳绿洲一日游",
+    city: "利马", region: "秘鲁 · 利马", country: "秘鲁", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "16 hours", slot: "allday" },
+    price: { fixed: 820, unit: "每人", range: "" },
+    desc: "从利马前往帕拉卡斯国家保护区，乘船观鸟岛与海狮、洪堡企鹅等海鸟，再赴瓦卡奇纳沙漠绿洲乘沙地车、滑沙板看日落；全天含往返交通与向导，船票、午餐及小费以行程单为准。车程较长，备防晒、饮水与防风外套。",
+    included: ["往返交通", "本地向导", "保护区乘船", "列明活动安排"],
+    excluded: ["午餐与酒水", "个人装备", "小费"],
+    note: "保护区船班与天气相关，行程顺序可能调整；沙漠日照强，注意防晒补水。",
+    guide: { "location": "利马 ↔ 帕拉卡斯 / 瓦卡奇纳绿洲线路。", "audience": "家庭与自然观光客人，全天近郊长途。", "arrival": "市区接送出发，全天游览后返回利马。" },
+    related: ["PE-83", "PE-88", "PE-82"], standalone: false
+  },
+  {
+    id: "PE-78", name: "秘鲁美食徒步·街区风味品尝",
+    city: "利马", region: "秘鲁 · 利马", country: "秘鲁", continent: "南美", cat: "other",
+    tags: { stars: 5, age: "family", dur: "4 hours", slot: "afternoon" },
+    price: { fixed: 960, unit: "每人", range: "" },
+    desc: "在利马跟随美食向导走访街区店家，品尝酸橘汁腌鱼、烤玉米、紫色玉米布丁与本地饮品等十余种风味，了解秘鲁饮食文化；含列明品尝项，额外点餐、酒水与小费另计。步行强度适中，建议穿舒适便鞋。",
+    included: ["本地美食向导", "列明风味品尝", "街区徒步路线"],
+    excluded: ["额外点餐与酒水", "接送（未列明）", "小费"],
+    note: "品尝品类与店家按当日安排调整；如有饮食禁忌请提前告知。",
+    guide: { "location": "利马米拉弗洛雷斯/巴兰科街区。", "audience": "美食爱好者与家庭。", "arrival": "约定集合点出发，徒步结束后解散。" },
+    related: ["PE-80", "PE-84", "PE-86"], standalone: false
+  },
+  {
+    id: "PE-79", name: "利马历史中心半日步行导览",
+    city: "利马", region: "秘鲁 · 利马", country: "秘鲁", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "3 hours 30 minutes", slot: "morning" },
+    price: { fixed: 330, unit: "每人", range: "" },
+    desc: "跟随本地向导步行走访利马历史中心，看武器广场、圣马丁广场、殖民建筑与老城区街巷，了解城市沿革；含向导讲解与步行路线，教堂门票、餐点与小费另计。步行约三个半小时，建议穿舒适鞋服。",
+    included: ["持证本地向导", "老城路线讲解", "步行地图"],
+    excluded: ["教堂/博物馆门票", "餐点与酒水", "小费"],
+    note: "步行强度中等；集合地点与出发时间以确认单为准。",
+    guide: { "location": "利马历史中心。", "audience": "各类初次到访游客。", "arrival": "约定集合点出发，步行结束后解散。" },
+    related: ["PE-86", "PE-87", "PE-89"], standalone: false
+  },
+  {
+    id: "PE-80", name: "秘鲁烹饪课·本地市场与异国水果",
+    city: "利马", region: "秘鲁 · 利马", country: "秘鲁", continent: "南美", cat: "other",
+    tags: { stars: 5, age: "family", dur: "4 hours", slot: "afternoon" },
+    price: { fixed: 660, unit: "每人", range: "" },
+    desc: "先逛本地农贸市场认识秘鲁食材与热带水果，再跟导师学习烹制两道秘鲁家常菜肴，安排异国水果品尝；含课程食材、市场向导与列明体验，酒水与个人消费另计。",
+    included: ["课程食材", "本地导师", "市场走访", "列明水果品尝"],
+    excluded: ["酒水", "接送（未列明）", "小费"],
+    note: "菜单与成品随当日安排调整；饮食禁忌请提前说明。",
+    guide: { "location": "利马市区市场与烹饪工作室。", "audience": "家庭与烹饪爱好者。", "arrival": "工作室/市场集合，课程结束后解散。" },
+    related: ["PE-78", "PE-84", "PE-89"], standalone: false
+  },
+  {
+    id: "PE-81", name: "利马近郊沙丘沙板体验",
+    city: "利马", region: "秘鲁 · 利马", country: "秘鲁", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "young", dur: "4 to 6 hours", slot: "allday" },
+    price: { fixed: 1420, unit: "每人", range: "" },
+    desc: "前往利马近郊沙丘体验沙板滑行，在专业向导带领下从沙山滑下，含接送、向导、头盔与饮用水；个人装备与小费另计。活动需一定体力，建议穿长裤与封闭鞋。",
+    included: ["往返交通", "专业向导", "沙板与头盔", "饮用水"],
+    excluded: ["个人装备", "酒水", "小费"],
+    note: "沙丘日照强、风大，请备防晒与外套；活动强度按个人经验分组。",
+    guide: { "location": "利马近郊沙丘场地。", "audience": "喜欢户外活动的年轻游客。", "arrival": "市区接送出发，半日体验后返回。" },
+    related: ["PE-77", "PE-89", "PE-88"], standalone: false
+  },
+  {
+    id: "PE-82", name: "利马历史文化美食综合全日",
+    city: "利马", region: "秘鲁 · 利马", country: "秘鲁", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "7 hours", slot: "allday" },
+    price: { fixed: 910, unit: "每人", range: "" },
+    desc: "一日串联利马历史中心、海滨街区与本地风味，由向导讲解城市历史、文化与市井生活，含往返交通、向导与列明安排；门票、午餐及小费以行程单为准。",
+    included: ["往返交通", "本地向导", "城市景点路线", "列明安排"],
+    excluded: ["景点门票（未列明时）", "午餐与酒水", "小费"],
+    note: "全天行程节奏与停靠以当日确认单为准；请备防晒与饮水。",
+    guide: { "location": "利马市区历史中心与海滨街区。", "audience": "初次到访与文化观光家庭。", "arrival": "市区接送出发，游览后送返。" },
+    related: ["PE-79", "PE-86", "PE-77"], standalone: false
+  },
+  {
+    id: "PE-83", name: "卡拉尔古城遗址一日游",
+    city: "利马", region: "秘鲁 · 利马", country: "秘鲁", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "12 hours", slot: "allday" },
+    price: { fixed: 1150, unit: "每人", range: "" },
+    desc: "前往苏佩河谷的卡拉尔遗址，探访美洲最古老文明之一的金字塔与城市遗存，了解史前文明与考古背景；含往返交通、向导与列明门票，午餐及小费另计。车程较长，备防晒、饮水与舒适鞋。",
+    included: ["往返交通", "本地向导", "遗址参观", "列明门票"],
+    excluded: ["午餐与酒水", "个人消费", "小费"],
+    note: "遗址户外开阔，日照较强；开放安排与行程顺序以当日为准。",
+    guide: { "location": "利马东北苏佩河谷卡拉尔遗址。", "audience": "历史考古与文化观光爱好者。", "arrival": "市区接送出发，全天游览后返回利马。" },
+    related: ["PE-77", "PE-82", "PE-79"], standalone: false
+  },
+  {
+    id: "PE-84", name: "豆子到巧克力手作工坊",
+    city: "利马", region: "秘鲁 · 利马", country: "秘鲁", continent: "南美", cat: "other",
+    tags: { stars: 5, age: "couple", dur: "2 hours", slot: "afternoon" },
+    price: { fixed: 310, unit: "每人", range: "" },
+    desc: "在巧克力工坊跟随导师了解可可豆到成品的工序，参与研磨、调温与成型，亲手制作巧克力伴手礼；含工坊工具、指导与列明材料，额外配料与接送另计。",
+    included: ["工坊工具与指导", "列明可可材料", "手作体验"],
+    excluded: ["额外配料", "接送（未列明）", "小费"],
+    note: "成品款式随工坊当日安排；有无可可过敏请提前告知。",
+    guide: { "location": "利米拉弗洛雷斯巧克力工坊。", "audience": "情侣与手作爱好者。", "arrival": "工坊集合，课程结束后解散。" },
+    related: ["PE-78", "PE-80", "PE-89"], standalone: false
+  },
+  {
+    id: "PE-85", name: "卡亚俄港邮轮客城市观光线",
+    city: "利马", region: "秘鲁 · 利马", country: "秘鲁", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "6 hours", slot: "allday" },
+    price: { fixed: 760, unit: "每人", range: "" },
+    desc: "为停靠卡亚俄港的邮轮客人安排利马城市观光，串联历史中心与主要地标，由向导陪同讲解；含交通与向导，门票、餐点与小费另计，行程衔接船班时间安排。",
+    included: ["港口/市区交通", "本地向导", "城市景点路线"],
+    excluded: ["景点门票（未列明时）", "餐点与酒水", "小费"],
+    note: "行程时间以邮轮靠港与离港时间为准；请提前与向导确认集合点。",
+    guide: { "location": "卡亚俄港 ↔ 利马市区。", "audience": "邮轮过境客人。", "arrival": "港口集合出发，游览后送返港口。" },
+    related: ["PE-82", "PE-79", "PE-87"], standalone: false
+  },
+  {
+    id: "PE-86", name: "海滨街区小团·米拉弗洛雷斯与巴兰科",
+    city: "利马", region: "秘鲁 · 利马", country: "秘鲁", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "3 hours 15 minutes", slot: "afternoon" },
+    price: { fixed: 430, unit: "每人", range: "" },
+    desc: "小团走访米拉弗洛雷斯、巴兰科与圣伊西德罗海滨街区，看海岸悬崖、艺术街区与城市生活，由向导讲解本地风貌；含向导与小团路线，接送与消费另计。",
+    included: ["本地向导", "海滨街区路线", "小团安排"],
+    excluded: ["接送（未列明）", "个人消费", "小费"],
+    note: "街区步行为主，建议穿舒适便鞋；出发时间以确认单为准。",
+    guide: { "location": "米拉弗洛雷斯、巴兰科、圣伊西德罗街区。", "audience": "家庭与城市观光客人。", "arrival": "约定集合点出发，结束后解散。" },
+    related: ["PE-79", "PE-87", "PE-89"], standalone: false
+  },
+  {
+    id: "PE-87", name: "敞篷巴士利马城市观光",
+    city: "利马", region: "秘鲁 · 利马", country: "秘鲁", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "4 hours", slot: "afternoon" },
+    price: { fixed: 320, unit: "每人", range: "" },
+    desc: "乘坐敞篷观光巴士穿行利马主要街区，在主要站点上下浏览市容，语音导览介绍城市地标；含巴士环线乘车，门票、餐点与酒水另计。",
+    included: ["观光巴士环线乘车", "通票有效期内上下车"],
+    excluded: ["景点门票", "餐点与酒水", "语音导览（未列明时）"],
+    note: "班次与站点随季节调整；受天气影响，敞篷安排以现场为准。",
+    guide: { "location": "利马主要观光站点环线。", "audience": "自助游览、时间灵活的游客。", "arrival": "就近站点上车，按环线乘车。" },
+    related: ["PE-79", "PE-86", "PE-85"], standalone: false
+  },
+  {
+    id: "PE-88", name: "帕洛米诺群岛游艇·海狮游泳",
+    city: "利马", region: "秘鲁 · 利马", country: "秘鲁", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "3 hours", slot: "morning" },
+    price: { fixed: 500, unit: "每人", range: "" },
+    desc: "乘游艇出海前往帕洛米诺群岛，在海湾观察海狮群与海鸟，安排近海游泳时段；含游艇、向导与列明安排，浮潜装备、酒水与小费另计。出海注意防晒与着装。",
+    included: ["游艇乘船", "本地向导", "群岛观览", "列明游泳安排"],
+    excluded: ["浮潜装备", "酒水", "小费"],
+    note: "海况与船班受天气影响；晕船者建议提前准备。",
+    guide: { "location": "利马湾帕洛米诺群岛海域。", "audience": "家庭与海景户外活动爱好者。", "arrival": "港口登船，游程后返回港口。" },
+    related: ["PE-77", "PE-81", "PE-86"], standalone: false
+  },
+  {
+    id: "PE-89", name: "米拉弗洛雷斯巴兰科自行车共享小团",
+    city: "利马", region: "秘鲁 · 利马", country: "秘鲁", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "young", dur: "3 hours", slot: "morning" },
+    price: { fixed: 330, unit: "每人", range: "" },
+    desc: "骑自行车穿行米拉弗洛雷斯与巴兰科海滨街区，在向导带领下看海岸悬崖、广场与艺术街区；含车辆、头盔、向导与小团安排，酒店接送未列明，额外消费与小费另计。",
+    included: ["自行车与头盔", "本地向导", "海滨骑行路线"],
+    excluded: ["酒店接送（未列明）", "个人消费", "小费"],
+    note: "骑行强度适中；海滨路段注意交通与防晒，备舒适鞋服。",
+    guide: { "location": "米拉弗洛雷斯、巴兰科海滨街区。", "audience": "喜欢骑行的年轻游客。", "arrival": "集合点取车出发，骑行后返回集合点。" },
+    related: ["PE-86", "PE-79", "PE-81"], standalone: false
+  }
 ];
 
 
