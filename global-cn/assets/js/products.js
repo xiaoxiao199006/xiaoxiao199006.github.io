@@ -40663,6 +40663,43 @@ window.PRODUCTS = [
     guide: { "location": "米拉弗洛雷斯、巴兰科海滨街区。", "audience": "喜欢骑行的年轻游客。", "arrival": "集合点取车出发，骑行后返回集合点。" },
     related: ["PE-86", "PE-79", "PE-81"], standalone: false
   }
+,
+  {
+    id: "AR-93", name: "伊瓜苏港机场私人接送",
+    city: "伊瓜苏港", region: "阿根廷 · 伊瓜苏港", country: "阿根廷", continent: "南美", cat: "transfer",
+    tags: { stars: 4, age: "family", dur: "45分钟", slot: "flexible" },
+    price: { fixed: 160, unit: "每车", range: "" },
+    desc: "提供伊瓜苏港机场与市区酒店之间的私人车辆接送，厢型车配持证司机，协助行李；可选择单程接机、送机或往返，按所选程次安排。除列明费用外，额外行李费、等候超时费与小费另计。",
+    included: ["私人厢型车辆", "持证司机", "行李协助", "机场/酒店接送（按所选程次）"],
+    excluded: ["超规行李费", "等候超时费", "小费"],
+    note: "可选择单程接机、送机或往返；具体车型与载客上限以确认单为准。",
+    guide: { "location": "伊瓜苏港机场 ↔ 市区酒店。", "audience": "落地或离港的旅客与家庭。", "arrival": "提供航班信息后安排接送，按程次往返。" },
+    related: ["AR-94", "AR-07", "AR-06"], standalone: false
+  },
+  {
+    id: "AR-94", name: "伊瓜苏港机场往返拼车接送",
+    city: "伊瓜苏港", region: "阿根廷 · 伊瓜苏港", country: "阿根廷", continent: "南美", cat: "transfer",
+    tags: { stars: 4, age: "family", dur: "30分钟", slot: "flexible" },
+    price: { fixed: 220, unit: "每人", range: "" },
+    desc: "伊瓜苏港机场与市区酒店之间的往返拼车接送，由司机统一安排班次与停靠；按人计费。除列明行程外，额外行李、等候超时费与小费另计。",
+    included: ["机场往返拼车接送", "司机", "列明行程"],
+    excluded: ["额外行李", "等候超时费", "小费"],
+    note: "拼车班次需与其他乘客衔接，请预留时间；车次与停靠以当日安排为准。",
+    guide: { "location": "伊瓜苏港机场 ↔ 市区酒店。", "audience": "预算型自助旅客。", "arrival": "提供航班信息后安排往返接送。" },
+    related: ["AR-93", "AR-05", "AR-08"], standalone: false
+  },
+  {
+    id: "AR-95", name: "私人一日跨阿根廷＋巴西两侧瀑布（可选船游）",
+    city: "伊瓜苏港", region: "阿根廷 · 伊瓜苏港", country: "阿根廷", continent: "南美", cat: "attraction",
+    tags: { stars: 5, age: "couple", dur: "1天", slot: "allday" },
+    price: { fixed: 1120, unit: "每人", range: "" },
+    desc: "私人车辆配私人三语向导（英/西/葡），一天内串联阿根廷侧与巴西侧伊瓜苏瀑布国家公园，俯瞰魔鬼喉与多层瀑布群；船游为可选项目。两侧门票、餐点酒水、小费及巴西电子签另计。",
+    included: ["私人空调车辆", "私人三语向导（英/西/葡）", "停车费", "跨两侧往返交通"],
+    excluded: ["阿根廷侧门票（约 US$35）", "巴西侧门票（约 US$25）", "船游", "巴西电子签（需办）", "餐点酒水", "小费"],
+    note: "两侧国家公园门票与船游另计；巴西签证需求按国籍提前确认；跨边境请备齐证件。",
+    guide: { "location": "伊瓜苏港 ↔ 阿根廷侧 / 巴西侧国家公园。", "audience": "希望一天看完两侧的情侣与小团客人。", "arrival": "市区酒店接送，全天游览后送返。" },
+    related: ["AR-09", "AR-07", "AR-05"], standalone: false
+  }
 ];
 
 
