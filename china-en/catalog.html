@@ -3,37 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>All Experiences · Jingwei Yixing China Travel Custom</title>
-<meta name="description" content="Browse China tours, airport transfers, private charter cars, hotels, company and university visits, guides and add-on services by city, category, age and duration.">
-<link rel="canonical" href="https://jingweiyixing.com/china-en/catalog.html">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="经纬易行">
-<meta property="og:locale" content="en_US">
-<meta property="og:title" content="All Experiences · Jingwei Yixing China Travel Custom">
-<meta property="og:description" content="Browse China tours, airport transfers, private charter cars, hotels, company and university visits, guides and add-on services by city, category, age and duration.">
-<meta property="og:url" content="https://jingweiyixing.com/china-en/catalog.html">
-<meta property="og:image" content="https://jingweiyixing.com/china-en/assets/images/hero.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="All Experiences · Jingwei Yixing China Travel Custom">
-<meta name="twitter:description" content="Browse China tours, airport transfers, private charter cars, hotels, company and university visits, guides and add-on services by city, category, age and duration.">
-<meta name="twitter:image" content="https://jingweiyixing.com/china-en/assets/images/hero.jpg">
+<title>All Experiences · Jingwei Yixing China Inbound Travel</title>
+<meta name="description" content="Browse China tours, airport transfers, private charter cars, hotels, company and university visits, guides and add-on services by city, theme, category and pace.">
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@500;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="assets/css/style.css">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "All Experiences · Jingwei Yixing China Travel Custom",
-  "url": "https://jingweiyixing.com/china-en/catalog.html",
-  "description": "Browse China tours, airport transfers, private charter cars, hotels, company and university visits, guides and add-on services by city, category, age and duration.",
-  "inLanguage": "en_US",
-  "publisher": {
-    "@type": "Organization",
-    "name": "长沙经纬易行科技有限公司",
-    "url": "https://jingweiyixing.com/"
-  }
-}
-</script>
 </head>
 <body data-page="destinations">
 
@@ -41,7 +14,7 @@
   <div class="wrap">
     <a class="brand" href="index.html">
       <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="11" fill="none" stroke="#C9A96A" stroke-width="1.5"/><ellipse cx="16" cy="16" rx="4.5" ry="11" fill="none" stroke="#C9A96A" stroke-width="1"/><line x1="5" y1="16" x2="27" y2="16" stroke="#C9A96A" stroke-width="1"/><circle cx="16" cy="16" r="2.2" fill="#C9A96A"/></svg>
-      <span>Jingwei Yixing<small>CHINA TRAVEL CUSTOM</small></span>
+      <span>Jingwei Yixing<small>CHINA INBOUND TRAVEL</small></span>
     </a>
     <div class="nav" id="nav">
       <a href="index.html" data-nav="home">Home</a>
@@ -59,17 +32,24 @@
 <header class="hero hero--sm">
   <div class="wrap">
     <span class="kicker">CATALOG</span>
-    <h1>All Experiences in China</h1>
-    <p class="lead" style="margin-top:14px;">Filter by destination, service type, suitable age and duration. Save the ones you like, then arrange them in your own plan.</p>
+    <h1>All experiences in China</h1>
+    <p class="lead" style="margin-top:14px;">Filter by destination, theme, category, suitable age and duration. Save the ones you like, then arrange them in your own day-by-day plan.</p>
   </div>
 </header>
 
 <section class="section section--paper">
   <div class="wrap">
     <div class="filters">
+      <div class="filters-search" style="grid-column:1/-1;">
+        <input id="f-q" type="text" placeholder="Search destination, experience, car, hotel, visit…" aria-label="Keyword search">
+      </div>
       <div class="fgroup">
-        <label for="f-region">Destination / Region</label>
+        <label for="f-region">Destination / City</label>
         <select id="f-region"></select>
+      </div>
+      <div class="fgroup">
+        <label for="f-theme">Theme</label>
+        <select id="f-theme"></select>
       </div>
       <div class="fgroup">
         <label for="f-cat">Category</label>
@@ -79,13 +59,9 @@
         <label for="f-age">Suitable for</label>
         <select id="f-age"></select>
       </div>
-      <div class="fgroup">
-        <label for="f-q">Search</label>
-        <input id="f-q" type="text" placeholder="e.g. panda, Great Wall, transfer">
-      </div>
     </div>
     <p class="filter-count" id="filter-count"></p>
-    <div class="grid grid--3" id="catalog-grid"></div>
+    <div id="catalog-root"></div>
 
     <div class="panel" style="margin-top:30px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;">
       <div>
@@ -101,13 +77,13 @@
   <div class="wrap">
     <div class="cols">
       <div>
-        <h4>Jingwei Yixing · China Travel Custom</h4>
+        <h4>Jingwei Yixing · China Inbound Travel</h4>
         <p>Changsha Jingwei Yixing Technology Co., Ltd.<br>Travel planning &amp; booking coordination (not a travel agency).</p>
       </div>
       <div>
         <h4>Pages</h4>
         <a href="index.html">Home</a> · <a href="catalog.html">Destinations</a> · <a href="favorites.html">Favorites</a><br>
-        <a href="planner.html">My Plan</a> · <a href="inquiry.html">Contact</a> · <a href="../index.html">Main Site</a>
+        <a href="planner.html">My Plan</a> · <a href="inquiry.html">Contact</a>
       </div>
       <div>
         <h4>Contact</h4>
@@ -116,7 +92,7 @@
         Email: wil@jingweiyixing.com
       </div>
     </div>
-    <div class="bottom">© 2026 Changsha Jingwei Yixing Technology Co., Ltd. · Listings and prices on this demo site are samples; final products, availability and quotes are confirmed on inquiry.</div>
+    <div class="bottom">© 2026 Changsha Jingwei Yixing Technology Co., Ltd. · Listings and prices on this site are samples; final products, availability and quotes are confirmed on inquiry.</div>
   </div>
 </footer>
 
@@ -125,12 +101,22 @@
 <script>
 (function(){
   var P = window.PRODUCTS, JW = window.JW;
-  var grid = document.getElementById('catalog-grid');
+  var root = document.getElementById('catalog-root');
   var selR = document.getElementById('f-region');
+  var selT = document.getElementById('f-theme');
   var selC = document.getElementById('f-cat');
   var selA = document.getElementById('f-age');
   var q = document.getElementById('f-q');
   var count = document.getElementById('filter-count');
+
+  var MODULES = [
+    { id: 'attraction', keys: ['attraction'], label: 'Tours & Activities', desc: 'Guided sightseeing, day trips, tickets and cultural experiences.' },
+    { id: 'hotel',      keys: ['hotel'],      label: 'Hotels',         desc: '4–5 star and boutique hotels, booked by night.' },
+    { id: 'vehicle',    keys: ['transfer', 'car'], label: 'Transfers & Charter', desc: 'Airport pickups and private cars with driver.' },
+    { id: 'corp',       keys: ['corp'],      label: 'Company Visits',  desc: 'Tech parks, innovation clusters and showrooms.' },
+    { id: 'univ',       keys: ['univ'],      label: 'University Visits', desc: 'Campus orientation and exchange visits.' },
+    { id: 'other',      keys: ['other'],     label: 'Add-on Services', desc: 'Dining, guides, interpreters, visa help and more.' }
+  ];
 
   function opts(sel, values, labels, allLabel){
     sel.innerHTML = '<option value="">' + allLabel + '</option>' +
@@ -139,28 +125,68 @@
 
   var regionOrder = [];
   P.forEach(function(p){ if (regionOrder.indexOf(p.region) < 0) regionOrder.push(p.region); });
-  opts(selR, regionOrder, {}, 'All regions');
-  var catLabels = Object.keys(JW.CAT).reduce(function(o,k){ o[k]=JW.CAT[k].label; return o; },{});
-  opts(selC, Object.keys(JW.CAT), catLabels, 'All categories');
+  opts(selR, regionOrder, {}, 'All destinations');
+  opts(selT, JW.THEMES.map(function(t){ return t.key; }), JW.THEMES.reduce(function(o,t){ o[t.key]=t.label; return o; },{}), 'All themes');
+  opts(selC, MODULES.map(function(m){ return m.id; }), MODULES.reduce(function(o,m){ o[m.id]=m.label; return o; },{}), 'All categories');
   opts(selA, Object.keys(JW.AGE), JW.AGE, 'All ages');
+
+  var moduleById = {}; MODULES.forEach(function(m){ moduleById[m.id] = m; });
 
   var params = new URLSearchParams(location.search);
   if (params.get('region')) selR.value = params.get('region');
-  if (params.get('cat')) selC.value = params.get('cat');
+  if (params.get('theme')) selT.value = params.get('theme');
+  if (params.get('cat')){
+    var legacy = params.get('cat');
+    selC.value = (legacy === 'transfer' || legacy === 'car') ? 'vehicle' : legacy;
+  }
 
-  function apply(){
-    var r = selR.value, c = selC.value, a = selA.value, kw = q.value.trim().toLowerCase();
-    var list = P.filter(function(p){
+  function filtered(){
+    var r = selR.value, t = selT.value, c = selC.value, a = selA.value, kw = q.value.trim().toLowerCase();
+    return P.filter(function(p){
       if (r && p.region !== r) return false;
-      if (c && p.cat !== c) return false;
+      if (t && !JW.matchTheme(p, t)) return false;
+      if (c){ var mod = moduleById[c]; if (!mod || mod.keys.indexOf(p.cat) < 0) return false; }
       if (a && p.tags.age !== a) return false;
-      if (kw && (p.name + ' ' + p.desc + ' ' + p.city).toLowerCase().indexOf(kw) < 0) return false;
+      if (kw && (p.name + ' ' + p.desc + ' ' + p.city + ' ' + p.region).toLowerCase().indexOf(kw) < 0) return false;
       return true;
     });
-    count.textContent = list.length + ' experience' + (list.length === 1 ? '' : 's') + ' found';
-    JW.renderCards(grid, list, 'No experiences match these filters yet.');
   }
-  [selR, selC, selA].forEach(function(el){ el.addEventListener('change', apply); });
+
+  function render(list){
+    count.textContent = list.length + ' experience' + (list.length === 1 ? '' : 's') + ' found';
+    if (!list.length){
+      root.innerHTML = '<p class="empty">No experiences match these filters yet. Send your dates and needs to our concierge, and we will source it nationwide.</p>' +
+        '<p style="margin-top:14px;"><a class="btn btn--gold" href="inquiry.html">Send Requirements</a></p>';
+      return;
+    }
+    var groups = [], gmap = {};
+    list.forEach(function(p){
+      var key = p.region + '||' + p.city;
+      if (!gmap[key]){ gmap[key] = { region: p.region, city: p.city, items: [] }; groups.push(gmap[key]); }
+      gmap[key].items.push(p);
+    });
+    var html = '';
+    groups.forEach(function(g){
+      html += '<div class="dest-group">';
+      html += '<div class="dest-geo"><span class="geo-crumb">' + JW.esc(g.region) + '</span>' +
+        '<h2>' + JW.esc(g.city) + '</h2><span class="geo-count">' + g.items.length + ' experiences</span></div>';
+      MODULES.forEach(function(m){
+        var items = g.items.filter(function(x){ return m.keys.indexOf(x.cat) >= 0; });
+        if (!items.length) return;
+        html += '<div class="cat-module">';
+        html += '<div class="cat-module-head"><span class="cm-icon">' + JW.catIcon(m.keys[0]) + '</span>' +
+          '<h3>' + JW.esc(m.label) + '</h3><span class="cm-count">' + items.length + '</span>' +
+          '<span class="cm-desc">' + JW.esc(m.desc) + '</span></div>';
+        html += '<div class="grid grid--3">' + items.map(function(p){ return JW.cardHTML(p); }).join('') + '</div>';
+        html += '</div>';
+      });
+      html += '</div>';
+    });
+    root.innerHTML = html;
+  }
+
+  function apply(){ render(filtered()); }
+  [selR, selT, selC, selA].forEach(function(el){ el.addEventListener('change', apply); });
   q.addEventListener('input', apply);
   apply();
 })();
