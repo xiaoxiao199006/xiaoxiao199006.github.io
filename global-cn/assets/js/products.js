@@ -44216,6 +44216,102 @@ window.PRODUCTS = [
     note: "儿童座椅需提前预约说明；行李较多时请在下单前确认装载空间。",
     guide: { "location": "LAS 机场指定上车点，送至市区或大道沿线酒店。", "audience": "家庭与小团体客人，机场接送行程。", "arrival": "按预约时间上车，送达酒店后解散。" },
     related: ["US-192", "US-193", "US-195"], standalone: false
+  },
+  {
+    id: "US-197", name: "大峡谷 + 塞多纳一日游（凤凰城 / 斯科茨代尔出发）",
+    city: "凤凰城", region: "美国 · 凤凰城", country: "美国", continent: "北美", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "全日", slot: "allday" },
+    price: { fixed: 720, unit: "每人", range: "¥560–1,180 / 人" },
+    desc: "自凤凰城或斯科茨代尔出发，沿北部荒漠前往大峡谷观景点，途中经塞多纳红岩峡谷地带，停留观赏层叠岩壁与荒漠风光。团费含列明交通与导览，餐食、园区升级项与个人消费不含在内；路线停留点、出发时段以运营商当日安排为准。",
+    included: ["往返交通", "列明观景停留点", "向导讲解"],
+    excluded: ["餐食", "园区升级项目", "小费"],
+    note: "全日行程车程较长，备好饮水与防晒；沙漠路段昼夜温差大，建议分层着装。",
+    guide: { "location": "凤凰城 / 斯科茨代尔指定集合点出发，沿北部峡谷地带往返。", "audience": "家庭与风光观光客人，全日长途行程。", "arrival": "按预约时间集合上车，行程结束后返回集合点解散。" },
+    related: ["US-167", "US-169", "US-177"], standalone: false
+  },
+  {
+    id: "US-198", name: "Verde Canyon 绿峡谷铁路观光之旅（凤凰城出发）",
+    city: "凤凰城", region: "美国 · 凤凰城", country: "美国", continent: "北美", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "半日", slot: "afternoon" },
+    price: { fixed: 720, unit: "每人", range: "¥560–1,080 / 人" },
+    desc: "乘 Verde Canyon 观光列车穿行亚利桑那北部峡谷与河岸地带，沿途观赏红岩、峭壁与荒漠植被，车厢提供观景视角。行程为铁路观光位安排，不含车内餐饮、纪念品与其他接驳；车次时刻、车厢等级以运营商当日公告为准。",
+    included: ["观光列车座位", "列明峡谷航线", "沿途观景位"],
+    excluded: ["车内餐饮", "纪念品", "往返接驳升级项"],
+    note: "车厢观景位有限，建议提前锁定；河谷风大，备防风外套。",
+    guide: { "location": "凤凰城出发前往 Verde Canyon 车站，乘列车沿河滨峡谷往返。", "audience": "家庭与休闲观光客人，半日铁路行程。", "arrival": "车站核验上车，行程结束后原站解散。" },
+    related: ["US-167", "US-177", "US-201"], standalone: false
+  },
+  {
+    id: "US-199", name: "蒙特祖玛城堡 + 维德河谷一日游（凤凰城出发）",
+    city: "凤凰城", region: "美国 · 凤凰城", country: "美国", continent: "北美", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "全日", slot: "allday" },
+    price: { fixed: 720, unit: "每人", range: "¥560–1,180 / 人" },
+    desc: "自凤凰城出发前往维德河谷，参观蒙特祖玛城堡崖居遗址，了解古普韦布洛人的聚居方式与河谷历史，沿途经过荒漠山地与河谷地貌。团费含列明交通与导览，餐食、景区专项讲解与个人消费不含在内；停留点以运营商当日安排为准。",
+    included: ["往返交通", "蒙特祖玛城堡遗址参观位", "向导讲解"],
+    excluded: ["餐食", "专项讲解", "小费"],
+    note: "遗址区域步行较多，备舒适鞋履；露天展区注意补水防晒。",
+    guide: { "location": "凤凰城指定集合点出发，前往维德河谷崖居遗址往返。", "audience": "家庭与历史文化观光客人，全日行程。", "arrival": "按预约集合上车，结束后返回集合点解散。" },
+    related: ["US-167", "US-177", "US-203"], standalone: false
+  },
+  {
+    id: "US-200", name: "阿帕奇步道户外探险一日游（凤凰城 / 斯科茨代尔出发）",
+    city: "凤凰城", region: "美国 · 凤凰城", country: "美国", continent: "北美", cat: "attraction",
+    tags: { stars: 4, age: "young", dur: "全日", slot: "allday" },
+    price: { fixed: 720, unit: "每人", range: "¥560–1,180 / 人" },
+    desc: "自凤凰城或斯科茨代尔出发进入阿帕奇步道一带，沿荒漠山地步道进行户外探险，途经峡谷、陡坡与干旱灌丛地带，适合体能较好的户外参与者。团费含列明交通与向导，装备租赁、餐食与个人消费不含在内；路线难度与天气以运营商当日安排为准。",
+    included: ["往返交通", "步道探险位", "向导带领"],
+    excluded: ["装备租赁", "餐食", "个人消费"],
+    note: "行程有一定体力要求，备登山鞋、饮水与防晒；高温时段避免单独行动。",
+    guide: { "location": "凤凰城 / 斯科茨代尔指定集合点出发，前往阿帕奇步道一带往返。", "audience": "青年与户外探险爱好者，全日徒步行程。", "arrival": "按预约集合上车，行程结束后返回解散。" },
+    related: ["US-169", "US-177", "US-203"], standalone: false
+  },
+  {
+    id: "US-201", name: "凤凰城动物园门票",
+    city: "凤凰城", region: "美国 · 凤凰城", country: "美国", continent: "北美", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "半日", slot: "allday" },
+    price: { fixed: 480, unit: "每人", range: "¥360–720 / 人" },
+    desc: "凭票进入凤凰城动物园，沿步道观赏猛兽、灵长、鸟类与本地栖息地展区，园区动线适合家庭亲子慢游。行程为动物园门票位安排，不含园内喂食、代步车与餐饮；开放时间以园区当日公告为准。",
+    included: ["动物园列明门票", "园区步道自由观览", "列明展区参观位"],
+    excluded: ["喂食与互动项目", "代步车", "餐饮"],
+    note: "园区面积较大，备足饮水与防晒；天气炎热时建议安排上午入园。",
+    guide: { "location": "凤凰城动物园指定入口核验入园。", "audience": "家庭亲子与休闲观光客人，半日户外行程。", "arrival": "入口核验入园，游览结束后原地散场。" },
+    related: ["US-202", "US-198", "US-180"], standalone: false
+  },
+  {
+    id: "US-202", name: "火焰名人堂消防博物馆门票（凤凰城）",
+    city: "凤凰城", region: "美国 · 凤凰城", country: "美国", continent: "北美", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "半日", slot: "allday" },
+    price: { fixed: 480, unit: "每人", range: "¥360–680 / 人" },
+    desc: "凭票参观火焰名人堂消防博物馆，陈列消防装备、历史车辆与灭火历程展项，室内动线适合家庭与青少年了解消防文化。行程为博物馆门票位安排，不含特别互动项目与纪念品；开放时间以场馆当日公告为准。",
+    included: ["博物馆列明门票", "常设展区参观位", "列明展项自由观览"],
+    excluded: ["互动体验项目", "餐饮", "纪念品"],
+    note: "室内场馆注意通风与着装；展区停留时间可按家庭节奏调整。",
+    guide: { "location": "凤凰城消防博物馆指定入口核验入场。", "audience": "家庭亲子与室内休闲客人，半日行程。", "arrival": "入口核验入场，观览结束后原地散场。" },
+    related: ["US-201", "US-198", "US-179"], standalone: false
+  },
+  {
+    id: "US-203", name: "墓碑镇 + 比斯比西部历史一日游（凤凰城出发）",
+    city: "凤凰城", region: "美国 · 凤凰城", country: "美国", continent: "北美", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "全日", slot: "allday" },
+    price: { fixed: 720, unit: "每人", range: "¥560–1,180 / 人" },
+    desc: "自凤凰城出发前往南部亚利桑那矿区，走访墓碑镇历史街区与比斯比山城，了解西部拓荒、银矿开采与边疆城镇历史，沿途经过沙漠山地与峡谷地貌。团费含列明交通与导览，餐食、演出项目与个人消费不含在内；停留点以运营商当日安排为准。",
+    included: ["往返交通", "墓碑镇历史街区参观位", "比斯比山城参观位", "向导讲解"],
+    excluded: ["餐食", "现场演出项目", "小费"],
+    note: "全日车程较长，备好饮水与防晒；山城街区坡道较多，穿舒适鞋履。",
+    guide: { "location": "凤凰城指定集合点出发，前往南部矿区山城往返。", "audience": "家庭与西部历史观光客人，全日行程。", "arrival": "按预约集合上车，结束后返回集合点解散。" },
+    related: ["US-197", "US-199", "US-177"], standalone: false
+  },
+  {
+    id: "US-204", name: "凤凰城天港国际机场（PHX）私人接送",
+    city: "凤凰城", region: "美国 · 凤凰城", country: "美国", continent: "北美", cat: "transfer",
+    tags: { stars: 4, age: "all", dur: "30分钟", slot: "flexible" },
+    price: { fixed: 420, unit: "每车", range: "¥320–620 / 车" },
+    desc: "提供凤凰城天港国际机场（PHX）与市区 / 斯科茨代尔沿线酒店之间的私人接送，专车点对点送达，可按航班到达或离店时间安排车辆。行程为车辆接送位安排，行李数量、航班延误等候与小费以运营商当日规则为准；车型与班次需提前预约确认。",
+    included: ["机场—酒店专车接送", "列明行李位", "点对点送达"],
+    excluded: ["等候超时费用", "小费", "行程内其他游览项目"],
+    note: "接机请以实际航班号与到达时间预约；夜间到达或旺季建议提前更久锁定车辆。",
+    guide: { "location": "PHX 机场到达层指定上车点，或市区 / 斯科茨代尔沿线酒店门口上下车。", "audience": "抵离凤凰城的散客与家庭，点对点接送行程。", "arrival": "按预约时间到场，接送完成后原地解散。" },
+    related: ["US-192", "US-193", "US-196"], standalone: false
   }
 ];
 
