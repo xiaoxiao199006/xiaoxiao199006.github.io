@@ -617,5 +617,226 @@ window.PRODUCTS = [
     excluded: ["Confirmed bookings and tickets"],
     note: "Build your draft plan in the itinerary planner, then send it to us for a quote.",
     related: ["OT-01", "OT-03"], standalone: false
+  },
+  {
+    id: "CS-01", name: "Yuelu Mountain & Orange Isle Walking Tour",
+    city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "Half day", slot: "morning" },
+    price: { fixed: 260, unit: "per person", range: "¥180–400 / person" },
+    desc: "Morning walk up Yuelu Mountain along the old stone trail to Aiwan Pavilion, then across to Orange Isle for the riverside statue and Xiang River views. Local guide introduces Changsha's college and river culture.",
+    included: ["English-speaking guide","Walking route","Island transfer"],
+    excluded: ["Cable car / sightseeing train on the island","Lunch"],
+    note: "Comfortable shoes; island loop is long, an optional sightseeing train exists.",
+    related: ["CS-02","CS-03","GZ-01"], standalone: false
+  },
+  {
+    id: "CS-02", name: "Hunan Provincial Museum Guided Visit",
+    city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "Half day", slot: "afternoon" },
+    price: { fixed: 260, unit: "per person", range: "¥180–380 / person" },
+    desc: "Afternoon guided visit to Hunan Provincial Museum, featuring the Mawangdui Han tombs gallery: lacquerware, silk robes and Han-era burial goods interpreted with their historical context.",
+    included: ["Guide narration","Reservation support","Gallery route"],
+    excluded: ["Special exhibition ticket"],
+    note: "Timed free slots are limited; book in advance.",
+    related: ["CS-01","XA-04","SH-03"], standalone: false
+  },
+  {
+    id: "CS-03", name: "Changsha Pozi Street & Fire Palace Local Food Walk",
+    city: "Changsha", region: "Changsha", country: "China", cat: "other",
+    tags: { stars: 4, age: "young", dur: "Evening", slot: "evening" },
+    price: { fixed: 240, unit: "per person", range: "¥160–360 / person" },
+    desc: "Evening food walk through Pozi Street and old Changsha lanes: stinky tofu, rice noodles, cured meat and local snacks, with a guide who orders at each stop and explains the dishes.",
+    included: ["Food walk","Snack portions at stops","Guide"],
+    excluded: ["Drinks","Shopping"],
+    note: "Spicy level adjustable; vegetarian and allergy notes shared in advance.",
+    related: ["CS-01","GZ-02","CD-03"], standalone: false
+  },
+  {
+    id: "CS-04", name: "Changsha Airport Private Transfer (CSX)",
+    city: "Changsha", region: "Changsha", country: "China", cat: "transfer",
+    tags: { stars: 4, age: "all", dur: "Per transfer", slot: "flexible" },
+    price: { fixed: 300, unit: "per car", range: "¥240–420 / car" },
+    desc: "Private meet-and-greet transfer between Changsha Huanghua Airport (CSX) and your downtown hotel, with flight tracking and waiting allowance.",
+    included: ["Meet & greet","Private vehicle","Flight delay tracking"],
+    excluded: ["Overtime waiting fee","Tolls / parking"],
+    note: "Provide flight number and terminal when booking.",
+    related: ["GZ-03","BJ-05","SH-05"], standalone: false
+  },
+  {
+    id: "CS-05", name: "Hunan University & Xiang River Campus Visit",
+    city: "Changsha", region: "Changsha", country: "China", cat: "univ",
+    tags: { stars: 4, age: "young", dur: "Half day", slot: "morning" },
+    price: { fixed: 700, unit: "per group", range: "¥500–1,000 / group" },
+    desc: "Campus orientation at Hunan University beside the Xiang River, covering its engineering, liberal arts and international programs, with the old academy and riverside walk included.",
+    included: ["Campus route","Visitor application support","Escort"],
+    excluded: ["Faculty meeting","Admissions interview"],
+    note: "Entry subject to current visitor policy.",
+    related: ["BJ-07","SH-07","XA-07"], standalone: false
+  },
+  {
+    id: "HK-01", name: "Victoria Peak & Central Harbourfront Walk",
+    city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "Half day", slot: "afternoon" },
+    price: { fixed: 380, unit: "per person", range: "¥280–560 / person" },
+    desc: "Afternoon ascent to Victoria Peak for the classic skyline viewpoint, then a walk along the Central and West Kowloon harbourfront at sunset, with a guide explaining Hong Kong's city and harbour history.",
+    included: ["Guide","Peak round-trip arrangement","Harbourfront walk"],
+    excluded: ["Peak Tram upgrade tier","Dinner"],
+    note: "Weather affects peak views; clear-day slots are preferred.",
+    related: ["HK-02","HK-03","SH-01"], standalone: false
+  },
+  {
+    id: "HK-02", name: "Star Ferry Harbour Cruise & Temple Street Evening",
+    city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
+    tags: { stars: 4, age: "couple", dur: "Evening", slot: "evening" },
+    price: { fixed: 300, unit: "per person", range: "¥220–460 / person" },
+    desc: "Evening harbour crossing by the historic Star Ferry, followed by a walk through Temple Street and old Kowloon night markets, with street-food and souvenir recommendations.",
+    included: ["Ferry ticket","Guide walk","Market orientation"],
+    excluded: ["Food & drinks","Shopping"],
+    note: "Night market hours vary by day; Sunday evenings are busiest.",
+    related: ["HK-01","HK-03","MO-01"], standalone: false
+  },
+  {
+    id: "HK-03", name: "Hong Kong Airport Private Transfer (HKG)",
+    city: "Hong Kong", region: "Hong Kong", country: "China", cat: "transfer",
+    tags: { stars: 4, age: "all", dur: "Per transfer", slot: "flexible" },
+    price: { fixed: 420, unit: "per car", range: "¥320–560 / car" },
+    desc: "Private transfer between Hong Kong International Airport (HKG) and your Kowloon or Hong Kong Island hotel, with meet-and-greet and flight tracking.",
+    included: ["Meet & greet","Private vehicle","Flight delay tracking"],
+    excluded: ["Tolls / tunnel fees","Overtime waiting fee"],
+    note: "Airport is ~30 km from central Kowloon; provide flight number.",
+    related: ["HK-01","MO-03","SZ-02"], standalone: false
+  },
+  {
+    id: "HK-04", name: "Lantau Island & Tian Tan Buddha Day Trip",
+    city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "Full day", slot: "allday" },
+    price: { fixed: 420, unit: "per person", range: "¥300–620 / person" },
+    desc: "Day trip to Lantau Island: cable car over the sea and hills to the Tian Tan Giant Buddha, then the nearby monastery and Tai O fishing village waterfront.",
+    included: ["Guide","Island transport","Buddha scenic area admission"],
+    excluded: ["Cable car premium cabin","Vegetarian lunch"],
+    note: "Cable car queues are long on weekends; weekday slots recommended.",
+    related: ["HK-01","HK-02","MO-01"], standalone: false
+  },
+  {
+    id: "MO-01", name: "Historic Centre & Ruins of St. Paul's Walking Tour",
+    city: "Macau", region: "Macau", country: "China", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "Half day", slot: "afternoon" },
+    price: { fixed: 320, unit: "per person", range: "¥240–460 / person" },
+    desc: "Afternoon walk through Macau's historic centre: Ruins of St. Paul's, Senado Square, old colonial lanes and seaside fort, with a guide covering Portuguese-Chinese heritage and local egg-tart culture.",
+    included: ["English-speaking guide","Walking route","Heritage orientation"],
+    excluded: ["Museum tickets","Food & drinks"],
+    note: "Mostly flat walking; churches have quiet dress codes.",
+    related: ["MO-02","HK-02","HK-01"], standalone: false
+  },
+  {
+    id: "MO-02", name: "Taipa Village & Food Walk Evening",
+    city: "Macau", region: "Macau", country: "China", cat: "other",
+    tags: { stars: 4, age: "couple", dur: "Evening", slot: "evening" },
+    price: { fixed: 280, unit: "per person", range: "¥200–420 / person" },
+    desc: "Evening stroll through Taipa Village's old lanes and food street: Portuguese egg tarts, pork chop buns, almond biscuits and local snacks, with a guide ordering at each stop.",
+    included: ["Food walk","Snack portions","Guide"],
+    excluded: ["Drinks","Shopping"],
+    note: "Halal and allergy options shared in advance.",
+    related: ["MO-01","HK-02","GZ-02"], standalone: false
+  },
+  {
+    id: "MO-03", name: "Macau Private Transfer from Macau / Zhuhai Airport",
+    city: "Macau", region: "Macau", country: "China", cat: "transfer",
+    tags: { stars: 4, age: "all", dur: "Per transfer", slot: "flexible" },
+    price: { fixed: 360, unit: "per car", range: "¥280–500 / car" },
+    desc: "Private transfer between Macau International Airport (MFM) / Zhuhai Airport and your Macau hotel, with meet-and-greet and flight tracking; cross-border arrangement quoted separately.",
+    included: ["Meet & greet","Private vehicle","Flight delay tracking"],
+    excluded: ["Cross-border permit fees","Tolls"],
+    note: "Provide flight number and hotel on the Macau peninsula or Taipa side.",
+    related: ["MO-01","HK-03","GZ-03"], standalone: false
+  },
+  {
+    id: "BJ-10", name: "Summer Palace & Kunming Lake Half-Day Tour",
+    city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "Half day", slot: "morning" },
+    price: { fixed: 320, unit: "per person", range: "¥240–480 / person" },
+    desc: "Morning visit to the Summer Palace imperial garden: Long Corridor, Kunming Lake shore and hilltop pavilion, with guide narration on Qing dynasty court life and garden design.",
+    included: ["Guide","Palace garden admission","Transfers in central Beijing"],
+    excluded: ["Lake boat ticket","Lunch"],
+    note: "Large scenic area; optional sightseeing train on the hill.",
+    related: ["BJ-01","BJ-03","SH-02"], standalone: false
+  },
+  {
+    id: "SH-10", name: "Shanghai Tower Observation Deck Ticket",
+    city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "Flexible", slot: "evening" },
+    price: { fixed: 200, unit: "per person", range: "¥160–280 / person" },
+    desc: "Standalone observation-deck ticket at one of Shanghai's tallest towers, best around sunset or after dark. Ticket only — no guide or transfer included; arrange independently or add a charter car.",
+    included: ["Observation deck entry","Timed ticket"],
+    excluded: ["Guide","Transfer","Tower dining"],
+    note: "Standalone ticket: it does not take up a day slot in the planner.",
+    related: ["SH-04","SH-01","GZ-01"], standalone: true
+  },
+  {
+    id: "XA-08", name: "Xi'an Muslim Quarter & Big Wild Goose Pagoda Evening Combo",
+    city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
+    tags: { stars: 4, age: "young", dur: "Evening", slot: "evening" },
+    price: { fixed: 260, unit: "per person", range: "¥180–400 / person" },
+    desc: "Evening visit to the Big Wild Goose Pagoda plaza, then a walk through the Muslim Quarter food streets and bazaar, with guide recommendations for local snacks and mosque architecture.",
+    included: ["Guide walk","Plaza orientation","Quarter transfer"],
+    excluded: ["Food & drinks","Show ticket"],
+    note: "Warm evening; comfort shoes recommended.",
+    related: ["XA-02","XA-03","CD-04"], standalone: false
+  },
+  {
+    id: "CD-07", name: "Dujiangyan Irrigation Site & Qingcheng Mountain Day Trip",
+    city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "Full day", slot: "allday" },
+    price: { fixed: 400, unit: "per person", range: "¥300–580 / person" },
+    desc: "Day trip north of Chengdu to the ancient Dujiangyan irrigation system, followed by a gentle walk on Qingcheng Mountain's temple trails and forest paths.",
+    included: ["Transfer","Guide","Scenic area admissions"],
+    excluded: ["Mountain cable car","Lunch"],
+    note: "Steps vary by route; an easier lakeside trail option exists.",
+    related: ["CD-01","CD-02","ZJJ-01"], standalone: false
+  },
+  {
+    id: "GL-04", name: "Reed Flute Cave & Seven Star Park Guilin City Walk",
+    city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "Half day", slot: "afternoon" },
+    price: { fixed: 260, unit: "per person", range: "¥180–380 / person" },
+    desc: "Afternoon in Guilin city: Seven Star Park's karst hills and lake paths, then Reed Flute Cave's lit stalactite formations, with guide explanation of the local geology.",
+    included: ["Guide","Park & cave admissions","City transfers"],
+    excluded: ["Cave audio guide upgrade","Drinks"],
+    note: "Cave paths are damp; non-slip shoes recommended.",
+    related: ["GL-01","GL-03","ZJJ-01"], standalone: false
+  },
+  {
+    id: "ZJJ-02", name: "Zhangjiajie Glass Bridge & Grand Canyon Half Day",
+    city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
+    tags: { stars: 4, age: "young", dur: "Half day", slot: "morning" },
+    price: { fixed: 380, unit: "per person", range: "¥280–560 / person" },
+    desc: "Morning visit to the Zhangjiajie Grand Canyon glass bridge and canyon walk, with valley views and cliffside paths; guide handles tickets and route timing.",
+    included: ["Guide","Glass bridge & canyon admission","Transfers"],
+    excluded: ["Bungee / zip-line add-ons","Lunch"],
+    note: "Height limits apply to the bridge; weather closes the bridge on strong wind.",
+    related: ["ZJJ-01","GL-04","CD-02"], standalone: false
+  },
+  {
+    id: "GZ-04", name: "Shenzhen Bao'an Airport Private Transfer (SZX)",
+    city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "transfer",
+    tags: { stars: 4, age: "all", dur: "Per transfer", slot: "flexible" },
+    price: { fixed: 320, unit: "per car", range: "¥260–450 / car" },
+    desc: "Private transfer between Shenzhen Bao'an Airport (SZX) and your Shenzhen or Guangzhou hotel, with flight tracking and meet-and-greet.",
+    included: ["Meet & greet","Private vehicle","Flight delay tracking"],
+    excluded: ["Cross-city overnight surcharge","Tolls"],
+    note: "Provide flight number and destination hotel when booking.",
+    related: ["SZ-02","GZ-03","SZ-01"], standalone: false
+  },
+  {
+    id: "LS-03", name: "Yamdrok Lake & Highland Viewpoint Day Excursion",
+    city: "Lhasa", region: "Tibet · Lhasa", country: "China", cat: "attraction",
+    tags: { stars: 4, age: "senior", dur: "Full day", slot: "allday" },
+    price: { fixed: 680, unit: "per person", range: "¥520–980 / person" },
+    desc: "High-altitude day excursion to Yamdrok Lake, one of Tibet's great sacred lakes, with mountain-pass viewpoints and lakeside stop. Private vehicle and guide for the group.",
+    included: ["Private vehicle","Guide","Lake area admission"],
+    excluded: ["Meals","Altitude oxygen"],
+    note: "Elev. ~4,400 m; only after 1–2 days of Lhasa acclimatization.",
+    related: ["LS-01","LS-02","ZJJ-01"], standalone: false
   }
+
 ];
