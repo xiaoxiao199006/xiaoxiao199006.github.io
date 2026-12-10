@@ -57164,6 +57164,18 @@ window.PRODUCTS = [
     note: "平台 Viator；供应商 Maison Fleuret — The Baking School；4.8/5、389 条评论；英文及另 1 语；集合点 7 Rue de Béarn, 75003 Paris；拼团上限 7 人；24 小时前全额退款。",
     guide: { location: "7 Rue de Béarn, 75003 Paris（近 Place des Vosges，街角红色门面工坊），自行前往集合，活动结束返回集合点。", audience: "家庭与美食爱好者同行；长者与特殊需求请咨询时说明。", arrival: "管家对接当地厨师与行程衔接，课程时间以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "IS-08", name: "斯奈山半岛全日导览游（教会山·教会瀑布·岩柱·黑沙滩·斯奈菲尔冰川）",
+    city: "雷克雅未克", region: "冰岛 · 雷克雅未克", country: "冰岛", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "约11小时", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "从雷克雅未克出发前往“冰岛缩影”斯奈山半岛全日游览，途经 Grundarfjordur、Arnarstapi、Hellnar 等渔村，到访教会山 Mt Kirkjufell 与 Kirkjufellsfoss 瀑布、Lóndrangar 岩柱、Djúpalónssandur 黑沙滩与斯奈菲尔冰川一带；行程约 11 小时，可选酒店接送，不含餐点（中途停靠可购买），档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: ["餐点（中途停靠可购买）", "其他个人消费"],
+    note: "平台 Klook；供应商名称页面未坐实（待核）；4.4/5、231 条评论；英文；拼团，可自选酒店接送；取消政策与票价档位页面未坐实（待核）。",
+    guide: { location: "雷克雅未克出发，可选酒店接送，具体集合安排以平台确认为准。", audience: "家庭与户外爱好者同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，出发时间以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
