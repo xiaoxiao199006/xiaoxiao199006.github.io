@@ -57104,6 +57104,18 @@ window.PRODUCTS = [
     note: "平台 Klook；运营方 Ishestar Horse Riding Centre；评分与评论数页面未坐实（待核）；24 小时前全额退款；7 岁以上参加，体重上限 110kg/240lbs。",
     guide: { location: "Ishestar 马术中心 Sörlaskeið 26, Hafnarfjörður，距市中心车程约 20 分钟，提前 30 分钟报到。", audience: "初学者与有经验骑手可；长者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合时间以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "DE-07", name: "新天鹅堡城堡一日游（慕尼黑出发·火车/巴士往返·专业向导·玛丽桥）",
+    city: "慕尼黑", region: "德国 · 慕尼黑", country: "德国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "约10小时", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "从慕尼黑出发前往巴伐利亚阿尔卑斯山麓的新天鹅堡，沿途途经巴伐利亚乡村风光；由专业向导带领游览城堡外观与周边观景位，天气允许时可在玛丽桥自由时间拍照。11–4 月以火车往返，5–10 月及 12 月为私人巴士；行程含全程交通与向导，城堡门票、餐饮与小费自理，约 30 分钟上坡步行，需中等体能，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "全程往返交通", "专业向导"],
+    excluded: ["城堡门票（成人约 24€，现场签到付）", "餐饮", "小费"],
+    note: "平台 Viator；供应商 VisitBavaria.Travel；评分与评论数页面未坐实（待核）；24 小时前全额退款；拼团上限 35 人；不轮椅可达，婴儿抱膝；无心疾等重症；中等体能，上坡步行约 30 分钟，可备选马车（视天气）；团费档位页面未坐实（待核）。",
+    guide: { location: "Dachauer Str. 4, 80335 München（玻璃大窗店铺、门前小停车场，北侧），提前 20 分钟到店内集合，行程结束返回集合点。", audience: "家庭与成人同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，出发时间以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
