@@ -56876,6 +56876,42 @@ window.PRODUCTS = [
     note: "平台 Viator；供应商名待核；4.5/5，2,244 评；24 小时前免费取消；本项不含教堂内部门票。",
     guide: { location: "圣母院前 Charlemagne 骑马雕像（绿雕像，75004 Île de la Cité），提前 15 分钟到，下单前复核。", audience: "全年龄成人为主；亲子、长者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合点以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "IT-04", name: "罗马斗兽场·古罗马广场·帕拉蒂尼山小团导览（含竞技场地面）",
+    city: "罗马", region: "意大利 · 罗马", country: "意大利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "2–2.5小时", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "罗马古罗马遗址小团导览，跟随专业向导参观斗兽场、古罗马广场与帕拉蒂尼山；含竞技场地面（Arena Floor）访问与三处遗址门票，了解角斗士训练、帝国议事与罗马共和国历史。适合历史文化爱好者、亲子家庭与成人同行；档期、集合点与报价以咨询确认为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: [],
+    note: "平台 Viator；供应商 Sonitus In Rome；评分/评论数待核；本项不可退款、不可改期；不含地下层与阁楼。",
+    guide: { location: "斗兽场旁 Arch of Constantine 集合（地铁站约 400 米），导游橙色标 SONITUS IN ROME，下单前复核。", audience: "全年龄成人为主；亲子、长者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合点以平台确认为准。" },
+    related: [], standalone: false
+  },
+  {
+    id: "IT-05", name: "罗马历史中心私人步行（万神殿·西班牙台阶·许愿泉·纳沃纳广场·含 Gelato）",
+    city: "罗马", region: "意大利 · 罗马", country: "意大利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "约3小时", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "罗马历史中心私人步行，从容游览西班牙台阶、许愿泉、马可·奥勒留柱、万神殿与纳沃纳广场，听向导讲解古建、广场与巴洛克喷泉故事，行程以意式 Gelato 收尾。含万神殿门票；适合情侣、家庭与成人同行；档期与报价以咨询确认为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: [],
+    note: "平台 Viator；供应商 Best of Rome Tours；本项目暂无评论；24 小时前免费取消；小费与私人交通不含。",
+    guide: { location: "Antico Caffè Greco（Via dei Condotti 86，近西班牙台阶）集合，导游举名牌，下单前复核。", audience: "情侣、家庭与成人同行；进宗教场所/博物馆需盖膝盖肩，特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合点以平台确认为准。" },
+    related: [], standalone: false
+  },
+  {
+    id: "IT-06", name: "罗马特拉斯特维莱街头美食步行（奶酪·披萨片·Gelato·饮品）",
+    city: "罗马", region: "意大利 · 罗马", country: "意大利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "约2小时", slot: "evening" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "罗马 Trastevere 街区街头美食步行，跟随本地向导走访美食小店，品尝本地奶酪、porchetta 披萨片、意式冰淇淋与咖啡，配一杯葡萄酒/啤酒/软饮；穿行 Piazza Trilussa、Piazza di Santa Maria in Trastevere、Piazza San Cosimato 一带。适合美食爱好者与成人同行；食物过敏/不耐受者请咨询时说明；档期与报价以咨询确认为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: [],
+    note: "平台 Viator；供应商 EnRoma.com；5.0/5 但仅 1 条评论，样本极小；24 小时前免费取消；不含古迹内部参观、酒店接送、小费。",
+    guide: { location: "Piazza Trilussa 台阶前集合，终点返回集合点，下单前复核。", audience: "美食爱好者与成人同行；食物过敏/不耐受、长者同行请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合点以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
