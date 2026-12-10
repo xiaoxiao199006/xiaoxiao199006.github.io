@@ -57188,6 +57188,18 @@ window.PRODUCTS = [
     note: "平台 Viator；供应商 Gray Line Münchener Stadtrundfahrten；4.0/5、182 条评论；英文及另 1 语（双语，德英）；集合点 Karlsplatz 21-24, 80335 München；拼团上限 70 人；24 小时前全额退款。",
     guide: { location: "Big Bus Tours Munich, Karlsplatz 21-24, 80335 München（Karlsplatz 21/Sonnenst. 街角，地下室 G/F 出口），提前 20 分钟到，10:00 出发，返回集合点。", audience: "家庭与足球爱好者同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，出发时间以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "IT-15", name: "米兰圣西罗球场 & 博物馆门票（AC 米兰/国际米兰主场·球员通道·更衣室·随上随下观光巴士）",
+    city: "米兰", region: "意大利 · 米兰", country: "意大利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "约1–2小时", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "参观 AC 米兰与国际米兰主场圣西罗球场，先游博物馆看奖杯、球衣与纪念品，再由语音导览带领走过球员通道、新闻室、看台与更衣室（视现场开放）；另含米兰随上随下观光巴士票，可在 33 个站点上下，自行前往 Gate 6 集合，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "圣西罗博物馆与球场入场", "语音导览", "HOHO 观光巴士票（24h 档）"],
+    excluded: ["真人向导", "接送服务", "比赛/演唱会门票", "餐饮", "小费", "其他个人消费"],
+    note: "平台 Klook；主办方待核；3.9/5、7 条评论、400+ 参加；语音导览多语种；集合点 Gate 6, Piazzale Angelo Moratti, 20151 Milano MI；0–4 岁免，15 岁以上同成人；轮椅可达（部分区域受限）；24 小时前免费取消。",
+    guide: { location: "San Siro Stadium, Gate 6, Piazzale Angelo Moratti, 20151 Milano MI；提前 15 分钟到，博物馆票在球场售票处兑换；巴士可自 33 个站点上下，首班 Piazza Duomo。", audience: "家庭与足球爱好者同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
