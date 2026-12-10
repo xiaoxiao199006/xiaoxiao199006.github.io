@@ -892,6 +892,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-10",
+    images: ["assets/images/ce/sh/sh-10-1.jpg", "assets/images/ce/sh/sh-10-2.jpg", "assets/images/ce/sh/sh-10-3.jpg"],
     subcat: "ticket", name: "Shanghai Tower Observation Deck Ticket",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "evening" },
@@ -983,6 +984,7 @@ window.PRODUCTS = [
 ,
   {
     id: "BJ-11",
+    images: ["assets/images/ce/bj/bj-11-1.jpg", "assets/images/ce/bj/bj-11-2.jpg", "assets/images/ce/bj/bj-11-3.jpg"],
     subcat: "tour", name: "Beijing 3-Day Group Tour · Forbidden City & Badaling Great Wall",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -995,6 +997,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-12",
+    images: ["assets/images/ce/bj/bj-12-1.jpg", "assets/images/ce/bj/bj-12-2.jpg", "assets/images/ce/bj/bj-12-3.jpg"],
     subcat: "tour", name: "Beijing 3-Day Group Tour · Forbidden City & Badaling Great Wall",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -1007,6 +1010,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-13",
+    images: ["assets/images/ce/bj/bj-13-1.jpg", "assets/images/ce/bj/bj-13-2.jpg", "assets/images/ce/bj/bj-13-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Group Tour",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
