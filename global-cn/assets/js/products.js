@@ -57068,6 +57068,18 @@ window.PRODUCTS = [
     note: "平台 Klook；运营商名称页面未坐实（待核）；4.6/5、8 条评价、200+ 人参加；取消政策与票价页面未坐实（待核）。",
     guide: { location: "伦敦指定集合点自行前往，具体地址与时间以平台确认为准。", audience: "文化历史与乡村风情爱好者；长者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合时间以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "IT-12", name: "科莫湖·贝拉吉奥·瑞士卢加诺一日游（米兰出发·私人游船·湖区小镇自由行）",
+    city: "米兰", region: "意大利 · 米兰", country: "意大利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "约10.5小时", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "从米兰 Porta Garibaldi 车站乘空调车前往意大利湖区，乘 45 分钟私人游船游览科莫湖，驶过 Villa Carlotta、Villa del Balbianello 等名人别墅与影视取景地，在“湖区明珠”贝拉吉奥自由漫步；随后跨境进入瑞士卢加诺湖畔自由活动，逛巧克力店与湖滨，傍晚返回米兰。行程约 10.5 小时，英文拼团；跨意瑞边境须携带有效护照，餐饮与接送不含，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: ["餐饮", "小费", "酒店/港口/机场接送"],
+    note: "平台 Viator；供应商名称页面未坐实（待核）；4.5/2,403 条评论；24 小时前免费取消；行程跨境进入瑞士须携带有效护照。",
+    guide: { location: "米兰 Porta Garibaldi 火车站主入口前集合（Farinella Bakery & Coffee 旁），8:00 出发，返回集合点。", audience: "成人与家庭同行；长者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合时间以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
