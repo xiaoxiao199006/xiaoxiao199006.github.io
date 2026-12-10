@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Experience · Jingwei Yixing · China Inbound Travel</title>
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@500;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
-<link rel="stylesheet" href="assets/css/style.css?v=20261210h">
+<link rel="stylesheet" href="assets/css/style.css?v=20261210i">
 </head>
 <body data-page="destinations">
 
@@ -65,8 +65,8 @@
   </div>
 </footer>
 
-<script src="assets/js/products.js?v=20261210h"></script>
-<script src="assets/js/app.js?v=20261210h"></script>
+<script src="assets/js/products.js?v=20261210i"></script>
+<script src="assets/js/app.js?v=20261210i"></script>
 <script>
 (function(){
   var P = window.PRODUCTS, JW = window.JW;
@@ -93,7 +93,7 @@
       return '<button type="button" data-src="' + JW.esc(src) + '" class="' + (i === 0 ? 'on' : '') + '"><img src="' + JW.esc(src) + '" alt="Gallery thumbnail"></button>';
     }).join('') + '</div>';
   } else {
-    galleryHTML = '<div class="gallery ph--' + p.cat + '"><div class="ph"><span class="media-icon">' + JW.catIcon(p.cat) + '</span><div class="media-city">' + JW.esc(p.city) + '</div><div class="media-cat">' + JW.esc(JW.CAT[p.cat].label) + '</div></div></div>';
+    galleryHTML = '<div class="gallery ph--' + p.cat + '"><div class="ph"><span class="media-icon">' + JW.catIcon(p.subcat || p.cat) + '</span><div class="media-city">' + JW.esc(p.city) + '</div><div class="media-cat">' + JW.esc(JW.catLabel(p)) + '</div></div></div>';
   }
 
   root.innerHTML =
@@ -124,7 +124,7 @@
   /* related: same region first, then same age, exclude self, max 3 */
   var rels = P.filter(function(x){ return x.id !== p.id; })
     .map(function(x){
-      var score = (x.region === p.region ? 2 : 0) + (x.tags.age === p.tags.age ? 1 : 0) + (x.cat === p.cat ? 1 : 0);
+      var score = (x.region === p.region ? 2 : 0) + (x.tags.age === p.tags.age ? 1 : 0) + (x.cat === p.cat ? 1 : 0) + (x.subcat === p.subcat ? 1 : 0);
       return { x: x, score: score };
     })
     .filter(function(r){ return r.score > 0; })
