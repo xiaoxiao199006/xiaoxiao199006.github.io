@@ -57200,6 +57200,18 @@ window.PRODUCTS = [
     note: "平台 Klook；主办方待核；3.9/5、7 条评论、400+ 参加；语音导览多语种；集合点 Gate 6, Piazzale Angelo Moratti, 20151 Milano MI；0–4 岁免，15 岁以上同成人；轮椅可达（部分区域受限）；24 小时前免费取消。",
     guide: { location: "San Siro Stadium, Gate 6, Piazzale Angelo Moratti, 20151 Milano MI；提前 15 分钟到，博物馆票在球场售票处兑换；巴士可自 33 个站点上下，首班 Piazza Duomo。", audience: "家庭与足球爱好者同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "GB-076", name: "牛津艺术史学家带看：阿什莫林博物馆 + 基督教堂画廊杰作导览（古希腊至法国印象派·屋顶咖啡歇脚）",
+    city: "牛津", region: "英国 · 牛津", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "couple", dur: "约3小时", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "由艺术史学家兼苏富比专家带队，先逛阿什莫林博物馆，沿欧洲艺术史脉络看 Uccello《森林狩猎》、莫奈海上日落等名作，中途可在屋顶咖啡馆休息；再步行至基督教堂画廊，欣赏波提切利、韦罗基奥等意大利绘画与素描。行程约 3 小时，自行前往阿什莫林主入口集合，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "基督教堂画廊门票", "艺术史学家向导", "小食"],
+    excluded: ["阿什莫林特展门票", "其余餐饮", "接送服务", "其他个人消费"],
+    note: "平台 Viator；供应商 Oxford Art Tours；列表页 4.7/5、90% 推荐，评论数待核；英文及另 2 语；集合点 Beaumont St, Oxford OX1 2PH 阿什莫林主入口；拼团上限 5 人；24 小时前全额退款。",
+    guide: { location: "Ashmolean Museum, Beaumont St, Oxford OX1 2PH（主入口内，仅一个入口，向导持阿什莫林指南册）；终点 Christ Church Picture Gallery, Christ Church, St Aldate's, Oxford OX1 1DP，10:00 开始。", audience: "艺术爱好者与情侣同行；长者、行动不便者与特殊需求请咨询时说明（不轮椅可达）。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
