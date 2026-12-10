@@ -57116,6 +57116,18 @@ window.PRODUCTS = [
     note: "平台 Viator；供应商 VisitBavaria.Travel；评分与评论数页面未坐实（待核）；24 小时前全额退款；拼团上限 35 人；不轮椅可达，婴儿抱膝；无心疾等重症；中等体能，上坡步行约 30 分钟，可备选马车（视天气）；团费档位页面未坐实（待核）。",
     guide: { location: "Dachauer Str. 4, 80335 München（玻璃大窗店铺、门前小停车场，北侧），提前 20 分钟到店内集合，行程结束返回集合点。", audience: "家庭与成人同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，出发时间以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "IT-13", name: "罗马家庭烹饪课（新鲜意面两种·提拉米苏·本地人家中共制共享·配葡萄酒）",
+    city: "罗马", region: "意大利 · 罗马", country: "意大利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "约3小时", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "在罗马本地人家中参加共享烹饪课，由家庭厨师在旁指导，手揉新鲜面团 sfoglia，从头制作两种意面与标志性提拉米苏；观看大师烹饪过程，掌握在家重现的技巧，品尝自制食物并搭配当地葡萄酒，与其他客人交流意大利美食文化。课程为拼团形式，自行前往指定地点，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: ["前往集合点交通", "其他个人消费"],
+    note: "平台 Klook；主办方 Cesarine 家庭厨师网络（遍布 500 多城市），具体家庭厨师姓名页面未坐实；评分与评论数页面未坐实（待核）；英文/意大利语；集合地址、取消政策与票价档位页面未坐实（待核）。",
+    guide: { location: "罗马本地人家中，具体集合地址以平台确认为准，自行前往集合。", audience: "家庭与美食爱好者同行；长者与特殊需求请咨询时说明。", arrival: "管家对接当地厨师与行程衔接，课程时间以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
