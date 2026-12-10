@@ -227,6 +227,7 @@ window.PRODUCTS = [
   /* ---------------- SUZHOU & HANGZHOU · East China ---------------- */
   {
     id: "HZ-01", name: "West Lake Boat Cruise & Lingyin Temple Day Tour",
+    images: ["assets/images/ce/hz/hz-01-1.jpg", "assets/images/ce/hz/hz-01-2.jpg", "assets/images/ce/hz/hz-01-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: 420, unit: "per person", range: "¥320–680 / person" },
@@ -238,6 +239,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-02", name: "Longjing Tea Plantation & Tea House Experience",
+    images: ["assets/images/ce/hz/hz-02-1.jpg", "assets/images/ce/hz/hz-02-2.jpg", "assets/images/ce/hz/hz-02-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: 4, age: "couple", dur: "Half day", slot: "morning" },
     price: { fixed: 300, unit: "per person", range: "¥220–480 / person" },
@@ -249,6 +251,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-01", name: "Suzhou Classical Gardens & Pingjiang Road",
+    images: ["assets/images/ce/su/su-01-1.jpg", "assets/images/ce/su/su-01-2.jpg", "assets/images/ce/su/su-01-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: 380, unit: "per person", range: "¥280–560 / person" },
@@ -260,6 +263,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-02", name: "Water Town Day Trip — Zhouzhuang or Tongli",
+    images: ["assets/images/ce/su/su-02-1.jpg", "assets/images/ce/su/su-02-2.jpg", "assets/images/ce/su/su-02-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: 4, age: "couple", dur: "Full day", slot: "allday" },
     price: { fixed: 400, unit: "per person", range: "¥300–620 / person" },
@@ -271,6 +275,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-03", name: "Lake-View Boutique Hotel, Hangzhou",
+    images: ["assets/images/ce/hz/hz-03-1.jpg", "assets/images/ce/hz/hz-03-2.jpg", "assets/images/ce/hz/hz-03-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "hotel",
     tags: { stars: 5, age: "couple", dur: "Per night", slot: "night" },
     price: { fixed: 760, unit: "per night", range: "¥560–1,480 / night" },
@@ -296,6 +301,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-02", name: "City Wall Bike Ride & Muslim Quarter Evening",
+    images: ["assets/images/ce/xa/xa-02-1.jpg", "assets/images/ce/xa/xa-02-2.jpg", "assets/images/ce/xa/xa-02-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: 4, age: "young", dur: "Half day", slot: "afternoon" },
     price: { fixed: 260, unit: "per person", range: "¥180–400 / person" },
@@ -307,6 +313,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-03", name: "Big Wild Goose Pagoda & Tang Dynasty Show",
+    images: ["assets/images/ce/xa/xa-03-1.jpg", "assets/images/ce/xa/xa-03-2.jpg", "assets/images/ce/xa/xa-03-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Evening", slot: "evening" },
     price: { fixed: 320, unit: "per person", range: "¥240–560 / person" },
@@ -318,6 +325,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-04", name: "Shaanxi History Museum Guided Visit",
+    images: ["assets/images/ce/xa/xa-04-1.jpg", "assets/images/ce/xa/xa-04-2.jpg", "assets/images/ce/xa/xa-04-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Half day", slot: "morning" },
     price: { fixed: 280, unit: "per person", range: "¥200–420 / person" },
@@ -329,6 +337,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-05", name: "Xi'an Airport Private Transfer (XIY)",
+    images: ["assets/images/ce/xa/xa-05-1.jpg", "assets/images/ce/xa/xa-05-2.jpg", "assets/images/ce/xa/xa-05-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "transfer",
     tags: { stars: 4, age: "all", dur: "Per transfer", slot: "flexible" },
     price: { fixed: 320, unit: "per car", range: "¥260–450 / car" },
@@ -340,6 +349,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-06", name: "Private Charter Car with Driver — 8 Hours",
+    images: ["assets/images/ce/xa/xa-06-1.jpg", "assets/images/ce/xa/xa-06-2.jpg", "assets/images/ce/xa/xa-06-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "car",
     tags: { stars: 4, age: "all", dur: "8 hours", slot: "flexible" },
     price: { fixed: 780, unit: "per car", range: "¥600–1,080 / car" },
@@ -351,6 +361,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-07", name: "Xi'an Jiaotong University Campus Visit",
+    images: ["assets/images/ce/xa/xa-07-1.jpg", "assets/images/ce/xa/xa-07-2.jpg", "assets/images/ce/xa/xa-07-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "univ",
     tags: { stars: 4, age: "young", dur: "Half day", slot: "morning" },
     price: { fixed: 700, unit: "per group", range: "¥500–1,000 / group" },
@@ -376,6 +387,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-02", name: "Leshan Giant Buddha Day Trip",
+    images: ["assets/images/ce/cd/cd-02-1.jpg", "assets/images/ce/cd/cd-02-2.jpg", "assets/images/ce/cd/cd-02-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: 420, unit: "per person", range: "¥320–620 / person" },
@@ -387,6 +399,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-03", name: "Sichuan Cuisine Cooking Class & Market Walk",
+    images: ["assets/images/ce/cd/cd-03-1.jpg", "assets/images/ce/cd/cd-03-2.jpg", "assets/images/ce/cd/cd-03-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "other",
     tags: { stars: 5, age: "young", dur: "Half day", slot: "morning" },
     price: { fixed: 380, unit: "per person", range: "¥280–560 / person" },
@@ -398,6 +411,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-04", name: "Jinli Ancient Street & Wuhou Shrine",
+    images: ["assets/images/ce/cd/cd-04-1.jpg", "assets/images/ce/cd/cd-04-2.jpg", "assets/images/ce/cd/cd-04-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Half day", slot: "afternoon" },
     price: { fixed: 240, unit: "per person", range: "¥160–360 / person" },
@@ -409,6 +423,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-05", name: "Chengdu Airport Private Transfer (CTU / TFU)",
+    images: ["assets/images/ce/cd/cd-05-1.jpg", "assets/images/ce/cd/cd-05-2.jpg", "assets/images/ce/cd/cd-05-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "transfer",
     tags: { stars: 4, age: "all", dur: "Per transfer", slot: "flexible" },
     price: { fixed: 320, unit: "per car", range: "¥260–480 / car" },
@@ -420,6 +435,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-06", name: "Sichuan University Campus Visit",
+    images: ["assets/images/ce/cd/cd-06-1.jpg", "assets/images/ce/cd/cd-06-2.jpg", "assets/images/ce/cd/cd-06-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "univ",
     tags: { stars: 4, age: "young", dur: "Half day", slot: "morning" },
     price: { fixed: 700, unit: "per group", range: "¥500–1,000 / group" },
@@ -445,6 +461,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-02", name: "Yangshuo Bamboo Raft & Countryside Cycling",
+    images: ["assets/images/ce/gl/gl-02-1.jpg", "assets/images/ce/gl/gl-02-2.jpg", "assets/images/ce/gl/gl-02-3.jpg"],
     city: "Yangshuo", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: 4, age: "young", dur: "Full day", slot: "allday" },
     price: { fixed: 360, unit: "per person", range: "¥260–520 / person" },
@@ -456,6 +473,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-03", name: "Guilin Private Charter Car — Full Day",
+    images: ["assets/images/ce/gl/gl-03-1.jpg", "assets/images/ce/gl/gl-03-2.jpg", "assets/images/ce/gl/gl-03-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "car",
     tags: { stars: 4, age: "all", dur: "Full day", slot: "flexible" },
     price: { fixed: 780, unit: "per car", range: "¥600–1,080 / car" },
@@ -481,6 +499,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-02", name: "Cantonese Dim Sum Morning Tea Experience",
+    images: ["assets/images/ce/gz/gz-02-1.jpg", "assets/images/ce/gz/gz-02-2.jpg", "assets/images/ce/gz/gz-02-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "other",
     tags: { stars: 5, age: "family", dur: "Morning", slot: "morning" },
     price: { fixed: 260, unit: "per person", range: "¥180–420 / person" },
@@ -492,6 +511,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-03", name: "Guangzhou Baiyun Airport Private Transfer (CAN)",
+    images: ["assets/images/ce/gz/gz-03-1.jpg", "assets/images/ce/gz/gz-03-2.jpg", "assets/images/ce/gz/gz-03-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "transfer",
     tags: { stars: 4, age: "all", dur: "Per transfer", slot: "flexible" },
     price: { fixed: 320, unit: "per car", range: "¥260–450 / car" },
@@ -503,6 +523,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-01", name: "Nanshan Innovation Park & Shenzhen Tech Visit",
+    images: ["assets/images/ce/sz/sz-01-1.jpg", "assets/images/ce/sz/sz-01-2.jpg", "assets/images/ce/sz/sz-01-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "corp",
     tags: { stars: 4, age: "business", dur: "Half day", slot: "morning" },
     price: { fixed: 1500, unit: "per group", range: "¥1,200–2,800 / group" },
@@ -514,6 +535,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-02", name: "Modern Shenzhen Skyline & Reform History Tour",
+    images: ["assets/images/ce/sz/sz-02-1.jpg", "assets/images/ce/sz/sz-02-2.jpg", "assets/images/ce/sz/sz-02-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 4, age: "business", dur: "Half day", slot: "afternoon" },
     price: { fixed: 300, unit: "per person", range: "¥220–460 / person" },
@@ -527,6 +549,7 @@ window.PRODUCTS = [
   /* ---------------- TIBET · LHASA ---------------- */
   {
     id: "LS-01", name: "Potala Palace & Jokhang Temple Guided Tour",
+    images: ["assets/images/ce/ls/ls-01-1.jpg", "assets/images/ce/ls/ls-01-2.jpg", "assets/images/ce/ls/ls-01-3.jpg"],
     city: "Lhasa", region: "Tibet · Lhasa", country: "China", cat: "attraction",
     tags: { stars: 5, age: "senior", dur: "Full day", slot: "allday" },
     price: { fixed: 520, unit: "per person", range: "¥380–880 / person" },
@@ -538,6 +561,7 @@ window.PRODUCTS = [
   },
   {
     id: "LS-02", name: "Namtso Lake Day Excursion",
+    images: ["assets/images/ce/ls/ls-02-1.jpg", "assets/images/ce/ls/ls-02-2.jpg", "assets/images/ce/ls/ls-02-3.jpg"],
     city: "Lhasa", region: "Tibet · Lhasa", country: "China", cat: "attraction",
     tags: { stars: 4, age: "young", dur: "Full day", slot: "allday" },
     price: { fixed: 680, unit: "per person", range: "¥520–980 / person" },
@@ -565,6 +589,7 @@ window.PRODUCTS = [
   /* ---------------- NATIONWIDE ADD-ON SERVICES ---------------- */
   {
     id: "OT-01", name: "English-/Chinese-Speaking Local Guide",
+    images: ["assets/images/ce/ot/ot-01-1.jpg", "assets/images/ce/ot/ot-01-2.jpg", "assets/images/ce/ot/ot-01-3.jpg"],
     city: "Nationwide", region: "Nationwide", country: "China", cat: "other",
     tags: { stars: 5, age: "all", dur: "Per day", slot: "flexible" },
     price: { fixed: 600, unit: "per day", range: "¥450–1,000 / day" },
@@ -576,6 +601,7 @@ window.PRODUCTS = [
   },
   {
     id: "OT-02", name: "Certified Business Interpreter (EN / Chinese)",
+    images: ["assets/images/ce/ot/ot-02-1.jpg", "assets/images/ce/ot/ot-02-2.jpg", "assets/images/ce/ot/ot-02-3.jpg"],
     city: "Nationwide", region: "Nationwide", country: "China", cat: "other",
     tags: { stars: 4, age: "business", dur: "Per day", slot: "flexible" },
     price: { fixed: 800, unit: "per day", range: "¥600–1,500 / day" },
@@ -587,6 +613,7 @@ window.PRODUCTS = [
   },
   {
     id: "OT-03", name: "China Visa Application Assistance",
+    images: ["assets/images/ce/ot/ot-03-1.jpg", "assets/images/ce/ot/ot-03-2.jpg", "assets/images/ce/ot/ot-03-3.jpg"],
     city: "Nationwide", region: "Nationwide", country: "China", cat: "other",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "flexible" },
     price: { fixed: 300, unit: "per person", range: "¥200–500 / person" },
@@ -598,6 +625,7 @@ window.PRODUCTS = [
   },
   {
     id: "OT-04", name: "Airport VIP Lounge Access",
+    images: ["assets/images/ce/ot/ot-04-1.jpg", "assets/images/ce/ot/ot-04-2.jpg", "assets/images/ce/ot/ot-04-3.jpg"],
     city: "Nationwide", region: "Nationwide", country: "China", cat: "other",
     tags: { stars: 4, age: "all", dur: "Per visit", slot: "flexible" },
     price: { fixed: 450, unit: "per person", range: "¥350–680 / visit" },
@@ -609,6 +637,7 @@ window.PRODUCTS = [
   },
   {
     id: "OT-05", name: "Flight Seat Advance Selection Assistance",
+    images: ["assets/images/ce/ot/ot-05-1.jpg", "assets/images/ce/ot/ot-05-2.jpg", "assets/images/ce/ot/ot-05-3.jpg"],
     city: "Nationwide", region: "Nationwide", country: "China", cat: "other",
     tags: { stars: 3, age: "all", dur: "Flexible", slot: "flexible" },
     price: { fixed: 120, unit: "per person", range: "¥80–200 / person" },
@@ -620,6 +649,7 @@ window.PRODUCTS = [
   },
   {
     id: "OT-06", name: "Tailor-Made Itinerary Planning Service",
+    images: ["assets/images/ce/ot/ot-06-1.jpg", "assets/images/ce/ot/ot-06-2.jpg", "assets/images/ce/ot/ot-06-3.jpg"],
     city: "Nationwide", region: "Nationwide", country: "China", cat: "other",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "flexible" },
     price: { fixed: 0, unit: "complimentary", range: "Planning free; products quoted on request" },
@@ -631,6 +661,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-01", name: "Yuelu Mountain & Orange Isle Walking Tour",
+    images: ["assets/images/ce/cs/cs-01-1.jpg", "assets/images/ce/cs/cs-01-2.jpg", "assets/images/ce/cs/cs-01-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Half day", slot: "morning" },
     price: { fixed: 260, unit: "per person", range: "¥180–400 / person" },
@@ -642,6 +673,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-02", name: "Hunan Provincial Museum Guided Visit",
+    images: ["assets/images/ce/cs/cs-02-1.jpg", "assets/images/ce/cs/cs-02-2.jpg", "assets/images/ce/cs/cs-02-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Half day", slot: "afternoon" },
     price: { fixed: 260, unit: "per person", range: "¥180–380 / person" },
@@ -653,6 +685,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-03", name: "Changsha Pozi Street & Fire Palace Local Food Walk",
+    images: ["assets/images/ce/cs/cs-03-1.jpg", "assets/images/ce/cs/cs-03-2.jpg", "assets/images/ce/cs/cs-03-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "other",
     tags: { stars: 4, age: "young", dur: "Evening", slot: "evening" },
     price: { fixed: 240, unit: "per person", range: "¥160–360 / person" },
@@ -664,6 +697,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-04", name: "Changsha Airport Private Transfer (CSX)",
+    images: ["assets/images/ce/cs/cs-04-1.jpg", "assets/images/ce/cs/cs-04-2.jpg", "assets/images/ce/cs/cs-04-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "transfer",
     tags: { stars: 4, age: "all", dur: "Per transfer", slot: "flexible" },
     price: { fixed: 300, unit: "per car", range: "¥240–420 / car" },
@@ -675,6 +709,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-05", name: "Hunan University & Xiang River Campus Visit",
+    images: ["assets/images/ce/cs/cs-05-1.jpg", "assets/images/ce/cs/cs-05-2.jpg", "assets/images/ce/cs/cs-05-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "univ",
     tags: { stars: 4, age: "young", dur: "Half day", slot: "morning" },
     price: { fixed: 700, unit: "per group", range: "¥500–1,000 / group" },
@@ -698,6 +733,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-02", name: "Star Ferry Harbour Cruise & Temple Street Evening",
+    images: ["assets/images/ce/hk/hk-02-1.jpg", "assets/images/ce/hk/hk-02-2.jpg", "assets/images/ce/hk/hk-02-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: 4, age: "couple", dur: "Evening", slot: "evening" },
     price: { fixed: 300, unit: "per person", range: "¥220–460 / person" },
@@ -709,6 +745,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-03", name: "Hong Kong Airport Private Transfer (HKG)",
+    images: ["assets/images/ce/hk/hk-03-1.jpg", "assets/images/ce/hk/hk-03-2.jpg", "assets/images/ce/hk/hk-03-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "transfer",
     tags: { stars: 4, age: "all", dur: "Per transfer", slot: "flexible" },
     price: { fixed: 420, unit: "per car", range: "¥320–560 / car" },
@@ -720,6 +757,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-04", name: "Lantau Island & Tian Tan Buddha Day Trip",
+    images: ["assets/images/ce/hk/hk-04-1.jpg", "assets/images/ce/hk/hk-04-2.jpg", "assets/images/ce/hk/hk-04-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: 4, age: "family", dur: "Full day", slot: "allday" },
     price: { fixed: 420, unit: "per person", range: "¥300–620 / person" },
@@ -731,6 +769,7 @@ window.PRODUCTS = [
   },
   {
     id: "MO-01", name: "Historic Centre & Ruins of St. Paul's Walking Tour",
+    images: ["assets/images/ce/mo/mo-01-1.jpg", "assets/images/ce/mo/mo-01-2.jpg", "assets/images/ce/mo/mo-01-3.jpg"],
     city: "Macau", region: "Macau", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Half day", slot: "afternoon" },
     price: { fixed: 320, unit: "per person", range: "¥240–460 / person" },
@@ -742,6 +781,7 @@ window.PRODUCTS = [
   },
   {
     id: "MO-02", name: "Taipa Village & Food Walk Evening",
+    images: ["assets/images/ce/mo/mo-02-1.jpg", "assets/images/ce/mo/mo-02-2.jpg", "assets/images/ce/mo/mo-02-3.jpg"],
     city: "Macau", region: "Macau", country: "China", cat: "other",
     tags: { stars: 4, age: "couple", dur: "Evening", slot: "evening" },
     price: { fixed: 280, unit: "per person", range: "¥200–420 / person" },
@@ -753,6 +793,7 @@ window.PRODUCTS = [
   },
   {
     id: "MO-03", name: "Macau Private Transfer from Macau / Zhuhai Airport",
+    images: ["assets/images/ce/mo/mo-03-1.jpg", "assets/images/ce/mo/mo-03-2.jpg", "assets/images/ce/mo/mo-03-3.jpg"],
     city: "Macau", region: "Macau", country: "China", cat: "transfer",
     tags: { stars: 4, age: "all", dur: "Per transfer", slot: "flexible" },
     price: { fixed: 360, unit: "per car", range: "¥280–500 / car" },
@@ -787,6 +828,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-08", name: "Xi'an Muslim Quarter & Big Wild Goose Pagoda Evening Combo",
+    images: ["assets/images/ce/xa/xa-08-1.jpg", "assets/images/ce/xa/xa-08-2.jpg", "assets/images/ce/xa/xa-08-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: 4, age: "young", dur: "Evening", slot: "evening" },
     price: { fixed: 260, unit: "per person", range: "¥180–400 / person" },
@@ -798,6 +840,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-07", name: "Dujiangyan Irrigation Site & Qingcheng Mountain Day Trip",
+    images: ["assets/images/ce/cd/cd-07-1.jpg", "assets/images/ce/cd/cd-07-2.jpg", "assets/images/ce/cd/cd-07-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: 400, unit: "per person", range: "¥300–580 / person" },
@@ -809,6 +852,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-04", name: "Reed Flute Cave & Seven Star Park Guilin City Walk",
+    images: ["assets/images/ce/gl/gl-04-1.jpg", "assets/images/ce/gl/gl-04-2.jpg", "assets/images/ce/gl/gl-04-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: 4, age: "family", dur: "Half day", slot: "afternoon" },
     price: { fixed: 260, unit: "per person", range: "¥180–380 / person" },
@@ -820,6 +864,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-02", name: "Zhangjiajie Glass Bridge & Grand Canyon Half Day",
+    images: ["assets/images/ce/zjj/zjj-02-1.jpg", "assets/images/ce/zjj/zjj-02-2.jpg", "assets/images/ce/zjj/zjj-02-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: 4, age: "young", dur: "Half day", slot: "morning" },
     price: { fixed: 380, unit: "per person", range: "¥280–560 / person" },
@@ -831,6 +876,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-04", name: "Shenzhen Bao'an Airport Private Transfer (SZX)",
+    images: ["assets/images/ce/gz/gz-04-1.jpg", "assets/images/ce/gz/gz-04-2.jpg", "assets/images/ce/gz/gz-04-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "transfer",
     tags: { stars: 4, age: "all", dur: "Per transfer", slot: "flexible" },
     price: { fixed: 320, unit: "per car", range: "¥260–450 / car" },
@@ -842,6 +888,7 @@ window.PRODUCTS = [
   },
   {
     id: "LS-03", name: "Yamdrok Lake & Highland Viewpoint Day Excursion",
+    images: ["assets/images/ce/ls/ls-03-1.jpg", "assets/images/ce/ls/ls-03-2.jpg", "assets/images/ce/ls/ls-03-3.jpg"],
     city: "Lhasa", region: "Tibet · Lhasa", country: "China", cat: "attraction",
     tags: { stars: 4, age: "senior", dur: "Full day", slot: "allday" },
     price: { fixed: 680, unit: "per person", range: "¥520–980 / person" },
