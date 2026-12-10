@@ -56984,6 +56984,30 @@ window.PRODUCTS = [
     note: "平台 Klook；供应商 Nicetravel；29 条评论、好评率 96%，未给星级；24 小时前免费取消；蓝湖门票不含。",
     guide: { location: "雷克雅未克市区 08:30–09:00 酒店接站，下单前复核接站点。", audience: "5 岁及以上，5–15 岁需成人陪同；长者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，接站安排以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "GB-072", name: "牛津大学校友向导步行导览（博德利图书馆·拉德克利夫相机馆·三一学院）",
+    city: "牛津", region: "英国 · 牛津", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "约2小时", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "由牛津校友或学生向导带队，步行走访世界最古老学府之一的核心地标：博德利图书馆、圣玛丽大学教堂、拉德克利夫相机馆、三一学院与墨顿学院等，讲述学院历史与知名校友故事；集合于牛津市中心 Broad Street 旅游信息中心。含专业向导与行程对接协助；部分学院内部可能随季节临时关闭，档期与报价以咨询确认为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: [],
+    note: "平台 Viator；供应商 Footprints Tours Limited；4.9 分、7,418 条评论、97% 推荐；24 小时前免费取消；提供可选接送（伦敦 Gloucester Road 地铁站）。",
+    guide: { location: "牛津市中心 15-16 Broad St 旅游信息中心前台，提前 15 分钟报到；可选伦敦 Gloucester Road 站接送。", audience: "成人与家庭同行；轮椅/推车可达，中等体能，婴儿需抱膝；长者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合时间以平台确认为准。" },
+    related: [], standalone: false
+  },
+  {
+    id: "GB-073", name: "牛津哈利波特取景步行导览（博德利图书馆·神学院·新学院）",
+    city: "牛津", region: "英国 · 牛津", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "约1.5小时", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "跟随牛津学生向导探访哈利波特电影取景地：博德利图书馆、神学院与新学院（含入场），沿途了解电影拍摄幕后与牛津儿童文学渊源，途中配趣味问答；亲子与影迷皆宜。集合于牛津市中心 Broad Street 旅游信息中心，终点新学院；含学院/图书馆入场，档期与报价以咨询确认为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: [],
+    note: "平台 Viator；供应商 Footprints Tours Limited；4.8 分、1,240 条评论、95% 推荐；24 小时前免费取消；非官方独立运营，与华纳兄弟无关联。",
+    guide: { location: "牛津市中心 15-16 Broad St 旅游信息中心，提前 15 分钟报到；终点新学院 Holywell St。", audience: "家庭与青少年同行；轮椅/推车可达，中等体能；长者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合时间以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
