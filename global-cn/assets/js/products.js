@@ -56756,6 +56756,78 @@ window.PRODUCTS = [
     note: "Comuna 13 本地向导小食＋涂鸦创作",
     guide: { location: "麦德林，具体集合地点与出发方式按项目确认。", audience: "全年龄成人为主；亲子、长者与特殊需求请咨询时说明。", arrival: "可按住宿位置安排接送或集合点，管家对接当地资源与行程衔接。" },
     related: [], standalone: false
+  },
+  {
+    id: "GB-066", name: "伦敦私人家庭旅拍（专业摄影师跟拍·精修成片）",
+    city: "伦敦", region: "英国 · 伦敦", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "约1小时", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "伦敦当地私人家庭跟拍：专属摄影师随行，在威斯敏斯特至东伦敦一带自选取景，抓拍与摆拍结合；成片含 30 张高清精修与私人线上相册。适合家庭出游、亲子纪念留影；具体档期、集合点与报价以咨询确认为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: [],
+    note: "平台 Viator；供应商 TripShooter Photographer；评分/评论数/价格待核。",
+    guide: { location: "伦敦，集合点与取景地下单前与摄影师邮件确认。", audience: "家庭亲子、情侣与成人同行；特殊需求请咨询时说明。", arrival: "管家对接当地摄影师与行程衔接，可按住宿位置协商集合点。" },
+    related: [], standalone: false
+  },
+  {
+    id: "GB-067", name: "伦敦私人专业写真跟拍（15/30/45分钟·地标可选）",
+    city: "伦敦", region: "英国 · 伦敦", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "15–45分钟", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "伦敦私人写真跟拍，专业摄影师按点位拍摄，可选大本钟·威斯敏斯特、白金汉宫、伦敦眼南岸、塔桥·伦敦塔等地标；15/30/45 分钟三档，最多 8 人，精修成片 48 小时内交付。适合情侣、家庭与单人留影；档期与报价以咨询确认为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: [],
+    note: "平台 Klook；4.4/5，34 评（样本待核）；沟通走站内消息箱/WhatsApp。",
+    guide: { location: "伦敦地标点位，下单前确认集合点。", audience: "情侣、家庭、单人；亲子与长者同行请咨询时说明。", arrival: "管家对接当地摄影师，按所选点位协商集合方式。" },
+    related: [], standalone: false
+  },
+  {
+    id: "GB-068", name: "伦敦家庭与情侣地标私人跟拍（威斯敏斯特一带·精修成片）",
+    city: "伦敦", region: "英国 · 伦敦", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "约45分钟", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "伦敦威斯敏斯特一带私人地标跟拍，面向家庭与情侣，摄影师引导取景与姿态，精修成片按档位交付；集合点位于威斯敏斯特地铁站附近。适合结婚纪念日、亲子与情侣纪念留影；档期与报价以咨询确认为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: [],
+    note: "平台 Viator；供应商 Mehr Farahani；4.9/5，100 评，96% 推荐；24 小时前免费取消；摄影师 WhatsApp 对接。",
+    guide: { location: "威斯敏斯特地铁站 Nero express 前（1 Victoria Embankment, SW1A 2JR），下单前复核。", audience: "家庭亲子、情侣与成人同行；特殊需求请咨询时说明。", arrival: "管家对接当地摄影师与行程衔接，集合点以平台确认为准。" },
+    related: [], standalone: false
+  },
+  {
+    id: "GB-069", name: "伦敦经典地标专业人像写真（2–2.5小时·手工精修）",
+    city: "伦敦", region: "英国 · 伦敦", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "2–2.5小时", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "伦敦经典地标私人专业人像写真，专业人像摄影师携带器材镜头随行，路线覆盖塔桥、碎片大厦、泰晤士河、伦敦塔、圣凯瑟琳码头一带；2 小时（30 张手工精修）或 2.5 小时（40 张手工精修）两档。适合家庭与情侣；档期与报价以咨询确认为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: [],
+    note: "平台 Viator；供应商 London Photo Tours and Workshops；5.0/5 但仅 1 条评论，样本极小；24 小时前免费取消。",
+    guide: { location: "London Bridge 站附近（88 Tooley St, SE1 2TF），终点 Tower Hill，下单前复核。", audience: "家庭亲子、情侣与成人同行；特殊需求请咨询时说明。", arrival: "管家对接当地摄影师与行程衔接，集合路线以平台确认为准。" },
+    related: [], standalone: false
+  },
+  {
+    id: "GB-070", name: "伦敦私人写真跟拍（情侣/家庭/单人，档期与报价待核）",
+    city: "伦敦", region: "英国 · 伦敦", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "详询", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "伦敦私人写真场次，面向情侣、家庭与单人；取景地与成片方案下单前与摄影师确认。本项详情与报价尚待复核，暂不据此报价，具体以咨询确认为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: [],
+    note: "平台 Viator（partner 域，详情待真人浏览器复核）；供应商/评分/评论/价格/含片均待核。",
+    guide: { location: "伦敦，集合点待复核。", audience: "情侣、家庭、单人；特殊需求请咨询时说明。", arrival: "管家对接当地摄影师，档期与集合方式复核后确认。" },
+    related: [], standalone: false
+  },
+  {
+    id: "GB-071", name: "伦敦获奖摄影师一小时私人写真（订婚/求婚/家庭纪念）",
+    city: "伦敦", region: "英国 · 伦敦", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "couple", dur: "约1小时", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "伦敦一小时私人写真，摄影师随行选点拍摄，路线涵盖威斯敏斯特桥、朱比利花园、南岸中心、国家剧院、大本钟、南岸一带；25 张精修 3 个工作日内交付，适合订婚、求婚与家庭纪念留影。场次不可退款不可改，档期与报价以咨询确认为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: [],
+    note: "平台 Viator；供应商 Professional Private Photoshoot London；评分/评论数待核；促销价与有效期下单前复核。",
+    guide: { location: "伦敦眼 County Hall（Riverside Building, SE1 7PB），下单前复核。", audience: "情侣、家庭与成人同行；订婚/求婚等特殊安排请咨询时说明。", arrival: "管家对接当地摄影师与行程衔接，集合点以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
