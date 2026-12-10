@@ -20,9 +20,6 @@ window.PRODUCTS = [
   {
     id: "BJ-01", name: "Forbidden City & Tiananmen Square Guided Tour",
     images: ["assets/images/ce/bj/bj-01-1.jpg", "assets/images/ce/bj/bj-01-2.jpg", "assets/images/ce/bj/bj-01-3.jpg"],
-    images: ["assets/images/ce/bj/bj-01-1.jpg", "assets/images/ce/bj/bj-01-2.jpg", "assets/images/ce/bj/bj-01-3.jpg"],
-    images: ["assets/images/ce/bj/bj-01-1.jpg", "assets/images/ce/bj/bj-01-2.jpg", "assets/images/ce/bj/bj-01-3.jpg"],
-    images: ["assets/images/ce/bj/bj-01-1.jpg", "assets/images/ce/bj/bj-01-2.jpg", "assets/images/ce/bj/bj-01-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: 380, unit: "per person", range: "¥280–680 / person" },
@@ -34,10 +31,6 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-02", name: "Mutianyu Great Wall Private Day Tour",
-    images: ["assets/images/ce/bj/bj-02-1.jpg"],
-    images: ["assets/images/ce/bj/bj-02-1.jpg"],
-    images: ["assets/images/ce/bj/bj-02-1.jpg"],
-    images: ["assets/images/ce/bj/bj-02-1.jpg"],
     images: ["assets/images/ce/bj/bj-02-1.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Full day", slot: "allday" },
@@ -51,9 +44,6 @@ window.PRODUCTS = [
   {
     id: "BJ-03", name: "Temple of Heaven & Old Hutong Rickshaw Ride",
     images: ["assets/images/ce/bj/bj-03-1.jpg", "assets/images/ce/bj/bj-03-2.jpg", "assets/images/ce/bj/bj-03-3.jpg"],
-    images: ["assets/images/ce/bj/bj-03-1.jpg", "assets/images/ce/bj/bj-03-2.jpg", "assets/images/ce/bj/bj-03-3.jpg"],
-    images: ["assets/images/ce/bj/bj-03-1.jpg", "assets/images/ce/bj/bj-03-2.jpg", "assets/images/ce/bj/bj-03-3.jpg"],
-    images: ["assets/images/ce/bj/bj-03-1.jpg", "assets/images/ce/bj/bj-03-2.jpg", "assets/images/ce/bj/bj-03-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Half day", slot: "afternoon" },
     price: { fixed: 320, unit: "per person", range: "¥240–480 / person" },
@@ -65,9 +55,6 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-04", name: "Peking Duck Signature Dinner",
-    images: ["assets/images/ce/bj/bj-04-1.jpg", "assets/images/ce/bj/bj-04-2.jpg", "assets/images/ce/bj/bj-04-3.jpg"],
-    images: ["assets/images/ce/bj/bj-04-1.jpg", "assets/images/ce/bj/bj-04-2.jpg", "assets/images/ce/bj/bj-04-3.jpg"],
-    images: ["assets/images/ce/bj/bj-04-1.jpg", "assets/images/ce/bj/bj-04-2.jpg", "assets/images/ce/bj/bj-04-3.jpg"],
     images: ["assets/images/ce/bj/bj-04-1.jpg", "assets/images/ce/bj/bj-04-2.jpg", "assets/images/ce/bj/bj-04-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "other",
     tags: { stars: 5, age: "all", dur: "Evening", slot: "evening" },
@@ -149,8 +136,6 @@ window.PRODUCTS = [
   {
     id: "SH-02", name: "Yu Garden & Old Town God Temple Afternoon",
     images: ["assets/images/ce/sh/sh-02-1.jpg", "assets/images/ce/sh/sh-02-2.jpg", "assets/images/ce/sh/sh-02-3.jpg"],
-    images: ["assets/images/ce/sh/sh-02-1.jpg", "assets/images/ce/sh/sh-02-2.jpg", "assets/images/ce/sh/sh-02-3.jpg"],
-    images: ["assets/images/ce/sh/sh-02-1.jpg", "assets/images/ce/sh/sh-02-2.jpg", "assets/images/ce/sh/sh-02-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 4, age: "family", dur: "Half day", slot: "afternoon" },
     price: { fixed: 300, unit: "per person", range: "¥220–450 / person" },
@@ -173,8 +158,6 @@ window.PRODUCTS = [
   },
   {
     id: "SH-04", name: "Lujiazui Observation Deck Ticket",
-    images: ["assets/images/ce/sh/sh-04-1.jpg", "assets/images/ce/sh/sh-04-2.jpg", "assets/images/ce/sh/sh-04-3.jpg"],
-    images: ["assets/images/ce/sh/sh-04-1.jpg", "assets/images/ce/sh/sh-04-2.jpg", "assets/images/ce/sh/sh-04-3.jpg"],
     images: ["assets/images/ce/sh/sh-04-1.jpg", "assets/images/ce/sh/sh-04-2.jpg", "assets/images/ce/sh/sh-04-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "evening" },
@@ -302,7 +285,6 @@ window.PRODUCTS = [
   {
     id: "XA-01", name: "Terracotta Warriors & Huaqing Palace Day Tour",
     images: ["assets/images/ce/xa/xa-01-1.jpg", "assets/images/ce/xa/xa-01-2.jpg", "assets/images/ce/xa/xa-01-3.jpg"],
-    images: ["assets/images/ce/xa/xa-01-1.jpg", "assets/images/ce/xa/xa-01-2.jpg", "assets/images/ce/xa/xa-01-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: 380, unit: "per person", range: "¥280–620 / person" },
@@ -383,7 +365,6 @@ window.PRODUCTS = [
   {
     id: "CD-01", name: "Giant Panda Breeding Base Morning Visit",
     images: ["assets/images/ce/cd/cd-01-1.jpg", "assets/images/ce/cd/cd-01-2.jpg", "assets/images/ce/cd/cd-01-3.jpg"],
-    images: ["assets/images/ce/cd/cd-01-1.jpg", "assets/images/ce/cd/cd-01-2.jpg", "assets/images/ce/cd/cd-01-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: 5, age: "family", dur: "Half day", slot: "morning" },
     price: { fixed: 260, unit: "per person", range: "¥180–400 / person" },
@@ -452,7 +433,6 @@ window.PRODUCTS = [
   /* ---------------- GUILIN & YANGSHUO · South China ---------------- */
   {
     id: "GL-01", name: "Li River Scenic Cruise to Yangshuo",
-    images: ["assets/images/ce/gl/gl-01-1.jpg", "assets/images/ce/gl/gl-01-2.jpg", "assets/images/ce/gl/gl-01-3.jpg"],
     images: ["assets/images/ce/gl/gl-01-1.jpg", "assets/images/ce/gl/gl-01-2.jpg", "assets/images/ce/gl/gl-01-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Full day", slot: "allday" },
@@ -784,8 +764,6 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-10", name: "Summer Palace & Kunming Lake Half-Day Tour",
-    images: ["assets/images/ce/bj/bj-10-1.jpg", "assets/images/ce/bj/bj-10-2.jpg", "assets/images/ce/bj/bj-10-3.jpg"],
-    images: ["assets/images/ce/bj/bj-10-1.jpg", "assets/images/ce/bj/bj-10-2.jpg", "assets/images/ce/bj/bj-10-3.jpg"],
     images: ["assets/images/ce/bj/bj-10-1.jpg", "assets/images/ce/bj/bj-10-2.jpg", "assets/images/ce/bj/bj-10-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Half day", slot: "morning" },
