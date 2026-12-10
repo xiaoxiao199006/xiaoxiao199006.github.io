@@ -151,9 +151,13 @@
     opts = opts || {};
     var fav = isFav(p.id);
     var badge = p.standalone ? '<span class="tag tag--plain">Ticket only</span>' : '';
+    var imgs = (p.images && p.images.length) ? p.images : (p.img ? [p.img] : []);
+    var mediaInner = imgs.length
+      ? '<div class="img-wrap"><img src="' + esc(imgs[0]) + '" alt="' + esc(p.name) + '" loading="lazy"></div>'
+      : '<span class="media-icon">' + catIcon(p.cat) + '</span>';
     return '<article class="card prod" data-id="' + esc(p.id) + '">' +
       '<a class="media ph--' + p.cat + '" href="product.html?id=' + esc(p.id) + '">' +
-        '<span class="media-icon">' + catIcon(p.cat) + '</span>' +
+        mediaInner +
         '<span class="media-city">' + esc(p.city) + '</span>' +
         '<span class="media-cat">' + esc((CAT[p.cat] || CAT.other).label) + '</span>' +
       '</a>' +
