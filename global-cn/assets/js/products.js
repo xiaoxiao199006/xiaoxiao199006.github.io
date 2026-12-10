@@ -56912,6 +56912,42 @@ window.PRODUCTS = [
     note: "平台 Viator；供应商 EnRoma.com；5.0/5 但仅 1 条评论，样本极小；24 小时前免费取消；不含古迹内部参观、酒店接送、小费。",
     guide: { location: "Piazza Trilussa 台阶前集合，终点返回集合点，下单前复核。", audience: "美食爱好者与成人同行；食物过敏/不耐受、长者同行请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合点以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "DE-03", name: "慕尼黑啤酒厂步行品鉴（Paulaner 啤酒馆·两杯啤酒·碱水面包）",
+    city: "慕尼黑", region: "德国 · 慕尼黑", country: "德国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "半日", slot: "evening" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "慕尼黑啤酒厂步行品鉴，跟随本地向导走访老城传统啤酒馆与酒厂，了解巴伐利亚小麦啤酒（Weissbier）与啤酒文化历史；含两杯各 0.5L 啤酒、碱水面包卷与 Paulaner Bräuhaus 入场，配德国小食。16 岁及以上参与，需带有效身份证件；档期与报价以咨询确认为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: [],
+    note: "平台 Klook；供应商 Munich Walk Tours；8 条评论、好评率 100%，未给星级；24 小时前免费取消；不含正餐、住宿、装备、保险。",
+    guide: { location: "Marienplatz 老城区集合，下单前复核具体集合点。", audience: "成人与 16 岁以上参与者；食物过敏/不耐受、长者同行请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合点以平台确认为准。" },
+    related: [], standalone: false
+  },
+  {
+    id: "DE-04", name: "慕尼黑啤酒·十月节博物馆与 Hofbräuhaus 导览（巴伐利亚啤酒文化）",
+    city: "慕尼黑", region: "德国 · 慕尼黑", country: "德国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "约3.5小时", slot: "evening" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "慕尼黑啤酒与十月节博物馆导览，跟随英文小团了解巴伐利亚酿酒历史、酒厂与啤酒花园文化，参观啤酒/十月节博物馆并品鉴啤酒与巴伐利亚小食，再前往 Hofbräuhaus 啤酒馆。适合啤酒文化爱好者与成人同行；档期、含片与报价以咨询确认为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: [],
+    note: "平台 Klook；供应商待核；4.8/5，8 条评论，50+ 预订；价格与取消政策待核；具体饮品小食清单待核。",
+    guide: { location: "Beer and Oktoberfest Museum（Sterneckerstraße 2, 80331 München）集合，下单前复核。", audience: "成人与 16 岁以上参与者；食物过敏/不耐受请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合点以平台确认为准。" },
+    related: [], standalone: false
+  },
+  {
+    id: "DE-05", name: "慕尼黑老城历史步行（Marienplatz·钟琴·Hofbräuhaus·Viktualienmarkt·王宫）",
+    city: "慕尼黑", region: "德国 · 慕尼黑", country: "德国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "约2小时", slot: "morning" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "慕尼黑老城步行小团，从容游览 Marienplatz 与钟琴、Hofbräuhaus、Viktualienmarkt、王宫 Residenz、歌剧院、Odeonsplatz 与 Maximilianstraße，听向导讲解老城历史与巴伐利亚文化。适合首次到访的家庭、情侣与成人同行；档期与报价以咨询确认为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: [],
+    note: "平台 Klook；供应商 Radius Tours；4.7/5，30 条评论，500+ 预订；24 小时前免费取消，即时确认。",
+    guide: { location: "Radius Tours Office（Dachauer Straße 4, 80335 Munich）集合，提前 15 分钟到，下单前复核。", audience: "全年龄成人为主；亲子、长者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合点以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
