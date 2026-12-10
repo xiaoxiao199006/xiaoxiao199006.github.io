@@ -4,20 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>产品详情 · 经纬易行全球行程定制</title>
-<link rel="canonical" href="https://jingweiyixing.com/global-cn/product.html">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="经纬易行">
-<meta property="og:locale" content="zh_CN">
-<meta property="og:title" content="产品详情 · 经纬易行全球行程定制">
-<meta property="og:description" content="查看经纬易行全球出行产品详情。">
-<meta property="og:url" content="https://jingweiyixing.com/global-cn/product.html">
-<meta property="og:image" content="https://jingweiyixing.com/global-cn/assets/images/hero.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="产品详情 · 经纬易行全球行程定制">
-<meta name="twitter:description" content="查看经纬易行全球出行产品详情。">
-<meta name="twitter:image" content="https://jingweiyixing.com/global-cn/assets/images/hero.jpg">
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@500;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
-<link rel="stylesheet" href="assets/css/style.css?v=20261209">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body data-page="destinations">
 
@@ -40,8 +28,6 @@
   </div>
 </nav>
 
-<div id="detail-hero"></div>
-
 <section class="section section--paper">
   <div class="wrap" id="detail-root"></div>
 </section>
@@ -52,43 +38,35 @@
       <div class="kicker">相关推荐</div>
       <h2>您可能还感兴趣</h2>
     </div>
-    <div class="rec-scroll" id="related-grid"></div>
+    <div class="related-grid" id="related-grid"></div>
   </div>
 </section>
-
-<div class="p-cta-bar" id="p-cta-bar" hidden></div>
 
 <footer class="footer">
   <div class="wrap">
     <div class="cols">
       <div>
         <h4>经纬易行 · 全球行程定制</h4>
-        <p>长沙经纬易行科技有限公司<br>行程规划咨询与资源预订对接服务，非旅行社组团业务。</p>
+        <p>长沙经纬易行科技有限公司<br>行程规划与预订对接服务（非旅行社资质）。</p>
       </div>
       <div>
         <h4>页面导航</h4>
         <a href="index.html">首页</a> · <a href="catalog.html">目的地</a> · <a href="favorites.html">收藏</a><br>
         <a href="planner.html">我的行程</a> · <a href="inquiry.html">咨询管家</a>
       </div>
-      <div class="contact-col">
-        <div class="contact-text">
+      <div>
         <h4>联系渠道</h4>
         微信 / 电话：+86 199 1883 8887<br>
         WhatsApp：+86 151 1645 6929<br>
         邮箱：wil@jingweiyixing.com
-        </div>
-        <div class="footer-qrs">
-          <span class="fqr"><img src="assets/images/contact/wechat.jpg?v=20261209" alt="微信二维码"><em>微信</em></span>
-          <a class="fqr" href="https://wa.me/8615116456929" target="_blank" rel="noopener"><img src="assets/images/contact/wa.jpg?v=20261209" alt="WhatsApp 二维码"><em>WhatsApp</em></a>
-        </div>
       </div>
     </div>
-    <div class="bottom">© 2026 长沙经纬易行科技有限公司 · 所列线路与价格为参考展示，最终资源、舱位与报价以预订前确认为准。</div>
+    <div class="bottom">© 2026 长沙经纬易行科技有限公司 · 本站为演示站点，所列产品与价格均为占位样例；最终产品、资源与报价以咨询确认为准。</div>
   </div>
 </footer>
 
-<script src="assets/js/products.js?v=20261210p"></script>
-<script src="assets/js/app.js?v=20261210p"></script>
+<script src="assets/js/products.js"></script>
+<script src="assets/js/app.js"></script>
 <script>
 (function(){
   var P = window.PRODUCTS, JW = window.JW;
@@ -107,75 +85,11 @@
   var incl = (p.included || []).map(function(x){ return '<li>' + JW.esc(x) + '</li>'; }).join('');
   var excl = (p.excluded || []).map(function(x){ return '<li>' + JW.esc(x) + '</li>'; }).join('');
 
-  /* 当前项目页完整链接（供分享 / 打包转发） */
-  var pageURL = (location.origin && location.origin !== 'null')
-    ? location.origin + location.pathname + '?id=' + p.id
-    : location.href.split('?')[0] + '?id=' + p.id;
-  var share = JW.shareLinks(p, pageURL);
-
-  /* 舱位明细 */
-  var cabinRows = (p.cabins || []).map(function(c){
-    var area = c.area ? c.area + '㎡' : '—';
-    var bed = c.bed || '—';
-    var guests = c.guests ? c.guests + '人' : '—';
-    var price = c.cny ? JW.fmtCny(c.cny) : '详询';
-    var avail = (c.avail != null && c.avail > 0) ? '剩 ' + c.avail + ' 间' : ((c.total != null && c.total > 0) ? '余位详询' : '详询');
-    return '<tr><td class="cabin-name">' + JW.esc(c.name || '—') + '</td><td>' + JW.esc(c.deck || '—') + '</td><td>' + area + '</td><td class="cabin-bed">' + JW.esc(bed) + '</td><td>' + guests + '</td><td class="cabin-price">' + price + '</td><td>' + avail + '</td></tr>';
-  }).join('');
-  var cabinHTML = (p.cabins && p.cabins.length)
-    ? '<div class="panel cabin-panel"><h3>舱位与参考价</h3><div class="table-wrap"><table class="cabin-table">' +
-      '<thead><tr><th>舱型</th><th>甲板</th><th>面积</th><th>床位</th><th>入住</th><th>参考价</th><th>余位</th></tr></thead>' +
-      '<tbody>' + cabinRows + '</tbody></table></div>' +
-      '<p class="price-note">价格可能受出发日期、舱位数量等其他因素波动，具体以详询为准。</p></div>'
-    : '';
-
-  /* 首屏通栏图集轮播：多图叠放淡入 + 指示点；单图时不显示圆点 */
-  var imgs = JW.galleryImages(p);
-  var heroHTML;
-  if (imgs.length) {
-    var slides = imgs.map(function(src, i){
-      return '<img class="' + (i === 0 ? 'on' : '') + '" src="' + JW.esc(src) + '" alt="' + JW.esc(p.name) + '">';
-    }).join('');
-    var dots = imgs.length > 1 ? '<div class="dg-dots"></div>' : '';
-    heroHTML = '<div class="p-hero" id="detail-hero-box"><div class="dg-slides">' + slides + '</div><div class="p-hero-mask"></div>' + dots + '</div>';
-  } else {
-    heroHTML = '<div class="p-hero ph--' + p.cat + '"><div class="ph"><span class="media-icon">' + JW.catIcon(p.cat) + '</span><div class="media-city">' + JW.esc(p.city) + '</div><div class="media-cat">' + JW.esc(JW.CAT[p.cat].label) + '</div></div></div>';
-  }
-  document.getElementById('detail-hero').innerHTML = heroHTML;
-
-  /* 内核短名主标题；原航线名作为副标题保留 */
-  var short = JW.shortTitle(p);
-  var subHTML = (short !== p.name) ? '<div class="p-sub">' + JW.esc(p.name) + '</div>' : '';
-  var kickerHTML = JW.esc((JW.CAT[p.cat] || JW.CAT.other).label + ' · ' + p.region);
-
-  /* 核心卖点 */
-  var hl = JW.highlights(p);
-  var hlHTML = '<ul class="hl-list">' + hl.map(function(h){ return '<li>' + JW.esc(h) + '</li>'; }).join('') + '</ul>';
-
-  /* 行程流程：优先已有 itinerary；其余品类按场景分段（JW.itinerary）；超过 5 段默认折叠 */
-  var steps = JW.itinerary(p);
-  var foldable = steps.length > 5;
-  var itinHTML = steps.length
-    ? '<div class="panel itin-panel' + (foldable ? ' collapsible' : '') + '"><h3>行程流程</h3>' +
-      '<ol class="tl' + (foldable ? ' tl--folded' : '') + '">' + steps.map(function(s){ return '<li><span class="tl-phase">' + JW.esc(s.phase) + '</span><span class="tl-text">' + JW.esc(s.text) + '</span></li>'; }).join('') + '</ol>' +
-      (foldable ? '<button type="button" class="fold-toggle" data-fold>展开全部 ' + steps.length + ' 段行程</button>' : '') +
-      '</div>'
-    : '';
-
-  /* 行前准备 */
-  var prep = JW.prepInfo(p);
-  var prepHTML = '<div class="panel prep-panel"><h3>行前准备</h3><div class="prep-grid">' +
-    '<div class="prep-item"><h4>建议预订时间</h4><p>' + JW.esc(prep.bookLead) + '</p></div>' +
-    '<div class="prep-item"><h4>适合人群</h4><p>' + JW.esc(prep.audience) + '</p></div>' +
-    '<div class="prep-item"><h4>携带物品</h4><p>' + JW.esc(prep.packing) + '</p></div>' +
-  '</div></div>';
-
-  /* 出行须知：条目须知 + 本土化标准提示（不含供应商名与成本信息） */
-  var noteItems = [];
-  if (p.note) noteItems.push(p.note);
-  JW.standardNotes(p).forEach(function (n) { noteItems.push(n); });
-  var noteHTML = noteItems.length
-    ? '<div class="note-box"><b>出行须知：</b><ul class="note-list">' + noteItems.map(function (x) { return '<li>' + JW.esc(x) + '</li>'; }).join('') + '</ul></div>'
+  var galleryHTML = p.img
+    ? '<div class="gallery"><img src="' + JW.esc(p.img) + '" alt="' + JW.esc(p.name) + '"></div>'
+    : '<div class="gallery ph--' + p.cat + '"><div class="ph"><span class="media-icon">' + JW.catIcon(p.cat) + '</span><div class="media-city">' + JW.esc(p.city) + '</div><div class="media-cat">' + JW.esc(JW.CAT[p.cat].label) + '</div></div></div>';
+  var itinHTML = (p.itinerary && p.itinerary.length)
+    ? '<div class="panel itin-panel"><h3>行程流程</h3><ol class="tl">' + p.itinerary.map(function(s){ return '<li><span class="tl-phase">' + JW.esc(s.phase) + '</span><span class="tl-text">' + JW.esc(s.text) + '</span></li>'; }).join('') + '</ol></div>'
     : '';
 
   var reviewsHTML = '';
@@ -193,21 +107,14 @@
   }
 
   root.innerHTML =
-    '<nav class="crumb" style="font-size:12.5px;color:var(--slate-soft);margin-bottom:18px;"><a href="index.html">首页</a> · <a href="catalog.html">目的地</a> · <a href="catalog.html?region=' + encodeURIComponent(p.region) + '">' + JW.esc(p.region) + '</a></nav>' +
+    '<nav style="font-size:12.5px;color:var(--slate-soft);margin-bottom:18px;"><a href="index.html">首页</a> · <a href="catalog.html">目的地</a> · <a href="catalog.html?region=' + encodeURIComponent(p.region) + '">' + JW.esc(p.region) + '</a></nav>' +
     '<div class="detail">' +
-      '<div class="p-head">' +
-        '<span class="p-kicker">' + kickerHTML + '</span>' +
-        '<span class="p-id">编号 ' + JW.esc(p.id) + '</span>' +
-        '<h1>' + JW.esc(short) + '</h1>' +
-        subHTML +
-        (p.cat === 'cruise' && p.op ? '<div class="op-line">' + JW.esc(p.op) + (p.ship ? ' · ' + JW.esc(p.ship) : '') + '</div>' : '') +
-        JW.metaHTML(p) +
-        '<p class="lead-desc">' + JW.esc(JW.leadDesc(p)) + '</p>' +
-      '</div>' +
+      galleryHTML +
       '<div class="side">' +
         '<div>' + ((JW.REVIEWS_APPROVED && p.reviews && p.reviews.length) ? JW.starsHTML(p.tags.stars) : '') + (p.standalone ? ' <span class="tag tag--plain">仅门票/咨询</span>' : '') + '</div>' +
-        hlHTML +
-        '<div class="panel" style="margin-top:16px;">' + JW.priceHTML(p) + '</div>' +
+        '<h1>' + JW.esc(p.name) + '</h1>' +
+        JW.metaHTML(p) +
+        '<p style="margin-top:14px;">' + JW.esc(p.desc) + '</p>' +
         '<div class="cta-row" style="margin-top:16px;">' +
           '<button class="btn-fav' + (fav ? ' on' : '') + '" data-fav="' + JW.esc(p.id) + '">' + (fav ? '♥ 已收藏' : '♡ 收藏') + '</button>' +
           (p.standalone
@@ -216,136 +123,25 @@
               ? '<a class="btn btn--gold" href="planner.html?add=' + JW.esc(p.id) + '">加入酒店列表</a>'
               : '<a class="btn btn--gold" href="planner.html?add=' + JW.esc(p.id) + '">加入我的行程</a>') +
         '</div>' +
-        '<div class="share-row">' +
-          '<button type="button" class="btn-share" data-share="copy">复制链接</button>' +
-          '<a class="btn-share" href="' + share.wa + '" target="_blank" rel="noopener">WhatsApp 转发</a>' +
-          '<a class="btn-share" href="' + share.mailto + '">邮件分享</a>' +
-          '<button type="button" class="btn-share" data-share="wechat">微信转发</button>' +
-          '<button type="button" class="btn-share" data-share="qr">二维码</button>' +
-        '</div>' +
       '</div>' +
     '</div>' +
-    itinHTML +
-    cabinHTML +
     '<div class="grid grid--2" style="margin-top:24px;gap:16px;">' +
       '<div class="panel"><h3>费用包含</h3><ul class="fact-list">' + incl + '</ul></div>' +
       '<div class="panel"><h3>费用不含</h3><ul class="fact-list">' + excl + '</ul></div>' +
     '</div>' +
-    noteHTML +
-    prepHTML +
-    (p.guide ? '<div class="panel guide-panel"><h3>景点攻略</h3><ul class="fact-list">' +
-      '<li><b>位置：</b>' + JW.esc(p.guide.location) + '</li>' +
-      '<li><b>适合人群：</b>' + JW.esc(p.guide.audience) + '</li>' +
-      '<li><b>怎么到达：</b>' + JW.esc(p.guide.arrival) + '</li>' +
-    '</ul></div>' : '') +
+    (p.note ? '<div class="note-box"><b>出行须知：</b> ' + JW.esc(p.note) + '</div>' : '') +
+    itinHTML +
     reviewsHTML;
 
-  /* 移动端底部固定咨询栏：自动带编号、名称与目的地 */
-  var ctaBar = document.getElementById('p-cta-bar');
-  if (ctaBar){
-    var ctaDest = [p.country, p.city].filter(Boolean).join(' · ');
-    ctaBar.innerHTML = '<div class="p-cta-info"><b>' + JW.esc(p.name) + '</b><span>' + JW.esc(p.id) + (ctaDest ? ' · ' + JW.esc(ctaDest) : '') + '</span></div>' +
-      '<a class="btn btn--gold p-cta-btn" href="inquiry.html?id=' + JW.esc(p.id) + '">咨询管家</a>';
-    ctaBar.hidden = false;
-  }
-
-  /* 图集轮播初始化 */
-  var dg = document.getElementById('detail-hero-box');
-  if (dg && imgs.length > 1) {
-    var slides = Array.prototype.slice.call(dg.querySelectorAll('.dg-slides img'));
-    var dotsBox = dg.querySelector('.dg-dots');
-    var cur = 0, timer = null;
-    slides.forEach(function(_, i){
-      var d = document.createElement('button');
-      d.type = 'button'; d.className = 'dg-dot' + (i === 0 ? ' on' : '');
-      d.setAttribute('aria-label', '第 ' + (i + 1) + ' 张');
-      d.addEventListener('click', function(){ go(i); restart(); });
-      dotsBox.appendChild(d);
-    });
-    var dotEls = Array.prototype.slice.call(dotsBox.children);
-    function go(i){
-      cur = (i + slides.length) % slides.length;
-      slides.forEach(function(s, k){ s.classList.toggle('on', k === cur); });
-      dotEls.forEach(function(d, k){ d.classList.toggle('on', k === cur); });
-    }
-    function restart(){
-      if (timer) clearInterval(timer);
-      timer = setInterval(function(){ go(cur + 1); }, 5000);
-    }
-    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) restart();
-  }
-
-  /* 分享动作 */
-  root.addEventListener('click', function(e){
-    var foldBtn = e.target.closest('[data-fold]');
-    if (foldBtn){
-      var panel = foldBtn.closest('.itin-panel');
-      var ol = panel && panel.querySelector('.tl');
-      if (ol){
-        var folded = ol.classList.toggle('tl--folded');
-        foldBtn.textContent = folded ? '展开全部 ' + steps.length + ' 段行程' : '收起行程';
-      }
-      return;
-    }
-    var btn = e.target.closest('[data-share]');
-    if (!btn) return;
-    var kind = btn.getAttribute('data-share');
-    if (kind === 'copy' || kind === 'wechat') {
-      var done = function(){
-        var tip = document.createElement('span');
-        tip.className = 'share-tip';
-        tip.textContent = kind === 'copy' ? '链接已复制，可粘贴发送' : '链接已复制，请打开微信粘贴给好友';
-        btn.parentNode.appendChild(tip);
-        setTimeout(function(){ tip.remove(); }, 2200);
-      };
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(pageURL).then(done).catch(done);
-      } else { done(); }
-    } else if (kind === 'qr') {
-      var mask = document.createElement('div');
-      mask.className = 'qr-mask';
-      mask.innerHTML = '<div class="qr-box"><img src="' + JW.esc(share.qr) + '" alt="项目页二维码"><p>扫码打开本项目页面</p><button type="button" class="btn-share qr-close">关闭</button></div>';
-      document.body.appendChild(mask);
-      mask.addEventListener('click', function(ev){ if (ev.target === mask || ev.target.closest('.qr-close')) mask.remove(); });
-    }
-  });
-
-  /* 相关推荐：同目的地优先，跨类型混合（景点+用车+服务搭配），同地不足放宽到同区/同洲；组内随机，横向 6 条 */
-  var CROSS_OK = { '南极': '南美', '南美': '南极' };
-  function sameZone(a, b){ return a === b || CROSS_OK[a] === b; }
-  var scored = P.filter(function(x){ return x.id !== p.id; })
+  /* 相关推荐：同目的地优先，再看同人群、同品类，排除自身，最多 3 条 */
+  var rels = P.filter(function(x){ return x.id !== p.id; })
     .map(function(x){
-      var score = 0;
-      if (x.city && p.city && x.city === p.city) score += 4;
-      if (x.region === p.region) score += 2;
-      if (x.continent === p.continent) score += 1;
-      if (x.tags.age === p.tags.age) score += 1;
-      if (x.cat !== p.cat) score += 1;
+      var score = (x.continent === p.continent ? 1 : 0) + (x.region === p.region ? 2 : 0) + (x.tags.age === p.tags.age ? 1 : 0) + (x.cat === p.cat ? 1 : 0);
       return { x: x, score: score };
     })
-    .filter(function(r){ return sameZone(p.continent, r.x.continent) && r.score > 0; });
-  /* 按分数分组，组内随机 */
-  var groups = {};
-  scored.forEach(function(r){ (groups[r.score] = groups[r.score] || []).push(r.x); });
-  Object.keys(groups).forEach(function(k){
-    var arr = groups[k];
-    for (var i = arr.length - 1; i > 0; i--) {
-      var j = Math.floor(Math.random() * (i + 1));
-      var t = arr[i]; arr[i] = arr[j]; arr[j] = t;
-    }
-  });
-  var rels = [];
-  Object.keys(groups).sort(function(a,b){ return b - a; }).forEach(function(k){
-    rels = rels.concat(groups[k]);
-  });
-  /* 同地/同区不足 6 条时，放宽到同洲（含南美—南极互通）随机补齐 */
-  if (rels.length < 6){
-    var rest = P.filter(function(x){
-      return x.id !== p.id && rels.indexOf(x) < 0 && sameZone(p.continent, x.continent);
-    }).sort(function(){ return Math.random() - 0.5; });
-    rels = rels.concat(rest);
-  }
-  rels = rels.slice(0, 6);
+    .filter(function(r){ return r.score > 0; })
+    .sort(function(a,b){ return b.score - a.score; })
+    .slice(0, 3).map(function(r){ return r.x; });
   JW.renderCards(rel, rels, '');
 })();
 </script>
