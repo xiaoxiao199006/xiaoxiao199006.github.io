@@ -71,6 +71,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-05",
+    images: ["assets/images/ce/bj/bj-05-1.jpg", "assets/images/ce/bj/bj-05-2.jpg", "assets/images/ce/bj/bj-05-3.jpg"],
     subcat: "transfer", name: "Beijing Airport Private Transfer (PEK / PKX)",
     city: "Beijing", region: "Beijing", country: "China", cat: "transfer",
     tags: { stars: 4, age: "all", dur: "Per transfer", slot: "flexible" },
@@ -83,6 +84,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-06",
+    images: ["assets/images/ce/bj/bj-06-1.jpg", "assets/images/ce/bj/bj-06-2.jpg", "assets/images/ce/bj/bj-06-3.jpg"],
     subcat: "car", name: "Private Charter Car with Driver — 8 Hours",
     city: "Beijing", region: "Beijing", country: "China", cat: "car",
     tags: { stars: 5, age: "all", dur: "8 hours", slot: "flexible" },
@@ -133,6 +135,7 @@ window.PRODUCTS = [
   /* ---------------- SHANGHAI · East China ---------------- */
   {
     id: "SH-01",
+    images: ["assets/images/ce/sh/sh-01-1.jpg", "assets/images/ce/sh/sh-01-2.jpg", "assets/images/ce/sh/sh-01-3.jpg"],
     subcat: "tour", name: "The Bund & French Concession Walking Tour",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Half day", slot: "morning" },
