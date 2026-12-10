@@ -57032,6 +57032,30 @@ window.PRODUCTS = [
     note: "平台 Viator；供应商 Rosotravel - Munich；4.7 分、50 条评论、92% 推荐；24 小时前免费取消；禁宠物，无行李寄存。",
     guide: { location: "宫殿北侧 Nördliche Auffahrtsallee 69（Metzgerwirt 旁、电车站对面），提前 10 分钟报到。", audience: "成人与家庭同行；推车/轮椅表面可达但不适合残障人士；长者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合时间以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "IT-10", name: "博尔盖塞美术馆导览（贝尼尼雕塑·卡拉瓦乔画作·别墅园林）",
+    city: "罗马", region: "意大利 · 罗马", country: "意大利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "约2小时", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "由艺术史学家向导带领免排队进入博尔盖塞美术馆，在 17 世纪宅邸内欣赏贝尼尼雕塑、卡拉瓦乔画作等经典藏作，了解意大利艺术与历史；馆外别墅园林亦可步行游览。集合于美术馆广场，行程含向导与美术馆门票；小团上限 25 人，馆内禁止携带包/手提袋，入馆前须寄存，档期与报价以咨询确认为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: [],
+    note: "平台 Viator；供应商 Get Your Tour & Tickets；本体验暂无公开评分与评论（待核）；取消政策为不可退款、不可更改；儿童须由成人陪同，馆内禁带包须寄存。",
+    guide: { location: "Piazzale Scipione Borghese, 5（Galleria Borghese），提前 15 分钟报到，起点即终点。", audience: "成人与家庭同行；长者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合时间以平台确认为准。" },
+    related: [], standalone: false
+  },
+  {
+    id: "IT-11", name: "罗马私人球车精华导览（复古电动球车·历史中心·酒店接送）",
+    city: "罗马", region: "意大利 · 罗马", country: "意大利", continent: "欧洲", cat: "car",
+    tags: { stars: 5, age: "family", dur: "约3小时", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "乘复古电动球车由私人向导带领游览罗马历史中心，途经特雷维喷泉、斗兽场、广场与喷泉等地标并停靠拍照；历史中心范围内酒店接送，行程可按家庭节奏调整。含私人交通、喷泉门票与拍照协助，小费及其他景点入场费另计；拥堵或封路可能影响动线，档期与报价以咨询确认为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: ["小费", "其他景点入场费", "不可达酒店的出租车接驳费"],
+    note: "平台 Viator；供应商名称页面未坐实（待核）；4.8 分、1,006 条评论；24 小时前免费取消；超出历史中心范围接驳费用自理。",
+    guide: { location: "历史中心 ZIP 00186/00187/00184 范围内酒店或集合点接送，超出范围接驳费用自理。", audience: "家庭与小团体同行；长者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，接送范围以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
