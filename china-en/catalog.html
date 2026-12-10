@@ -6,7 +6,7 @@
 <title>All Experiences · Jingwei Yixing China Inbound Travel</title>
 <meta name="description" content="Browse China tours, airport transfers, private charter cars, hotels, company and university visits, guides and add-on services by city, theme, category and pace.">
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@500;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
-<link rel="stylesheet" href="assets/css/style.css?v=20261210h">
+<link rel="stylesheet" href="assets/css/style.css?v=20261210i">
 </head>
 <body data-page="destinations">
 
@@ -39,6 +39,7 @@
 
 <section class="section section--paper">
   <div class="wrap">
+    <p class="filter-hint">Pick a category to quickly find the experience you want.</p>
     <div class="filters">
       <div class="filters-search" style="grid-column:1/-1;">
         <input id="f-q" type="text" placeholder="Search destination, experience, car, hotel, visit…" aria-label="Keyword search">
@@ -96,8 +97,8 @@
   </div>
 </footer>
 
-<script src="assets/js/products.js?v=20261210h"></script>
-<script src="assets/js/app.js?v=20261210h"></script>
+<script src="assets/js/products.js?v=20261210i"></script>
+<script src="assets/js/app.js?v=20261210i"></script>
 <script>
 (function(){
   var P = window.PRODUCTS, JW = window.JW;
@@ -110,13 +111,19 @@
   var count = document.getElementById('filter-count');
 
   var MODULES = [
-    { id: 'attraction', keys: ['attraction'], label: 'Tours & Activities', desc: 'Guided sightseeing, day trips, tickets and cultural experiences.' },
-    { id: 'hotel',      keys: ['hotel'],      label: 'Hotels',         desc: '4–5 star and boutique hotels, booked by night.' },
+    { id: 'tour',       keys: ['tour'],       label: 'Guided Tours',       desc: 'Guided sightseeing, day trips and multi-day group tours with an English-speaking guide.' },
+    { id: 'ticket',     keys: ['ticket'],     label: 'Attraction Tickets', desc: 'Standalone admission to observation decks, parks and venues; arrange your own visit.' },
+    { id: 'signature',  keys: ['signature'],  label: 'Signature Experiences', desc: 'Rafting, cycling, glass bridges and other one-of-a-kind local experiences.' },
+    { id: 'show',       keys: ['show'],       label: 'Live Shows',         desc: 'Tang-style performances and evening stage shows.' },
+    { id: 'dining',     keys: ['dining'],     label: 'Dining & Food',      desc: 'Local cuisine, tea, cooking classes and food walks.' },
     { id: 'vehicle',    keys: ['transfer', 'car'], label: 'Transfers & Charter', desc: 'Airport pickups and private cars with driver.' },
-    { id: 'corp',       keys: ['corp'],      label: 'Company Visits',  desc: 'Tech parks, innovation clusters and showrooms.' },
-    { id: 'univ',       keys: ['univ'],      label: 'University Visits', desc: 'Campus orientation and exchange visits.' },
-    { id: 'other',      keys: ['other'],     label: 'Add-on Services', desc: 'Dining, guides, interpreters, visa help and more.' }
+    { id: 'hotel',      keys: ['hotel'],      label: 'Hotels',             desc: '4–5 star and boutique hotels, booked by night.' },
+    { id: 'corp',       keys: ['corp'],       label: 'Company Visits',     desc: 'Tech parks, innovation clusters and showrooms.' },
+    { id: 'univ',       keys: ['univ'],       label: 'University Visits',  desc: 'Campus orientation and exchange visits.' },
+    { id: 'other',      keys: ['other'],      label: 'Add-on Services',    desc: 'Guides, interpreters, visa help, lounge access and more.' }
   ];
+
+  var LEGACY_CAT = { attraction: 'tour', transfer: 'vehicle', car: 'vehicle' };
 
   function opts(sel, values, labels, allLabel){
     sel.innerHTML = '<option value="">' + allLabel + '</option>' +
@@ -137,7 +144,7 @@
   if (params.get('theme')) selT.value = params.get('theme');
   if (params.get('cat')){
     var legacy = params.get('cat');
-    selC.value = (legacy === 'transfer' || legacy === 'car') ? 'vehicle' : legacy;
+    selC.value = LEGACY_CAT[legacy] || legacy;
   }
 
   function filtered(){
@@ -145,7 +152,7 @@
     return P.filter(function(p){
       if (r && p.region !== r) return false;
       if (t && !JW.matchTheme(p, t)) return false;
-      if (c){ var mod = moduleById[c]; if (!mod || mod.keys.indexOf(p.cat) < 0) return false; }
+      if (c){ var mod = moduleById[c]; if (!mod || mod.keys.indexOf(p.subcat || p.cat) < 0) return false; }
       if (a && p.tags.age !== a) return false;
       if (kw && (p.name + ' ' + p.desc + ' ' + p.city + ' ' + p.region).toLowerCase().indexOf(kw) < 0) return false;
       return true;
@@ -171,13 +178,27 @@
       html += '<div class="dest-geo"><span class="geo-crumb">' + JW.esc(g.region) + '</span>' +
         '<h2>' + JW.esc(g.city) + '</h2><span class="geo-count">' + g.items.length + ' experiences</span></div>';
       MODULES.forEach(function(m){
-        var items = g.items.filter(function(x){ return m.keys.indexOf(x.cat) >= 0; });
+        var items = g.items.filter(function(x){ return m.keys.indexOf(x.subcat || x.cat) >= 0; });
         if (!items.length) return;
         html += '<div class="cat-module">';
         html += '<div class="cat-module-head"><span class="cm-icon">' + JW.catIcon(m.keys[0]) + '</span>' +
           '<h3>' + JW.esc(m.label) + '</h3><span class="cm-count">' + items.length + '</span>' +
           '<span class="cm-desc">' + JW.esc(m.desc) + '</span></div>';
-        html += '<div class="grid grid--3">' + items.map(function(p){ return JW.cardHTML(p); }).join('') + '</div>';
+        if (m.id === 'signature') {
+          // 特色项目单列，不按评分分层
+          html += '<div class="grid grid--3">' + items.map(function(p){ return JW.cardHTML(p); }).join('') + '</div>';
+        } else {
+          var top = items.filter(function(p){ return p.tags.stars === 5; });
+          var rest = items.filter(function(p){ return p.tags.stars < 5; });
+          if (top.length) {
+            html += '<p class="sub-head">★ Top-rated picks</p>';
+            html += '<div class="grid grid--3">' + top.map(function(p){ return JW.cardHTML(p); }).join('') + '</div>';
+          }
+          if (rest.length) {
+            html += '<p class="sub-head">Other experiences</p>';
+            html += '<div class="grid grid--3">' + rest.map(function(p){ return JW.cardHTML(p); }).join('') + '</div>';
+          }
+        }
         html += '</div>';
       });
       html += '</div>';
