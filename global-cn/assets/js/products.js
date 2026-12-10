@@ -56828,6 +56828,54 @@ window.PRODUCTS = [
     note: "平台 Viator；供应商 Professional Private Photoshoot London；评分/评论数待核；促销价与有效期下单前复核。",
     guide: { location: "伦敦眼 County Hall（Riverside Building, SE1 7PB），下单前复核。", audience: "情侣、家庭与成人同行；订婚/求婚等特殊安排请咨询时说明。", arrival: "管家对接当地摄影师与行程衔接，集合点以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "FR-06", name: "巴黎出发凡尔赛宫与花园导览（火车往返·英文小团）",
+    city: "巴黎", region: "法国 · 巴黎", country: "法国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "3–3.5小时", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "巴黎出发凡尔赛宫与花园英文小团导览，火车往返凡尔赛；跟随专业向导参观宫殿镜厅、国王寝宫与王室厅堂，预留自由时间漫步法式花园与喷泉区。适合历史文化爱好者、亲子家庭与成人同行；具体档期、集合点与报价以咨询确认为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: [],
+    note: "平台 Viator；供应商 The Tour Guy；4.4/5，4,842 评；24 小时前免费取消；火车往返凡尔赛。",
+    guide: { location: "巴黎火车站旁 Cafe Pierre Herme 集合，火车往返凡尔赛，下单前复核具体集合点。", audience: "全年龄成人为主；亲子、长者与特殊需求请咨询时说明。", arrival: "管家对接当地导览与行程衔接，往返交通方式以平台确认为准。" },
+    related: [], standalone: false
+  },
+  {
+    id: "FR-07", name: "巴黎埃菲尔铁塔预约导览（可选登顶升级）",
+    city: "巴黎", region: "法国 · 巴黎", country: "法国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "约1.5小时", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "埃菲尔铁塔预约导览，专业向导陪同登塔，可选登顶（summit）升级；含台阶/电梯选项，逐层俯瞰巴黎市区与塞纳河景色。适合情侣、家庭与成人同行；档期、集合点与报价以咨询确认为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: [],
+    note: "平台 Viator；供应商 Uncle Sam Tours；4.6/5，3,789 评，91% 推荐；24 小时前免费取消；登顶为可选升级。",
+    guide: { location: "埃菲尔铁塔附近集合，下单前确认具体集合点与登塔入口。", audience: "情侣、家庭与成人同行；台阶段体力要求与长者同行请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合点以平台确认为准。" },
+    related: [], standalone: false
+  },
+  {
+    id: "FR-08", name: "巴黎塞纳河晚餐巡航（现场音乐·多档餐位）",
+    city: "巴黎", region: "法国 · 巴黎", country: "法国", continent: "欧洲", cat: "cruise",
+    tags: { stars: 4, age: "couple", dur: "约2小时15分", slot: "evening" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "塞纳河晚班晚餐巡航，约 2 小时 15 分，途经埃菲尔铁塔、卢浮宫、巴黎圣母院等沿河夜景；三档餐位可选，含开胃酒与葡萄酒/香槟、现场钢琴小提琴演奏，素食可选，可升级香槟与优先靠窗位。登船点 Pont de l'Alma 近埃菲尔铁塔；班次、餐位与报价以咨询确认为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: [],
+    note: "平台 Viator；品牌 Bateaux Mouches®；评分/评论数待核；现场摄影师拍照另售；晚班 8:30 PM 出发。",
+    guide: { location: "Pont de l'Alma 登船（近埃菲尔铁塔），下单前复核班次与登船闸口。", audience: "情侣、家庭与成人同行；素食、餐食禁忌请咨询时说明。", arrival: "管家对接船票与登船衔接，班次与餐位以平台确认为准。" },
+    related: [], standalone: false
+  },
+  {
+    id: "FR-09", name: "巴黎圣母院外部导览讲解（Île de la Cité 集合）",
+    city: "巴黎", region: "法国 · 巴黎", country: "法国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "约1小时10分", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "巴黎圣母院外部导览讲解，沿 Île de la Cité 了解教堂立面、玫瑰窗、建筑与雕塑历史；本项为外部讲解，圣母院内部免费开放、不含内部门票。集合点为圣母院前 Charlemagne 骑马雕像；档期与报价以咨询确认为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: [],
+    note: "平台 Viator；供应商名待核；4.5/5，2,244 评；24 小时前免费取消；本项不含教堂内部门票。",
+    guide: { location: "圣母院前 Charlemagne 骑马雕像（绿雕像，75004 Île de la Cité），提前 15 分钟到，下单前复核。", audience: "全年龄成人为主；亲子、长者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合点以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
