@@ -57152,6 +57152,18 @@ window.PRODUCTS = [
     note: "平台 Klook；供应商 Zani Viaggi srl（总评 1145、好评率 82%）；总体评分与评论数页面未坐实（待核）；英/西/葡/德/法/意语；集合点 Alzaia Naviglio Grande, 4, 20144 Milano MI；取消政策页面未坐实（待核）；语音导览/耳机需预订前与供应商确认。",
     guide: { location: "Alzaia Naviglio Grande, 4, 20144 Milano MI，自行前往集合。", audience: "情侣与美食爱好者同行；长者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，出发时间以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "FR-10", name: "巴黎马卡龙小团烘焙课（厨师带领·亲手制作·马卡龙可带走）",
+    city: "巴黎", region: "法国 · 巴黎", country: "法国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "约2小时", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "在巴黎糕点工坊参加厨师带领的小团马卡龙烘焙课，从配方、拌料到烘烤全程动手，在专业指导下选择自己喜欢的口味并掌握技巧；课后可品尝自制马卡龙，剩余装入马卡龙盒带走。行程约 2 小时，自行前往集合点，轮椅与推车可达，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "咖啡/茶", "小食", "围裙", "马卡龙盒"],
+    excluded: ["其他个人消费"],
+    note: "平台 Viator；供应商 Maison Fleuret — The Baking School；4.8/5、389 条评论；英文及另 1 语；集合点 7 Rue de Béarn, 75003 Paris；拼团上限 7 人；24 小时前全额退款。",
+    guide: { location: "7 Rue de Béarn, 75003 Paris（近 Place des Vosges，街角红色门面工坊），自行前往集合，活动结束返回集合点。", audience: "家庭与美食爱好者同行；长者与特殊需求请咨询时说明。", arrival: "管家对接当地厨师与行程衔接，课程时间以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
