@@ -57008,6 +57008,18 @@ window.PRODUCTS = [
     note: "平台 Viator；供应商 Footprints Tours Limited；4.8 分、1,240 条评论、95% 推荐；24 小时前免费取消；非官方独立运营，与华纳兄弟无关联。",
     guide: { location: "牛津市中心 15-16 Broad St 旅游信息中心，提前 15 分钟报到；终点新学院 Holywell St。", audience: "家庭与青少年同行；轮椅/推车可达，中等体能；长者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合时间以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "IT-09", name: "米兰大教堂·露台免排队导览（哥特式穹顶露台·彩色玻璃窗·中殿）",
+    city: "米兰", region: "意大利 · 米兰", country: "意大利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "约1.5小时", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "由持证英文向导带领免排队进入米兰大教堂，乘电梯登上屋顶露台，在 135 座尖塔与 3,400 余尊雕像间俯瞰米兰天际线；随后入内参观哥特式中殿、立柱与彩色玻璃窗，聆听教堂数百年建造史与艺术细节。集合于大教堂后侧，行程含向导与露台/教堂入场；步行与楼梯较多，入场须着装得体，档期与报价以咨询确认为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: [],
+    note: "平台 Klook；运营方 Waystours；详情页未给出评分与评论数（待核）；24 小时前免费取消；0–5 岁免费，0–17 岁须付费成人陪同。",
+    guide: { location: "大教堂后侧 Via Carlo Maria Martini kiosk，向导举黄色 TOUR 牌，提前 10 分钟报到。", audience: "成人与家庭同行；步行楼梯较多，不轮椅可达；长者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合时间以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
