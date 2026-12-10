@@ -119,11 +119,8 @@
   }
 
   function priceHTML(p) {
-    if (!p.price) return '';
-    if (p.price.fixed === 0) {
-      return '<div class="price"><span class="price-main">Complimentary</span><span class="price-range">' + esc(p.price.range) + '</span></div>';
-    }
-    return '<div class="price"><span class="price-main">From ¥' + Number(p.price.fixed).toLocaleString() + '</span><span class="price-unit">/ ' + esc(p.price.unit) + '</span><span class="price-range">Typical range: ' + esc(p.price.range) + '</span></div>';
+    // 价格不在公开展示，统一引导询盘；起价/单价/区间均不渲染
+    return '';
   }
 
   function starsHTML(n) {
