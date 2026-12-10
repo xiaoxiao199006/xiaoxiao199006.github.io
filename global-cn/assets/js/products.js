@@ -57128,6 +57128,18 @@ window.PRODUCTS = [
     note: "平台 Klook；主办方 Cesarine 家庭厨师网络（遍布 500 多城市），具体家庭厨师姓名页面未坐实；评分与评论数页面未坐实（待核）；英文/意大利语；集合地址、取消政策与票价档位页面未坐实（待核）。",
     guide: { location: "罗马本地人家中，具体集合地址以平台确认为准，自行前往集合。", audience: "家庭与美食爱好者同行；长者与特殊需求请咨询时说明。", arrival: "管家对接当地厨师与行程衔接，课程时间以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "GB-075", name: "牛津大学学院私人撑船游（Cherwell 河·学生向导·途经植物园与基督教堂草地）",
+    city: "牛津", region: "英国 · 牛津", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "约30分钟–1小时", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "在牛津 Cherwell 河上参加私人撑船游，由牛津学生向导撑船讲解，乘客放松坐享两岸学院、植物园与基督教堂草地的经典景致；行程约 30 分钟至 1 小时，从水面视角领略牛津地标与文学典故。活动强度轻松，秋冬水位异常可能调整或取消，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: ["小费", "茶点"],
+    note: "平台 Viator；供应商 Oxford Alumni Tours；4.4/5、50 条评论；英文；集合点 Magdalen Bridge Boathouse, High St, Oxford OX1 4AU；24 小时前全额退款；秋冬水位高低可能取消并退款或提供替代；不建议携带大包。",
+    guide: { location: "Magdalen Bridge Boathouse, High St, Oxford OX1 4AU，船屋找船务经理出发，行程结束返回集合点。", audience: "家庭与情侣同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，出发时间以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
