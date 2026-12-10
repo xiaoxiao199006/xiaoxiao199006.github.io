@@ -57020,6 +57020,18 @@ window.PRODUCTS = [
     note: "平台 Klook；运营方 Waystours；详情页未给出评分与评论数（待核）；24 小时前免费取消；0–5 岁免费，0–17 岁须付费成人陪同。",
     guide: { location: "大教堂后侧 Via Carlo Maria Martini kiosk，向导举黄色 TOUR 牌，提前 10 分钟报到。", audience: "成人与家庭同行；步行楼梯较多，不轮椅可达；长者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合时间以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "DE-06", name: "宁芬堡宫·马车博物馆快速通道导览（巴洛克宫殿·皇家马车·宫苑园林）",
+    city: "慕尼黑", region: "德国 · 慕尼黑", country: "德国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "约2小时", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "由持证向导带领免排队进入宁芬堡宫，参观巴洛克式宫殿内廷、马车博物馆(Marstallmuseum)珍藏的皇家马车与节庆用车，并了解巴伐利亚王室历史与趣闻；夏季可一并漫步宫苑公园。集合于宫殿北侧，行程含向导与宫殿/博物馆入场；小团 1–25 人，档期与报价以咨询确认为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: [],
+    note: "平台 Viator；供应商 Rosotravel - Munich；4.7 分、50 条评论、92% 推荐；24 小时前免费取消；禁宠物，无行李寄存。",
+    guide: { location: "宫殿北侧 Nördliche Auffahrtsallee 69（Metzgerwirt 旁、电车站对面），提前 10 分钟报到。", audience: "成人与家庭同行；推车/轮椅表面可达但不适合残障人士；长者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合时间以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
