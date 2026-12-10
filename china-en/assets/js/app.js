@@ -138,6 +138,7 @@
   }
 
   function starsHTML(n) {
+    if (n == null) return '';
     var out = '<span class="stars" aria-label="' + n + ' out of 5">';
     for (var i = 1; i <= 5; i++) out += i <= n ? '★' : '☆';
     return out + '</span>';
