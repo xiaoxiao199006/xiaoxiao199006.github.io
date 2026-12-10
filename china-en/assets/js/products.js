@@ -17778,5 +17778,114 @@ window.PRODUCTS = [
     note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
     related: ["SH-01","SH-03"], standalone: false
   }
+,
+  {
+    id: "SH-1004", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Oriental Pearl Tower & Wuzhen & Hangzhou & West Lake",
+    images: [],
+    city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
+    tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
+    price: { fixed: 3350, unit: "per person", range: "¥3350 / person" },
+    desc: "A 5-day guided group route based in Shanghai, covering Oriental Pearl Tower & Wuzhen & Hangzhou & West Lake. Transfers and guide support are arranged for confirmed departures; inclusions, meals and departure dates are confirmed on inquiry.",
+    included: ["Route planning","Guide escort on confirmed departures"],
+    excluded: ["Meals not listed in the itinerary","Personal expenses","Optional upgrades"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: ["SH-01","SH-03"], standalone: false
+  },
+  {
+    id: "SH-1005", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Hangzhou & Suzhou",
+    images: [],
+    city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
+    tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
+    price: { fixed: 1900, unit: "per person", range: "¥1900 / person" },
+    desc: "A 3-day guided group route based in Shanghai, covering Hangzhou & Suzhou. Transfers and guide support are arranged for confirmed departures; inclusions, meals and departure dates are confirmed on inquiry.",
+    included: ["Route planning","Guide escort on confirmed departures"],
+    excluded: ["Meals not listed in the itinerary","Personal expenses","Optional upgrades"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: ["SH-01","SH-03"], standalone: false
+  },
+  {
+    id: "SH-1006", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Suzhou & Wuzhen & Hangzhou",
+    images: [],
+    city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
+    tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
+    price: { fixed: 5430, unit: "per person", range: "¥5430 / person" },
+    desc: "A 7-day guided group route based in Shanghai, covering Nanjing & Suzhou & Wuzhen & Hangzhou. Transfers and guide support are arranged for confirmed departures; inclusions, meals and departure dates are confirmed on inquiry.",
+    included: ["Route planning","Guide escort on confirmed departures"],
+    excluded: ["Meals not listed in the itinerary","Personal expenses","Optional upgrades"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: ["SH-01","SH-03"], standalone: false
+  },
+  {
+    id: "SH-1007", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Nanxun Old Town & Suzhou & Wuxi",
+    images: [],
+    city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
+    tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
+    price: { fixed: 3460, unit: "per person", range: "¥3460 / person" },
+    desc: "A 6-day guided group route based in Shanghai, covering Wuzhen & Nanxun Old Town & Suzhou & Wuxi. Transfers and guide support are arranged for confirmed departures; inclusions, meals and departure dates are confirmed on inquiry.",
+    included: ["Route planning","Guide escort on confirmed departures"],
+    excluded: ["Meals not listed in the itinerary","Personal expenses","Optional upgrades"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: ["SH-01","SH-03"], standalone: false
+  },
+  {
+    id: "SH-1008", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Wuxi & Yangzhou",
+    images: [],
+    city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
+    tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
+    price: { fixed: 3700, unit: "per person", range: "¥3700 / person" },
+    desc: "A 5-day guided group route based in Shanghai, covering Suzhou & Wuxi & Yangzhou. Transfers and guide support are arranged for confirmed departures; inclusions, meals and departure dates are confirmed on inquiry.",
+    included: ["Route planning","Guide escort on confirmed departures"],
+    excluded: ["Meals not listed in the itinerary","Personal expenses","Optional upgrades"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: ["SH-01","SH-03"], standalone: false
+  },
+  {
+    id: "SH-1009", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Hangzhou & Suzhou & Nanjing",
+    images: [],
+    city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
+    tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
+    price: { fixed: 3990, unit: "per person", range: "¥3990 / person" },
+    desc: "A 6-day guided group route based in Shanghai, covering Wuzhen & Hangzhou & Suzhou & Nanjing. Transfers and guide support are arranged for confirmed departures; inclusions, meals and departure dates are confirmed on inquiry.",
+    included: ["Route planning","Guide escort on confirmed departures"],
+    excluded: ["Meals not listed in the itinerary","Personal expenses","Optional upgrades"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: ["SH-01","SH-03"], standalone: false
+  },
+  {
+    id: "SH-1010", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Wuzhen & Suzhou & Wuxi & Nanjing",
+    images: [],
+    city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
+    tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
+    price: { fixed: 5210, unit: "per person", range: "¥5210 / person" },
+    desc: "A 7-day guided group route based in Shanghai, covering Wuzhen & Suzhou & Wuxi & Nanjing. Transfers and guide support are arranged for confirmed departures; inclusions, meals and departure dates are confirmed on inquiry.",
+    included: ["Route planning","Guide escort on confirmed departures"],
+    excluded: ["Meals not listed in the itinerary","Personal expenses","Optional upgrades"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: ["SH-01","SH-03"], standalone: false
+  },
+  {
+    id: "SH-1011", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Hangzhou & Suzhou & Zhouzhuang & Wuxi",
+    images: [],
+    city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
+    tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
+    price: { fixed: 4090, unit: "per person", range: "¥4090 / person" },
+    desc: "A 7-day guided group route based in Shanghai, covering Hangzhou & Suzhou & Zhouzhuang & Wuxi. Transfers and guide support are arranged for confirmed departures; inclusions, meals and departure dates are confirmed on inquiry.",
+    included: ["Route planning","Guide escort on confirmed departures"],
+    excluded: ["Meals not listed in the itinerary","Personal expenses","Optional upgrades"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: ["SH-01","SH-03"], standalone: false
+  },
+  {
+    id: "SH-1012", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Wuzhen & Suzhou & Zhouzhuang & Nanjing",
+    images: [],
+    city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
+    tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
+    price: { fixed: 4890, unit: "per person", range: "¥4890 / person" },
+    desc: "A 7-day guided group route based in Shanghai, covering Wuzhen & Suzhou & Zhouzhuang & Nanjing. Transfers and guide support are arranged for confirmed departures; inclusions, meals and departure dates are confirmed on inquiry.",
+    included: ["Route planning","Guide escort on confirmed departures"],
+    excluded: ["Meals not listed in the itinerary","Personal expenses","Optional upgrades"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: ["SH-01","SH-03"], standalone: false
+  }
 
 ];
