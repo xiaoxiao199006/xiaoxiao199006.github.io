@@ -56972,6 +56972,18 @@ window.PRODUCTS = [
     note: "平台 Viator；供应商 Milanoguida；4.7/5，98 评，93% 推荐；24 小时前免费取消；价格档位待核。",
     guide: { location: "Piazza di Santa Maria delle Grazie 教堂前集合，终点大教堂博物馆前，下单前复核。", audience: "全年龄成人为主；亲子、长者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合点以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "IS-05", name: "雷克雅未克黄金圈全日导览（辛格韦德利·间歇泉·黄金瀑布·凯瑞斯火山口·蓝湖）",
+    city: "雷克雅未克", region: "冰岛 · 雷克雅未克", country: "冰岛", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "约11小时", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "雷克雅未克出发黄金圈全日导览，乘坐巴士走访辛格韦德利国家公园、史托克间歇泉与盖锡尔地热区、黄金瀑布与凯瑞斯火山口；行程尾声抵达蓝湖（门票需另购并提前预订）。含英文向导、景点门票、酒店接送与车上 Wi-Fi；适合家庭与成人同行，需备保暖衣物、户外鞋与泳衣；档期与报价以咨询确认为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: [],
+    note: "平台 Klook；供应商 Nicetravel；29 条评论、好评率 96%，未给星级；24 小时前免费取消；蓝湖门票不含。",
+    guide: { location: "雷克雅未克市区 08:30–09:00 酒店接站，下单前复核接站点。", audience: "5 岁及以上，5–15 岁需成人陪同；长者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，接站安排以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
