@@ -148,6 +148,7 @@ img{max-width:100%;display:block;}
 .continent-card{position:relative;border-radius:var(--radius);overflow:hidden;min-height:230px;color:var(--ivory);text-decoration:none;display:flex;flex-direction:column;justify-content:flex-end;box-shadow:var(--shadow);transition:transform .16s,box-shadow .16s;}
 .continent-card:hover{transform:translateY(-3px);}
 .continent-card .cc-bg{position:absolute;inset:0;background:center/cover no-repeat;}
+.continent-card .cc-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,28,44,.12) 0%,rgba(8,28,44,.55) 100%);}
 .continent-card .cc-icon{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:.2;}
 .continent-card .cc-icon svg{width:72px;height:72px;}
 .continent-card .cc-body{position:relative;padding:20px 22px;background:linear-gradient(180deg,rgba(8,28,44,0) 0%,rgba(8,28,44,.82) 100%);}
