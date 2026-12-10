@@ -6,7 +6,7 @@
 <title>Jingwei Yixing · Tailor-Made China Travel for Inbound Visitors</title>
 <meta name="description" content="Custom China travel for international visitors: Beijing, Shanghai, Guangzhou, Shenzhen, Xi'an, Changsha, Hong Kong, Macau and landmark IPs. Tours, transfers, private cars, hotels, company and university visits, guides and add-ons. Save favorites, build your day-by-day plan, and request a quote from our online concierge.">
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@500;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
-<link rel="stylesheet" href="assets/css/style.css?v=20261210f">
+<link rel="stylesheet" href="assets/css/style.css?v=20261210g">
 </head>
 <body data-page="home">
 
@@ -151,8 +151,8 @@
   </div>
 </footer>
 
-<script src="assets/js/products.js?v=20261210f"></script>
-<script src="assets/js/app.js?v=20261210f"></script>
+<script src="assets/js/products.js?v=20261210g"></script>
+<script src="assets/js/app.js?v=20261210g"></script>
 <script>
 function initHome(){
   var P = window.PRODUCTS, JW = window.JW;
@@ -189,14 +189,22 @@ function initHome(){
     { region: 'Tibet · Lhasa', ph: 'cc-ph-nature', title: 'Lhasa, Tibet', desc: 'Potala Palace, sacred lakes and highland culture (permit required).' }
   ];
   function countBy(r){ return P.filter(function(p){ return p.region === r; }).length; }
+  function pickCityImg(r){
+    var hit = P.find(function(p){ return p.region === r && p.images && p.images.length; });
+    return hit ? hit.images[0] : '';
+  }
   var grid = document.getElementById('city-grid');
   CITIES.forEach(function(c){
     var n = countBy(c.region);
+    var img = pickCityImg(c.region);
     var a = document.createElement('a');
     a.className = 'continent-card ' + c.ph;
     a.href = 'catalog.html?region=' + encodeURIComponent(c.region);
+    var media = img
+      ? '<div class="cc-bg" style="background-image:url(\'' + JW.esc(img) + '\')"></div><div class="cc-shade"></div>'
+      : '<span class="cc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><line x1="3" y1="12" x2="21" y2="12"/></svg></span>';
     a.innerHTML =
-      '<span class="cc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><line x1="3" y1="12" x2="21" y2="12"/></svg></span>' +
+      media +
       '<div class="cc-body">' +
         '<span class="cc-count">' + n + ' experiences</span>' +
         '<h3>' + JW.esc(c.title) + '</h3><p>' + JW.esc(c.desc) + '</p>' +
