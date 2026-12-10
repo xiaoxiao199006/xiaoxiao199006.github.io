@@ -57212,6 +57212,18 @@ window.PRODUCTS = [
     note: "平台 Viator；供应商 Oxford Art Tours；列表页 4.7/5、90% 推荐，评论数待核；英文及另 2 语；集合点 Beaumont St, Oxford OX1 2PH 阿什莫林主入口；拼团上限 5 人；24 小时前全额退款。",
     guide: { location: "Ashmolean Museum, Beaumont St, Oxford OX1 2PH（主入口内，仅一个入口，向导持阿什莫林指南册）；终点 Christ Church Picture Gallery, Christ Church, St Aldate's, Oxford OX1 1DP，10:00 开始。", audience: "艺术爱好者与情侣同行；长者、行动不便者与特殊需求请咨询时说明（不轮椅可达）。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "IT-16", name: "罗马台伯河随上随下观光游船（五站水上交通·圣天使城堡·梵蒂冈·万神庙·多语种讲解）",
+    city: "罗马", region: "意大利 · 罗马", country: "意大利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "约1小时", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "沿台伯河乘船游览罗马，在提贝里纳岛、圣天使桥、圣天使城堡、正义宫、人民广场五个站点随上随下，可选完整环线或 24 小时无限次水上交通，船每 30 分钟一班；船上多语种讲解古罗马、教皇罗马与现代罗马历史，自行前往登船点集合，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "环线水上交通票", "船上多语种讲解"],
+    excluded: ["餐饮", "接送服务", "其他个人消费"],
+    note: "平台 Klook；主办方待核；评论数待核；讲解语言英/中/西/俄/德/法/意；集合点 Lungotevere Tor di Nona, 00186 Roma RM；五站可选 24h 无限次；取消政策与票价待核。",
+    guide: { location: "Lungotevere Tor di Nona, 00186 Roma RM，按现场指引登船；五站 Isola Tiberina、Ponte Sant'Angelo、Castel Sant'Angelo、Justice Palace、Piazza del Popolo。", audience: "家庭与游船观光客同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地船务与行程衔接，档期以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
