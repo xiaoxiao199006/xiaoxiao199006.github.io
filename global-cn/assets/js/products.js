@@ -57056,6 +57056,18 @@ window.PRODUCTS = [
     note: "平台 Viator；供应商名称页面未坐实（待核）；4.8 分、1,006 条评论；24 小时前免费取消；超出历史中心范围接驳费用自理。",
     guide: { location: "历史中心 ZIP 00186/00187/00184 范围内酒店或集合点接送，超出范围接驳费用自理。", audience: "家庭与小团体同行；长者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，接送范围以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "GB-074", name: "牛津·科茨沃尔德村庄小团一日游（伦敦出发·基督教堂学院·比伯里乡村）",
+    city: "牛津", region: "英国 · 牛津", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "约10小时", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "从伦敦出发乘小团巴士前往牛津与科茨沃尔德乡村：走访牛津大学天际线与基督教堂学院大厅（世界唯一兼作大教堂的学院），再到传统石屋村庄与比伯里(Bibury)河畔漫步拍照，了解当地历史、传统与乡村生活。行程约 10 小时，英文拼团，自行前往指定集合点；含片与具体集合信息以平台确认为准，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: [],
+    note: "平台 Klook；运营商名称页面未坐实（待核）；4.6/5、8 条评价、200+ 人参加；取消政策与票价页面未坐实（待核）。",
+    guide: { location: "伦敦指定集合点自行前往，具体地址与时间以平台确认为准。", audience: "文化历史与乡村风情爱好者；长者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合时间以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
