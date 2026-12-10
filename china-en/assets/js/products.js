@@ -1227,6 +1227,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-11",
+    images: ["assets/images/ce/sh/sh-11-1.jpg", "assets/images/ce/sh/sh-11-2.jpg", "assets/images/ce/sh/sh-11-3.jpg"],
     subcat: "tour", name: "Shanghai 6-Day Group Tour · Suzhou & Hangzhou & Wuxi",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -1239,6 +1240,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-12",
+    images: ["assets/images/ce/sh/sh-12-1.jpg", "assets/images/ce/sh/sh-12-2.jpg", "assets/images/ce/sh/sh-12-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Group Tour · Suzhou & Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
