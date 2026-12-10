@@ -18,6 +18,20 @@
     other:    { label: 'Add-on Service', icon: 'M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1M7.7 18.3l-2.1 2.1M12 12m0 0 0 0' }
   };
 
+  /* 细分子类别（subcat）：在粗类 CAT 之上做体验类型细分 */
+  var SUBCAT = {
+    tour:       { label: 'Guided Tour',        icon: CAT.attraction.icon },
+    ticket:     { label: 'Attraction Ticket', icon: 'M3 8l9-5 9 5v8l-9 5-9-5V8zM7 12h10' },
+    signature:  { label: 'Signature Experience', icon: 'M12 3l2.4 5.2L20 9l-4 4.1L17 18.5 12 15.6 7 18.5l1-5.4L4 9l5.6-.8L12 3z' },
+    show:       { label: 'Live Show',          icon: 'M4 4h16v16H4zM4 8h16M8 4v16M16 4v16' },
+    dining:     { label: 'Dining & Food',      icon: 'M7 3v7a2 2 0 0 0 2 2v9M7 3v2M7 5H4v5a3 3 0 0 0 3 3M17 3c-1.7 0-3 2-3 5v3h3v9' }
+  };
+
+  function catLabel(p) {
+    var sub = p.subcat || p.cat;
+    return (SUBCAT[sub] || CAT[sub] || CAT[p.cat] || CAT.other).label;
+  }
+
   var AGE = {
     all: 'All ages', family: 'Family-friendly', young: 'Young travelers',
     senior: 'Senior-friendly', couple: 'Couples', business: 'Business'
@@ -138,12 +152,40 @@
     return '<div class="meta">' + bits.join('') + '</div>';
   }
 
-  function catIcon(cat) {
-    var m = CAT[cat] || CAT.other;
+  function catIcon(sub) {
+    var m = SUBCAT[sub] || CAT[sub] || CAT.other;
     return '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="' + m.icon + '"/></svg>';
   }
 
   /* ---------- product card ---------- */
+  var LOCAL_TEAM = {
+    name: 'Will (Xiao Jun)',
+    title: 'Your dedicated China inbound concierge',
+    region: 'China Inbound',
+    whatsapp: 'https://wa.me/8615116456929',
+    intro: '12+ years arranging global travel. Will helps you quickly match the right destinations and experiences, with a strong track record and high ratings from past clients. Reach him directly on WhatsApp.'
+  };
+
+  function contactCardHTML() {
+    var c = LOCAL_TEAM;
+    return '<article class="card prod contact-card" data-contact="will">' +
+      '<a class="media ph--other" href="' + c.whatsapp + '" target="_blank" rel="noopener">' +
+        '<span class="media-icon">' + catIcon('other') + '</span>' +
+        '<span class="media-city">' + esc(c.region) + '</span>' +
+        '<span class="media-cat">Concierge</span>' +
+      '</a>' +
+      '<div class="body">' +
+        '<div class="row-top"><span class="stars" aria-label="Top-rated contact">★</span></div>' +
+        '<h3><a href="' + c.whatsapp + '" target="_blank" rel="noopener">' + esc(c.name) + '</a></h3>' +
+        '<div class="card-place">' + esc(c.title) + '</div>' +
+        '<p class="desc">' + esc(c.intro) + '</p>' +
+        '<div class="card-actions">' +
+          '<a class="btn-line-sm" href="' + c.whatsapp + '" target="_blank" rel="noopener">Chat on WhatsApp</a>' +
+        '</div>' +
+      '</div>' +
+    '</article>';
+  }
+
   function cardHTML(p, opts) {
     opts = opts || {};
     var fav = isFav(p.id);
@@ -151,12 +193,12 @@
     var imgs = (p.images && p.images.length) ? p.images : (p.img ? [p.img] : []);
     var mediaInner = imgs.length
       ? '<div class="img-wrap"><img src="' + esc(imgs[0]) + '" alt="' + esc(p.name) + '" loading="lazy"></div>'
-      : '<span class="media-icon">' + catIcon(p.cat) + '</span>';
+      : '<span class="media-icon">' + catIcon(p.subcat || p.cat) + '</span>';
     return '<article class="card prod" data-id="' + esc(p.id) + '">' +
       '<a class="media ph--' + p.cat + '" href="product.html?id=' + esc(p.id) + '">' +
         mediaInner +
         '<span class="media-city">' + esc(p.city) + '</span>' +
-        '<span class="media-cat">' + esc((CAT[p.cat] || CAT.other).label) + '</span>' +
+        '<span class="media-cat">' + esc(catLabel(p)) + '</span>' +
       '</a>' +
       '<div class="body">' +
         '<div class="row-top">' + starsHTML(p.tags.stars) + badge + '</div>' +
@@ -278,11 +320,11 @@
 
   /* ---------- expose ---------- */
   window.JW = {
-    CAT: CAT, AGE: AGE, SLOT: SLOT, CONTACT: CONTACT, THEMES: THEMES,
+    CAT: CAT, SUBCAT: SUBCAT, catLabel: catLabel, AGE: AGE, SLOT: SLOT, CONTACT: CONTACT, THEMES: THEMES,
     byId: byId, esc: esc, getFavs: getFavs, isFav: isFav, toggleFav: toggleFav,
     getPlan: getPlan, savePlan: savePlan, defaultPlan: defaultPlan,
     conflictOnDay: conflictOnDay, planSummary: planSummary,
-    cardHTML: cardHTML, renderCards: renderCards, priceHTML: priceHTML,
+    cardHTML: cardHTML, contactCardHTML: contactCardHTML, renderCards: renderCards, priceHTML: priceHTML,
     starsHTML: starsHTML, metaHTML: metaHTML, catIcon: catIcon, updateFavBadge: updateFavBadge,
     matchTheme: matchTheme
   };
