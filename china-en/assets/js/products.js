@@ -97,6 +97,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-07",
+    images: ["assets/images/ce/bj/bj-07-1.jpg", "assets/images/ce/bj/bj-07-2.jpg", "assets/images/ce/bj/bj-07-3.jpg"],
     subcat: "univ", name: "Tsinghua & Peking University Campus Visit",
     city: "Beijing", region: "Beijing", country: "China", cat: "univ",
     tags: { stars: 4, age: "young", dur: "Half day", slot: "morning" },
@@ -109,6 +110,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-08",
+    images: ["assets/images/ce/bj/bj-08-1.jpg", "assets/images/ce/bj/bj-08-2.jpg", "assets/images/ce/bj/bj-08-3.jpg"],
     subcat: "corp", name: "Zhongguancun Tech Park & Innovation Company Visit",
     city: "Beijing", region: "Beijing", country: "China", cat: "corp",
     tags: { stars: 4, age: "business", dur: "Half day", slot: "morning" },
@@ -121,6 +123,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-09",
+    images: ["assets/images/ce/bj/bj-09-1.jpg", "assets/images/ce/bj/bj-09-2.jpg", "assets/images/ce/bj/bj-09-3.jpg"],
     subcat: "hotel", name: "5-Star Business Hotel — Wangfujing / Guomao",
     city: "Beijing", region: "Beijing", country: "China", cat: "hotel",
     tags: { stars: 5, age: "all", dur: "Per night", slot: "night" },
@@ -161,6 +164,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-03",
+    images: ["assets/images/ce/sh/sh-03-1.jpg", "assets/images/ce/sh/sh-03-2.jpg", "assets/images/ce/sh/sh-03-3.jpg"],
     subcat: "tour", name: "Shanghai Museum Guided Visit",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Half day", slot: "morning" },
@@ -186,6 +190,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-05",
+    images: ["assets/images/ce/sh/sh-05-1.jpg", "assets/images/ce/sh/sh-05-2.jpg", "assets/images/ce/sh/sh-05-3.jpg"],
     subcat: "transfer", name: "Shanghai Airport Private Transfer (PVG / SHA)",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "transfer",
     tags: { stars: 4, age: "all", dur: "Per transfer", slot: "flexible" },
@@ -198,6 +203,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-06",
+    images: ["assets/images/ce/sh/sh-06-1.jpg", "assets/images/ce/sh/sh-06-2.jpg", "assets/images/ce/sh/sh-06-3.jpg"],
     subcat: "car", name: "Private Charter Car with Driver — 8 Hours",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "car",
     tags: { stars: 5, age: "all", dur: "8 hours", slot: "flexible" },
