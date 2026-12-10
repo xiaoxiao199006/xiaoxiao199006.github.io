@@ -57176,6 +57176,18 @@ window.PRODUCTS = [
     note: "平台 Klook；供应商名称页面未坐实（待核）；4.4/5、231 条评论；英文；拼团，可自选酒店接送；取消政策与票价档位页面未坐实（待核）。",
     guide: { location: "雷克雅未克出发，可选酒店接送，具体集合安排以平台确认为准。", audience: "家庭与户外爱好者同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，出发时间以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "DE-08", name: "FC 拜仁慕尼黑安联球场导览 + 城市全景游（双层巴士·奖杯室·幕后通道）",
+    city: "慕尼黑", region: "德国 · 慕尼黑", country: "德国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "约5小时", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "乘双层巴士游览慕尼黑主要城市景观，随后抵达 FC 拜仁慕尼黑主场安联球场，由向导带领进入奖杯室、球员通道、更衣室等幕后区域并参观现场商店；行程约 5 小时，自行前往集合点，不轮椅可达，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "专业向导", "大巴交通", "安联球场导览费"],
+    excluded: ["小费", "餐饮", "酒店接送"],
+    note: "平台 Viator；供应商 Gray Line Münchener Stadtrundfahrten；4.0/5、182 条评论；英文及另 1 语（双语，德英）；集合点 Karlsplatz 21-24, 80335 München；拼团上限 70 人；24 小时前全额退款。",
+    guide: { location: "Big Bus Tours Munich, Karlsplatz 21-24, 80335 München（Karlsplatz 21/Sonnenst. 街角，地下室 G/F 出口），提前 20 分钟到，10:00 出发，返回集合点。", audience: "家庭与足球爱好者同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，出发时间以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
