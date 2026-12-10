@@ -57080,6 +57080,30 @@ window.PRODUCTS = [
     note: "平台 Viator；供应商名称页面未坐实（待核）；4.5/2,403 条评论；24 小时前免费取消；行程跨境进入瑞士须携带有效护照。",
     guide: { location: "米兰 Porta Garibaldi 火车站主入口前集合（Farinella Bakery & Coffee 旁），8:00 出发，返回集合点。", audience: "成人与家庭同行；长者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合时间以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "IS-06", name: "蓝湖地热温泉门票（Comfort/Premium 套餐·硅泥面膜·桑拿蒸汽洞）",
+    city: "雷克雅未克", region: "冰岛 · 雷克雅未克", country: "冰岛", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "不限时", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "在冰岛南部半岛火山熔岩地的蓝湖地热温泉泡汤，乳蓝色矿物海水富含硅与矿物质；可选 Comfort/Premium 套餐，含毛巾、一杯饮品与水中硅泥面膜，桑拿、蒸汽洞、冷水池与静区无限使用。距雷克雅未克约 45 分钟车程，可加购往返接驳。开放时段与套餐名额以平台确认为准，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: [],
+    note: "平台 Klook；供应商名称页面未坐实（待核）；3.9/5、34 条评论；取消政策与票价档位页面未坐实（待核）。",
+    guide: { location: "Grindavik 蓝湖园区，可加购往返接驳，具体集合安排以平台确认为准。", audience: "成人与家庭同行；长者、孕妇与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合时间以平台确认为准。" },
+    related: [], standalone: false
+  },
+  {
+    id: "IS-07", name: "哈夫纳菲厄尔迪尔熔岩地貌冰岛马骑行（近郊马术中心·多语向导·含茶点）",
+    city: "雷克雅未克", region: "冰岛 · 雷克雅未克", country: "冰岛", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "约1.5–2小时", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "从雷克雅未克近郊哈夫纳菲厄尔迪尔的马术中心出发，骑冰岛马穿越熔岩地貌与绿色山坡，由受训多语向导带领并按骑术分组；骑行 1.5–2 小时，返程后马场提供免费咖啡、茶与热巧克力。7 岁以上参加，体重上限 110kg，路线随季节天气调整；不含前往集合点交通，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: ["前往集合点交通", "其他个人消费"],
+    note: "平台 Klook；运营方 Ishestar Horse Riding Centre；评分与评论数页面未坐实（待核）；24 小时前全额退款；7 岁以上参加，体重上限 110kg/240lbs。",
+    guide: { location: "Ishestar 马术中心 Sörlaskeið 26, Hafnarfjörður，距市中心车程约 20 分钟，提前 30 分钟报到。", audience: "初学者与有经验骑手可；长者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合时间以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
