@@ -56948,6 +56948,30 @@ window.PRODUCTS = [
     note: "平台 Klook；供应商 Radius Tours；4.7/5，30 条评论，500+ 预订；24 小时前免费取消，即时确认。",
     guide: { location: "Radius Tours Office（Dachauer Straße 4, 80335 Munich）集合，提前 15 分钟到，下单前复核。", audience: "全年龄成人为主；亲子、长者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合点以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "IT-07", name: "米兰半日精华导览（最后的晚餐·大教堂·埃马努埃莱二世长廊·Brera）",
+    city: "米兰", region: "意大利 · 米兰", country: "意大利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "约3小时", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "米兰半日精华导览，跟随本地向导免排队进入大教堂，并保证参观达芬奇《最后的晚餐》；步行途经 Brera 街区与埃马努埃莱二世长廊，了解米兰历史与艺术。含酒店接送；适合首次到访的家庭、情侣与成人同行；档期与报价以咨询确认为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: [],
+    note: "平台 Viator；供应商 The Tour Guy；4.6/5，190 评，可能售罄；24 小时前免费取消。",
+    guide: { location: "最后的晚餐博物馆（Piazza di Santa Maria delle Grazie 2, 20123）集合，提前 10 分钟，终点大教堂广场，下单前复核。", audience: "全年龄成人为主；亲子、长者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合点以平台确认为准。" },
+    related: [], standalone: false
+  },
+  {
+    id: "IT-08", name: "米兰老城步行小团（最后的晚餐·斯福尔扎城堡·斯卡拉·长廊·大教堂）",
+    city: "米兰", region: "意大利 · 米兰", country: "意大利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "约3小时", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "米兰老城步行小团，持证向导陪同免排队参观《最后的晚餐》，途经斯福尔扎城堡、斯卡拉歌剧院、埃马努埃莱二世长廊与大教堂广场；部分景点外观参观，城堡与王宫内部不含票。适合首次到访的家庭、情侣与成人同行；档期与报价以咨询确认为准。",
+    included: ["行程对接协助", "中文行程建议"],
+    excluded: [],
+    note: "平台 Viator；供应商 Milanoguida；4.7/5，98 评，93% 推荐；24 小时前免费取消；价格档位待核。",
+    guide: { location: "Piazza di Santa Maria delle Grazie 教堂前集合，终点大教堂博物馆前，下单前复核。", audience: "全年龄成人为主；亲子、长者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，集合点以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
