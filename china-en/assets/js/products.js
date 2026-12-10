@@ -258,7 +258,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-02",
-    subcat: "dining", name: "Longjing Tea Plantation & Tea House Experience",
+    subcat: "signature", name: "Longjing Tea Plantation & Tea House Experience",
     images: ["assets/images/ce/hz/hz-02-1.jpg", "assets/images/ce/hz/hz-02-2.jpg", "assets/images/ce/hz/hz-02-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: 4, age: "couple", dur: "Half day", slot: "morning" },
@@ -431,7 +431,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-03",
-    subcat: "dining", name: "Sichuan Cuisine Cooking Class & Market Walk",
+    subcat: "signature", name: "Sichuan Cuisine Cooking Class & Market Walk",
     images: ["assets/images/ce/cd/cd-03-1.jpg", "assets/images/ce/cd/cd-03-2.jpg", "assets/images/ce/cd/cd-03-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "other",
     tags: { stars: 5, age: "young", dur: "Half day", slot: "morning" },
