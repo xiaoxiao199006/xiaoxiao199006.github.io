@@ -213,6 +213,8 @@ body[data-page="home"] .topbar.scrolled .nav-toggle{color:var(--ink);}
 .fgroup:not(.open) .chip-row{display:none;}
 .fgroup--always-open .chip-row{display:flex !important;}
 .fgroup--always-open .fgroup-head .f-arrow{visibility:hidden;}
+.fgroup-head .f-title--red{color:var(--orange);}
+.fgroup-note{font-size:12px;color:var(--ink-soft);margin:-2px 0 0;line-height:1.5;}
 
 /* 更多筛选：默认收起，展开后显示主题 / 条件组 */
 .filters .fgroup--more{display:none;}

@@ -18,7 +18,7 @@
 <meta name="twitter:description" content="按大洲、国家、城市与主题场景浏览全球用车、酒店、景点项目、企业院校参访及加项服务，收藏后组合成自己的行程。">
 <meta name="twitter:image" content="https://jingweiyixing.com/global-cn/assets/images/hero.jpg">
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@500;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
-<link rel="stylesheet" href="assets/css/style.css?v=20261209">
+<link rel="stylesheet" href="assets/css/style.css?v=20261210q">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -103,7 +103,8 @@
         <div class="chip-row" id="chips-city"></div>
       </div>
       <div class="fgroup fgroup--always-open" data-key="cat">
-        <button class="fgroup-head" type="button"><span class="f-title">产品类别</span><span class="f-active"></span><span class="f-arrow" aria-hidden="true">▾</span></button>
+        <button class="fgroup-head" type="button"><span class="f-title f-title--red">产品类别</span><span class="f-active"></span><span class="f-arrow" aria-hidden="true">▾</span></button>
+        <p class="fgroup-note">选择心仪的类别可以快速找到自己想要的产品。</p>
         <div class="chip-row" id="chips-cat"></div>
       </div>
       <div class="filters-more" id="filters-more">
@@ -210,8 +211,8 @@
   </figure>
 </div>
 
-<script src="assets/js/products.js?v=20261210p"></script>
-<script src="assets/js/app.js?v=20261210p"></script>
+<script src="assets/js/products.js?v=20261210q"></script>
+<script src="assets/js/app.js?v=20261210q"></script>
 <script>
 (function(){
   var P = window.PRODUCTS, JW = window.JW;
@@ -261,24 +262,27 @@
 
   /* 各洲对接负责人：以产品卡形式追加进“当下值得先看”轮播末尾，仅在进入对应洲视图后展示 */
   var CONTACT_MAP = {
-    '欧洲': { img:'assets/images/contact/eu.jpg',     title:'欧洲地区负责人',           sub:'当地资源对接 · 行程与报价咨询', name:'Cc',            region:'上海 · 普陀' },
-    '北美': { img:'assets/images/contact/na.jpg',     title:'行程总负责人 · 北美区域负责人', sub:'统筹全球定制行程 · 北美资源对接', name:'A萧骏(will)', region:'中国香港 · 大埔' },
-    '南美': { img:'assets/images/contact/sa.jpg',     title:'南美地区负责人',           sub:'当地资源对接 · 行程与报价咨询', name:'彭亮（Quit）',  region:'上海 · 黄浦' },
-    '亚洲': { img:'assets/images/contact/asia.jpg',   title:'亚洲地区负责人',           sub:'当地资源对接 · 行程与报价咨询', name:'Mary',          region:'阿联酋 · 阿吉曼' },
-    '非洲': { img:'assets/images/contact/africa.jpg', title:'非洲地区负责人',           sub:'当地资源对接 · 行程与报价咨询', name:'A0杨安馨',      region:'湖南 · 长沙' }
+    '欧洲': { img:'assets/images/contact/eu-qr.jpg',     title:'欧洲地区负责人',           name:'Cc',
+      bio:'熟悉欧洲目的地与当地资源，可协助对接行程安排与项目咨询，响应及时。' },
+    '北美': { img:'assets/images/contact/na-qr.jpg',     title:'行程总负责人 · 北美区域负责人', name:'A萧骏(will)',
+      bio:'12 年全球出行事务负责经验，极为擅长协助客户快速定位心仪的目的地与项目，拥有较高的好评与口碑。' },
+    '南美': { img:'assets/images/contact/sa-qr.jpg',     title:'南美地区负责人',           name:'彭亮（Quit）',
+      bio:'8 年以上南美行程策划经验，对接负责人可快速获得当地资源支持。' },
+    '亚洲': { img:'assets/images/contact/asia-qr.jpg',   title:'亚洲地区负责人',           name:'Mary',
+      bio:'熟悉中东与亚洲目的地资源，可协助梳理行程、对接当地项目与预订支持。' },
+    '非洲': { img:'assets/images/contact/africa-qr.jpg', title:'非洲地区负责人',           name:'A0杨安馨',
+      bio:'熟悉非洲目的地与行程安排，可协助对接当地资源与咨询支持。' }
   };
   function contactCardHTML(c){
     return '<article class="card prod contact-card">' +
       '<button class="media ph--other has-img" type="button" data-qr="' + JW.esc(c.img) + '" aria-label="查看 ' + JW.esc(c.name) + ' 微信二维码">' +
         '<img src="' + JW.esc(c.img) + '" alt="' + JW.esc(c.title) + ' ' + JW.esc(c.name) + ' 微信二维码" loading="lazy">' +
-        '<span class="media-city">' + JW.esc(state.continent) + '</span>' +
-        '<span class="media-cat">当地对接</span>' +
       '</button>' +
       '<div class="body">' +
         '<div class="row-top"><span class="card-id">对接负责人</span></div>' +
         '<h3>' + JW.esc(c.title) + '</h3>' +
-        '<div class="card-place">' + JW.esc(c.name) + ' · ' + JW.esc(c.region) + '</div>' +
-        '<p class="desc">' + JW.esc(c.sub) + '；扫码添加微信，对接当地资源、行程与报价。</p>' +
+        '<div class="card-place">' + JW.esc(c.name) + '</div>' +
+        '<p class="desc">' + JW.esc(c.bio) + '</p>' +
         '<div class="card-actions"><button class="btn-line-sm" type="button" data-qr-open="' + JW.esc(c.img) + '">扫码添加微信</button></div>' +
       '</div>' +
     '</article>';
