@@ -57392,6 +57392,18 @@ window.PRODUCTS = [
     note: "平台 Viator；供应商 Footprints Tours Limited；4.9/5、7695 条评论、97% 推荐、Badge of Excellence；约2小时；英语；小团；团上限100人；手机票；开始前24小时免费取消。集合 15-16 Broad St, Oxford OX1 3AS（Oxford Tourist Information 前台，16 Broad Street），提前15分钟报到；终点返回集合点。行程站点：University of Oxford → Merton College → Bodleian Library → University Church of St. Mary the Virgin → Oriel College → The Divinity School → Radcliffe Camera → Trinity College → All Souls College → Hertford College → Weston Library。部分学院/礼堂当日可能不开放，罕见不可入场可全额退款；旺季 Divinity School 或关闭。轮椅/婴儿车/服务犬可达；中等体能。平台档位 US$47.70/人起（儿童折扣）；可选伦敦往返接送加价档。",
     guide: { location: "15-16 Broad St, Oxford OX1 3AS（牛津旅游信息中心前台），提前15分钟报到；终点返回集合点。", audience: "家庭与学生同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
     related: ["GB-077", "IS-11", "FR-11"], standalone: false
+  },
+  {
+    id: "DE-11", name: "慕尼黑老城私人步行导览（玛利亚广场·圣母教堂·英国花园·英语向导·私人小团）",
+    city: "慕尼黑", region: "德国 · 慕尼黑", country: "德国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "约2小时", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "英语私人向导带领步行游览慕尼黑老城：自玛利亚广场市政厅出发，途经圣母教堂、老城街巷与广场，再转入英国花园河畔绿地（可见 Eisbach 河冲浪点），聆听巴伐利亚城市史与街区轶事。私人小团 1-25 人，约 2 小时，含玛利亚广场区域，档期与报价以咨询为准；具体路线站点以平台当日安排为准。",
+    included: ["行程对接协助", "中文行程建议", "英语现场向导", "玛利亚广场区域参观", "税费"],
+    excluded: ["往返交通", "餐饮与住宿", "额外费用与装备", "保险", "其他个人消费"],
+    note: "平台 Klook；activity 188534；供应商 Munich Walk Tours；8 条评论、100% 好评；约2小时；英语；私人团 1-25 人；24小时前免费取消；无年龄限制。集合 Marienplatz, 80331 München（哥德式市政厅前旅游信息中心，黄色 CITYWALK 标志），时段 10:45-12:45 / 14:45-16:45，提前15分钟到；终点自行返回。轮椅/婴儿车可达；步行量大、有台阶，需中等体能。平台档位 £268.45/团（私人团）。具体路线站点以平台当日安排为准；评分星数未取到。",
+    guide: { location: "玛利亚广场（Marienplatz, 80331 München）市政厅前旅游信息中心集合；终点自行返回。", audience: "家庭与自由行游客；步行量大、有台阶，长者与行动不便者请咨询时说明。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
+    related: ["DE-10", "GB-078", "IT-22"], standalone: false
   }
 ];
 
