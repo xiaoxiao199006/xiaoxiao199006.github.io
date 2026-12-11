@@ -1625,6 +1625,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-40",
+    images: ["assets/images/ce/bj/bj-40-1.jpg", "assets/images/ce/bj/bj-40-2.jpg", "assets/images/ce/bj/bj-40-3.jpg"],
     subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Tianjin",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -1637,6 +1638,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-41",
+    images: ["assets/images/ce/bj/bj-41-1.jpg", "assets/images/ce/bj/bj-41-2.jpg", "assets/images/ce/bj/bj-41-3.jpg"],
     subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Tianjin",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -1675,6 +1677,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-44",
+    images: ["assets/images/ce/bj/bj-44-1.jpg", "assets/images/ce/bj/bj-44-2.jpg", "assets/images/ce/bj/bj-44-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Tianjin",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -1802,6 +1805,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-54",
+    images: ["assets/images/ce/bj/bj-54-1.jpg", "assets/images/ce/bj/bj-54-2.jpg", "assets/images/ce/bj/bj-54-3.jpg"],
     subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Universal Beijing Resort & Tianjin",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -2614,6 +2618,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-77",
+    images: ["assets/images/ce/bj/bj-77-1.jpg", "assets/images/ce/bj/bj-77-2.jpg", "assets/images/ce/bj/bj-77-3.jpg"],
     subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Tianjin",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -2650,6 +2655,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-80",
+    images: ["assets/images/ce/bj/bj-80-1.jpg", "assets/images/ce/bj/bj-80-2.jpg", "assets/images/ce/bj/bj-80-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Tianjin",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -2712,6 +2718,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-85",
+    images: ["assets/images/ce/bj/bj-85-1.jpg", "assets/images/ce/bj/bj-85-2.jpg", "assets/images/ce/bj/bj-85-3.jpg"],
     subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Tianjin",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -2736,6 +2743,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-87",
+    images: ["assets/images/ce/bj/bj-87-1.jpg", "assets/images/ce/bj/bj-87-2.jpg", "assets/images/ce/bj/bj-87-3.jpg"],
     subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Universal Beijing Resort & Tianjin",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -2772,6 +2780,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-90",
+    images: ["assets/images/ce/bj/bj-90-1.jpg", "assets/images/ce/bj/bj-90-2.jpg", "assets/images/ce/bj/bj-90-3.jpg"],
     subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Chengde & Tianjin",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -2784,6 +2793,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-91",
+    images: ["assets/images/ce/bj/bj-91-1.jpg", "assets/images/ce/bj/bj-91-2.jpg", "assets/images/ce/bj/bj-91-3.jpg"],
     subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Beidaihe & Tianjin",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -2833,6 +2843,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-95",
+    images: ["assets/images/ce/bj/bj-95-1.jpg", "assets/images/ce/bj/bj-95-2.jpg", "assets/images/ce/bj/bj-95-3.jpg"],
     subcat: "tour", name: "Beijing 9-Day Guided Group Tour · Beidaihe & Chengde & Tianjin",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "9 days", slot: "allday" },
@@ -2845,6 +2856,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-96",
+    images: ["assets/images/ce/bj/bj-96-1.jpg", "assets/images/ce/bj/bj-96-2.jpg", "assets/images/ce/bj/bj-96-3.jpg"],
     subcat: "tour", name: "Beijing 10-Day Guided Group Tour · Beidaihe & Chengde & Tianjin",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "10 days", slot: "allday" },
@@ -3586,7 +3598,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-122", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Tianjin",
-    images: [],
+    images: ["assets/images/ce/bj/bj-122-1.jpg", "assets/images/ce/bj/bj-122-2.jpg", "assets/images/ce/bj/bj-122-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6240, unit: "per person", range: "¥6240 / person" },
@@ -3634,7 +3646,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-126", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Tianjin",
-    images: [],
+    images: ["assets/images/ce/bj/bj-126-1.jpg", "assets/images/ce/bj/bj-126-2.jpg", "assets/images/ce/bj/bj-126-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3900, unit: "per person", range: "¥3900 / person" },
@@ -3778,7 +3790,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-138", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Tianjin",
-    images: [],
+    images: ["assets/images/ce/bj/bj-138-1.jpg", "assets/images/ce/bj/bj-138-2.jpg", "assets/images/ce/bj/bj-138-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4450, unit: "per person", range: "¥4450 / person" },
@@ -4174,7 +4186,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-171", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Tianjin & Universal Beijing Resort",
-    images: [],
+    images: ["assets/images/ce/bj/bj-171-1.jpg", "assets/images/ce/bj/bj-171-2.jpg", "assets/images/ce/bj/bj-171-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 7450, unit: "per person", range: "¥7450 / person" },
@@ -4330,7 +4342,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-184", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Tianjin & Qinhuangdao & Beidaihe",
-    images: [],
+    images: ["assets/images/ce/bj/bj-184-1.jpg", "assets/images/ce/bj/bj-184-2.jpg", "assets/images/ce/bj/bj-184-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 8190, unit: "per person", range: "¥8190 / person" },
@@ -4366,7 +4378,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-187", subcat: "tour", name: "Beijing 9-Day Guided Group Tour · Tianjin & Chengde & Beidaihe",
-    images: [],
+    images: ["assets/images/ce/bj/bj-187-1.jpg", "assets/images/ce/bj/bj-187-2.jpg", "assets/images/ce/bj/bj-187-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -4546,7 +4558,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-202", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Tianjin & Chengde & Beidaihe",
-    images: [],
+    images: ["assets/images/ce/bj/bj-202-1.jpg", "assets/images/ce/bj/bj-202-2.jpg", "assets/images/ce/bj/bj-202-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -4558,7 +4570,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-203", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Tianjin",
-    images: [],
+    images: ["assets/images/ce/bj/bj-203-1.jpg", "assets/images/ce/bj/bj-203-2.jpg", "assets/images/ce/bj/bj-203-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4770, unit: "per person", range: "¥4770 / person" },
@@ -4570,7 +4582,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-204", subcat: "tour", name: "Beijing 10-Day Guided Group Tour · Tianjin & Chengde & Beidaihe",
-    images: [],
+    images: ["assets/images/ce/bj/bj-204-1.jpg", "assets/images/ce/bj/bj-204-2.jpg", "assets/images/ce/bj/bj-204-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -4690,7 +4702,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-214", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Tianjin & Chengde",
-    images: [],
+    images: ["assets/images/ce/bj/bj-214-1.jpg", "assets/images/ce/bj/bj-214-2.jpg", "assets/images/ce/bj/bj-214-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6480, unit: "per person", range: "¥6480 / person" },
@@ -4714,7 +4726,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-216", subcat: "tour", name: "Beijing 8-Day Guided Group Tour · Tianjin & Chengde",
-    images: [],
+    images: ["assets/images/ce/bj/bj-216-1.jpg", "assets/images/ce/bj/bj-216-2.jpg", "assets/images/ce/bj/bj-216-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 7970, unit: "per person", range: "¥7970 / person" },
@@ -4750,7 +4762,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-219", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Tianjin & Beidaihe",
-    images: [],
+    images: ["assets/images/ce/bj/bj-219-1.jpg", "assets/images/ce/bj/bj-219-2.jpg", "assets/images/ce/bj/bj-219-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -4846,7 +4858,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-227", subcat: "tour", name: "Beijing 7-Day Small-Group Tour · Tianjin & Universal Beijing Resort",
-    images: [],
+    images: ["assets/images/ce/bj/bj-227-1.jpg", "assets/images/ce/bj/bj-227-2.jpg", "assets/images/ce/bj/bj-227-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6690, unit: "per person", range: "¥6690 / person" },
@@ -4858,7 +4870,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-228", subcat: "tour", name: "Beijing 7-Day Small-Group Tour · Tianjin",
-    images: [],
+    images: ["assets/images/ce/bj/bj-228-1.jpg", "assets/images/ce/bj/bj-228-2.jpg", "assets/images/ce/bj/bj-228-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 7730, unit: "per person", range: "¥7730 / person" },
@@ -4870,7 +4882,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-229", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Tianjin",
-    images: [],
+    images: ["assets/images/ce/bj/bj-229-1.jpg", "assets/images/ce/bj/bj-229-2.jpg", "assets/images/ce/bj/bj-229-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5260, unit: "per person", range: "¥5260 / person" },
@@ -4966,7 +4978,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-237", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Tianjin & Chengde & Beidaihe · Route 237",
-    images: [],
+    images: ["assets/images/ce/bj/bj-237-1.jpg", "assets/images/ce/bj/bj-237-2.jpg", "assets/images/ce/bj/bj-237-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6130, unit: "per person", range: "¥6130 / person" },
@@ -5182,7 +5194,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-255", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Tianjin & Universal Beijing Resort",
-    images: [],
+    images: ["assets/images/ce/bj/bj-255-1.jpg", "assets/images/ce/bj/bj-255-2.jpg", "assets/images/ce/bj/bj-255-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6450, unit: "per person", range: "¥6450 / person" },
@@ -5410,7 +5422,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-274", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Tianjin & Universal Beijing Resort",
-    images: [],
+    images: ["assets/images/ce/bj/bj-274-1.jpg", "assets/images/ce/bj/bj-274-2.jpg", "assets/images/ce/bj/bj-274-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3800, unit: "per person", range: "¥3800 / person" },
@@ -5722,7 +5734,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-300", subcat: "tour", name: "Beijing 8-Day Small-Group Tour · Tianjin",
-    images: [],
+    images: ["assets/images/ce/bj/bj-300-1.jpg", "assets/images/ce/bj/bj-300-2.jpg", "assets/images/ce/bj/bj-300-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 10330, unit: "per person", range: "¥10330 / person" },
@@ -14459,7 +14471,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-325", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Tianjin",
-    images: [],
+    images: ["assets/images/ce/bj/bj-325-1.jpg", "assets/images/ce/bj/bj-325-2.jpg", "assets/images/ce/bj/bj-325-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3720, unit: "per person", range: "¥3720 / person" },
@@ -14507,7 +14519,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-329", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Tianjin",
-    images: [],
+    images: ["assets/images/ce/bj/bj-329-1.jpg", "assets/images/ce/bj/bj-329-2.jpg", "assets/images/ce/bj/bj-329-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4770, unit: "per person", range: "¥4770 / person" },
@@ -14724,7 +14736,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-347", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Tianjin",
-    images: [],
+    images: ["assets/images/ce/bj/bj-347-1.jpg", "assets/images/ce/bj/bj-347-2.jpg", "assets/images/ce/bj/bj-347-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4450, unit: "per person", range: "¥4450 / person" },
@@ -14821,7 +14833,7 @@ window.PRODUCTS = [
 ,
   {
     id: "BJ-355", subcat: "tour", name: "Beijing 9-Day Guided Group Tour · Tianjin & Chengde & Beidaihe",
-    images: [],
+    images: ["assets/images/ce/bj/bj-355-1.jpg", "assets/images/ce/bj/bj-355-2.jpg", "assets/images/ce/bj/bj-355-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 7410, unit: "per person", range: "¥7410 / person" },
@@ -14893,7 +14905,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-361", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Tianjin & Forbidden City",
-    images: [],
+    images: ["assets/images/ce/bj/bj-361-1.jpg", "assets/images/ce/bj/bj-361-2.jpg", "assets/images/ce/bj/bj-361-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 2990, unit: "per person", range: "¥2990 / person" },
@@ -14941,7 +14953,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-365", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Tianjin & Chengde & Beidaihe",
-    images: [],
+    images: ["assets/images/ce/bj/bj-365-1.jpg", "assets/images/ce/bj/bj-365-2.jpg", "assets/images/ce/bj/bj-365-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5430, unit: "per person", range: "¥5430 / person" },
@@ -14965,7 +14977,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-367", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Tianjin",
-    images: [],
+    images: ["assets/images/ce/bj/bj-367-1.jpg", "assets/images/ce/bj/bj-367-2.jpg", "assets/images/ce/bj/bj-367-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4940, unit: "per person", range: "¥4940 / person" },
@@ -14977,7 +14989,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-368", subcat: "tour", name: "Beijing 10-Day Guided Group Tour · Tianjin & Chengde & Beidaihe",
-    images: [],
+    images: ["assets/images/ce/bj/bj-368-1.jpg", "assets/images/ce/bj/bj-368-2.jpg", "assets/images/ce/bj/bj-368-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 8080, unit: "per person", range: "¥8080 / person" },
@@ -15013,7 +15025,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-371", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Tianjin & Universal Beijing Resort",
-    images: [],
+    images: ["assets/images/ce/bj/bj-371-1.jpg", "assets/images/ce/bj/bj-371-2.jpg", "assets/images/ce/bj/bj-371-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 2, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3790, unit: "per person", range: "¥3790 / person" },
@@ -15074,7 +15086,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-376", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Tianjin & Qinhuangdao & Beidaihe",
-    images: [],
+    images: ["assets/images/ce/bj/bj-376-1.jpg", "assets/images/ce/bj/bj-376-2.jpg", "assets/images/ce/bj/bj-376-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6770, unit: "per person", range: "¥6770 / person" },
@@ -15086,7 +15098,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-377", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Tianjin & Chengde",
-    images: [],
+    images: ["assets/images/ce/bj/bj-377-1.jpg", "assets/images/ce/bj/bj-377-2.jpg", "assets/images/ce/bj/bj-377-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 7160, unit: "per person", range: "¥7160 / person" },
@@ -15098,7 +15110,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-378", subcat: "tour", name: "Beijing 8-Day Guided Group Tour · Tianjin & Chengde",
-    images: [],
+    images: ["assets/images/ce/bj/bj-378-1.jpg", "assets/images/ce/bj/bj-378-2.jpg", "assets/images/ce/bj/bj-378-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 8510, unit: "per person", range: "¥8510 / person" },
@@ -15122,7 +15134,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-380", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Tianjin & Beidaihe",
-    images: [],
+    images: ["assets/images/ce/bj/bj-380-1.jpg", "assets/images/ce/bj/bj-380-2.jpg", "assets/images/ce/bj/bj-380-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6420, unit: "per person", range: "¥6420 / person" },
@@ -15194,7 +15206,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-386", subcat: "tour", name: "Beijing 7-Day Small-Group Tour · Tianjin & Universal Beijing Resort",
-    images: [],
+    images: ["assets/images/ce/bj/bj-386-1.jpg", "assets/images/ce/bj/bj-386-2.jpg", "assets/images/ce/bj/bj-386-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 7180, unit: "per person", range: "¥7180 / person" },
@@ -15206,7 +15218,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-387", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Tianjin",
-    images: [],
+    images: ["assets/images/ce/bj/bj-387-1.jpg", "assets/images/ce/bj/bj-387-2.jpg", "assets/images/ce/bj/bj-387-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5280, unit: "per person", range: "¥5280 / person" },
@@ -15218,7 +15230,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-388", subcat: "tour", name: "Beijing 7-Day Small-Group Tour · Tianjin",
-    images: [],
+    images: ["assets/images/ce/bj/bj-388-1.jpg", "assets/images/ce/bj/bj-388-2.jpg", "assets/images/ce/bj/bj-388-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6610, unit: "per person", range: "¥6610 / person" },
@@ -15363,7 +15375,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-400", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Tianjin & Universal Beijing Resort",
-    images: [],
+    images: ["assets/images/ce/bj/bj-400-1.jpg", "assets/images/ce/bj/bj-400-2.jpg", "assets/images/ce/bj/bj-400-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3970, unit: "per person", range: "¥3970 / person" },
@@ -15375,7 +15387,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-401", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Tianjin & Universal Beijing Resort",
-    images: [],
+    images: ["assets/images/ce/bj/bj-401-1.jpg", "assets/images/ce/bj/bj-401-2.jpg", "assets/images/ce/bj/bj-401-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6860, unit: "per person", range: "¥6860 / person" },
@@ -15495,7 +15507,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-411", subcat: "tour", name: "Beijing 8-Day Small-Group Tour · Tianjin",
-    images: [],
+    images: ["assets/images/ce/bj/bj-411-1.jpg", "assets/images/ce/bj/bj-411-2.jpg", "assets/images/ce/bj/bj-411-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 10970, unit: "per person", range: "¥10970 / person" },
