@@ -58256,6 +58256,18 @@ window.PRODUCTS = [
     note: "平台 Klook 129020；本产品页面未展示评分与评论数（出行前再核口碑）；英文/中文/日语；拼团与私人团；自行前往指定地点集合；2 小时 30 分钟；途经小美人鱼雕像、吉菲昂喷泉、丹麦设计博物馆、腓特烈教堂（大理石教堂）、阿美琳堡宫、新港；含专业向导与行程景点门票；不含餐饮饮品、个人消费、小费；取消政策、供应商、集合点明细待核。",
     guide: { location: "哥本哈根指定集合点，具体集合点以平台通知为准。", audience: "城市文化与建筑爱好者；徒步为主，含少量室内参观。", arrival: "管家对接游览时段，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "NO-01", name: "奥斯陆城市中心公共团徒步（虎雕像·阿克斯胡斯城堡·Aker Brygge·歌剧院·大教堂·挪威议会·皇家宫殿·英文向导）",
+    city: "奥斯陆", region: "挪威 · 奥斯陆", country: "挪威", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "约2小时", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "由本地向导带领步行游览奥斯陆市中心，从中央火车站前的虎雕像出发，途经阿克斯胡斯中世纪城堡外观、Aker Brygge 餐饮购物区、奥斯陆歌剧院、奥斯陆大教堂与挪威议会一带，最终抵达皇家宫殿，约两小时，以城市外观与街区步行为主。",
+    included: ["行程对接协助", "专业向导徒步讲解", "小费"],
+    excluded: ["建筑内参观门票", "餐饮饮品", "个人消费"],
+    note: "平台 Viator 474321P4；4.8/5，471 条评论；约 2 小时；电子凭证；英文；公共团（非私人团），每团最多 27 人；提前 24 小时可全额退款；供应商 NORDIC FREEDOM TOURS；集合点 The Tiger 虎雕像，Jernbanetorget, 0154 Oslo（中央火车站前，向导举 NORDIC FREEDOM TOURS 牌）；终点皇家宫殿 Slottsplassen 1, 0010 Oslo；途经虎雕像、阿克斯胡斯城堡（中世纪堡垒/博物馆，外观）、Aker Brygge 餐饮购物区、奥斯陆歌剧院、奥斯陆大教堂、挪威议会；不含任何建筑内参观；不可轮椅，服务犬可，近公共交通，多数人可参加；平均提前约 26 天预订。",
+    guide: { location: "奥斯陆中央火车站前虎雕像旁集合，具体集合点以供应商通知为准。", audience: "城市观光与历史爱好者；步行较多，路面以平地为主。", arrival: "管家对接游览时段，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
