@@ -57440,6 +57440,18 @@ window.PRODUCTS = [
     note: "平台 Viator；供应商 Footprints Tours Limited；4.5/5、4 条评论（样本较少，出行前再核口碑）；约5小时；英语；小团上限16人；24小时前免费取消。集合 15-16 Broad St, Oxford OX1 3AS（牛津旅游信息中心内）；终点返回集合点。行程：Woodstock 40min（免费）→ Blenheim Palace 2h45min（门票不含）。不含宫殿门票/餐食/个人消费/小费。不可轮椅；婴儿车可推；近公共交通；中等体能。平台档位 $113.39/人起，宫殿门票 £31.00/人现场付。",
     guide: { location: "15-16 Broad St, Oxford OX1 3AS（牛津旅游信息中心内）集合，行程结束返回此处。", audience: "历史爱好者与家庭游客；步行与参观量适中，长者请咨询时说明。", arrival: "管家对接当地司机与行程衔接，档期以平台确认为准。" },
     related: ["GB-078", "GB-074", "GB-075"], standalone: false
+  },
+  {
+    id: "IT-24", name: "米兰斯福尔扎城堡博物馆门票（自助语音导览·庭院·菲拉雷特塔·古代艺术博物馆·绘画馆）",
+    city: "米兰", region: "意大利 · 米兰", country: "意大利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "约2-3小时", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "凭票自由进入米兰中世纪文艺复兴堡垒斯福尔扎城堡，参观庭院、菲拉雷特塔、古代艺术博物馆、公爵室与礼拜堂、绘画馆及临时展览，凭手机下载的多语种自助语音导览（英/中/西/德/法/意）按自己节奏游览；建议 2-3 小时，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "斯福尔扎城堡/博物馆/临时展览门票", "手机自助语音导览（多语种）"],
+    excluded: ["手机与耳机", "公共交通票", "个人消费", "小费"],
+    note: "平台 Klook；供应商 Vox City；4.6/5、9 条评论（样本较少，出行前再核口碑）、2K+ 参加；建议2-3小时；24小时前免费取消；立即确认；全年龄一价，婴儿儿童需计入人数。兑票集合 Piazza Castello 1（城堡正前方 Autostradale，深蓝 VOX 制服代表），提前5分钟到；地址 Piazza Castello, 20121 Milano MI。开放周二至周六 07:00-19:30，周一/周日公休。含城堡/博物馆/临时展览门票与多语种自助语音导览；不含手机/耳机/交通票/个人消费/小费。平台档位零售¥144、Klook¥137。",
+    guide: { location: "Piazza Castello 1 斯福尔扎城堡正前方兑票入场，详细以供应商确认为准。", audience: "历史与艺术爱好者；城堡内部步行量大，长者请咨询时说明。", arrival: "管家对接自助门票与入场衔接，开放时间以平台确认为准。" },
+    related: ["IT-22", "IT-17", "IT-18"], standalone: false
   }
 ];
 
