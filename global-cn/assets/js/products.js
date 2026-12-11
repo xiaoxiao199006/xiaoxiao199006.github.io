@@ -58100,6 +58100,18 @@ window.PRODUCTS = [
     note: "平台 Viator 343759P28；5.0/5，23 条评论（5星23/其余0），100% 推荐，Badge of Excellence（评论样本偏少，出行前再核口碑）；约 2 小时，手机票，英语+2 种语言，最多 8 人（可升级私人团）；集合 1 Av. du Père Lachaise, 75020 Paris（Pilo's Coffee Shop 前），终点 15 Bd de Ménilmontant, 75011 Paris；运营商 Dayin；24 小时前免费取消；非轮椅无障碍，不建议背部问题/孕妇，风雨无阻。含本地向导、小团步行导览；不含小费、酒店接送。路线：墓园约 1h、吉姆·莫里森墓 10min、肖邦墓 20min、伊迪丝·琵雅芙墓 20min、莫里哀与拉封丹墓 10min。",
     guide: { location: "1 Av. du Père Lachaise, 75020 Paris, France（Pilo's Coffee Shop 前），终点 15 Bd de Ménilmontant, 75011 Paris，具体场次以平台通知为准。", audience: "历史与文学爱好者、家庭；户外步行，墓园台阶与坡路较多。", arrival: "管家对接集合时段，开放时间以供应商通知为准。" },
     related: ["FR-02", "FR-16", "FR-14"], standalone: false
+  },
+  {
+    id: "IS-18", name: "雷克雅未克 Sky Lagoon 天空泻湖门票（含巴士接送·滨海地热温泉·7 步 Gelmir 仪式·北大西洋海景·约2.5小时）",
+    city: "雷克雅未克", region: "冰岛 · 雷克雅未克", country: "冰岛", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "约2.5小时", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "从雷克雅未克乘巴士前往滨海的 Sky Lagoon 天空泻湖，在俯瞰北大西洋的地热温泉中放松，体验 7 步 Gelmir 仪式（地热池、桑拿、冷泉、磨砂等环节）。套餐分 Saman Pass 与 Ser Pass，全程约 2.5 小时，适合家庭与休闲游客，档期与套餐以咨询为准。",
+    included: ["行程对接协助", "雷克雅未克往返巴士接送", "天空泻湖门票", "7 步 Gelmir 仪式（部分套餐含毛巾）"],
+    excluded: ["餐食", "个人额外消费"],
+    note: "平台 Klook 177584；4.3/5，8 条评价，300+ 人参加（评论样本偏少，口碑待核，出行前再核）；约 2.5 小时，英语，拼团，自行集合；套餐分 Saman Pass / Ser Pass；运营商 Reykjavik Excursions by Icelandia；集合点 Vatnsmýrarvegur, 101 Reykjavik, Iceland。含往返巴士接送、天空泻湖门票、7 步 Gelmir 仪式（部分套餐含毛巾）；不含餐食与额外消费。7 步仪式含地热池、桑拿、冷泉、磨砂等环节；滨海温泉俯瞰北大西洋。",
+    guide: { location: "Vatnsmýrarvegur, 101 Reykjavik, Iceland，具体集合点与场次以平台通知为准。", audience: "家庭与休闲游客；温泉体验，需自备泳衣，湿身区域注意保暖。", arrival: "管家对接接送时段，开放时间以供应商通知为准。" },
+    related: ["IS-06", "IS-12", "IS-15"], standalone: false
   }
 ];
 
