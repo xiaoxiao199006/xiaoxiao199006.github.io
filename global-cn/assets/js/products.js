@@ -58004,6 +58004,18 @@ window.PRODUCTS = [
     note: "平台 Klook 167320；运营商 Golden Tours（运营商整体总评论 7,881、好评率 89%，非本项目单独评分）；页面未展示本项目单独星级与评论数，口碑待核。08:30–16:45，约 8 小时 15 分；英语；导览拼团；集合 The Randolph Hotel Oxford, a Graduate by Hilton，16:45 返牛津。含英语向导、古罗马浴场入场、巨石阵入场。行程：古罗马浴场、巨石阵；Pulteney Bridge、Bath Abbey 仅途经外观。不含餐食、Bath Abbey 与 Pulteney Bridge 入场（仅外观）、小费、个人消费。24 小时前可全额退；0–4 岁免费，17 岁以上成人价；非轮椅无障碍；高峰时段可能使用无 Wi-Fi 附加车辆。",
     guide: { location: "The Randolph Hotel Oxford, a Graduate by Hilton（牛津），具体场次以平台通知为准。", audience: "家庭与历史文化爱好者；全日车览+步行，行程较长。", arrival: "管家对接集合时间与车次，开放时段以供应商通知为准。" },
     related: ["GB-074", "GB-079", "GB-085"], standalone: false
+  },
+  {
+    id: "GB-090", name: "曼彻斯特音乐历史步行团（Oasis·The Smiths·Madchester 80年代场景·本地向导·约1小时45分·≤20人·英语·Bridgewater Hall 集合）",
+    city: "曼彻斯特", region: "英国 · 曼彻斯特", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "young", dur: "约1小时45分", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "跟随本地向导步行走访曼彻斯特音乐地标，追溯 Oasis、The Smiths 与 1980 年代 Madchester 场景的故事；沿途讲解城市音乐文化与相关场所，听指南书之外的本地故事。小团最多 20 人，13:00 场次出发，适合音乐爱好者与青年游客，档期与报价以咨询为准。",
+    included: ["行程对接协助", "本地专业向导", "音乐主题步行讲解"],
+    excluded: ["小费（可选）", "个人额外消费", "保险"],
+    note: "平台 Viator 212148P14；4.6/5，43 条（5星30/4星9/3星3/2星0/1星1），91% 推荐；约 1 小时 45 分；英语；手机凭证；最多 20 人；13:00 场次；集合 The Bridgewater Hall, Lower Mosley St, Manchester M2 3WS（开场前 10 分钟入口外集合），终点返集合点；运营商 Brit Music Tours。含本地专业向导。不含小费（可选）、个人额外消费。主题：Oasis、The Smiths、Madchester 1980 年代音乐场景。服务犬可带；近公交；非轮椅无障碍；婴儿车可通行；中等体能。24 小时前可全额退。",
+    guide: { location: "The Bridgewater Hall, Lower Mosley St, Manchester M2 3WS（开场前 10 分钟入口外集合），具体场次以平台通知为准。", audience: "音乐爱好者与青年游客；城市步行，中等体能。", arrival: "管家对接集合时间与场次，开放时段以供应商通知为准。" },
+    related: ["GB-041", "GB-045", "GB-086"], standalone: false
   }
 ];
 
