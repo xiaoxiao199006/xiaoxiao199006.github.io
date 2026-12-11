@@ -58424,6 +58424,18 @@ window.PRODUCTS = [
     note: "平台 Klook 112250；页面暂无评分与评论（暂无评价，出行前再核口碑）；英文/德语；拼团导览；自行前往指定地点会合导游；活动时长 1 至 2 小时；行程雅什·乔普拉（Yash Chopra）纪念碑、维多利亚少女峰（Victoria Jungfrau）酒店、归正城堡教堂（Reformed Castle Church）、Husi Bierhaus；集合点明细、含/不含、取消政策、供应商、团规模、门票餐饮、无障碍、平台价格页面未展示，待核；时段未明示。",
     guide: { location: "因特拉肯指定集合点，具体以平台通知为准。", audience: "山城风光与阿尔卑斯小镇爱好者；短途平缓步行。", arrival: "管家对接灵活时段，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "GR-03", name: "米科诺斯霍拉老城步行（小威尼斯·Kato Milli 风车·Paraportiani 教堂·Matogianni 街·英文向导）",
+    city: "米科诺斯", region: "希腊 · 米科诺斯", country: "希腊", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "2小时", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "由英文向导带领步行游览米科诺斯霍拉（Chora）老城，途经小威尼斯、Kato Milli 风车与 Paraportiani 教堂，漫步 Matogianni 街，全程约两小时。",
+    included: ["行程对接协助", "本地英文向导讲解", "行程瓶装水"],
+    excluded: ["午餐", "个人消费", "小费"],
+    note: "平台 Viator 464471P16；本产品暂无评价（213 条为运营商 Tripadvisor 总评价，非本产品，出行前再核口碑）；约 2 小时；电子凭证；英文；可选接送（司机前一日 WhatsApp 联系集合点、车号与车牌）；提前 24 小时免费取消全额退款；供应商 Icarus Mykonos；终点回集合点；行程小威尼斯 Little Venice（20min）、Kato Milli 风车（20min）、Paraportiani 教堂（20min）；含政府税费、瓶装水、私人交通、空调车；不含午餐；近公交；活动强度 Challenging，需较强体能；婴儿车可及；本产品集合点明细页面未明示。平台档位 IDR 1,841,911/人（台账留档，产品库不展示）。",
+    guide: { location: "米科诺斯可选接送，集合点由司机提前一日联系确认，以平台通知为准。", audience: "爱琴海海岛与白墙小镇爱好者；老城平缓街巷步行。", arrival: "管家对接灵活时段，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
