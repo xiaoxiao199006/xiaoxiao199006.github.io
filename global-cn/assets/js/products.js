@@ -57308,6 +57308,18 @@ window.PRODUCTS = [
     note: "平台 Klook；供应商名详情页未显示，待核；平台档位 ¥488（门票+VR 套餐，所选日期当天有效）。建议时长约2-3小时；套餐标注不可取消。0-17岁需付费成人陪同，婴儿儿童计入人数；轮椅可达；VR 体验在古迹外部进行；建议徒步鞋、护照（有效期6个月以上）或儿童证件；不提供行李寄存。集合：Piazza del Colosseo（君士坦丁凯旋门旁），提前15分钟抵达；地铁 B 线 Colosseo 站步行约8分钟；现场找手持黑色旗帜“Virtual Reality Tour—Ancient and Recent”的工作人员。",
     guide: { location: "Piazza del Colosseo（君士坦丁凯旋门旁），提前15分钟抵达；地铁 B 线 Colosseo 站步行约8分钟；现场找手持黑色旗帜“Virtual Reality Tour—Ancient and Recent”的工作人员。", audience: "家庭、历史与考古爱好者；儿童、长者与行动不便者请咨询时说明。", arrival: "管家对接当地资源与入场衔接，档期以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "DE-10", name: "慕尼黑奥林匹克公园 + BMW 博物馆私人体验（奥林匹克塔·BMW Welt·BMW 博物馆·私人向导）",
+    city: "慕尼黑", region: "德国 · 慕尼黑", country: "德国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "约2小时", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "跟随私人向导走访慕尼黑奥林匹克公园（Olympiapark）与 BMW 博物馆：先逛奥林匹克公园绿地与奥林匹克塔（Olympiaturm），途经 BMW Welt 看前沿车型与设计，终点进入 BMW 博物馆，看经典车型、标志性摩托、罕见原型车与传奇赛车成就。私人团仅本组参与，约 2 小时，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "BMW 博物馆门票", "私人向导讲解", "小费（平台列含在套餐）"],
+    excluded: ["奥林匹克塔门票", "交通接送", "其他个人消费", "餐饮酒水"],
+    note: "平台 Viator；供应商 Revel & Roam；平台档位 £118.18/人起（儿童有折扣）。约2小时；英语；私人团；套餐不可退款、不可更改。集合 Wasserspiele Steinquader（Helene-Mayer-Ring 1, 80809 München-Milbertshofen-Am Hart），地铁 U bahn 往 1972 Olympiadorf 方向出口喷泉绿地汇合；出租车可停 Helene-Mayer-Ring 出租车站。终点 BMW Museum（Am Olympiapark 2, 80809 München），馆内结束后可自由探索。轮椅/婴儿车/服务犬可达，近公共交通；中等体能。博物馆与工厂内向导非官方内部向导。行程：Olympiapark 45min → Olympiaturm 10min → BMW Welt 5min → BMW Museum。平均提前67天预订。",
+    guide: { location: "集合 Wasserspiele Steinquader（Helene-Mayer-Ring 1, 80809 München-Milbertshofen-Am Hart）；终点 BMW Museum（Am Olympiapark 2, 80809 München）。", audience: "汽车与工业爱好者、家庭同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
