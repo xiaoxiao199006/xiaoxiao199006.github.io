@@ -57272,6 +57272,18 @@ window.PRODUCTS = [
     note: "平台 Viator；供应商 Munich Art Tours；5.0/5、2 条评论；约2小时；英语及1种语言；24小时前免费取消；上限15人；服务犬/婴儿车/轮椅可达。集合点 Museumsinsel 1 博物馆门口，返回集合点。行程：Deutsches Museum 2小时（含门票）。",
     guide: { location: "集合点 Museumsinsel 1（德意志博物馆门口）；全程在博物馆内参观。", audience: "亲子家庭、科技与工程爱好者；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "IS-09", name: "雷克雅未克晚间观鲸游船（Faxaflói 湾·座头鲸·小须鲸·海豚·午夜阳光海面观鲸·保暖连体服）",
+    city: "雷克雅未克", region: "冰岛 · 雷克雅未克", country: "冰岛", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "约3小时", slot: "evening" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "乘 Elding 游船驶入雷克雅未克外海 Faxaflói 湾，在傍晚海面寻觅座头鲸、小须鲸、白喙海豚与港湾鼠海豚；夏季午夜阳光映照海面，向导英语讲解海洋生物与生态。船上提供保暖连体服与 Wi-Fi，行程约 3 小时，自行前往老港票务处集合，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "游船门票", "英语现场向导", "保暖连体服", "船上 Wi-Fi"],
+    excluded: ["饮品小食", "其他个人消费"],
+    note: "平台 Klook；供应商 Elding Adventure at Sea；约3小时；英语导游；24小时前免费取消；大船1-150人；无年龄限制，0-6岁免费，0-15岁需成人陪同，16岁以上同成人价。集合点 Ægisgarður 5c（Elding 票务处），提前15分钟。行程：Elding Whale Watching 野生动物展示 → 午夜阳光观鲸。",
+    guide: { location: "集合点 Ægisgarður 5c（雷克雅未克老港 Elding 票务处）；行程在 Faxaflói 湾海域进行。", audience: "亲子家庭、海洋生物与自然爱好者；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
