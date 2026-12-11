@@ -58580,6 +58580,18 @@ window.PRODUCTS = [
     note: "Viator d956-332541P524；页面未展示本产品星级与本产品评论；保守兜底 4 星；3 小时（约）；英文；私人团 1-25 人/向导；活动开始前 24 小时可免费取消；供应商 Rosotravel - Spain City Tours；集合点 Petit Palace Plaza Málaga（C. Nicasio Calle 3, Distrito Centro），返回集合点；含老城与海滨私人步行、持证导游、罗马/摩尔/现代历史讲解、本地建议；不含交通、餐饮、景点门票、小费；可轮椅、婴儿车可及、近公共交通、婴儿抱腿、多数人可参加；中等步行，部分不平路面或台阶，建议舒适鞋；行程马拉加大教堂外观、历史中心、毕加索博物馆、罗马剧场、蓬皮杜中心、La Farola、海滨、卡门·蒂森博物馆、阿尔卡萨巴、Torrijos 广场、三美神喷泉；平台 $229.46/人起（私人团按人数浮动），仅留台账，产品库走历史参考价。",
     guide: { location: "Petit Palace Plaza Málaga（C. Nicasio Calle 3, Distrito Centro）前集合，具体以平台通知为准。", audience: "西班牙老城、历史古迹与海滨风光爱好者；私人步行节奏。", arrival: "时段待核，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "NO-02", name: "卑尔根木板教堂与布吕根海滨半日团（诺德内斯公园·番托夫木教堂·布吕根·弗洛伊恩·英文大团）",
+    city: "卑尔根", region: "挪威 · 卑尔根", country: "挪威", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "半日", slot: "morning" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "英文大团半日行程，从卑尔根邮轮码头出发，途经诺德内斯公园、番托夫木板教堂与联合国教科文组织布吕根木屋海滨，远眺弗洛伊恩山一带风光，含巴士交通。",
+    included: ["行程对接协助", "英文导游讲解", "巴士交通"],
+    excluded: ["保险", "餐饮饮品", "小费"],
+    note: "Klook 156184；页面未展示本产品星级与本产品评论（运营商总评价数 11、好评率 18%，不采信为本产品评分；保守兜底 4 星）；英文导览；大团 1-45 人（页面另一处标注 1-35 人，团规模口径待核）；活动开始前 24 小时可免费取消；供应商 World Transfer Services Ltd；集合点 Cruise Terminal Bergen, Skoltegrunnskaien 1, 5035 Bergen；09:00/09:30/10:00 三个时段；含现场英文导游、巴士交通；不含保险；不适合孕妇、残疾人士；不适合婴儿车与轮椅；须年满 2 岁参加，0-1 岁免费；建议舒适鞋与天气衣物；订单 48 小时内确认；行程诺德内斯公园、番托夫木教堂、布吕根海滨、Fløyen Start；价格待核，产品库走历史参考价。",
+    guide: { location: "Cruise Terminal Bergen, Skoltegrunnskaien 1, 5035 Bergen 集合，具体以平台通知为准。", audience: "挪威峡湾城市、木屋老城与海滨风光爱好者；大团步行节奏。", arrival: "09:00/09:30/10:00 三时段，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
