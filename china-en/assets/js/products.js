@@ -16937,7 +16937,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-917", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Hangzhou & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-917-1.jpg", "assets/images/ce/sh/sh-917-2.jpg", "assets/images/ce/sh/sh-917-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2760, unit: "per person", range: "¥2760 / person" },
@@ -17407,7 +17407,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-956", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Hangzhou & Zhouzhuang",
-    images: [],
+    images: ["assets/images/ce/sh/sh-956-1.jpg", "assets/images/ce/sh/sh-956-2.jpg", "assets/images/ce/sh/sh-956-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1930, unit: "per person", range: "¥1930 / person" },
@@ -17419,7 +17419,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-957", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Putuo Mountain & Hangzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-957-1.jpg", "assets/images/ce/sh/sh-957-2.jpg", "assets/images/ce/sh/sh-957-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2740, unit: "per person", range: "¥2740 / person" },
@@ -17612,7 +17612,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-973", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Hangzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-973-1.jpg", "assets/images/ce/sh/sh-973-2.jpg", "assets/images/ce/sh/sh-973-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5930, unit: "per person", range: "¥5930 / person" },
