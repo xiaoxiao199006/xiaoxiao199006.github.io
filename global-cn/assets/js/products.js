@@ -57332,6 +57332,18 @@ window.PRODUCTS = [
     note: "平台 Klook；运营 Arctic Adventures（Silfra Fissure Arctic Adventures）；平台档位 US$298.55/人。约9小时；英语拼团；24小时前免费取消。12岁及以上参加，12+ 同成人价；18岁以下需监护人同意；中等体能；体重 45-120kg、身高至少 150cm；会游泳、能在水中自如。不建议癫痫/心脏病/其他严重疾病/孕妇/残障人士；轮椅与婴儿车不可达。出发时段 07:45/08:15，提前15分钟抵达；返程约16:45/17:15。近视请戴隐形或自备处方泳镜（框架眼镜不兼容）；可租徒步鞋与防水装备。行程：Raufarhólshellir 熔岩洞 → 午餐 → 丝浮拉裂缝浮潜。",
     guide: { location: "雷克雅未克市区酒店接送集合，出发时段 07:45/08:15，提前15分钟抵达；具体接送点由运营方预订后确认。", audience: "有游泳基础的青少年与成人；有严重疾病、孕妇及行动不便者请咨询时说明。", arrival: "管家对接当地向导与接送衔接，档期以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "GB-077", name: "牛津自助音频步行导览（牛津城堡·卡法克斯塔·植物园·叹息桥·谢尔多尼剧院·阿什莫林博物馆·殉道者纪念碑·GPS app）",
+    city: "牛津", region: "英国 · 牛津", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "约3小时", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "通过手机 app 自助漫步牛津：GPS 导航互动地图带路线指引与标记站点，本地专家策划行程并讲述隐藏故事与亮点，配音频解说与配图，可随时开始、暂停或继续，按自己节奏游览。路线途经牛津城堡监狱、卡法克斯塔、牛津大学植物园、叹息桥、谢尔多尼剧院、阿什莫林博物馆与殉道者纪念碑；室内景点门票自理。约 3 小时，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "自助游览 app（GPS 导航地图·站点标记）", "音频解说与配图", "本地专家策划行程"],
+    excluded: ["沿途室内景点门票", "交通接送", "其他个人消费", "餐饮"],
+    note: "平台 Viator；供应商 Exploro Limited；平台档位 £11.18/人起。约3小时；英语；自助 app；套餐不可退款、不可更改。集合 New Road（New Rd, George Street Mews, Oxford OX1 2AA），app 指引，起点近 Oxford Castle and Prison；终点 13 Magdalen St, Oxford OX1 3AE（殉道者纪念碑）。轮椅/婴儿车/服务犬可达，近公共交通；兼容 iOS/Android。行程：Oxford Castle Prison → Carfax Tower → 牛津大学植物园 → Bridge of Sighs → Sheldonian Theatre → Ashmolean Museum → Martyrs' Memorial。",
+    guide: { location: "集合 New Road（New Rd, George Street Mews, Oxford OX1 2AA），app 指引，起点近牛津城堡监狱；终点 13 Magdalen St（殉道者纪念碑）。", audience: "自由行游客、家庭同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地资源与行程衔接，档期以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
