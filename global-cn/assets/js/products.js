@@ -57968,6 +57968,18 @@ window.PRODUCTS = [
     note: "平台 Viator 5831P90；4.5/5，217 条（5星183/4星15/3星11/2星2/1星6），Likely to Sell Out；约 9 小时；英语；手机凭证；最多 20 人；09:15 出发；集合 CAFFÈ VERGNANO 1882, Via Marsala 29/Binario 1, 00185 Roma（Termini 站 departures 层，ItaliaTours 标识），返回集合点；运营商 ItaliaTours。不含小费、个人额外消费。24 小时前可全额退。行程：Termini → 那不勒斯中央站 → 庞贝 2 小时导览 → 庞贝考古公园 2.5 小时（含门票）→ 返 Termini。轮椅不可达，近公交，多数人可参加。最低成团不足取消可改期或全额退。",
     guide: { location: "Via Marsala 29/Binario 1, 00185 Roma（Termini 站 departures 层），09:15 集合，具体场次以平台通知为准。", audience: "家庭与历史考古爱好者；全日高铁团，车程较长，庞贝步行量大、注意防晒与脚下。", arrival: "管家对接集合时间与门票衔接，开放时段以供应商通知为准。" },
     related: ["IT-01", "IT-04", "IT-19"], standalone: false
+  },
+  {
+    id: "IT-34", name: "米兰意面 + 提拉米苏烹饪课程（餐厅厨房·专业主厨指导·迎宾 Prosecco·鲜面面团与面粉讲解·自制餐食配意大利葡萄酒·约3小时·英语）",
+    city: "米兰", region: "意大利 · 米兰", country: "意大利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "约3小时", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "在米兰传统餐厅厨房，由专业主厨带做新鲜意面与经典提拉米苏：先一杯迎宾 Prosecco，再学和面、选面粉、区分鲜面与干面，最后共同享用自制餐食并配一杯意大利葡萄酒。课程约 3 小时，英语授课，适合家庭与美食爱好者，档期与报价以咨询为准。",
+    included: ["行程对接协助", "餐厅厨房烹饪指导", "迎宾 Prosecco 气泡酒", "意面与提拉米苏制作教学", "自制餐食与一杯配餐葡萄酒"],
+    excluded: ["额外酒水", "小费", "保险", "个人消费"],
+    note: "平台 Klook 172809；页面展示 5.0/5，评论数未取到（50+ 人参加过），口碑待核；英语；拼团导览；约 3 小时；集合餐厅 Come 'Na Vorta - Pasta e Vino Navigli（详细地址待核）。内容：迎宾 Prosecco → 主厨指导做新鲜意面（面团、面粉选择、鲜面与干面区别）→ 提拉米苏制作 → 共同享用自制餐食配意大利葡萄酒。评分评论数、集合详细地址、取消政策、人数上限、含/不含明细未取到，待核；对外不承诺免费退改。",
+    guide: { location: "Come 'Na Vorta - Pasta e Vino Navigli（集合详细地址待核），具体场次以平台通知为准。", audience: "家庭与美食爱好者；室内烹饪课程，步行量小。", arrival: "管家对接集合时间与课程衔接，开放时段以供应商通知为准。" },
+    related: ["IT-14", "IT-17", "IT-20"], standalone: false
   }
 ];
 
