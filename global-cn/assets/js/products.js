@@ -57992,6 +57992,18 @@ window.PRODUCTS = [
     note: "平台 Viator 116425P1；5.0/5，21,685 条（5星21277/4星314/3星65/2星14/1星15），100% 推荐，Best Seller；约 3 小时；英语；手机凭证；最多 14 人；午餐/晚餐场次可选；集合 Harpa Concert Hall and Conference Centre, Austurbakki 2, 101 Reykjavík（主入口，向导背蓝背包），终点另一地点；运营商 Reykjavik Food Walk。含 3 小时本地向导步行、4–6 家本地餐饮、8+ 道冰岛风味品鉴。途经哈尔格林姆教堂、Harpa 音乐厅、议会大厦。不含明细未列明（小费/个人消费待核）。24 小时前可全额退。近公交，活动强度 Easy，多数人可参加；可 accommodation 饮食过敏与忌口。",
     guide: { location: "Austurbakki 2, 101 Reykjavík（Harpa 音乐厅主入口），具体场次以平台通知为准。", audience: "家庭与美食爱好者；城市步行团，强度 Easy，步行量适中。", arrival: "管家对接集合时间与品鉴衔接，开放时段以供应商通知为准。" },
     related: ["IS-09", "IS-14", "IS-15"], standalone: false
+  },
+  {
+    id: "GB-089", name: "牛津出发巨石阵 + 巴斯全日游（含古罗马浴场入场·巨石阵入场·途经 Pulteney Bridge 与巴斯修道院·英语向导·约8小时15分·Golden Tours）",
+    city: "牛津", region: "英国 · 牛津", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "约8小时15分", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "从牛津出发前往英格兰南部两处 UNESCO 级目的地：探访巨石阵史前石阵与巴斯古罗马浴场，含两处景点入场；沿途途经 Pulteney Bridge 与巴斯修道院外观，由英语向导随车讲解。全日拼团往返牛津，适合家庭与历史文化爱好者，档期与报价以咨询为准。",
+    included: ["行程对接协助", "英语随车向导", "古罗马浴场（Historic Roman Baths）入场", "巨石阵（Stonehenge）入场"],
+    excluded: ["餐食", "巴斯修道院与 Pulteney Bridge 入场（仅途经外观）", "小费", "个人额外消费"],
+    note: "平台 Klook 167320；运营商 Golden Tours（运营商整体总评论 7,881、好评率 89%，非本项目单独评分）；页面未展示本项目单独星级与评论数，口碑待核。08:30–16:45，约 8 小时 15 分；英语；导览拼团；集合 The Randolph Hotel Oxford, a Graduate by Hilton，16:45 返牛津。含英语向导、古罗马浴场入场、巨石阵入场。行程：古罗马浴场、巨石阵；Pulteney Bridge、Bath Abbey 仅途经外观。不含餐食、Bath Abbey 与 Pulteney Bridge 入场（仅外观）、小费、个人消费。24 小时前可全额退；0–4 岁免费，17 岁以上成人价；非轮椅无障碍；高峰时段可能使用无 Wi-Fi 附加车辆。",
+    guide: { location: "The Randolph Hotel Oxford, a Graduate by Hilton（牛津），具体场次以平台通知为准。", audience: "家庭与历史文化爱好者；全日车览+步行，行程较长。", arrival: "管家对接集合时间与车次，开放时段以供应商通知为准。" },
+    related: ["GB-074", "GB-079", "GB-085"], standalone: false
   }
 ];
 
