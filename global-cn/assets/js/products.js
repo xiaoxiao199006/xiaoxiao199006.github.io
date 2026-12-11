@@ -58292,6 +58292,18 @@ window.PRODUCTS = [
     note: "平台 Viator 350340P1；4.9/5，928 条评论，99% 推荐；约 2 小时 15 分钟；电子凭证；英文；公共团（非私人团），每团最多 30 人；提前 24 小时可全额退款；供应商 Lomatka Travel Company；集合点参议院广场（Senaatintori, 00170 Helsinki，蓝白伞/蓝色 Finntastic Walking Tour 牌），终点中央图书馆 Oodi（Töölönlahdenkatu 4, 00100）；途经参议院广场、赫尔辛基大教堂、Kauppatori 集市广场、Allas Pool、乌斯别斯基大教堂（途经）、Havis Amanda 雕像、Esplanadi 公园、Fazer 咖啡馆、Aleksanterinkatu 大街、中央火车站、Kansalaistori、Oodi 图书馆；不含个人消费；不可轮椅，服务犬可，近公共交通；不适合步行障碍/听力障碍者；平均提前约 38 天预订。",
     guide: { location: "赫尔辛基参议院广场集合，具体集合点以供应商通知为准。", audience: "城市文化与建筑爱好者；徒步为主，含少量室内参观。", arrival: "管家对接上午或下午游览时段，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "GR-01", name: "雅典卫城与古雅典徒步（狄俄尼索斯剧场·帕德嫩神庙·伊瑞克提翁神庙·普拉卡区·阿纳菲奥蒂卡街区·英文向导）",
+    city: "雅典", region: "希腊 · 雅典", country: "希腊", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "3小时30分", slot: "morning" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "清晨由向导带领进入联合国教科文组织世界遗产雅典卫城，先经南坡狄俄尼索斯剧场，登上山丘探访帕德嫩神庙与伊瑞克提翁神庙，下山后漫步普拉卡区与高处的阿纳菲奥蒂卡街区，串联古希腊古迹与老城巷弄，约三小时三十分钟。",
+    included: ["行程对接协助", "向导徒步讲解"],
+    excluded: ["餐饮饮品", "小费", "个人消费"],
+    note: "平台 Klook 101699；4.5/5，20 条评价，500+ 人参加（评论样本偏少，出行前再核口碑）；英文；拼团导览；自行前往指定地点会合；3 小时 30 分钟；清晨时段；集合点 Key Tours 办公室（具体地址待核）；行程含卫城南坡狄俄尼索斯剧场、雅典卫城（帕德嫩神庙、伊瑞克提翁神庙）、普拉卡区、阿纳菲奥蒂卡街区；门票是否包含、餐饮饮品、小费、取消政策、供应商、集合地址明细待核。",
+    guide: { location: "雅典 Key Tours 办公室集合，具体集合点以平台通知为准。", audience: "历史与古文明爱好者；徒步为主，含卫城上下坡。", arrival: "管家对接清晨游览时段，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
