@@ -2308,6 +2308,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-53",
+    images: ["assets/images/ce/sh/sh-53-1.jpg", "assets/images/ce/sh/sh-53-2.jpg", "assets/images/ce/sh/sh-53-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Qiandao Lake & Suzhou & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -2346,6 +2347,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-56",
+    images: ["assets/images/ce/sh/sh-56-1.jpg", "assets/images/ce/sh/sh-56-2.jpg", "assets/images/ce/sh/sh-56-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Qiandao Lake & Suzhou & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -7174,7 +7176,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-208", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Suzhou & Hangzhou & Qiandao Lake",
-    images: [],
+    images: ["assets/images/ce/sh/sh-208-1.jpg", "assets/images/ce/sh/sh-208-2.jpg", "assets/images/ce/sh/sh-208-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5330, unit: "per person", range: "¥5330 / person" },
@@ -8710,7 +8712,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-336", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Qiandao Lake & Nanjing & Yangzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-336-1.jpg", "assets/images/ce/sh/sh-336-2.jpg", "assets/images/ce/sh/sh-336-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4780, unit: "per person", range: "¥4780 / person" },
@@ -9202,7 +9204,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-377", subcat: "tour", name: "Shanghai 10-Day Guided Group Tour · Hangzhou & Qiandao Lake & Yellow Mountain & Hongcun Village",
-    images: [],
+    images: ["assets/images/ce/sh/sh-377-1.jpg", "assets/images/ce/sh/sh-377-2.jpg", "assets/images/ce/sh/sh-377-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 6580, unit: "per person", range: "¥6580 / person" },
@@ -9430,7 +9432,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-396", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Qiandao Lake & Suzhou & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-396-1.jpg", "assets/images/ce/sh/sh-396-2.jpg", "assets/images/ce/sh/sh-396-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4610, unit: "per person", range: "¥4610 / person" },
@@ -10186,7 +10188,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-459", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Wuxi & Hangzhou & Qiandao Lake",
-    images: [],
+    images: ["assets/images/ce/sh/sh-459-1.jpg", "assets/images/ce/sh/sh-459-2.jpg", "assets/images/ce/sh/sh-459-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3580, unit: "per person", range: "¥3580 / person" },
@@ -10714,7 +10716,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-503", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Qiandao Lake & Suzhou & Nanjing · Route 503",
-    images: [],
+    images: ["assets/images/ce/sh/sh-503-1.jpg", "assets/images/ce/sh/sh-503-2.jpg", "assets/images/ce/sh/sh-503-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4230, unit: "per person", range: "¥4230 / person" },
@@ -10810,7 +10812,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-511", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Hangzhou & Qiandao Lake & Suzhou & Yangzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-511-1.jpg", "assets/images/ce/sh/sh-511-2.jpg", "assets/images/ce/sh/sh-511-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4750, unit: "per person", range: "¥4750 / person" },
@@ -10894,7 +10896,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-518", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Hangzhou & Putuo Mountain & Qiandao Lake & Suzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-518-1.jpg", "assets/images/ce/sh/sh-518-2.jpg", "assets/images/ce/sh/sh-518-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5370, unit: "per person", range: "¥5370 / person" },
@@ -10906,7 +10908,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-519", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Hangzhou & Qiandao Lake & Suzhou & Wuxi",
-    images: [],
+    images: ["assets/images/ce/sh/sh-519-1.jpg", "assets/images/ce/sh/sh-519-2.jpg", "assets/images/ce/sh/sh-519-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5490, unit: "per person", range: "¥5490 / person" },
@@ -10966,7 +10968,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-524", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Hangzhou & Qiandao Lake & Suzhou & Wuxi & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-524-1.jpg", "assets/images/ce/sh/sh-524-2.jpg", "assets/images/ce/sh/sh-524-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5600, unit: "per person", range: "¥5600 / person" },
@@ -11362,7 +11364,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-557", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Hangzhou & Suzhou & Qiandao Lake",
-    images: [],
+    images: ["assets/images/ce/sh/sh-557-1.jpg", "assets/images/ce/sh/sh-557-2.jpg", "assets/images/ce/sh/sh-557-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2450, unit: "per person", range: "¥2450 / person" },
@@ -11506,7 +11508,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-569", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Suzhou & Hangzhou & Qiandao Lake & Yellow Mountain",
-    images: [],
+    images: ["assets/images/ce/sh/sh-569-1.jpg", "assets/images/ce/sh/sh-569-2.jpg", "assets/images/ce/sh/sh-569-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4880, unit: "per person", range: "¥4880 / person" },
@@ -12610,7 +12612,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-661", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Hangzhou & Qiandao Lake",
-    images: [],
+    images: ["assets/images/ce/sh/sh-661-1.jpg", "assets/images/ce/sh/sh-661-2.jpg", "assets/images/ce/sh/sh-661-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2050, unit: "per person", range: "¥2050 / person" },
@@ -12814,7 +12816,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-678", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Hangzhou & Qiandao Lake & Yellow Mountain",
-    images: [],
+    images: ["assets/images/ce/sh/sh-678-1.jpg", "assets/images/ce/sh/sh-678-2.jpg", "assets/images/ce/sh/sh-678-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4050, unit: "per person", range: "¥4050 / person" },
@@ -12886,7 +12888,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-684", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Qiandao Lake & Yellow Mountain & Wuyuan Huangling",
-    images: [],
+    images: ["assets/images/ce/sh/sh-684-1.jpg", "assets/images/ce/sh/sh-684-2.jpg", "assets/images/ce/sh/sh-684-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4240, unit: "per person", range: "¥4240 / person" },
@@ -13174,7 +13176,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-708", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Hangzhou & Qiandao Lake",
-    images: [],
+    images: ["assets/images/ce/sh/sh-708-1.jpg", "assets/images/ce/sh/sh-708-2.jpg", "assets/images/ce/sh/sh-708-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2190, unit: "per person", range: "¥2190 / person" },
@@ -13198,7 +13200,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-710", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Suzhou & Qiandao Lake",
-    images: [],
+    images: ["assets/images/ce/sh/sh-710-1.jpg", "assets/images/ce/sh/sh-710-2.jpg", "assets/images/ce/sh/sh-710-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2860, unit: "per person", range: "¥2860 / person" },
@@ -13246,7 +13248,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-714", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Qiandao Lake & Yellow Mountain & Hongcun Village",
-    images: [],
+    images: ["assets/images/ce/sh/sh-714-1.jpg", "assets/images/ce/sh/sh-714-2.jpg", "assets/images/ce/sh/sh-714-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3730, unit: "per person", range: "¥3730 / person" },
@@ -13258,7 +13260,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-715", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Suzhou & Hangzhou & Qiandao Lake & Yellow Mountain & Hongcun Village",
-    images: [],
+    images: ["assets/images/ce/sh/sh-715-1.jpg", "assets/images/ce/sh/sh-715-2.jpg", "assets/images/ce/sh/sh-715-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4370, unit: "per person", range: "¥4370 / person" },
@@ -13282,7 +13284,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-717", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Hangzhou & Qiandao Lake & Yellow Mountain & Wuyuan Huangling",
-    images: [],
+    images: ["assets/images/ce/sh/sh-717-1.jpg", "assets/images/ce/sh/sh-717-2.jpg", "assets/images/ce/sh/sh-717-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4400, unit: "per person", range: "¥4400 / person" },
@@ -13294,7 +13296,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-718", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Hangzhou & Qiandao Lake & Yellow Mountain & Hongcun Village",
-    images: [],
+    images: ["assets/images/ce/sh/sh-718-1.jpg", "assets/images/ce/sh/sh-718-2.jpg", "assets/images/ce/sh/sh-718-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4620, unit: "per person", range: "¥4620 / person" },
@@ -13534,7 +13536,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-738", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Suzhou & Qiandao Lake & Hangzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-738-1.jpg", "assets/images/ce/sh/sh-738-2.jpg", "assets/images/ce/sh/sh-738-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4650, unit: "per person", range: "¥4650 / person" },
@@ -14026,7 +14028,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-779", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Suzhou & Hangzhou & Qiandao Lake · Route 779",
-    images: [],
+    images: ["assets/images/ce/sh/sh-779-1.jpg", "assets/images/ce/sh/sh-779-2.jpg", "assets/images/ce/sh/sh-779-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4530, unit: "per person", range: "¥4530 / person" },
@@ -14170,7 +14172,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-791", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Qiandao Lake & Yellow Mountain & Hongcun Village",
-    images: [],
+    images: ["assets/images/ce/sh/sh-791-1.jpg", "assets/images/ce/sh/sh-791-2.jpg", "assets/images/ce/sh/sh-791-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3530, unit: "per person", range: "¥3530 / person" },
@@ -14194,7 +14196,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-793", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Putuo Mountain & Hangzhou & Qiandao Lake",
-    images: [],
+    images: ["assets/images/ce/sh/sh-793-1.jpg", "assets/images/ce/sh/sh-793-2.jpg", "assets/images/ce/sh/sh-793-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3280, unit: "per person", range: "¥3280 / person" },
@@ -17170,7 +17172,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-938", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Qiandao Lake & Suzhou & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-938-1.jpg", "assets/images/ce/sh/sh-938-2.jpg", "assets/images/ce/sh/sh-938-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4840, unit: "per person", range: "¥4840 / person" },
