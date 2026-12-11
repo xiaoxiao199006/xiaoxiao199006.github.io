@@ -58220,6 +58220,18 @@ window.PRODUCTS = [
     note: "平台 Viator 5655306P2；本产品页面未展示评分与评论数（出行前再核口碑）；英文；约 2 小时；电子凭证；提前 24 小时取消全额退款；供应商 The Dublin Insider；集合点 Darkey Kelly's 酒馆（19 Fishamble St, Temple Bar, Dublin 8），终点 Francis Street Iveagh Market 外；途经基督教堂大教堂（门票不含）、库克街、托马斯街、圣凯瑟琳爱尔兰教堂（门票不含）、Pimlico、米斯街、弗朗西斯街；不入建筑内；每团最多 12 人；不含景点门票、交通、饮品、个人消费；不可轮椅，推车可，服务犬可；近公共交通。",
     guide: { location: "都柏林 Temple Bar 区 Fishamble Street 酒馆外集合，具体集合点以供应商通知为准。", audience: "历史与街区文化爱好者；步行较多，不入建筑内。", arrival: "管家对接游览时段，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "PL-01", name: "华沙黑暗面复古巴士布拉格（Praga）区观光（Wedel 巧克力工厂·Koneser 伏特加酒厂·街头壁画·英文向导）",
+    city: "华沙", region: "波兰 · 华沙", country: "波兰", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "半日", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "搭乘复古巴士穿梭华沙 Praga 布拉格老街区，由本地英文向导讲解 Wedel 巧克力工厂、Koneser 伏特加酒厂与街头壁画背后的街区历史与文化，巴士观光为主，沿途含少量步行停留，约两小时三十分钟。",
+    included: ["行程对接协助", "复古巴士观光与英文向导讲解"],
+    excluded: ["景点门票与品酒", "餐食饮品", "个人消费"],
+    note: "平台 Klook 141794；5.0/5，6 条评价（样本极少，出行前再核口碑）；英文；拼团导览，自行前往指定地点会合；2 小时 30 分钟；搭乘复古巴士在 Praga 布拉格区巡礼，途经 Wedel 巧克力工厂、Koneser 伏特加酒厂及壁画街道；现场波兰式幽默解说；取消政策、供应商、集合点明细、景点门票与品酒是否包含待核。",
+    guide: { location: "华沙指定集合点，具体集合点以平台通知为准。", audience: "城市文化与街区艺术爱好者；巴士观光为主，含少量步行停留。", arrival: "管家对接游览时段，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
