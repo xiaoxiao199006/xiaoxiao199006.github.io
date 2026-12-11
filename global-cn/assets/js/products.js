@@ -57404,6 +57404,18 @@ window.PRODUCTS = [
     note: "平台 Klook；activity 188534；供应商 Munich Walk Tours；8 条评论、100% 好评；约2小时；英语；私人团 1-25 人；24小时前免费取消；无年龄限制。集合 Marienplatz, 80331 München（哥德式市政厅前旅游信息中心，黄色 CITYWALK 标志），时段 10:45-12:45 / 14:45-16:45，提前15分钟到；终点自行返回。轮椅/婴儿车可达；步行量大、有台阶，需中等体能。平台档位 £268.45/团（私人团）。具体路线站点以平台当日安排为准；评分星数未取到。",
     guide: { location: "玛利亚广场（Marienplatz, 80331 München）市政厅前旅游信息中心集合；终点自行返回。", audience: "家庭与自由行游客；步行量大、有台阶，长者与行动不便者请咨询时说明。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
     related: ["DE-10", "GB-078", "IT-22"], standalone: false
+  },
+  {
+    id: "IT-23", name: "罗马历史中心步行导览（纳沃纳广场·万神殿·许愿池·马可奥勒留柱·西班牙台阶·万神殿门票）",
+    city: "罗马", region: "意大利 · 罗马", country: "意大利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "约2.5小时", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "英语向导带领步行游览罗马历史中心：纳沃纳广场看贝尼尼四河喷泉，进入万神殿瞻仰古罗马混凝土穹顶，途经马可·奥勒留柱与科洛纳广场，再到特莱维许愿池投币许愿，终点西班牙台阶。团游档含万神殿门票与许愿池旁冰淇淋，约 2.5 小时，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "英语专业向导", "万神殿入场（团游档）", "许愿池旁冰淇淋", "步行导览（纳沃纳广场/马可奥勒留柱/西班牙台阶外观）"],
+    excluded: ["酒店接送", "许愿池投币相关门票", "小费", "其他个人消费"],
+    note: "平台 Viator；供应商 City Wonders Ltd；4.4/5、677 条评论、Badge of Excellence；约2.5小时；英语；拼团/可选私人；团上限25人；24小时前免费取消。集合 Via Giuseppe Zanardelli, 21, 00186 Roma RM（Piazza di Tor Sanguigna，Anni 60 餐厅前，City Wonders 旗帜/牌）；终点 Piazza di Spagna 西班牙台阶。行程：Piazza Navona 20min → Pantheon 30min（含票）→ Column of Marcus Aurelius 15min → Trevi Fountain 15min → Gelato in Trevi 15min → Spanish Steps 20min（外观）。万神殿门票仅团游档含；需护照/有效证件过安检；不可轮椅；中等体能；无心脏病/严重疾病。平台档位 $34.10/人起（儿童折扣）。",
+    guide: { location: "Via Giuseppe Zanardelli, 21, 00186 Roma RM（Tor Sanguigna 广场，Anni 60 餐厅前）集合；终点西班牙台阶（Piazza di Spagna）。", audience: "家庭与首次到访游客；步行量大、有台阶，长者与行动不便者请咨询时说明。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
+    related: ["IT-22", "DE-11", "FR-11"], standalone: false
   }
 ];
 
