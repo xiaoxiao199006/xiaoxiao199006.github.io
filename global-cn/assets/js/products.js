@@ -57704,6 +57704,18 @@ window.PRODUCTS = [
     note: "平台 Viator；product 107194P162；5.0/5、4 条评价（样本极少，出行前再核口碑）；2h20-2h50；英语；移动端票；24h 前免费全额取消，24h 内不退；私人团，仅本组参加；轮椅不可达，婴儿车可达，服务犬允许，近公共交通；起点 Porta Venezia（威尼斯门），终点 Teatro alla Scala（斯卡拉歌剧院）；一台设备最多 3 人，更多多人需另购票；平台价格按团体人数浮动。供应商 Questo。",
     guide: { location: "起点 Porta Venezia（威尼斯门），终点斯卡拉歌剧院；凭购票邮箱在 Questo App 登录开局，详细以供应商确认为准。", audience: "亲子、朋友结伴与城市探索游戏爱好者；需步行并使用手机，长者请咨询时说明。", arrival: "管家对接 App 下载与开局衔接，开放时间以平台确认为准。" },
     related: ["IT-07", "IT-08", "IT-18"], standalone: false
+  },
+  {
+    id: "DE-15", name: "慕尼黑 SEA LIFE 海洋生物馆门票（奥林匹克公园·鲨鱼与鳐鱼·海底隧道·亲子·1-2小时）",
+    city: "慕尼黑", region: "德国 · 慕尼黑", country: "德国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "约1-2小时", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "位于奥林匹克公园内的慕尼黑 SEA LIFE 海洋生物馆，参观德国种类最丰富的鲨鱼群及鳐鱼、小丑鱼等多种海洋生物，穿越海底隧道近距离观察；建议 1-2 小时，适合亲子家庭，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "慕尼黑海洋生物馆景点门票"],
+    excluded: ["交通费", "餐食及饮料", "其他个人消费", "保险"],
+    note: "平台 Klook；activity 20400；3.8/5、5 条评价（样本极少、评分偏低，出行前再核口碑）、400+ 参加；建议1-2小时；门票套餐时限内免费取消、立即确认；照片通票套餐不可取消；0-1岁免费，2-14岁儿童票，15岁以上成人同价，0-14岁需付费成人陪同；仅导盲犬可入；凭证仅限指定日期。地址 Willi-Daume-Platz 1, 80809 München；地铁 U3/U8 Olympiazentrum 站步行8分钟。供应商页面未列，待核。",
+    guide: { location: "Willi-Daume-Platz 1, 80809 München 奥林匹克公园内，凭纸质/电子凭证入场。", audience: "亲子家庭与海洋生物爱好者；室内参观，步行量小。", arrival: "管家对接门票与入场衔接，开放时间以平台确认为准。" },
+    related: ["DE-10", "DE-08", "DE-05"], standalone: false
   }
 ];
 
