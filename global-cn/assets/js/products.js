@@ -57620,6 +57620,18 @@ window.PRODUCTS = [
     note: "平台 Klook；供应商页面未列，徒步导览方为 Towns of Italy（集合点名称），待核；3.6/5、597 条评价（评分偏低，出行前再核口碑）；50K+ 参加；建议时长约1小时；开放周一至周日09:00-19:00（8月特殊时段另列）。套餐：仅门票（24h前免费取消）、门票+语音导览（24h前取消）、含英语导览入场（不可取消）、万神殿+市中心徒步导览（英语导游，5人以上配耳机）。集合 Via Quattro Novembre 139, Rome（Towns of Italy Tourist HUB）；不含酒店接送、前往集合点交通、小费。着装规定：禁露肩/短裤/迷你裙/低胸/暴露/透明衣物。平台档位 ¥87–426 起，仅留台账。",
     guide: { location: "Via Quattro Novembre 139, Rome（Towns of Italy Tourist HUB）集合，凭电子门票参加。", audience: "历史建筑与艺术爱好者；室内参观量适中，长者可正常参加。", arrival: "管家对接当地行程衔接，开放时段与套餐以平台确认为准。" },
     related: ["IT-23", "IT-26", "IT-05"], standalone: false
+  },
+  {
+    id: "FR-14", name: "巴黎万神殿门票 + 拉丁区步行导览（雨果·伏尔泰·居里墓·中殿墓室穹顶·莎士比亚书店·索邦·约2小时）",
+    city: "巴黎", region: "法国 · 巴黎", country: "法国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "约2小时", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "下午从拉丁区出发，随英语向导步行串起莎士比亚书店、索邦大学与巴黎圣母院外观，随后凭门票进入万神殿，参观中殿、墓室、穹顶与临时展览，寻访伏尔泰、雨果、居里夫人等名人墓；配巴黎亮点音频导览 app 与耳机，全程约 2 小时，档期与套餐报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "拉丁区英语步行导览（约1小时）", "万神殿门票（中殿·墓室·临时展·穹顶）", "巴黎亮点音频导览 app 与耳机"],
+    excluded: ["餐食饮料", "个人消费", "酒店接送", "保险", "轮椅不可达"],
+    note: "平台 Viator；供应商 Vox City International Ltd；本产品暂无评价（0 条，出行前再核口碑；平台侧 operator 评价 71 条，非本产品）；约2小时；英语；小团上限25人；24小时前免费全额取消；15:00 出发。集合 77 Rue Galande, 75005 Paris（Café ODETTE），向导举绿白 WeExplore 标志，提前10分钟到；终点 Pl. du Panthéon。行程：Odette 路过 → 巴黎圣母院路过 → 莎士比亚书店路过 → Saint Severin 教堂路过 → 索邦路过 → 万神殿 1 小时。含拉丁区英语导览、专业本地向导、万神殿门票、音频导览 app、耳机与移动设备、馆内音频导览；页面将小费列入套餐。不含餐食饮料、个人消费、酒店接送、保险；轮椅不可达；服务犬允许；行李/大包禁入；部分区域可能修复关闭；自备耳机。平台档位 £37.90/人起，仅留台账。",
+    guide: { location: "77 Rue Galande, 75005 Paris（Café ODETTE）集合，向导举绿白 WeExplore 标志，提前 10 分钟到；终点 Pl. du Panthéon。", audience: "历史建筑与文学爱好者；步行与参观量适中，长者可咨询时说明。", arrival: "管家对接当地行程衔接，出发时段与套餐以平台确认为准。" },
+    related: ["FR-02", "FR-05", "FR-09"], standalone: false
   }
 ];
 
