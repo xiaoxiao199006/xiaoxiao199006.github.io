@@ -14744,7 +14744,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-346", subcat: "tour", name: "Beijing 3-Day Guided Group Tour · Forbidden City",
-    images: [],
+    images: ["assets/images/ce/bj/bj-346-1.jpg", "assets/images/ce/bj/bj-346-2.jpg", "assets/images/ce/bj/bj-346-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2760, unit: "per person", range: "¥2760 / person" },
@@ -14768,7 +14768,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-348", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City",
-    images: [],
+    images: ["assets/images/ce/bj/bj-348-1.jpg", "assets/images/ce/bj/bj-348-2.jpg", "assets/images/ce/bj/bj-348-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4140, unit: "per person", range: "¥4140 / person" },
@@ -14780,7 +14780,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-349", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Forbidden City",
-    images: [],
+    images: ["assets/images/ce/bj/bj-349-1.jpg", "assets/images/ce/bj/bj-349-2.jpg", "assets/images/ce/bj/bj-349-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2820, unit: "per person", range: "¥2820 / person" },
@@ -14792,7 +14792,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-350", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Forbidden City",
-    images: [],
+    images: ["assets/images/ce/bj/bj-350-1.jpg", "assets/images/ce/bj/bj-350-2.jpg", "assets/images/ce/bj/bj-350-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 2910, unit: "per person", range: "¥2910 / person" },
@@ -15057,7 +15057,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-372", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Forbidden City",
-    images: [],
+    images: ["assets/images/ce/bj/bj-372-1.jpg", "assets/images/ce/bj/bj-372-2.jpg", "assets/images/ce/bj/bj-372-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5650, unit: "per person", range: "¥5650 / person" },
@@ -15166,7 +15166,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-381", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Summer Palace",
-    images: [],
+    images: ["assets/images/ce/bj/bj-381-1.jpg", "assets/images/ce/bj/bj-381-2.jpg", "assets/images/ce/bj/bj-381-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4040, unit: "per person", range: "¥4040 / person" },
@@ -15274,7 +15274,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-390", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City · Route 390",
-    images: [],
+    images: ["assets/images/ce/bj/bj-390-1.jpg", "assets/images/ce/bj/bj-390-2.jpg", "assets/images/ce/bj/bj-390-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5150, unit: "per person", range: "¥5150 / person" },
@@ -15310,7 +15310,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-393", subcat: "tour", name: "Beijing 3-Day Small-Group Tour · Tiananmen Square & Forbidden City & Summer Palace & Old Summer Palace",
-    images: [],
+    images: ["assets/images/ce/bj/bj-393-1.jpg", "assets/images/ce/bj/bj-393-2.jpg", "assets/images/ce/bj/bj-393-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 5550, unit: "per person", range: "¥5550 / person" },
@@ -15322,7 +15322,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-394", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Forbidden City",
-    images: [],
+    images: ["assets/images/ce/bj/bj-394-1.jpg", "assets/images/ce/bj/bj-394-2.jpg", "assets/images/ce/bj/bj-394-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5030, unit: "per person", range: "¥5030 / person" },
@@ -15335,7 +15335,7 @@ window.PRODUCTS = [
 ,
   {
     id: "BJ-395", subcat: "tour", name: "Beijing 7-Day Small-Group Tour · Forbidden City",
-    images: [],
+    images: ["assets/images/ce/bj/bj-395-1.jpg", "assets/images/ce/bj/bj-395-2.jpg", "assets/images/ce/bj/bj-395-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 12880, unit: "per person", range: "¥12880 / person" },
@@ -15347,7 +15347,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-396", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Forbidden City & Summer Palace & Prince Gong's Mansion",
-    images: [],
+    images: ["assets/images/ce/bj/bj-396-1.jpg", "assets/images/ce/bj/bj-396-2.jpg", "assets/images/ce/bj/bj-396-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 4220, unit: "per person", range: "¥4220 / person" },
@@ -15383,7 +15383,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-399", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Forbidden City & Summer Palace",
-    images: [],
+    images: ["assets/images/ce/bj/bj-399-1.jpg", "assets/images/ce/bj/bj-399-2.jpg", "assets/images/ce/bj/bj-399-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5410, unit: "per person", range: "¥5410 / person" },
