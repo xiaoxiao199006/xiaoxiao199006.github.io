@@ -4815,7 +4815,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-222", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Temple of Heaven & Summer Palace",
-    images: [],
+    images: ["assets/images/ce/bj/bj-222-1.jpg", "assets/images/ce/bj/bj-222-2.jpg", "assets/images/ce/bj/bj-222-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4770, unit: "per person", range: "¥4770 / person" },
@@ -5547,7 +5547,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-283", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Summer Palace & Temple of Heaven",
-    images: [],
+    images: ["assets/images/ce/bj/bj-283-1.jpg", "assets/images/ce/bj/bj-283-2.jpg", "assets/images/ce/bj/bj-283-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3880, unit: "per person", range: "¥3880 / person" },
@@ -14813,7 +14813,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-352", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Badaling Great Wall & Forbidden City & Temple of Heaven & Summer Palace",
-    images: [],
+    images: ["assets/images/ce/bj/bj-352-1.jpg", "assets/images/ce/bj/bj-352-2.jpg", "assets/images/ce/bj/bj-352-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4650, unit: "per person", range: "¥4650 / person" },
@@ -14825,7 +14825,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-353", subcat: "tour", name: "Beijing 3-Day Small-Group Tour · Badaling Great Wall & Summer Palace & Temple of Heaven & Old Summer Palace",
-    images: [],
+    images: ["assets/images/ce/bj/bj-353-1.jpg", "assets/images/ce/bj/bj-353-2.jpg", "assets/images/ce/bj/bj-353-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 4110, unit: "per person", range: "¥4110 / person" },
@@ -14837,7 +14837,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-354", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Badaling Great Wall & Summer Palace & Temple of Heaven",
-    images: [],
+    images: ["assets/images/ce/bj/bj-354-1.jpg", "assets/images/ce/bj/bj-354-2.jpg", "assets/images/ce/bj/bj-354-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4200, unit: "per person", range: "¥4200 / person" },
@@ -14934,7 +14934,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-362", subcat: "tour", name: "Beijing 3-Day Small-Group Tour · Forbidden City & Summer Palace & Temple of Heaven",
-    images: [],
+    images: ["assets/images/ce/bj/bj-362-1.jpg", "assets/images/ce/bj/bj-362-2.jpg", "assets/images/ce/bj/bj-362-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 4110, unit: "per person", range: "¥4110 / person" },
@@ -14946,7 +14946,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-363", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Temple of Heaven & Badaling Great Wall",
-    images: [],
+    images: ["assets/images/ce/bj/bj-363-1.jpg", "assets/images/ce/bj/bj-363-2.jpg", "assets/images/ce/bj/bj-363-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 6170, unit: "per person", range: "¥6170 / person" },
@@ -14958,7 +14958,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-364", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Forbidden City & Badaling Great Wall & Summer Palace & Temple of Heaven",
-    images: [],
+    images: ["assets/images/ce/bj/bj-364-1.jpg", "assets/images/ce/bj/bj-364-2.jpg", "assets/images/ce/bj/bj-364-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 4920, unit: "per person", range: "¥4920 / person" },
@@ -15259,7 +15259,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-389", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Temple of Heaven & Summer Palace & Badaling Great Wall",
-    images: [],
+    images: ["assets/images/ce/bj/bj-389-1.jpg", "assets/images/ce/bj/bj-389-2.jpg", "assets/images/ce/bj/bj-389-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4860, unit: "per person", range: "¥4860 / person" },
@@ -15295,7 +15295,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-392", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Temple of Heaven & Summer Palace",
-    images: [],
+    images: ["assets/images/ce/bj/bj-392-1.jpg", "assets/images/ce/bj/bj-392-2.jpg", "assets/images/ce/bj/bj-392-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4550, unit: "per person", range: "¥4550 / person" },
@@ -15440,7 +15440,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-404", subcat: "tour", name: "Beijing 9-Day Guided Group Tour · Forbidden City & Temple of Heaven & Badaling Great Wall & Summer Palace",
-    images: [],
+    images: ["assets/images/ce/bj/bj-404-1.jpg", "assets/images/ce/bj/bj-404-2.jpg", "assets/images/ce/bj/bj-404-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 6920, unit: "per person", range: "¥6920 / person" },
