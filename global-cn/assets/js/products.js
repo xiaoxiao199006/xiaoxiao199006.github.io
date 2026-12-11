@@ -58076,6 +58076,18 @@ window.PRODUCTS = [
     note: "平台 Viator 68017P1；4.6/5，393 条评论（5星287/4星67/3星20/2星8/1星11），约 1 小时，手机票，英语+12 种语言，最多 15 人；集合 Museum Het Rembrandthuis, Jodenbreestraat 4, 1011 NK Amsterdam The Netherlands；运营商 Rembrandt House Museum；24 小时前免费取消；非轮椅无障碍，近公共交通。含博物馆入场、多媒体导览、现场演示/工坊、亲子导览；馆藏含伦勃朗及同时代画家版画、素描、17 世纪陈设与器物、版画制作演示。不含个人消费、小费。楼梯较多较陡，步行量中等。",
     guide: { location: "Museum Het Rembrandthuis, Jodenbreestraat 4, 1011 NK Amsterdam The Netherlands，具体场次以平台通知为准。", audience: "艺术爱好者与家庭；室内参观，楼梯较多较陡。", arrival: "管家对接入场时段，开放时间以供应商通知为准。" },
     related: ["NL-01", "NL-02", "NL-17"], standalone: false
+  },
+  {
+    id: "CZ-18", name: "布拉格弗朗茨·卡夫卡博物馆门票（Franz Kafka Museum·作品初版·书信日记手稿·3D 装置与视听展·定制配乐·小城区）",
+    city: "布拉格", region: "捷克 · 布拉格", country: "捷克", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "约1-2小时", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "参观布拉格小城区的弗朗茨·卡夫卡博物馆，欣赏作品初版、书信、日记、手稿、照片与画作，配合 3D 装置、视听作品与展览定制配乐，走进这位 20 世纪文学代表人物的世界。建议游览 1–2 小时，适合文学爱好者与家庭，档期与门票以咨询为准。",
+    included: ["行程对接协助", "卡夫卡博物馆入场", "入场前 20 分钟介绍"],
+    excluded: ["导游讲解", "个人额外消费"],
+    note: "平台 Klook 107483；100+ 预订；页面未展示总评分与评论数，口碑待核，出行前再核；开放 10:00-18:00；地址 Cihelná 2b, 118 00 Praha 1-Malá Strana, Czechia；48 小时前免费取消，即时确认。含博物馆入场、入场前介绍；不含导游。馆藏为卡夫卡（1883-1924）作品初版、书信、日记、手稿、照片与画作，配 3D 装置、视听作品与展览定制配乐。游览时长、集合方式、运营商页面未完整列明，待核。",
+    guide: { location: "Cihelná 2b, 118 00 Praha 1-Malá Strana, Czechia，具体场次以平台通知为准。", audience: "文学爱好者与家庭；室内参观，步行量适中。", arrival: "管家对接入场时段，开放时间以供应商通知为准。" },
+    related: ["CZ-006", "CZ-015", "CZ-008"], standalone: false
   }
 ];
 
