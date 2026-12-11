@@ -14624,7 +14624,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-336", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Route 336",
-    images: [],
+    images: ["assets/images/ce/bj/bj-336-1.jpg", "assets/images/ce/bj/bj-336-2.jpg", "assets/images/ce/bj/bj-336-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3700, unit: "per person", range: "¥3700 / person" },
@@ -14648,7 +14648,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-338", subcat: "tour", name: "Beijing 4-Day Small-Group Tour · Route 338",
-    images: [],
+    images: ["assets/images/ce/bj/bj-338-1.jpg", "assets/images/ce/bj/bj-338-2.jpg", "assets/images/ce/bj/bj-338-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 4770, unit: "per person", range: "¥4770 / person" },
@@ -14684,7 +14684,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-341", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Route 341",
-    images: [],
+    images: ["assets/images/ce/bj/bj-341-1.jpg", "assets/images/ce/bj/bj-341-2.jpg", "assets/images/ce/bj/bj-341-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6790, unit: "per person", range: "¥6790 / person" },
@@ -14804,7 +14804,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-351", subcat: "tour", name: "Beijing 7-Day Small-Group Tour",
-    images: [],
+    images: ["assets/images/ce/bj/bj-351-1.jpg", "assets/images/ce/bj/bj-351-2.jpg", "assets/images/ce/bj/bj-351-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5390, unit: "per person", range: "¥5390 / person" },
@@ -15479,7 +15479,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-407", subcat: "tour", name: "Beijing 9-Day Guided Group Tour",
-    images: [],
+    images: ["assets/images/ce/bj/bj-407-1.jpg", "assets/images/ce/bj/bj-407-2.jpg", "assets/images/ce/bj/bj-407-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 7020, unit: "per person", range: "¥7020 / person" },
@@ -15503,7 +15503,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-409", subcat: "tour", name: "Beijing 9-Day Guided Group Tour · Route 409",
-    images: [],
+    images: ["assets/images/ce/bj/bj-409-1.jpg", "assets/images/ce/bj/bj-409-2.jpg", "assets/images/ce/bj/bj-409-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 7330, unit: "per person", range: "¥7330 / person" },
@@ -15612,7 +15612,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-807", subcat: "tour", name: "Shanghai 2-Day Guided Group Tour",
-    images: [],
+    images: ["assets/images/ce/sh/sh-807-1.jpg", "assets/images/ce/sh/sh-807-2.jpg", "assets/images/ce/sh/sh-807-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 850, unit: "per person", range: "¥850 / person" },
@@ -15648,7 +15648,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-810", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour",
-    images: [],
+    images: ["assets/images/ce/sh/sh-810-1.jpg", "assets/images/ce/sh/sh-810-2.jpg", "assets/images/ce/sh/sh-810-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2260, unit: "per person", range: "¥2260 / person" },
@@ -15720,7 +15720,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-816", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour",
-    images: [],
+    images: ["assets/images/ce/sh/sh-816-1.jpg", "assets/images/ce/sh/sh-816-2.jpg", "assets/images/ce/sh/sh-816-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2400, unit: "per person", range: "¥2400 / person" },
@@ -16479,7 +16479,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-879", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour",
-    images: [],
+    images: ["assets/images/ce/sh/sh-879-1.jpg", "assets/images/ce/sh/sh-879-2.jpg", "assets/images/ce/sh/sh-879-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4060, unit: "per person", range: "¥4060 / person" },
@@ -16491,7 +16491,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-880", subcat: "tour", name: "Shanghai 3-Day Small-Group Tour",
-    images: [],
+    images: ["assets/images/ce/sh/sh-880-1.jpg", "assets/images/ce/sh/sh-880-2.jpg", "assets/images/ce/sh/sh-880-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2110, unit: "per person", range: "¥2110 / person" },
@@ -16576,7 +16576,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-887", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour",
-    images: [],
+    images: ["assets/images/ce/sh/sh-887-1.jpg", "assets/images/ce/sh/sh-887-2.jpg", "assets/images/ce/sh/sh-887-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 3, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3470, unit: "per person", range: "¥3470 / person" },
@@ -16684,7 +16684,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-896", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour",
-    images: [],
+    images: ["assets/images/ce/sh/sh-896-1.jpg", "assets/images/ce/sh/sh-896-2.jpg", "assets/images/ce/sh/sh-896-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4330, unit: "per person", range: "¥4330 / person" },
@@ -17732,7 +17732,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-983", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour",
-    images: [],
+    images: ["assets/images/ce/sh/sh-983-1.jpg", "assets/images/ce/sh/sh-983-2.jpg", "assets/images/ce/sh/sh-983-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4400, unit: "per person", range: "¥4400 / person" },
@@ -17841,7 +17841,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-992", subcat: "tour", name: "Shanghai 4-Day Small-Group Tour",
-    images: [],
+    images: ["assets/images/ce/sh/sh-992-1.jpg", "assets/images/ce/sh/sh-992-2.jpg", "assets/images/ce/sh/sh-992-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2430, unit: "per person", range: "¥2430 / person" },
