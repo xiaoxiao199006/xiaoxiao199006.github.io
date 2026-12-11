@@ -57428,6 +57428,18 @@ window.PRODUCTS = [
     note: "平台 Klook；供应商 The Tour Guy；New Activity、2 条评论、50% 好评率（样本极少，出行前再核口碑）；约2.5小时快节奏；英文；小团1-6人；24小时前免费取消；迟到5分钟及以上不退不改。集合 Place du Carrousel 卢浮宫玻璃金字塔附近（详细门址以供应商确认为准，待核）。不含交通、餐食、住宿、额外费用、酒店接送。无年龄限制；0-17岁需付费成人陪同；不可轮椅/婴儿车；步行与台阶较多；需有效证件或护照；大包留住处；馆内禁烟禁酒。平台档位 US$153.49/人起。",
     guide: { location: "卢浮宫玻璃金字塔（Place du Carrousel）附近集合，详细门址以供应商确认为准。", audience: "艺术爱好者与首次到访游客；步行量大、有台阶，长者与行动不便者请咨询时说明。", arrival: "管家对接当地向导与入场衔接，档期以平台确认为准。" },
     related: ["FR-11", "IT-23", "IT-22"], standalone: false
+  },
+  {
+    id: "GB-079", name: "牛津出发布莱尼姆宫与伍德斯托克半日游（丘吉尔出生地·UNESCO·奔驰小巴·≤16人）",
+    city: "牛津", region: "英国 · 牛津", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "约5小时", slot: "morning" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "从牛津市中心出发，乘奔驰 16 座空调小巴前往牛津郡伍德斯托克小镇，参观联合国教科文组织世界遗产、温斯顿·丘吉尔出生地布莱尼姆宫（英国最大非王室宫殿），外观导览后留自由时间自行参观宫殿与园林；约 5 小时，午后返回牛津，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "空调奔驰小巴往返接送", "车上向导讲解"],
+    excluded: ["布莱尼姆宫门票（£31.00/人，现场支付）", "餐食", "个人消费", "小费"],
+    note: "平台 Viator；供应商 Footprints Tours Limited；4.5/5、4 条评论（样本较少，出行前再核口碑）；约5小时；英语；小团上限16人；24小时前免费取消。集合 15-16 Broad St, Oxford OX1 3AS（牛津旅游信息中心内）；终点返回集合点。行程：Woodstock 40min（免费）→ Blenheim Palace 2h45min（门票不含）。不含宫殿门票/餐食/个人消费/小费。不可轮椅；婴儿车可推；近公共交通；中等体能。平台档位 $113.39/人起，宫殿门票 £31.00/人现场付。",
+    guide: { location: "15-16 Broad St, Oxford OX1 3AS（牛津旅游信息中心内）集合，行程结束返回此处。", audience: "历史爱好者与家庭游客；步行与参观量适中，长者请咨询时说明。", arrival: "管家对接当地司机与行程衔接，档期以平台确认为准。" },
+    related: ["GB-078", "GB-074", "GB-075"], standalone: false
   }
 ];
 
