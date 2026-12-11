@@ -57524,6 +57524,18 @@ window.PRODUCTS = [
     note: "平台 Viator；供应商 National Museum of Science and Technology Leonardo da Vinci（博物馆自营）；4.3/5、118 条评论；约1-3小时；英语及另外8种；24小时前免费全额退。集合/兑换点 Via San Vittore 21, 20123 Milan。开放周二至周五 10:00-15:30，周六周日 10:00-17:00（档期 02/01/2026-18/10/2027）。含入场门票与文字导览；不含人工讲解、餐食、个人消费。轮椅可达、婴儿车可达、服务犬允许、近公共交通。平台档位 from $15.10/人起；展品以现场为准。",
     guide: { location: "Via San Vittore 21, 20123 Milan 博物馆主入口兑换入场，详细以供应商确认为准。", audience: "科学与工程爱好者、家庭与年长儿童；馆内步行量大，建议留足 2.5-3 小时。", arrival: "管家对接自助门票与入场衔接，开放时间以平台确认为准。" },
     related: ["IT-24", "IT-17", "IT-18"], standalone: false
+  },
+  {
+    id: "DE-13", name: "慕尼黑王宫 Residenz 与珍宝馆私人导览（巴伐利亚王室宅邸·宫廷艺术·持证历史学家向导·私人团·约2.5小时）",
+    city: "慕尼黑", region: "德国 · 慕尼黑", country: "德国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "约2.5小时", slot: "morning" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "由持证历史学家向导带领，以私人团形式参观慕尼黑王宫 Residenz 与珍宝馆（Schatzkammer），了解巴伐利亚王室宅邸格局、宫廷艺术与王室珍藏；约 2.5 小时，英语，仅本团参与，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "王宫 Residenz 入场门票", "珍宝馆（Schatzkammer）入场门票", "私人历史学家向导讲解"],
+    excluded: ["餐食", "个人消费", "往返交通", "小费"],
+    note: "平台 Viator；供应商 Tom's Tours；5.0/5、5 条评论（样本极少，出行前再核口碑）；约2.5小时；英语；私人团仅本团参与；24小时前全额免费取消；48h 内确认视档期。集合 Max-Joseph-Platz 3, 80539 München 宫殿正门，向导举名牌；返回集合点；场次 10:00。含王宫与珍宝馆入场、私人向导讲解；不含餐食、个人消费、往返交通、小费。轮椅可达、婴儿车可达、服务犬允许、近公共交通。平台档位 from $156.21/人起（私人团价格随人数与档位浮动）。",
+    guide: { location: "Max-Joseph-Platz 3, 80539 München 王宫正门集合，向导举名牌等候，详细以供应商确认为准。", audience: "历史与王室建筑艺术爱好者；私人团节奏可按需调整，长者友好。", arrival: "管家对接私人向导与入场衔接，档期与人数以平台确认为准。" },
+    related: ["DE-06", "DE-09", "DE-11"], standalone: false
   }
 ];
 
