@@ -57800,6 +57800,18 @@ window.PRODUCTS = [
     note: "平台 Viator；product 7812P1；4.8/5、5413 条评价（5星4890/4星249/3星128/2星68/1星78），95% 推荐；约2–3.5小时；英语；手机票；24h 前免费全额取消。路线覆盖蒙马特、拉丁区、西岱岛；10+ 品鉴含新鲜面包、可颂、马卡龙、季节糕点、可丽饼/咸饼、手工奶酪、熟食、招牌秘制菜与红白葡萄酒配餐。轮椅不可达；婴儿须坐腿上；最多12人；不可带宠物；素食可接待，纯素/麸质/乳制品/奶酪过敏不可接待。供应商 Secret Food Tours。集合点页面未列，待核；行程与菜单视门店档期、天气等调整。",
     guide: { location: "集合点待核（页面未列）；步行覆盖蒙马特、拉丁区与西岱岛街区。", audience: "对法式饮食文化感兴趣的游客；素食可接待，纯素/乳制品/奶酪过敏者不可参加。", arrival: "管家对接集合与导览衔接，开放时段以平台确认为准。" },
     related: ["FR-10", "FR-02", "FR-14"], standalone: false
+  },
+  {
+    id: "DE-16", name: "慕尼黑 Big Bus 随上随下巴士（敞篷·绿线市中心/橙线宁芬堡·奥林匹克公园·9语言解说·24/48小时票档·多站点上下）",
+    city: "慕尼黑", region: "德国 · 慕尼黑", country: "德国", continent: "欧洲", cat: "car",
+    tags: { stars: 5, age: "all", dur: "24/48小时随上随下", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "敞篷双层巴士随上随下游览慕尼黑，绿线串联市中心地标，橙线通达宁芬堡宫、奥林匹克公园与 Schwabing；车上提供 9 种语言预录解说，可在任意站点上下、按自身节奏游览，票档分 24 小时与 48 小时，档期与报价以咨询为准。",
+    included: ["行程对接协助", "随上随下巴士车票", "9 种语言预录解说", "绿线市中心线路（橙线视套餐档位）"],
+    excluded: ["景点门票", "酒店接送", "个人消费", "保险"],
+    note: "平台 Klook；activity 214488；5.0/5、3 条评价（样本极少，出行前再核口碑）；100+ 预订；24h 前免费取消；即时确认。两条线路：绿线（市中心）、橙线（宁芬堡宫、奥林匹克公园、Schwabing）；途经玛利亚广场、Stachus、宁芬堡宫、奥林匹克公园等地标。含 24h 随上随下票、9 种语言预录解说（英/中/西/俄/葡/日/德/法/意）；橙线视套餐档位。不含景点门票、酒店接送。兑换：Stop 1 Karlsplatz/Stachus, Karlsplatz 21, 80335 Munich；官方起点 Sonnenstrasse 3, 80331 Munich；可在任意站点上车。轮椅可达；醉酒者可能被拒入且不退。票档分 24h discover/essential、48h explore。供应商待核。",
+    guide: { location: "Stop 1 Karlsplatz/Stachus 或 Sonnenstrasse 3 起点上车，可在绿线/橙线各站点随上随下。", audience: "城市观光散客与家庭，按自身节奏游览。", arrival: "管家对接车票与乘车衔接，有效时段以平台票档为准。" },
+    related: ["DE-08", "DE-05", "DE-10"], standalone: false
   }
 ];
 
