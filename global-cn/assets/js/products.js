@@ -58532,6 +58532,18 @@ window.PRODUCTS = [
     note: "Klook 121972；详情未展示本产品评分与评论（评价区为空，保守兜底 4 星）；英文/法语拼团导览；自行前往指定地点集合；活动时长 2 小时 30 分钟；行程 12:30 结束；行程萨雷亚广场市集（Cours Saleya）花市、马塞纳广场（Place Masséna）、盎格鲁大道（Promenade des Anglais），含橄榄油等当地特产品尝；取消政策、供应商、团规模、含/不含门票、具体集合点、无障碍、价格、年龄限制待核，出行前再核；平台档位价格仅留台账，产品库走历史参考价。",
     guide: { location: "指定地点集合，具体以平台通知为准。", audience: "蔚蓝海岸老城、市集文化与地中海美食爱好者；老城平缓步行。", arrival: "早晨行程，12:30 结束，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "CH-04", name: "日内瓦老城私人步行（巴斯蒂永公园·宗教改革墙·布尔格德富尔广场·圣彼得大教堂·市政厅·私人团）",
+    city: "日内瓦", region: "瑞士 · 日内瓦", country: "瑞士", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "2小时", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "由英文向导带领私人小团（1-4 人）步行瑞士日内瓦老城，从 Place de Neuve 经巴斯蒂永公园宗教改革墙、Bourg-de-Four 广场、圣彼得大教堂至市政厅，了解城市宗教改革与历史脉络，全程约 2 小时。",
+    included: ["行程对接协助", "英文向导讲解"],
+    excluded: ["交通", "餐饮饮品", "个人开销", "小费"],
+    note: "Klook 114276；详情未展示本产品评分与评论（评价区为空，保守兜底 4 星）；英文私人团 1-4 人；2 小时；集合点 Pl. de Neuve，可选 10:00/12:00/14:00/16:00/18:00，提前 15 分钟到；终点 Hotel de Ville；活动开始前 24 小时可免费取消；即时确认；含英文向导；不含交通、餐饮、个人开销、小费；可轮椅；0-5 岁免费，6 岁起同成人价；行程 Place de Neuve、巴斯蒂永公园（宗教改革墙）、Bourg-de-Four 广场、圣彼得大教堂、Hotel de Ville；供应商未展示待核；平台 AUD 676.09/组（1-4 人），仅留台账，产品库走历史参考价。",
+    guide: { location: "Pl. de Neuve 集合，具体以平台通知为准。", audience: "瑞士老城、宗教改革历史与城市建筑爱好者；私人小团节奏从容，老城平缓步行。", arrival: "多时段可选，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
