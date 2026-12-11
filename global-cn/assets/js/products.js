@@ -58364,6 +58364,18 @@ window.PRODUCTS = [
     note: "平台 Viator 471149P4；4.7/5，83 条评论，94% 推荐，Excellence 徽章；2 小时 30 分；电子凭证；英文；小团每团至多 20 人；提前 24 小时免费取消全额退款；平均提前 40 天预订；供应商 Quality Guides；集合点 Markt 7, 8000 Brugge（贝尔福钟楼前，黑橙伞 Q），终点回集合点；行程贝尔福钟楼、Burg Square、Gruuthusemuseum、Sint-Janshospitaal、Walplein、De Halve Maan 啤酒厂、Boniface Bridge、Groeningemuseum、Rozenhoedkaai 玫瑰码头、Huidenvettersplein、Vismarkt，DE Reien 运河游船约 35 分钟；含 60+ 推荐清单 QR、税费、运河游船预留免排队、小吃（巧克力/华夫品鉴）；不含额外餐饮饮品、个人消费、船长小费（允许非必需）；下午 2:00 PM 时段。平台档位参考 €38.00/人，具体以详询为准。",
     guide: { location: "布鲁日 Markt 7 贝尔福钟楼前集合，具体以平台通知为准。", audience: "古城建筑与运河风光爱好者；徒步为主，中等强度。", arrival: "管家对接下午游览时段，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "ES-03", name: "塞维利亚王宫与大教堂半日导览（西班牙广场·皇家阿尔卡萨·大教堂·吉拉达塔·中英向导小团）",
+    city: "塞维利亚", region: "西班牙 · 塞维利亚", country: "西班牙", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "约3.5小时", slot: "morning" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "由中英向导带领小团从西班牙广场出发，依次参观塞维利亚皇家阿尔卡萨、塞维利亚大教堂（宽恕之门与橘子庭院、哥伦布墓），并登吉拉达塔观景台俯瞰城市，全程约三个半钟头。",
+    included: ["行程对接协助", "现场向导（中/英/日/韩语）", "各景点入场门票（含吉拉达塔）"],
+    excluded: ["交通", "餐饮饮品", "住宿", "个人消费"],
+    note: "平台 Klook 200146；本产品页面未展示本产品评分与评论数（出行前再核口碑），供应商 Touring Pandas 运营商总评价 644 条、好评率 89%（非本产品评价）；小团 1-12 人；11:00 / 13:00 时段；现场向导中文/英文（另可日/韩语）；提前 48 小时全额退改；集合点西班牙广场喷泉；行程 Plaza de España 20min 免费入场、皇家阿尔卡萨 1h30min 含票、塞维利亚大教堂 1h30min 含票（宽恕之门与橘子庭院、哥伦布墓）、吉拉达塔观景台 15min 含票自助；含现场向导与各景点入场、吉拉达塔门票；不含交通、餐点、住宿、个人消费；不适合婴儿车与轮椅；吉拉达塔 35 道连续坡道，不适合轮椅/行动不便者；约步行 3.5km；教堂内需遮肩膝，禁拖鞋短裤背心；建议带有效证件；电子凭证。平台档位参考 ¥957，具体以详询为准。",
+    guide: { location: "塞维利亚西班牙广场喷泉前集合，具体以平台通知为准。", audience: "历史建筑与皇家宫殿爱好者；徒步为主，含阶梯攀爬。", arrival: "管家对接上午至午后游览时段，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
