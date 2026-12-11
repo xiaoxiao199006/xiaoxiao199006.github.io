@@ -1547,6 +1547,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-34",
+    images: ["assets/images/ce/bj/bj-34-1.jpg", "assets/images/ce/bj/bj-34-2.jpg", "assets/images/ce/bj/bj-34-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Ulan Butong Grassland & Mulan Weichang & Bashang Grassland",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -1762,6 +1763,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-51",
+    images: ["assets/images/ce/bj/bj-51-1.jpg", "assets/images/ce/bj/bj-51-2.jpg", "assets/images/ce/bj/bj-51-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Ulan Butong Grassland & Zhangjiakou & Chongli",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -1812,6 +1814,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-55",
+    images: ["assets/images/ce/bj/bj-55-1.jpg", "assets/images/ce/bj/bj-55-2.jpg", "assets/images/ce/bj/bj-55-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Saihanba Forest Park & Ulan Butong Grassland & Mulan Weichang",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -1824,6 +1827,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-56",
+    images: ["assets/images/ce/bj/bj-56-1.jpg", "assets/images/ce/bj/bj-56-2.jpg", "assets/images/ce/bj/bj-56-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Ulan Butong Grassland & Mulan Weichang & Bashang Grassland",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -1911,6 +1915,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-63",
+    images: ["assets/images/ce/bj/bj-63-1.jpg", "assets/images/ce/bj/bj-63-2.jpg", "assets/images/ce/bj/bj-63-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Chongli & Bashang Grassland & Chengde",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -1987,6 +1992,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-69",
+    images: ["assets/images/ce/bj/bj-69-1.jpg", "assets/images/ce/bj/bj-69-2.jpg", "assets/images/ce/bj/bj-69-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Zhangjiakou & Chongli & Bashang Grassland",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -2669,6 +2675,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-82",
+    images: ["assets/images/ce/bj/bj-82-1.jpg", "assets/images/ce/bj/bj-82-2.jpg", "assets/images/ce/bj/bj-82-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Saihanba Forest Park & Ulan Butong Grassland & Mulan Weichang",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -2902,6 +2909,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-101",
+    images: ["assets/images/ce/bj/bj-101-1.jpg", "assets/images/ce/bj/bj-101-2.jpg", "assets/images/ce/bj/bj-101-3.jpg"],
     subcat: "tour", name: "Beijing 4-Day Small-Group Tour · Saihanba Forest Park & Ulan Butong Grassland & Mulan Weichang",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -2914,6 +2922,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-102",
+    images: ["assets/images/ce/bj/bj-102-1.jpg", "assets/images/ce/bj/bj-102-2.jpg", "assets/images/ce/bj/bj-102-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Ulan Butong Grassland & Bashang Grassland & Chengde",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -2978,6 +2987,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-107",
+    images: ["assets/images/ce/bj/bj-107-1.jpg", "assets/images/ce/bj/bj-107-2.jpg", "assets/images/ce/bj/bj-107-3.jpg"],
     subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Saihanba Forest Park & Ulan Butong Grassland & Mulan Weichang",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -2990,6 +3000,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-108",
+    images: ["assets/images/ce/bj/bj-108-1.jpg", "assets/images/ce/bj/bj-108-2.jpg", "assets/images/ce/bj/bj-108-3.jpg"],
     subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Ulan Butong Grassland & Chengde Mountain Resort & Mulan Weichang",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -3707,7 +3718,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-133", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Ulan Butong Grassland & Mulan Weichang & Saihanba Forest Park & Bashang Grassland",
-    images: [],
+    images: ["assets/images/ce/bj/bj-133-1.jpg", "assets/images/ce/bj/bj-133-2.jpg", "assets/images/ce/bj/bj-133-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5250, unit: "per person", range: "¥5250 / person" },
@@ -3731,7 +3742,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-135", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Qinhuangdao & Beidaihe & Ulan Butong Grassland & Mulan Weichang",
-    images: [],
+    images: ["assets/images/ce/bj/bj-135-1.jpg", "assets/images/ce/bj/bj-135-2.jpg", "assets/images/ce/bj/bj-135-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5970, unit: "per person", range: "¥5970 / person" },
@@ -3755,7 +3766,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-137", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Ulan Butong Grassland & Mulan Weichang & Saihanba Forest Park & Bashang Grassland",
-    images: [],
+    images: ["assets/images/ce/bj/bj-137-1.jpg", "assets/images/ce/bj/bj-137-2.jpg", "assets/images/ce/bj/bj-137-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4360, unit: "per person", range: "¥4360 / person" },
@@ -3779,7 +3790,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-139", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Chengde & Bashang Grassland & Mulan Weichang & Ulan Butong Grassland",
-    images: [],
+    images: ["assets/images/ce/bj/bj-139-1.jpg", "assets/images/ce/bj/bj-139-2.jpg", "assets/images/ce/bj/bj-139-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5500, unit: "per person", range: "¥5500 / person" },
@@ -3791,7 +3802,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-140", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Ulan Butong Grassland & Mulan Weichang & Bashang Grassland & Saihanba Forest Park",
-    images: [],
+    images: ["assets/images/ce/bj/bj-140-1.jpg", "assets/images/ce/bj/bj-140-2.jpg", "assets/images/ce/bj/bj-140-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3450, unit: "per person", range: "¥3450 / person" },
@@ -3851,7 +3862,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-145", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Beidaihe & Chengde Mountain Resort & Ulan Butong Grassland & Mulan Weichang",
-    images: [],
+    images: ["assets/images/ce/bj/bj-145-1.jpg", "assets/images/ce/bj/bj-145-2.jpg", "assets/images/ce/bj/bj-145-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6120, unit: "per person", range: "¥6120 / person" },
@@ -3863,7 +3874,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-146", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Qinhuangdao & Beidaihe & Chengde & Ulan Butong Grassland",
-    images: [],
+    images: ["assets/images/ce/bj/bj-146-1.jpg", "assets/images/ce/bj/bj-146-2.jpg", "assets/images/ce/bj/bj-146-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5050, unit: "per person", range: "¥5050 / person" },
@@ -3875,7 +3886,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-147", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Zhangjiakou & Chengde & Saihanba Forest Park & Ulan Butong Grassland",
-    images: [],
+    images: ["assets/images/ce/bj/bj-147-1.jpg", "assets/images/ce/bj/bj-147-2.jpg", "assets/images/ce/bj/bj-147-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3960, unit: "per person", range: "¥3960 / person" },
@@ -3899,7 +3910,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-149", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Beidaihe & Chengde & Bashang Grassland & Ulan Butong Grassland",
-    images: [],
+    images: ["assets/images/ce/bj/bj-149-1.jpg", "assets/images/ce/bj/bj-149-2.jpg", "assets/images/ce/bj/bj-149-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 7840, unit: "per person", range: "¥7840 / person" },
@@ -3911,7 +3922,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-150", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Chengde & Bashang Grassland & Ulan Butong Grassland",
-    images: [],
+    images: ["assets/images/ce/bj/bj-150-1.jpg", "assets/images/ce/bj/bj-150-2.jpg", "assets/images/ce/bj/bj-150-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4390, unit: "per person", range: "¥4390 / person" },
@@ -3923,7 +3934,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-151", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Beidaihe & Chengde & Bashang Grassland",
-    images: [],
+    images: ["assets/images/ce/bj/bj-151-1.jpg", "assets/images/ce/bj/bj-151-2.jpg", "assets/images/ce/bj/bj-151-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 7020, unit: "per person", range: "¥7020 / person" },
@@ -3935,7 +3946,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-152", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Zhangjiakou & Chengde & Saihanba Forest Park & Ulan Butong Grassland",
-    images: [],
+    images: ["assets/images/ce/bj/bj-152-1.jpg", "assets/images/ce/bj/bj-152-2.jpg", "assets/images/ce/bj/bj-152-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5300, unit: "per person", range: "¥5300 / person" },
@@ -4295,7 +4306,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-182", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Chengde & Bashang Grassland & Ulan Butong Grassland",
-    images: [],
+    images: ["assets/images/ce/bj/bj-182-1.jpg", "assets/images/ce/bj/bj-182-2.jpg", "assets/images/ce/bj/bj-182-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3630, unit: "per person", range: "¥3630 / person" },
@@ -4451,7 +4462,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-195", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Chengde & Mulan Weichang & Ulan Butong Grassland",
-    images: [],
+    images: ["assets/images/ce/bj/bj-195-1.jpg", "assets/images/ce/bj/bj-195-2.jpg", "assets/images/ce/bj/bj-195-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4720, unit: "per person", range: "¥4720 / person" },
@@ -4607,7 +4618,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-208", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Chengde & Bashang Grassland & Ulan Butong Grassland · Route 208",
-    images: [],
+    images: ["assets/images/ce/bj/bj-208-1.jpg", "assets/images/ce/bj/bj-208-2.jpg", "assets/images/ce/bj/bj-208-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3600, unit: "per person", range: "¥3600 / person" },
@@ -4655,7 +4666,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-212", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Chengde & Mulan Weichang & Ulan Butong Grassland & Bashang Grassland",
-    images: [],
+    images: ["assets/images/ce/bj/bj-212-1.jpg", "assets/images/ce/bj/bj-212-2.jpg", "assets/images/ce/bj/bj-212-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3990, unit: "per person", range: "¥3990 / person" },
@@ -4727,7 +4738,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-218", subcat: "tour", name: "Beijing 4-Day Small-Group Tour · Mulan Weichang & Ulan Butong Grassland & Saihanba Forest Park",
-    images: [],
+    images: ["assets/images/ce/bj/bj-218-1.jpg", "assets/images/ce/bj/bj-218-2.jpg", "assets/images/ce/bj/bj-218-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3720, unit: "per person", range: "¥3720 / person" },
@@ -4763,7 +4774,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-221", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Ulan Butong Grassland & Mulan Weichang & Saihanba Forest Park & Chengde",
-    images: [],
+    images: ["assets/images/ce/bj/bj-221-1.jpg", "assets/images/ce/bj/bj-221-2.jpg", "assets/images/ce/bj/bj-221-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5090, unit: "per person", range: "¥5090 / person" },
@@ -4811,7 +4822,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-225", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Ulan Butong Grassland & Mulan Weichang & Saihanba Forest Park & Chengde",
-    images: [],
+    images: ["assets/images/ce/bj/bj-225-1.jpg", "assets/images/ce/bj/bj-225-2.jpg", "assets/images/ce/bj/bj-225-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5840, unit: "per person", range: "¥5840 / person" },
@@ -4967,7 +4978,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-238", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Zhangjiakou & Chongli & Bashang Grassland & Ulan Butong Grassland",
-    images: [],
+    images: ["assets/images/ce/bj/bj-238-1.jpg", "assets/images/ce/bj/bj-238-2.jpg", "assets/images/ce/bj/bj-238-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 6070, unit: "per person", range: "¥6070 / person" },
@@ -5615,7 +5626,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-292", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Zhangjiakou & Chongli & Chengde & Bashang Grassland",
-    images: [],
+    images: ["assets/images/ce/bj/bj-292-1.jpg", "assets/images/ce/bj/bj-292-2.jpg", "assets/images/ce/bj/bj-292-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 6950, unit: "per person", range: "¥6950 / person" },
@@ -5651,7 +5662,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-295", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Chengde & Bashang Grassland & Ulan Butong Grassland & Mulan Weichang",
-    images: [],
+    images: ["assets/images/ce/bj/bj-295-1.jpg", "assets/images/ce/bj/bj-295-2.jpg", "assets/images/ce/bj/bj-295-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2360, unit: "per person", range: "¥2360 / person" },
@@ -5663,7 +5674,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-296", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Bashang Grassland & Ulan Butong Grassland & Mulan Weichang & Chengde",
-    images: [],
+    images: ["assets/images/ce/bj/bj-296-1.jpg", "assets/images/ce/bj/bj-296-2.jpg", "assets/images/ce/bj/bj-296-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3780, unit: "per person", range: "¥3780 / person" },
@@ -5687,7 +5698,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-298", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Chengde & Ulan Butong Grassland",
-    images: [],
+    images: ["assets/images/ce/bj/bj-298-1.jpg", "assets/images/ce/bj/bj-298-2.jpg", "assets/images/ce/bj/bj-298-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6610, unit: "per person", range: "¥6610 / person" },
@@ -5699,7 +5710,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-299", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Zhangjiakou & Bashang Grassland & Ulan Butong Grassland & Chengde",
-    images: [],
+    images: ["assets/images/ce/bj/bj-299-1.jpg", "assets/images/ce/bj/bj-299-2.jpg", "assets/images/ce/bj/bj-299-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2650, unit: "per person", range: "¥2650 / person" },
@@ -5723,7 +5734,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-301", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Zhangjiakou & Chongli & Bashang Grassland & Ulan Butong Grassland",
-    images: [],
+    images: ["assets/images/ce/bj/bj-301-1.jpg", "assets/images/ce/bj/bj-301-2.jpg", "assets/images/ce/bj/bj-301-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3450, unit: "per person", range: "¥3450 / person" },
@@ -5735,7 +5746,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-302", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Chengde & Ulan Butong Grassland & Chongli",
-    images: [],
+    images: ["assets/images/ce/bj/bj-302-1.jpg", "assets/images/ce/bj/bj-302-2.jpg", "assets/images/ce/bj/bj-302-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 8010, unit: "per person", range: "¥8010 / person" },
@@ -5747,7 +5758,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-303", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Zhangjiakou & Chengde & Bashang Grassland & Ulan Butong Grassland",
-    images: [],
+    images: ["assets/images/ce/bj/bj-303-1.jpg", "assets/images/ce/bj/bj-303-2.jpg", "assets/images/ce/bj/bj-303-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3510, unit: "per person", range: "¥3510 / person" },
@@ -14569,7 +14580,7 @@ window.PRODUCTS = [
 ,
   {
     id: "BJ-335", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Ulan Butong Grassland & Mulan Weichang & Saihanba Forest Park & Bashang Grassland",
-    images: [],
+    images: ["assets/images/ce/bj/bj-335-1.jpg", "assets/images/ce/bj/bj-335-2.jpg", "assets/images/ce/bj/bj-335-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4560, unit: "per person", range: "¥4560 / person" },
@@ -14593,7 +14604,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-337", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Qinhuangdao & Beidaihe & Ulan Butong Grassland & Mulan Weichang",
-    images: [],
+    images: ["assets/images/ce/bj/bj-337-1.jpg", "assets/images/ce/bj/bj-337-2.jpg", "assets/images/ce/bj/bj-337-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6210, unit: "per person", range: "¥6210 / person" },
@@ -14689,7 +14700,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-345", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Zhangjiakou & Chengde & Saihanba Forest Park & Ulan Butong Grassland",
-    images: [],
+    images: ["assets/images/ce/bj/bj-345-1.jpg", "assets/images/ce/bj/bj-345-2.jpg", "assets/images/ce/bj/bj-345-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5210, unit: "per person", range: "¥5210 / person" },
@@ -14870,7 +14881,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-360", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Chengde & Bashang Grassland & Ulan Butong Grassland",
-    images: [],
+    images: ["assets/images/ce/bj/bj-360-1.jpg", "assets/images/ce/bj/bj-360-2.jpg", "assets/images/ce/bj/bj-360-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4960, unit: "per person", range: "¥4960 / person" },
@@ -15159,7 +15170,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-384", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Ulan Butong Grassland & Mulan Weichang & Saihanba Forest Park & Chengde",
-    images: [],
+    images: ["assets/images/ce/bj/bj-384-1.jpg", "assets/images/ce/bj/bj-384-2.jpg", "assets/images/ce/bj/bj-384-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 7960, unit: "per person", range: "¥7960 / person" },
@@ -15448,7 +15459,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-408", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Chengde & Bashang Grassland & Ulan Butong Grassland & Mulan Weichang",
-    images: [],
+    images: ["assets/images/ce/bj/bj-408-1.jpg", "assets/images/ce/bj/bj-408-2.jpg", "assets/images/ce/bj/bj-408-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2890, unit: "per person", range: "¥2890 / person" },
@@ -15472,7 +15483,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-410", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Zhangjiakou & Bashang Grassland & Ulan Butong Grassland & Chengde",
-    images: [],
+    images: ["assets/images/ce/bj/bj-410-1.jpg", "assets/images/ce/bj/bj-410-2.jpg", "assets/images/ce/bj/bj-410-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3200, unit: "per person", range: "¥3200 / person" },
@@ -15496,7 +15507,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-412", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Zhangjiakou & Chongli & Bashang Grassland & Ulan Butong Grassland",
-    images: [],
+    images: ["assets/images/ce/bj/bj-412-1.jpg", "assets/images/ce/bj/bj-412-2.jpg", "assets/images/ce/bj/bj-412-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3610, unit: "per person", range: "¥3610 / person" },
@@ -15508,7 +15519,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-413", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Zhangjiakou & Chengde & Bashang Grassland & Ulan Butong Grassland",
-    images: [],
+    images: ["assets/images/ce/bj/bj-413-1.jpg", "assets/images/ce/bj/bj-413-2.jpg", "assets/images/ce/bj/bj-413-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3870, unit: "per person", range: "¥3870 / person" },
@@ -15520,7 +15531,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-414", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Ulan Butong Grassland & Mulan Weichang & Saihanba Forest Park & Chengde",
-    images: [],
+    images: ["assets/images/ce/bj/bj-414-1.jpg", "assets/images/ce/bj/bj-414-2.jpg", "assets/images/ce/bj/bj-414-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5960, unit: "per person", range: "¥5960 / person" },
@@ -15545,7 +15556,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-416", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Chengde & Bashang Grassland & Ulan Butong Grassland",
-    images: [],
+    images: ["assets/images/ce/bj/bj-416-1.jpg", "assets/images/ce/bj/bj-416-2.jpg", "assets/images/ce/bj/bj-416-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5080, unit: "per person", range: "¥5080 / person" },
