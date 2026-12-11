@@ -58052,6 +58052,18 @@ window.PRODUCTS = [
     note: "平台 Klook 129554；4.3/5，3 条评论，50+ 预订（评论样本极少，口碑待核，出行前再核）；建议时长 1-2 小时；地址 Untere Weißgerberstraße 13, 1030 Wien, Austria。馆藏为世界最大规模 Hundertwasser 自然风格作品收藏，含画作、摄影、版画等常设展与生态主题临时展；博物馆为奥地利首个获生态标签的环保博物馆。含博物馆入场；门票明细、集合方式、取消政策、运营商页面未完整列明，待核。不含导览讲解、个人消费。",
     guide: { location: "Untere Weißgerberstraße 13, 1030 Wien, Austria，具体场次以平台通知为准。", audience: "艺术爱好者与家庭；室内参观，步行量适中。", arrival: "管家对接入场时段，开放时间以供应商通知为准。" },
     related: ["AT-04", "AT-06", "AT-16"], standalone: false
+  },
+  {
+    id: "IT-36", name: "米兰安布罗西亚纳美术馆（Pinacoteca Ambrosiana）+ 圣墓地宫（Cripta San Sepolcro）门票（卡拉瓦乔《水果篮》·拉斐尔《雅典学院》草图·达芬奇《音乐家肖像》·大西洋古抄本·中世纪地下教堂）",
+    city: "米兰", region: "意大利 · 米兰", country: "意大利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "约1-2小时", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "参观安布罗西亚纳美术馆与圣墓地宫，欣赏卡拉瓦乔、拉斐尔、布勒哲尔、达芬奇等大师藏品，在 17 世纪历史阅览室看到大西洋古抄本相关展品，再探访中世纪地下教堂 Cripta San Sepolcro。建议游览 1–2 小时，适合艺术爱好者与家庭，档期与门票以咨询为准。",
+    included: ["行程对接协助", "安布罗西亚纳美术馆入场", "圣墓地宫（Cripta San Sepolcro）入场"],
+    excluded: ["导览讲解", "个人额外消费"],
+    note: "平台 Klook 127635；5.0/5，5 条评论，100+ 预订（评论样本极少，口碑待核，出行前再核）；地址 Piazza Pio XI, 2, 20123 Milano MI, Italia。馆藏含卡拉瓦乔《水果篮》、拉斐尔《雅典学院》草图、布勒哲尔花卉、达芬奇《音乐家肖像》，17 世纪历史阅览室展出大西洋古抄本；另含圣墓地宫 Cripta San Sepolcro，中世纪地下教堂，铺古罗马 Mediolanum 广场石地板。含美术馆与地宫入场；游览时长、集合方式、取消政策、运营商页面未完整列明，待核。不含导览讲解、个人额外消费。",
+    guide: { location: "Piazza Pio XI, 2, 20123 Milano MI, Italia，具体场次以平台通知为准。", audience: "艺术爱好者与家庭；室内参观，步行量适中。", arrival: "管家对接入场时段，开放时间以供应商通知为准。" },
+    related: ["IT-17", "IT-24", "IT-25"], standalone: false
   }
 ];
 
