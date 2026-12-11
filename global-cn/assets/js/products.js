@@ -58352,6 +58352,18 @@ window.PRODUCTS = [
     note: "平台 Klook 164989；本产品页面未展示本产品评分与评论数（出行前再核口碑），供应商 Tiqets International B.V. 运营商总评价 14916 条、好评率 89%（非本产品评价）；2 小时；09:15 / 11:10 时段；拼团；现场向导英文（另可意/西/德/法语）；集合点 Venice Tours Srl，Calle S. Gallo, 1093/b, 30124 Venezia VE（近圣马可广场）；提前 48 小时可退改；行程圣马可广场、博沃洛府螺旋楼梯 Scala Contarini del Bovolo、Campo Manin、Calle degli Orbi、凤凰歌剧院 Teatro La Fenice，景点免费入场；不含其他个人消费、小费、餐饮饮品；不适合婴儿车与轮椅；含大量步行与阶梯攀爬，建议穿舒适鞋；电子凭证。平台档位参考 ¥209，具体以详询为准。",
     guide: { location: "威尼斯近圣马可广场 Calle S. Gallo, 1093/b 集合，具体以平台通知为准。", audience: "城市建筑与历史爱好者；徒步为主，含阶梯攀爬。", arrival: "管家对接上午游览时段，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "BE-02", name: "布鲁日徒步+运河游船+巧克力品鉴（贝尔福钟楼·Burg广场·Groeningemuseum·玫瑰码头·英文小团）",
+    city: "布鲁日", region: "比利时 · 布鲁日", country: "比利时", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "2小时30分", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "由英文向导带领小团步行穿越布鲁日古城，途经贝尔福钟楼、Burg 广场、Groeningemuseum 与玫瑰码头，随后乘坐运河游船穿行水城，并安排巧克力与华夫品鉴，约两小时半。",
+    included: ["行程对接协助", "本地英文向导", "运河游船预留免排队", "小吃（巧克力/华夫品鉴）", "税费"],
+    excluded: ["额外餐饮饮品", "个人消费", "船长小费"],
+    note: "平台 Viator 471149P4；4.7/5，83 条评论，94% 推荐，Excellence 徽章；2 小时 30 分；电子凭证；英文；小团每团至多 20 人；提前 24 小时免费取消全额退款；平均提前 40 天预订；供应商 Quality Guides；集合点 Markt 7, 8000 Brugge（贝尔福钟楼前，黑橙伞 Q），终点回集合点；行程贝尔福钟楼、Burg Square、Gruuthusemuseum、Sint-Janshospitaal、Walplein、De Halve Maan 啤酒厂、Boniface Bridge、Groeningemuseum、Rozenhoedkaai 玫瑰码头、Huidenvettersplein、Vismarkt，DE Reien 运河游船约 35 分钟；含 60+ 推荐清单 QR、税费、运河游船预留免排队、小吃（巧克力/华夫品鉴）；不含额外餐饮饮品、个人消费、船长小费（允许非必需）；下午 2:00 PM 时段。平台档位参考 €38.00/人，具体以详询为准。",
+    guide: { location: "布鲁日 Markt 7 贝尔福钟楼前集合，具体以平台通知为准。", audience: "古城建筑与运河风光爱好者；徒步为主，中等强度。", arrival: "管家对接下午游览时段，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
