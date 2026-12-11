@@ -58568,6 +58568,18 @@ window.PRODUCTS = [
     note: "Klook 150412；页面未展示本产品星级与本产品评论（运营商总评价数 6、好评率 83%，不采信为本产品评分；仅展示一条 5.0 评价，样本极少；保守兜底 4 星）；15:00-17:00，约 2 小时；英文导览；活动开始前 24 小时可免费取消、24 小时前可改；供应商 DO EAT BETTER SRL；集合点雅各宾广场 1 号 ARMAND THIERY HOMME 服饰店前，下车点 Pl. Saint-Jean 69005；含现场英文导游、零食点心；不含交通、保险；婴儿儿童计入乘客数；团规模待核；行程里昂旧城区、半岛区；平台 ¥358.2 起/人，仅留台账，产品库走历史参考价。",
     guide: { location: "雅各宾广场 1 号 ARMAND THIERY HOMME 服饰店前集合，具体以平台通知为准。", audience: "法国老城、城市历史与街巷风味爱好者；步行节奏。", arrival: "15:00 出发，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "ES-04", name: "马拉加老城与海滨私人步行导览（大教堂·罗马剧场·阿尔卡萨巴·海滨长廊·私人团）",
+    city: "马拉加", region: "西班牙 · 马拉加", country: "西班牙", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "3小时", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "私人持证导游带领步行西班牙马拉加老城与海滨，约 3 小时，途经大教堂、历史中心、罗马剧场、阿尔卡萨巴与海滨长廊，了解罗马、摩尔与近现代城市历史。",
+    included: ["行程对接协助", "私人持证导游讲解", "历史文化讲解"],
+    excluded: ["交通", "餐饮饮品", "景点门票", "小费"],
+    note: "Viator d956-332541P524；页面未展示本产品星级与本产品评论；保守兜底 4 星；3 小时（约）；英文；私人团 1-25 人/向导；活动开始前 24 小时可免费取消；供应商 Rosotravel - Spain City Tours；集合点 Petit Palace Plaza Málaga（C. Nicasio Calle 3, Distrito Centro），返回集合点；含老城与海滨私人步行、持证导游、罗马/摩尔/现代历史讲解、本地建议；不含交通、餐饮、景点门票、小费；可轮椅、婴儿车可及、近公共交通、婴儿抱腿、多数人可参加；中等步行，部分不平路面或台阶，建议舒适鞋；行程马拉加大教堂外观、历史中心、毕加索博物馆、罗马剧场、蓬皮杜中心、La Farola、海滨、卡门·蒂森博物馆、阿尔卡萨巴、Torrijos 广场、三美神喷泉；平台 $229.46/人起（私人团按人数浮动），仅留台账，产品库走历史参考价。",
+    guide: { location: "Petit Palace Plaza Málaga（C. Nicasio Calle 3, Distrito Centro）前集合，具体以平台通知为准。", audience: "西班牙老城、历史古迹与海滨风光爱好者；私人步行节奏。", arrival: "时段待核，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
