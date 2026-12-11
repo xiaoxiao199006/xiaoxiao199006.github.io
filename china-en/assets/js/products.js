@@ -1976,6 +1976,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-67",
+    images: ["assets/images/ce/bj/bj-67-1.jpg", "assets/images/ce/bj/bj-67-2.jpg", "assets/images/ce/bj/bj-67-3.jpg"],
     subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Chengde",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -2781,6 +2782,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-89",
+    images: ["assets/images/ce/bj/bj-89-1.jpg", "assets/images/ce/bj/bj-89-2.jpg", "assets/images/ce/bj/bj-89-3.jpg"],
     subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Chengde",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -3985,7 +3987,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-153", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Chengde",
-    images: [],
+    images: ["assets/images/ce/bj/bj-153-1.jpg", "assets/images/ce/bj/bj-153-2.jpg", "assets/images/ce/bj/bj-153-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5420, unit: "per person", range: "¥5420 / person" },
@@ -4465,7 +4467,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-193", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Chengde",
-    images: [],
+    images: ["assets/images/ce/bj/bj-193-1.jpg", "assets/images/ce/bj/bj-193-2.jpg", "assets/images/ce/bj/bj-193-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5970, unit: "per person", range: "¥5970 / person" },
@@ -4669,7 +4671,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-210", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Chengde",
-    images: [],
+    images: ["assets/images/ce/bj/bj-210-1.jpg", "assets/images/ce/bj/bj-210-2.jpg", "assets/images/ce/bj/bj-210-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5220, unit: "per person", range: "¥5220 / person" },
@@ -14703,7 +14705,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-343", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Chengde",
-    images: [],
+    images: ["assets/images/ce/bj/bj-343-1.jpg", "assets/images/ce/bj/bj-343-2.jpg", "assets/images/ce/bj/bj-343-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5880, unit: "per person", range: "¥5880 / person" },
@@ -14896,7 +14898,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-359", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Chengde",
-    images: [],
+    images: ["assets/images/ce/bj/bj-359-1.jpg", "assets/images/ce/bj/bj-359-2.jpg", "assets/images/ce/bj/bj-359-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6170, unit: "per person", range: "¥6170 / person" },
@@ -15076,7 +15078,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-374", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Chengde",
-    images: [],
+    images: ["assets/images/ce/bj/bj-374-1.jpg", "assets/images/ce/bj/bj-374-2.jpg", "assets/images/ce/bj/bj-374-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5790, unit: "per person", range: "¥5790 / person" },
