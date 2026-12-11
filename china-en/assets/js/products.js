@@ -2285,6 +2285,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-52",
+    images: ["assets/images/ce/sh/sh-52-1.jpg", "assets/images/ce/sh/sh-52-2.jpg", "assets/images/ce/sh/sh-52-3.jpg"],
     subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Shanghai Wild Animal Park & Disney Resort",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -2464,6 +2465,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-66",
+    images: ["assets/images/ce/sh/sh-66-1.jpg", "assets/images/ce/sh/sh-66-2.jpg", "assets/images/ce/sh/sh-66-3.jpg"],
     subcat: "tour", name: "Shanghai 2-Day Guided Group Tour · Disney Resort",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "2 days", slot: "allday" },
@@ -2476,6 +2478,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-67",
+    images: ["assets/images/ce/sh/sh-67-1.jpg", "assets/images/ce/sh/sh-67-2.jpg", "assets/images/ce/sh/sh-67-3.jpg"],
     subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -3129,6 +3132,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-79",
+    images: ["assets/images/ce/sh/sh-79-1.jpg", "assets/images/ce/sh/sh-79-2.jpg", "assets/images/ce/sh/sh-79-3.jpg"],
     subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -6079,7 +6083,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-119", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-119-1.jpg", "assets/images/ce/sh/sh-119-2.jpg", "assets/images/ce/sh/sh-119-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2950, unit: "per person", range: "¥2950 / person" },
@@ -6163,7 +6167,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-126", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-126-1.jpg", "assets/images/ce/sh/sh-126-2.jpg", "assets/images/ce/sh/sh-126-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2420, unit: "per person", range: "¥2420 / person" },
@@ -6643,7 +6647,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-166", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Disney Resort & Nanjing & Wuxi & Suzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-166-1.jpg", "assets/images/ce/sh/sh-166-2.jpg", "assets/images/ce/sh/sh-166-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 3600, unit: "per person", range: "¥3600 / person" },
@@ -6763,7 +6767,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-176", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Five East China Cities & Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-176-1.jpg", "assets/images/ce/sh/sh-176-2.jpg", "assets/images/ce/sh/sh-176-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4760, unit: "per person", range: "¥4760 / person" },
@@ -7207,7 +7211,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-213", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Disney Resort & Nanjing & Wuxi & Suzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-213-1.jpg", "assets/images/ce/sh/sh-213-2.jpg", "assets/images/ce/sh/sh-213-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4470, unit: "per person", range: "¥4470 / person" },
@@ -7279,7 +7283,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-219", subcat: "tour", name: "Shanghai 2-Day Guided Group Tour · Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-219-1.jpg", "assets/images/ce/sh/sh-219-2.jpg", "assets/images/ce/sh/sh-219-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 2050, unit: "per person", range: "¥2050 / person" },
@@ -7351,7 +7355,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-225", subcat: "tour", name: "Shanghai 2-Day Small-Group Tour · Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-225-1.jpg", "assets/images/ce/sh/sh-225-2.jpg", "assets/images/ce/sh/sh-225-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 1690, unit: "per person", range: "¥1690 / person" },
@@ -7399,7 +7403,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-229", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort · Route 229",
-    images: [],
+    images: ["assets/images/ce/sh/sh-229-1.jpg", "assets/images/ce/sh/sh-229-2.jpg", "assets/images/ce/sh/sh-229-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1770, unit: "per person", range: "¥1770 / person" },
@@ -7531,7 +7535,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-240", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort · Route 240",
-    images: [],
+    images: ["assets/images/ce/sh/sh-240-1.jpg", "assets/images/ce/sh/sh-240-2.jpg", "assets/images/ce/sh/sh-240-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1580, unit: "per person", range: "¥1580 / person" },
@@ -7687,7 +7691,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-253", subcat: "tour", name: "Shanghai 3-Day Small-Group Tour · Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-253-1.jpg", "assets/images/ce/sh/sh-253-2.jpg", "assets/images/ce/sh/sh-253-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2750, unit: "per person", range: "¥2750 / person" },
@@ -7735,7 +7739,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-257", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-257-1.jpg", "assets/images/ce/sh/sh-257-2.jpg", "assets/images/ce/sh/sh-257-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4340, unit: "per person", range: "¥4340 / person" },
@@ -7879,7 +7883,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-269", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Haichang Ocean Park & Shanghai Wild Animal Park",
-    images: [],
+    images: ["assets/images/ce/sh/sh-269-1.jpg", "assets/images/ce/sh/sh-269-2.jpg", "assets/images/ce/sh/sh-269-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2390, unit: "per person", range: "¥2390 / person" },
@@ -7903,7 +7907,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-271", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort · Route 271",
-    images: [],
+    images: ["assets/images/ce/sh/sh-271-1.jpg", "assets/images/ce/sh/sh-271-2.jpg", "assets/images/ce/sh/sh-271-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 3, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2660, unit: "per person", range: "¥2660 / person" },
@@ -8035,7 +8039,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-282", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Nanjing & Wuxi & Suzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-282-1.jpg", "assets/images/ce/sh/sh-282-2.jpg", "assets/images/ce/sh/sh-282-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3600, unit: "per person", range: "¥3600 / person" },
@@ -8155,7 +8159,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-292", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort · Route 292",
-    images: [],
+    images: ["assets/images/ce/sh/sh-292-1.jpg", "assets/images/ce/sh/sh-292-2.jpg", "assets/images/ce/sh/sh-292-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2060, unit: "per person", range: "¥2060 / person" },
@@ -8203,7 +8207,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-296", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Five East China Cities & Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-296-1.jpg", "assets/images/ce/sh/sh-296-2.jpg", "assets/images/ce/sh/sh-296-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 3530, unit: "per person", range: "¥3530 / person" },
@@ -8407,7 +8411,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-313", subcat: "tour", name: "Shanghai 3-Day Small-Group Tour · Disney Resort · Route 313",
-    images: [],
+    images: ["assets/images/ce/sh/sh-313-1.jpg", "assets/images/ce/sh/sh-313-2.jpg", "assets/images/ce/sh/sh-313-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2210, unit: "per person", range: "¥2210 / person" },
@@ -8527,7 +8531,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-323", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Disney Resort & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-323-1.jpg", "assets/images/ce/sh/sh-323-2.jpg", "assets/images/ce/sh/sh-323-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 7790, unit: "per person", range: "¥7790 / person" },
@@ -8611,7 +8615,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-330", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Hangzhou & Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-330-1.jpg", "assets/images/ce/sh/sh-330-2.jpg", "assets/images/ce/sh/sh-330-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5750, unit: "per person", range: "¥5750 / person" },
@@ -8743,7 +8747,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-341", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Disney Resort & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-341-1.jpg", "assets/images/ce/sh/sh-341-2.jpg", "assets/images/ce/sh/sh-341-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5240, unit: "per person", range: "¥5240 / person" },
@@ -8827,7 +8831,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-348", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Disney Resort & Nanjing & Wuxi & Suzhou & Hangzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-348-1.jpg", "assets/images/ce/sh/sh-348-2.jpg", "assets/images/ce/sh/sh-348-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4350, unit: "per person", range: "¥4350 / person" },
@@ -9007,7 +9011,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-363", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort · Route 363",
-    images: [],
+    images: ["assets/images/ce/sh/sh-363-1.jpg", "assets/images/ce/sh/sh-363-2.jpg", "assets/images/ce/sh/sh-363-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2580, unit: "per person", range: "¥2580 / person" },
@@ -9103,7 +9107,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-371", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Hangzhou & West Lake",
-    images: [],
+    images: ["assets/images/ce/sh/sh-371-1.jpg", "assets/images/ce/sh/sh-371-2.jpg", "assets/images/ce/sh/sh-371-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3060, unit: "per person", range: "¥3060 / person" },
@@ -9367,7 +9371,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-393", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Disney Resort & Nanjing & Wuxi & Suzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-393-1.jpg", "assets/images/ce/sh/sh-393-2.jpg", "assets/images/ce/sh/sh-393-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5100, unit: "per person", range: "¥5100 / person" },
@@ -9967,7 +9971,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-443", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Disney Resort & Nanjing & Wuxi & Suzhou & Hangzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-443-1.jpg", "assets/images/ce/sh/sh-443-2.jpg", "assets/images/ce/sh/sh-443-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4470, unit: "per person", range: "¥4470 / person" },
@@ -10627,7 +10631,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-498", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-498-1.jpg", "assets/images/ce/sh/sh-498-2.jpg", "assets/images/ce/sh/sh-498-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 7290, unit: "per person", range: "¥7290 / person" },
@@ -11431,7 +11435,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-565", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Hangzhou & Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-565-1.jpg", "assets/images/ce/sh/sh-565-2.jpg", "assets/images/ce/sh/sh-565-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 7380, unit: "per person", range: "¥7380 / person" },
@@ -11455,7 +11459,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-567", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Suzhou & Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-567-1.jpg", "assets/images/ce/sh/sh-567-2.jpg", "assets/images/ce/sh/sh-567-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6970, unit: "per person", range: "¥6970 / person" },
@@ -11683,7 +11687,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-586", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort · Route 586",
-    images: [],
+    images: ["assets/images/ce/sh/sh-586-1.jpg", "assets/images/ce/sh/sh-586-2.jpg", "assets/images/ce/sh/sh-586-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2130, unit: "per person", range: "¥2130 / person" },
@@ -11911,7 +11915,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-605", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Disney Resort & Suzhou & Hangzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-605-1.jpg", "assets/images/ce/sh/sh-605-2.jpg", "assets/images/ce/sh/sh-605-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5180, unit: "per person", range: "¥5180 / person" },
@@ -11995,7 +11999,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-612", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Hangzhou & Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-612-1.jpg", "assets/images/ce/sh/sh-612-2.jpg", "assets/images/ce/sh/sh-612-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5480, unit: "per person", range: "¥5480 / person" },
@@ -12007,7 +12011,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-613", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Hangzhou & Suzhou & Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-613-1.jpg", "assets/images/ce/sh/sh-613-2.jpg", "assets/images/ce/sh/sh-613-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6230, unit: "per person", range: "¥6230 / person" },
@@ -12199,7 +12203,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-629", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort · Route 629",
-    images: [],
+    images: ["assets/images/ce/sh/sh-629-1.jpg", "assets/images/ce/sh/sh-629-2.jpg", "assets/images/ce/sh/sh-629-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2890, unit: "per person", range: "¥2890 / person" },
@@ -12487,7 +12491,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-653", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort & Hangzhou & West Lake",
-    images: [],
+    images: ["assets/images/ce/sh/sh-653-1.jpg", "assets/images/ce/sh/sh-653-2.jpg", "assets/images/ce/sh/sh-653-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2980, unit: "per person", range: "¥2980 / person" },
@@ -12595,7 +12599,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-662", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Suzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-662-1.jpg", "assets/images/ce/sh/sh-662-2.jpg", "assets/images/ce/sh/sh-662-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3030, unit: "per person", range: "¥3030 / person" },
@@ -12607,7 +12611,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-663", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort & Suzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-663-1.jpg", "assets/images/ce/sh/sh-663-2.jpg", "assets/images/ce/sh/sh-663-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2980, unit: "per person", range: "¥2980 / person" },
@@ -12655,7 +12659,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-667", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Hangzhou & Suzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-667-1.jpg", "assets/images/ce/sh/sh-667-2.jpg", "assets/images/ce/sh/sh-667-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3350, unit: "per person", range: "¥3350 / person" },
@@ -12715,7 +12719,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-672", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Suzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-672-1.jpg", "assets/images/ce/sh/sh-672-2.jpg", "assets/images/ce/sh/sh-672-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3610, unit: "per person", range: "¥3610 / person" },
@@ -12775,7 +12779,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-677", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Disney Resort & Putuo Mountain & Hangzhou & Suzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-677-1.jpg", "assets/images/ce/sh/sh-677-2.jpg", "assets/images/ce/sh/sh-677-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5060, unit: "per person", range: "¥5060 / person" },
@@ -12943,7 +12947,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-691", subcat: "tour", name: "Shanghai 4-Day Small-Group Tour · Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-691-1.jpg", "assets/images/ce/sh/sh-691-2.jpg", "assets/images/ce/sh/sh-691-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2840, unit: "per person", range: "¥2840 / person" },
@@ -13099,7 +13103,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-704", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Suzhou & Humble Administrator's Garden & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-704-1.jpg", "assets/images/ce/sh/sh-704-2.jpg", "assets/images/ce/sh/sh-704-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4300, unit: "per person", range: "¥4300 / person" },
@@ -13135,7 +13139,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-707", subcat: "tour", name: "Shanghai 2-Day Small-Group Tour · Disney Resort · Route 707",
-    images: [],
+    images: ["assets/images/ce/sh/sh-707-1.jpg", "assets/images/ce/sh/sh-707-2.jpg", "assets/images/ce/sh/sh-707-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 1590, unit: "per person", range: "¥1590 / person" },
@@ -15661,7 +15665,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-815", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-815-1.jpg", "assets/images/ce/sh/sh-815-2.jpg", "assets/images/ce/sh/sh-815-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2650, unit: "per person", range: "¥2650 / person" },
@@ -15697,7 +15701,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-818", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-818-1.jpg", "assets/images/ce/sh/sh-818-2.jpg", "assets/images/ce/sh/sh-818-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2560, unit: "per person", range: "¥2560 / person" },
@@ -15782,7 +15786,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-825", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower & Huangpu River Cruise & The Bund",
-    images: [],
+    images: ["assets/images/ce/sh/sh-825-1.jpg", "assets/images/ce/sh/sh-825-2.jpg", "assets/images/ce/sh/sh-825-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2400, unit: "per person", range: "¥2400 / person" },
@@ -16288,7 +16292,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-867", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Disney Resort & Nanjing & Wuxi & Suzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-867-1.jpg", "assets/images/ce/sh/sh-867-2.jpg", "assets/images/ce/sh/sh-867-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4320, unit: "per person", range: "¥4320 / person" },
@@ -16324,7 +16328,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-870", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower & Huangpu River Cruise & The Bund",
-    images: [],
+    images: ["assets/images/ce/sh/sh-870-1.jpg", "assets/images/ce/sh/sh-870-2.jpg", "assets/images/ce/sh/sh-870-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4420, unit: "per person", range: "¥4420 / person" },
@@ -16336,7 +16340,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-871", subcat: "tour", name: "Shanghai 2-Day Guided Group Tour · Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-871-1.jpg", "assets/images/ce/sh/sh-871-2.jpg", "assets/images/ce/sh/sh-871-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 2170, unit: "per person", range: "¥2170 / person" },
@@ -16348,7 +16352,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-872", subcat: "tour", name: "Shanghai 2-Day Small-Group Tour · Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-872-1.jpg", "assets/images/ce/sh/sh-872-2.jpg", "assets/images/ce/sh/sh-872-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 1690, unit: "per person", range: "¥1690 / person" },
@@ -16384,7 +16388,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-875", subcat: "tour", name: "Shanghai 4-Day Small-Group Tour · Disney Resort & Oriental Pearl Tower & Huangpu River Cruise & The Bund",
-    images: [],
+    images: ["assets/images/ce/sh/sh-875-1.jpg", "assets/images/ce/sh/sh-875-2.jpg", "assets/images/ce/sh/sh-875-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 4950, unit: "per person", range: "¥4950 / person" },
@@ -16468,7 +16472,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-882", subcat: "tour", name: "Shanghai 3-Day Small-Group Tour · Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-882-1.jpg", "assets/images/ce/sh/sh-882-2.jpg", "assets/images/ce/sh/sh-882-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1770, unit: "per person", range: "¥1770 / person" },
@@ -16493,7 +16497,7 @@ window.PRODUCTS = [
 ,
   {
     id: "SH-884", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-884-1.jpg", "assets/images/ce/sh/sh-884-2.jpg", "assets/images/ce/sh/sh-884-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3110, unit: "per person", range: "¥3110 / person" },
@@ -16589,7 +16593,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-892", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Haichang Ocean Park & Shanghai Wild Animal Park",
-    images: [],
+    images: ["assets/images/ce/sh/sh-892-1.jpg", "assets/images/ce/sh/sh-892-2.jpg", "assets/images/ce/sh/sh-892-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2420, unit: "per person", range: "¥2420 / person" },
@@ -16709,7 +16713,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-902", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Five East China Cities & Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-902-1.jpg", "assets/images/ce/sh/sh-902-2.jpg", "assets/images/ce/sh/sh-902-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 5060, unit: "per person", range: "¥5060 / person" },
@@ -16794,7 +16798,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-909", subcat: "tour", name: "Shanghai 3-Day Small-Group Tour · Disney Resort · Route 909",
-    images: [],
+    images: ["assets/images/ce/sh/sh-909-1.jpg", "assets/images/ce/sh/sh-909-2.jpg", "assets/images/ce/sh/sh-909-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2330, unit: "per person", range: "¥2330 / person" },
@@ -16830,7 +16834,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-912", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Huangpu River Cruise & Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-912-1.jpg", "assets/images/ce/sh/sh-912-2.jpg", "assets/images/ce/sh/sh-912-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2610, unit: "per person", range: "¥2610 / person" },
@@ -16902,7 +16906,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-918", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Oriental Pearl Tower & Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-918-1.jpg", "assets/images/ce/sh/sh-918-2.jpg", "assets/images/ce/sh/sh-918-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2550, unit: "per person", range: "¥2550 / person" },
@@ -16926,7 +16930,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-920", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Disney Resort & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-920-1.jpg", "assets/images/ce/sh/sh-920-2.jpg", "assets/images/ce/sh/sh-920-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5240, unit: "per person", range: "¥5240 / person" },
@@ -16987,7 +16991,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-925", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort · Route 925",
-    images: [],
+    images: ["assets/images/ce/sh/sh-925-1.jpg", "assets/images/ce/sh/sh-925-2.jpg", "assets/images/ce/sh/sh-925-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2850, unit: "per person", range: "¥2850 / person" },
@@ -17083,7 +17087,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-933", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Disney Resort & Nanjing & Wuxi & Suzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-933-1.jpg", "assets/images/ce/sh/sh-933-2.jpg", "assets/images/ce/sh/sh-933-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5440, unit: "per person", range: "¥5440 / person" },
@@ -17276,7 +17280,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-949", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Nanjing & Wuxi & Suzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-949-1.jpg", "assets/images/ce/sh/sh-949-2.jpg", "assets/images/ce/sh/sh-949-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5230, unit: "per person", range: "¥5230 / person" },
@@ -17312,7 +17316,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-952", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-952-1.jpg", "assets/images/ce/sh/sh-952-2.jpg", "assets/images/ce/sh/sh-952-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 7460, unit: "per person", range: "¥7460 / person" },
@@ -17420,7 +17424,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-961", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Hangzhou & Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-961-1.jpg", "assets/images/ce/sh/sh-961-2.jpg", "assets/images/ce/sh/sh-961-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 8180, unit: "per person", range: "¥8180 / person" },
@@ -17432,7 +17436,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-962", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Suzhou & Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-962-1.jpg", "assets/images/ce/sh/sh-962-2.jpg", "assets/images/ce/sh/sh-962-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6990, unit: "per person", range: "¥6990 / person" },
@@ -17457,7 +17461,7 @@ window.PRODUCTS = [
 ,
   {
     id: "SH-964", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower & The Bund & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-964-1.jpg", "assets/images/ce/sh/sh-964-2.jpg", "assets/images/ce/sh/sh-964-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3530, unit: "per person", range: "¥3530 / person" },
@@ -17577,7 +17581,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-974", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Hangzhou & Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-974-1.jpg", "assets/images/ce/sh/sh-974-2.jpg", "assets/images/ce/sh/sh-974-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 6280, unit: "per person", range: "¥6280 / person" },
@@ -17589,7 +17593,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-975", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Hangzhou & Suzhou & Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-975-1.jpg", "assets/images/ce/sh/sh-975-2.jpg", "assets/images/ce/sh/sh-975-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6910, unit: "per person", range: "¥6910 / person" },
@@ -17758,7 +17762,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-989", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort · Route 989",
-    images: [],
+    images: ["assets/images/ce/sh/sh-989-1.jpg", "assets/images/ce/sh/sh-989-2.jpg", "assets/images/ce/sh/sh-989-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2520, unit: "per person", range: "¥2520 / person" },
@@ -17818,7 +17822,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-994", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Legoland Resort & Disney Resort & The Bund",
-    images: [],
+    images: ["assets/images/ce/sh/sh-994-1.jpg", "assets/images/ce/sh/sh-994-2.jpg", "assets/images/ce/sh/sh-994-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6120, unit: "per person", range: "¥6120 / person" },
@@ -17854,7 +17858,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-997", subcat: "tour", name: "Shanghai 4-Day Small-Group Tour · Disney Resort",
-    images: [],
+    images: ["assets/images/ce/sh/sh-997-1.jpg", "assets/images/ce/sh/sh-997-2.jpg", "assets/images/ce/sh/sh-997-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3320, unit: "per person", range: "¥3320 / person" },
