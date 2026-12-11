@@ -58376,6 +58376,18 @@ window.PRODUCTS = [
     note: "平台 Klook 200146；本产品页面未展示本产品评分与评论数（出行前再核口碑），供应商 Touring Pandas 运营商总评价 644 条、好评率 89%（非本产品评价）；小团 1-12 人；11:00 / 13:00 时段；现场向导中文/英文（另可日/韩语）；提前 48 小时全额退改；集合点西班牙广场喷泉；行程 Plaza de España 20min 免费入场、皇家阿尔卡萨 1h30min 含票、塞维利亚大教堂 1h30min 含票（宽恕之门与橘子庭院、哥伦布墓）、吉拉达塔观景台 15min 含票自助；含现场向导与各景点入场、吉拉达塔门票；不含交通、餐点、住宿、个人消费；不适合婴儿车与轮椅；吉拉达塔 35 道连续坡道，不适合轮椅/行动不便者；约步行 3.5km；教堂内需遮肩膝，禁拖鞋短裤背心；建议带有效证件；电子凭证。平台档位参考 ¥957，具体以详询为准。",
     guide: { location: "塞维利亚西班牙广场喷泉前集合，具体以平台通知为准。", audience: "历史建筑与皇家宫殿爱好者；徒步为主，含阶梯攀爬。", arrival: "管家对接上午至午后游览时段，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "PT-02", name: "波尔图城市精华小团徒步（UNESCO 历史中心·大教堂·圣克拉拉教堂·自由广场· Dom Luís I 大桥· Ribeira 广场·英文向导）",
+    city: "波尔图", region: "葡萄牙 · 波尔图", country: "葡萄牙", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "3小时", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "由英文向导带领小团步行穿越波尔图 UNESCO 历史中心，途经波尔图大教堂、圣克拉拉教堂、Aliados 大道与自由广场，远眺 Dom Luís I 大桥与杜罗河，最后抵 Ribeira 广场，全程约三小时。",
+    included: ["行程对接协助", "本地英文向导现场讲解", "责任险与意外险", "行前说明"],
+    excluded: ["酒店接送", "餐饮饮品", "小费", "景点门票"],
+    note: "平台 Viator 5902PORTOWALK；4.9/5，2883 条评论，97% 推荐，Excellence 徽章；3 小时；电子凭证；英文；小团每团至多 15 人（另可选私人团）；提前 24 小时免费取消全额退款；平均提前 40 天预订；供应商 Bluedragon Porto City；集合点 R. de Alexandre Herculano 251, 4000-053 Porto（店铺），终点回同址；行程 UNESCO 历史中心、波尔图大教堂、圣克拉拉教堂、Aliados 大道、Liberdade 广场、佩德罗四世纪念碑、Dom Luís I 大桥、Cais de Gaia 酒窖街、Ribeira 广场，途经 São Bento 火车站 10min 免费；含 3 小时现场讲解、责任险与意外险、向导、行前说明；不含酒店接送、餐饮饮品、小费、门票；不可轮椅，不建议腰背问题/孕妇/心脏病游客；近公交，雨天照常；需提前 15 分钟签到；最少 2 人成团；下午 3:00 PM 时段。",
+    guide: { location: "波尔图 R. de Alexandre Herculano 251 店铺前集合，具体以平台通知为准。", audience: "古城建筑与杜罗河风光爱好者；徒步为主，含缓坡。", arrival: "管家对接下午游览时段，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
