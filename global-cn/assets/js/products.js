@@ -58280,6 +58280,18 @@ window.PRODUCTS = [
     note: "平台 Klook 131946；本产品页面未展示评分与评论数（出行前再核口碑）；英文/中文/日语/韩语；拼团与私人团；自行前往指定地点集合；2 小时；途经瑞典皇宫、Gamla Stan 老城区鹅卵石街道、Stortorget 大广场、斯德哥尔摩大教堂、诺贝尔博物馆、斯德哥尔摩市政厅、瑞典议会大厦（Riksdagshuset）；门票是否包含、餐饮饮品、小费、取消政策、供应商、集合点明细待核。",
     guide: { location: "斯德哥尔摩指定集合点，具体集合点以平台通知为准。", audience: "城市文化与建筑爱好者；徒步为主，含少量室内参观。", arrival: "管家对接游览时段，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "FI-01", name: "赫尔辛基城市中心公共团徒步（参议院广场·大教堂·集市广场·乌斯别斯基大教堂·Esplanadi公园·中央火车站·Oodi图书馆·英文向导）",
+    city: "赫尔辛基", region: "芬兰 · 赫尔辛基", country: "芬兰", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "约2小时15分", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "由持证向导带领步行游览赫尔辛基老城，从参议院广场出发，途经赫尔辛基大教堂、集市广场、乌斯别斯基大教堂（外观）、Esplanadi 公园与中央火车站一带，最终抵达中央图书馆 Oodi，串联芬兰首都的历史建筑与滨海街区，约两小时十五分钟。",
+    included: ["行程对接协助", "持证向导徒步讲解", "责任险", "行程景点门票", "食物小吃与饮用水"],
+    excluded: ["个人消费"],
+    note: "平台 Viator 350340P1；4.9/5，928 条评论，99% 推荐；约 2 小时 15 分钟；电子凭证；英文；公共团（非私人团），每团最多 30 人；提前 24 小时可全额退款；供应商 Lomatka Travel Company；集合点参议院广场（Senaatintori, 00170 Helsinki，蓝白伞/蓝色 Finntastic Walking Tour 牌），终点中央图书馆 Oodi（Töölönlahdenkatu 4, 00100）；途经参议院广场、赫尔辛基大教堂、Kauppatori 集市广场、Allas Pool、乌斯别斯基大教堂（途经）、Havis Amanda 雕像、Esplanadi 公园、Fazer 咖啡馆、Aleksanterinkatu 大街、中央火车站、Kansalaistori、Oodi 图书馆；不含个人消费；不可轮椅，服务犬可，近公共交通；不适合步行障碍/听力障碍者；平均提前约 38 天预订。",
+    guide: { location: "赫尔辛基参议院广场集合，具体集合点以供应商通知为准。", audience: "城市文化与建筑爱好者；徒步为主，含少量室内参观。", arrival: "管家对接上午或下午游览时段，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
