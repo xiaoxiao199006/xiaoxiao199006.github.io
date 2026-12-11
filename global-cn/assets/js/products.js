@@ -57356,6 +57356,18 @@ window.PRODUCTS = [
     note: "平台 Klook；activity 140264；约2-2.5小时；英文；拼团&私人团；每组最多6人；免排队；认证导游。藏品：米勒《拾穗者》、马奈《草地上的午餐》、雷诺阿《煎饼磨坊的舞会》、梵高《隆河上的星夜》、莫奈罂粟花/睡莲/风车、德加芭蕾舞女；馆为1900年旧火车站改造。评分/评论/价格/具体集合门址/取消政策未取到，标待核。",
     guide: { location: "巴黎塞纳河左岸奥赛博物馆前与导游会合；具体集合门址以平台确认为准。", audience: "艺术爱好者、情侣同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
     related: ["FR-01", "FR-02", "IT-01"], standalone: false
+  },
+  {
+    id: "IT-22", name: "米兰《最后的晚餐》免排队导览（达·芬奇壁画·圣玛丽亚感恩教堂 UNESCO·艺术史向导·耳机）",
+    city: "米兰", region: "意大利 · 米兰", country: "意大利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "couple", dur: "约55分钟", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "跟随艺术史向导探访达·芬奇《最后的晚餐》壁画：预约免排队进入圣玛丽亚感恩教堂旁的餐厅（Cenacolo），在向导讲解中辨认壁画细节、构图透视与文艺复兴壁画技法；参观邻近的 UNESCO 世界遗产圣玛丽亚感恩教堂。壁画展厅内限停留约 15 分钟，全程约 55 分钟，配耳机收听讲解，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "《最后的晚餐》博物馆免排队门票", "本地艺术史向导现场讲解", "收听耳机", "圣玛丽亚感恩教堂参观（UNESCO）"],
+    excluded: ["往返交通", "餐饮酒水", "小费", "行李寄存（馆内无储物柜）", "其他个人消费"],
+    note: "平台 Viator；供应商 Memento Italy In Style；4.8/5、112 条评论、94% 推荐；约55分钟；英语；现场艺术史向导；耳机；团上限29人；套餐不可退款、不可更改。集合 Piazza di Santa Maria delle Grazie, 2, 20123 Milano MI（教堂正门前，导游持卡牌姓名+出发时间），提前5分钟到，门票由导游发放；终点返回集合点。行程：Il Cenacolo 15min → Piazza Santa Maria Delle Grazie 40min。需带证件（护照/驾照/身份证，手机照片可），预订姓名须与证件一致；馆内无储物柜、勿带大件行李；展厅内最多15分钟、禁止闪光拍照；18岁以下需成人陪同；轮椅可达。平台档位 ₹13,348.99/人起（印度站）。",
+    guide: { location: "Piazza di Santa Maria delle Grazie, 2, 20123 Milano，教堂正门前与导游会合；终点返回集合点。", audience: "艺术与历史爱好者、情侣同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
+    related: ["IT-20", "IT-21", "FR-11"], standalone: false
   }
 ];
 
