@@ -58592,6 +58592,18 @@ window.PRODUCTS = [
     note: "Klook 156184；页面未展示本产品星级与本产品评论（运营商总评价数 11、好评率 18%，不采信为本产品评分；保守兜底 4 星）；英文导览；大团 1-45 人（页面另一处标注 1-35 人，团规模口径待核）；活动开始前 24 小时可免费取消；供应商 World Transfer Services Ltd；集合点 Cruise Terminal Bergen, Skoltegrunnskaien 1, 5035 Bergen；09:00/09:30/10:00 三个时段；含现场英文导游、巴士交通；不含保险；不适合孕妇、残疾人士；不适合婴儿车与轮椅；须年满 2 岁参加，0-1 岁免费；建议舒适鞋与天气衣物；订单 48 小时内确认；行程诺德内斯公园、番托夫木教堂、布吕根海滨、Fløyen Start；价格待核，产品库走历史参考价。",
     guide: { location: "Cruise Terminal Bergen, Skoltegrunnskaien 1, 5035 Bergen 集合，具体以平台通知为准。", audience: "挪威峡湾城市、木屋老城与海滨风光爱好者；大团步行节奏。", arrival: "09:00/09:30/10:00 三时段，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "FI-02", name: "罗瓦涅米圣诞老人村与北极动物小团（北极圈跨越·驯鹿雪橇·哈士奇雪橇·酒店接送·冬季衣物）",
+    city: "罗瓦涅米", region: "芬兰 · 罗瓦涅米", country: "芬兰", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "4-5小时", slot: "morning" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "从罗瓦涅米出发的小团组合行程，先到圣诞老人村跨越北极圈并与圣诞老人见面，再体验驯鹿雪橇与哈士奇雪橇，含酒店接送、冬季衣物与农场热莓果汁，全程英文导游，约 4–5 小时。",
+    included: ["行程对接协助", "酒店接送", "英文导游讲解", "北极圈跨越证书", "驯鹿雪橇与哈士奇雪橇体验", "冬季衣物", "农场篝火热莓果汁"],
+    excluded: ["正餐餐饮", "保险"],
+    note: "Viator d22130-59425P18；4.8 星、22 条评论、95% 推荐、Badge of Excellence；小团最多 15 人；4-5 小时；英文；活动开始前 24 小时可免费取消；供应商 Nordic Adventures Oy；集合点 Rovaniemi Tourist Information（Koskikatu 12, 96200 Rovaniemi），可选市中心酒店/圣诞老人村接送，返回集合点；09:00 出发；含酒店接送、北极圈跨越证书、与圣诞老人见面、驯鹿 safari 500m、哈士奇 safari 1-2km（视雪况）、农场篝火热莓果汁、英文导游、冬季衣物、小费；行程 Santa Claus Village、Santa Claus Reindeer、Arctic Circle Husky Park；不可轮椅，不建议腰背问题、孕妇、心脏病等严重疾病人群，多数人可参加；平台 EUR 237.00/人起（儿童有折扣），仅留台账，产品库走历史参考价。",
+    guide: { location: "Rovaniemi Tourist Information（Koskikatu 12, 96200 Rovaniemi）集合，可选市中心酒店接送，具体以平台通知为准。", audience: "亲子家庭、圣诞与北极圈主题爱好者；小团雪橇体验。", arrival: "09:00 出发，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
