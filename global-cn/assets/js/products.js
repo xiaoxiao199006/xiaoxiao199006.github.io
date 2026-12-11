@@ -57980,6 +57980,18 @@ window.PRODUCTS = [
     note: "平台 Klook 172809；页面展示 5.0/5，评论数未取到（50+ 人参加过），口碑待核；英语；拼团导览；约 3 小时；集合餐厅 Come 'Na Vorta - Pasta e Vino Navigli（详细地址待核）。内容：迎宾 Prosecco → 主厨指导做新鲜意面（面团、面粉选择、鲜面与干面区别）→ 提拉米苏制作 → 共同享用自制餐食配意大利葡萄酒。评分评论数、集合详细地址、取消政策、人数上限、含/不含明细未取到，待核；对外不承诺免费退改。",
     guide: { location: "Come 'Na Vorta - Pasta e Vino Navigli（集合详细地址待核），具体场次以平台通知为准。", audience: "家庭与美食爱好者；室内烹饪课程，步行量小。", arrival: "管家对接集合时间与课程衔接，开放时段以供应商通知为准。" },
     related: ["IT-14", "IT-17", "IT-20"], standalone: false
+  },
+  {
+    id: "IS-17", name: "雷克雅未克本地美食步行团（4–6 家餐饮·8+ 道冰岛风味·奶酪/羊肉/手工冰淇淋/热狗·途经哈尔格林姆教堂·Harpa 音乐厅·议会大厦·≤14人·英语）",
+    city: "雷克雅未克", region: "冰岛 · 雷克雅未克", country: "冰岛", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "约3小时", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "由本地向导带队步行走访雷克雅未克 4–6 家餐饮，从餐车到餐厅品尝 8 道以上冰岛风味：奶酪、羊肉、手工冰淇淋、热狗等；沿途经过哈尔格林姆教堂、Harpa 音乐厅与议会大厦。小团最多 14 人，可选午餐或晚餐场次，饮食忌口可提前沟通，档期与报价以咨询为准。",
+    included: ["行程对接协助", "3 小时本地向导步行", "4–6 家本地餐饮走访", "8+ 道冰岛风味品鉴"],
+    excluded: ["小费", "个人额外消费", "保险"],
+    note: "平台 Viator 116425P1；5.0/5，21,685 条（5星21277/4星314/3星65/2星14/1星15），100% 推荐，Best Seller；约 3 小时；英语；手机凭证；最多 14 人；午餐/晚餐场次可选；集合 Harpa Concert Hall and Conference Centre, Austurbakki 2, 101 Reykjavík（主入口，向导背蓝背包），终点另一地点；运营商 Reykjavik Food Walk。含 3 小时本地向导步行、4–6 家本地餐饮、8+ 道冰岛风味品鉴。途经哈尔格林姆教堂、Harpa 音乐厅、议会大厦。不含明细未列明（小费/个人消费待核）。24 小时前可全额退。近公交，活动强度 Easy，多数人可参加；可 accommodation 饮食过敏与忌口。",
+    guide: { location: "Austurbakki 2, 101 Reykjavík（Harpa 音乐厅主入口），具体场次以平台通知为准。", audience: "家庭与美食爱好者；城市步行团，强度 Easy，步行量适中。", arrival: "管家对接集合时间与品鉴衔接，开放时段以供应商通知为准。" },
+    related: ["IS-09", "IS-14", "IS-15"], standalone: false
   }
 ];
 
