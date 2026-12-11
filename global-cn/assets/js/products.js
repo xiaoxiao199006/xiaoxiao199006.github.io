@@ -57260,6 +57260,18 @@ window.PRODUCTS = [
     note: "平台 Viator；供应商 TOURIKS；4.8/5、167 条评论；约1.5小时；英语及5种语言；24小时前免费取消；上限16人；婴儿座椅/服务犬/婴儿车/轮椅可达。集合点 Viale Aventino 3，地铁 Circo Massimo 站出口 FAO 楼前，提前5分钟；终点卡拉卡拉浴场内部。行程：Circo Massimo 30分钟（免费）→ Terme di Caracalla 1小时（含门票）。",
     guide: { location: "集合点 Viale Aventino 3（地铁 Circo Massimo 站出口 FAO 楼前）；行程覆盖大竞技场与卡拉卡拉浴场。", audience: "历史与考古爱好者、家庭同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "DE-09", name: "慕尼黑德意志博物馆科技导览（世界最大科技博物馆之一·天文·物理·冶金·工程藏品·免排队门票）",
+    city: "慕尼黑", region: "德国 · 慕尼黑", country: "德国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "约2小时", slot: "morning" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "跟随专业向导走访慕尼黑德意志博物馆——世界最大科技博物馆之一，五层楼陈列约十万件藏品，涵盖天文、物理、冶金、农业与食品技术、摄影与电影、工程与交通等门类。向导结合藏品讲解科技发展脉络与博物馆创立背景，免排队入场，行程约 2 小时，自行前往博物馆门口集合，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "专业向导", "免排队门票"],
+    excluded: ["小费", "餐饮酒水", "其他个人消费"],
+    note: "平台 Viator；供应商 Munich Art Tours；5.0/5、2 条评论；约2小时；英语及1种语言；24小时前免费取消；上限15人；服务犬/婴儿车/轮椅可达。集合点 Museumsinsel 1 博物馆门口，返回集合点。行程：Deutsches Museum 2小时（含门票）。",
+    guide: { location: "集合点 Museumsinsel 1（德意志博物馆门口）；全程在博物馆内参观。", audience: "亲子家庭、科技与工程爱好者；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
