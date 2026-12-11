@@ -57344,6 +57344,18 @@ window.PRODUCTS = [
     note: "平台 Viator；供应商 Exploro Limited；平台档位 £11.18/人起。约3小时；英语；自助 app；套餐不可退款、不可更改。集合 New Road（New Rd, George Street Mews, Oxford OX1 2AA），app 指引，起点近 Oxford Castle and Prison；终点 13 Magdalen St, Oxford OX1 3AE（殉道者纪念碑）。轮椅/婴儿车/服务犬可达，近公共交通；兼容 iOS/Android。行程：Oxford Castle Prison → Carfax Tower → 牛津大学植物园 → Bridge of Sighs → Sheldonian Theatre → Ashmolean Museum → Martyrs' Memorial。",
     guide: { location: "集合 New Road（New Rd, George Street Mews, Oxford OX1 2AA），app 指引，起点近牛津城堡监狱；终点 13 Magdalen St（殉道者纪念碑）。", audience: "自由行游客、家庭同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地资源与行程衔接，档期以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "FR-11", name: "巴黎奥赛博物馆印象派小团导览（莫奈·梵高·雷诺阿·马奈·德加·≤6人免排队）",
+    city: "巴黎", region: "法国 · 巴黎", country: "法国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "couple", dur: "约2.5小时", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "以不超过 6 人的半私人小团免排队进入奥赛博物馆，在认证导游带领下欣赏印象派与后印象派杰作：米勒《拾穗者》、马奈《草地上的午餐》、雷诺阿《煎饼磨坊的舞会》、梵高《隆河上的星夜》，以及莫奈的罂粟花、睡莲与风车、德加的芭蕾舞女；博物馆由 1900 年旧火车站改造，途中了解印象派的历史与艺术演变。约 2.5 小时，自行前往博物馆前集合，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "奥赛博物馆免排队入场", "认证导游讲解", "≤6 人半私人小团"],
+    excluded: ["午餐与餐饮", "往返交通", "小费", "购物与其他个人消费"],
+    note: "平台 Klook；activity 140264；约2-2.5小时；英文；拼团&私人团；每组最多6人；免排队；认证导游。藏品：米勒《拾穗者》、马奈《草地上的午餐》、雷诺阿《煎饼磨坊的舞会》、梵高《隆河上的星夜》、莫奈罂粟花/睡莲/风车、德加芭蕾舞女；馆为1900年旧火车站改造。评分/评论/价格/具体集合门址/取消政策未取到，标待核。",
+    guide: { location: "巴黎塞纳河左岸奥赛博物馆前与导游会合；具体集合门址以平台确认为准。", audience: "艺术爱好者、情侣同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
+    related: ["FR-01", "FR-02", "IT-01"], standalone: false
   }
 ];
 
