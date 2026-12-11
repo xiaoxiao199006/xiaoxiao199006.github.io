@@ -58112,6 +58112,18 @@ window.PRODUCTS = [
     note: "平台 Klook 177584；4.3/5，8 条评价，300+ 人参加（评论样本偏少，口碑待核，出行前再核）；约 2.5 小时，英语，拼团，自行集合；套餐分 Saman Pass / Ser Pass；运营商 Reykjavik Excursions by Icelandia；集合点 Vatnsmýrarvegur, 101 Reykjavik, Iceland。含往返巴士接送、天空泻湖门票、7 步 Gelmir 仪式（部分套餐含毛巾）；不含餐食与额外消费。7 步仪式含地热池、桑拿、冷泉、磨砂等环节；滨海温泉俯瞰北大西洋。",
     guide: { location: "Vatnsmýrarvegur, 101 Reykjavik, Iceland，具体集合点与场次以平台通知为准。", audience: "家庭与休闲游客；温泉体验，需自备泳衣，湿身区域注意保暖。", arrival: "管家对接接送时段，开放时间以供应商通知为准。" },
     related: ["IS-06", "IS-12", "IS-15"], standalone: false
+  },
+  {
+    id: "IT-37", name: "罗马出发奥斯蒂亚安提卡古港遗址半私家火车一日游（英语向导·往返火车票·入场票·≤12人·圆形剧场·海神浴场·行会广场·约4小时）",
+    city: "罗马", region: "意大利 · 罗马", country: "意大利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "约4小时", slot: "morning" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "从罗马乘火车前往保存完好的古罗马港口城市奥斯蒂亚安提卡，在英语向导带领下半私家小团（≤12人）步行参观圆形剧场、行会广场、海神浴场与公共浴场。全程约 4 小时，含往返火车票与遗址入场票，适合历史爱好者与家庭出行，出发时间与场次以咨询为准。",
+    included: ["行程对接协助", "英语向导", "往返火车票", "古港遗址入场票"],
+    excluded: ["小费", "酒店接送", "餐食与饮品"],
+    note: "平台 Viator 3731OSTIA；5.0/5，424 条（5星356/4星50/3星7/2星3/1星8）；约 4 小时，英语，手机票，≤12 人半私家；09:00 出发；集合点 Cafe Piramide，面对 Piramide B 线地铁站右手边红伞咖啡馆；终点返回集合点。含英语向导、往返火车票、古港遗址入场票；不含小费、酒店接送、餐食。24h 前免费取消；非轮椅无障碍，需中等体力；18 岁以下入场可能需出示身份证件。运营商页面未列明，待核。遗址含圆形剧场、行会广场、海神浴场、公共浴场、酒馆与宅邸等。",
+    guide: { location: "Cafe Piramide，面对 Piramide B 线地铁站右手边红伞咖啡馆，具体集合点与场次以平台通知为准。", audience: "历史爱好者与家庭出行；步行较多，需中等体力，建议穿舒适鞋。", arrival: "管家对接出发时段，开放时间以供应商通知为准。" },
+    related: ["IT-33", "IT-35", "IT-19"], standalone: false
   }
 ];
 
