@@ -2535,6 +2535,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-70",
+    images: ["assets/images/ce/sh/sh-70-1.jpg", "assets/images/ce/sh/sh-70-2.jpg", "assets/images/ce/sh/sh-70-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Wuxi & Nanjing",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -3315,6 +3316,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-90",
+    images: ["assets/images/ce/sh/sh-90-1.jpg", "assets/images/ce/sh/sh-90-2.jpg", "assets/images/ce/sh/sh-90-3.jpg"],
     subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Wuxi & Nanjing",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -3353,6 +3355,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-93",
+    images: ["assets/images/ce/sh/sh-93-1.jpg", "assets/images/ce/sh/sh-93-2.jpg", "assets/images/ce/sh/sh-93-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Hangzhou & Nanjing",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -6003,7 +6006,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-109", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Suzhou & Wuxi & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-109-1.jpg", "assets/images/ce/sh/sh-109-2.jpg", "assets/images/ce/sh/sh-109-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 2130, unit: "per person", range: "¥2130 / person" },
@@ -6063,7 +6066,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-114", subcat: "tour", name: "Shanghai 7-Day Small-Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-114-1.jpg", "assets/images/ce/sh/sh-114-2.jpg", "assets/images/ce/sh/sh-114-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5820, unit: "per person", range: "¥5820 / person" },
@@ -6087,7 +6090,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-116", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-116-1.jpg", "assets/images/ce/sh/sh-116-2.jpg", "assets/images/ce/sh/sh-116-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3390, unit: "per person", range: "¥3390 / person" },
@@ -6111,7 +6114,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-118", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-118-1.jpg", "assets/images/ce/sh/sh-118-2.jpg", "assets/images/ce/sh/sh-118-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3000, unit: "per person", range: "¥3000 / person" },
@@ -6183,7 +6186,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-124", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-124-1.jpg", "assets/images/ce/sh/sh-124-2.jpg", "assets/images/ce/sh/sh-124-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4470, unit: "per person", range: "¥4470 / person" },
@@ -6351,7 +6354,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-138", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-138-1.jpg", "assets/images/ce/sh/sh-138-2.jpg", "assets/images/ce/sh/sh-138-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2340, unit: "per person", range: "¥2340 / person" },
@@ -6375,7 +6378,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-140", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Yangzhou & Wuxi & Suzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-140-1.jpg", "assets/images/ce/sh/sh-140-2.jpg", "assets/images/ce/sh/sh-140-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 1480, unit: "per person", range: "¥1480 / person" },
@@ -6555,7 +6558,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-155", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Nanjing & Wuxi & Hangzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-155-1.jpg", "assets/images/ce/sh/sh-155-2.jpg", "assets/images/ce/sh/sh-155-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2700, unit: "per person", range: "¥2700 / person" },
@@ -6579,7 +6582,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-157", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Hangzhou & Suzhou & Wuxi & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-157-1.jpg", "assets/images/ce/sh/sh-157-2.jpg", "assets/images/ce/sh/sh-157-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4380, unit: "per person", range: "¥4380 / person" },
@@ -6591,7 +6594,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-158", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Nanjing & Wuxi & Suzhou & Hangzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-158-1.jpg", "assets/images/ce/sh/sh-158-2.jpg", "assets/images/ce/sh/sh-158-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4720, unit: "per person", range: "¥4720 / person" },
@@ -6771,7 +6774,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-173", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-173-1.jpg", "assets/images/ce/sh/sh-173-2.jpg", "assets/images/ce/sh/sh-173-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4210, unit: "per person", range: "¥4210 / person" },
@@ -6831,7 +6834,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-178", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Suzhou & Wuxi & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-178-1.jpg", "assets/images/ce/sh/sh-178-2.jpg", "assets/images/ce/sh/sh-178-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3510, unit: "per person", range: "¥3510 / person" },
@@ -6927,7 +6930,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-186", subcat: "tour", name: "Shanghai 7-Day Small-Group Tour · Nanjing & Wuxi & Suzhou & Hangzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-186-1.jpg", "assets/images/ce/sh/sh-186-2.jpg", "assets/images/ce/sh/sh-186-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 8090, unit: "per person", range: "¥8090 / person" },
@@ -6987,7 +6990,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-191", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Nanjing & Wuxi & Suzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-191-1.jpg", "assets/images/ce/sh/sh-191-2.jpg", "assets/images/ce/sh/sh-191-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4420, unit: "per person", range: "¥4420 / person" },
@@ -7035,7 +7038,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-195", subcat: "tour", name: "Shanghai 7-Day Small-Group Tour · Nanjing & Wuxi & Suzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-195-1.jpg", "assets/images/ce/sh/sh-195-2.jpg", "assets/images/ce/sh/sh-195-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6120, unit: "per person", range: "¥6120 / person" },
@@ -7275,7 +7278,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-215", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Hangzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-215-1.jpg", "assets/images/ce/sh/sh-215-2.jpg", "assets/images/ce/sh/sh-215-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3880, unit: "per person", range: "¥3880 / person" },
@@ -7311,7 +7314,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-218", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Yangzhou & Wuxi & Suzhou & Hangzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-218-1.jpg", "assets/images/ce/sh/sh-218-2.jpg", "assets/images/ce/sh/sh-218-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 1050, unit: "per person", range: "¥1050 / person" },
@@ -7371,7 +7374,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-223", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-223-1.jpg", "assets/images/ce/sh/sh-223-2.jpg", "assets/images/ce/sh/sh-223-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3740, unit: "per person", range: "¥3740 / person" },
@@ -7407,7 +7410,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-226", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-226-1.jpg", "assets/images/ce/sh/sh-226-2.jpg", "assets/images/ce/sh/sh-226-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 4170, unit: "per person", range: "¥4170 / person" },
@@ -7455,7 +7458,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-230", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Hangzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-230-1.jpg", "assets/images/ce/sh/sh-230-2.jpg", "assets/images/ce/sh/sh-230-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 760, unit: "per person", range: "¥760 / person" },
@@ -7467,7 +7470,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-231", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Hangzhou & Nanjing & Wuxi",
-    images: [],
+    images: ["assets/images/ce/sh/sh-231-1.jpg", "assets/images/ce/sh/sh-231-2.jpg", "assets/images/ce/sh/sh-231-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4440, unit: "per person", range: "¥4440 / person" },
@@ -7491,7 +7494,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-233", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-233-1.jpg", "assets/images/ce/sh/sh-233-2.jpg", "assets/images/ce/sh/sh-233-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5520, unit: "per person", range: "¥5520 / person" },
@@ -7503,7 +7506,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-234", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Hangzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-234-1.jpg", "assets/images/ce/sh/sh-234-2.jpg", "assets/images/ce/sh/sh-234-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4700, unit: "per person", range: "¥4700 / person" },
@@ -7611,7 +7614,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-243", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-243-1.jpg", "assets/images/ce/sh/sh-243-2.jpg", "assets/images/ce/sh/sh-243-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3140, unit: "per person", range: "¥3140 / person" },
@@ -7863,7 +7866,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-264", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Suzhou & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-264-1.jpg", "assets/images/ce/sh/sh-264-2.jpg", "assets/images/ce/sh/sh-264-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3160, unit: "per person", range: "¥3160 / person" },
@@ -7935,7 +7938,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-270", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Suzhou & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-270-1.jpg", "assets/images/ce/sh/sh-270-2.jpg", "assets/images/ce/sh/sh-270-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2000, unit: "per person", range: "¥2000 / person" },
@@ -8067,7 +8070,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-281", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Suzhou & Wuxi & Yangzhou & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-281-1.jpg", "assets/images/ce/sh/sh-281-2.jpg", "assets/images/ce/sh/sh-281-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4090, unit: "per person", range: "¥4090 / person" },
@@ -8295,7 +8298,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-300", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Hangzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-300-1.jpg", "assets/images/ce/sh/sh-300-2.jpg", "assets/images/ce/sh/sh-300-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 3120, unit: "per person", range: "¥3120 / person" },
@@ -8331,7 +8334,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-303", subcat: "tour", name: "Shanghai 4-Day Small-Group Tour · Suzhou & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-303-1.jpg", "assets/images/ce/sh/sh-303-2.jpg", "assets/images/ce/sh/sh-303-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3100, unit: "per person", range: "¥3100 / person" },
@@ -8415,7 +8418,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-310", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-310-1.jpg", "assets/images/ce/sh/sh-310-2.jpg", "assets/images/ce/sh/sh-310-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2680, unit: "per person", range: "¥2680 / person" },
@@ -8511,7 +8514,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-318", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-318-1.jpg", "assets/images/ce/sh/sh-318-2.jpg", "assets/images/ce/sh/sh-318-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3850, unit: "per person", range: "¥3850 / person" },
@@ -8679,7 +8682,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-332", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Suzhou & Wuxi & Nanjing · Route 332",
-    images: [],
+    images: ["assets/images/ce/sh/sh-332-1.jpg", "assets/images/ce/sh/sh-332-2.jpg", "assets/images/ce/sh/sh-332-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3960, unit: "per person", range: "¥3960 / person" },
@@ -8691,7 +8694,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-333", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Hangzhou & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-333-1.jpg", "assets/images/ce/sh/sh-333-2.jpg", "assets/images/ce/sh/sh-333-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2990, unit: "per person", range: "¥2990 / person" },
@@ -9159,7 +9162,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-372", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuxi & Suzhou & Yangzhou & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-372-1.jpg", "assets/images/ce/sh/sh-372-2.jpg", "assets/images/ce/sh/sh-372-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3950, unit: "per person", range: "¥3950 / person" },
@@ -9183,7 +9186,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-374", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Suzhou & Wuxi & Nanjing · Route 374",
-    images: [],
+    images: ["assets/images/ce/sh/sh-374-1.jpg", "assets/images/ce/sh/sh-374-2.jpg", "assets/images/ce/sh/sh-374-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3400, unit: "per person", range: "¥3400 / person" },
@@ -9423,7 +9426,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-394", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Wuxi & Suzhou & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-394-1.jpg", "assets/images/ce/sh/sh-394-2.jpg", "assets/images/ce/sh/sh-394-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3210, unit: "per person", range: "¥3210 / person" },
@@ -9495,7 +9498,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-400", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Yangzhou & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-400-1.jpg", "assets/images/ce/sh/sh-400-2.jpg", "assets/images/ce/sh/sh-400-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3150, unit: "per person", range: "¥3150 / person" },
@@ -9651,7 +9654,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-413", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-413-1.jpg", "assets/images/ce/sh/sh-413-2.jpg", "assets/images/ce/sh/sh-413-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2720, unit: "per person", range: "¥2720 / person" },
@@ -9675,7 +9678,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-415", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Yangzhou & Wuxi & Suzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-415-1.jpg", "assets/images/ce/sh/sh-415-2.jpg", "assets/images/ce/sh/sh-415-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 2520, unit: "per person", range: "¥2520 / person" },
@@ -9735,7 +9738,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-420", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Hangzhou · Route 420",
-    images: [],
+    images: ["assets/images/ce/sh/sh-420-1.jpg", "assets/images/ce/sh/sh-420-2.jpg", "assets/images/ce/sh/sh-420-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3140, unit: "per person", range: "¥3140 / person" },
@@ -9783,7 +9786,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-424", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Suzhou & Yangzhou & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-424-1.jpg", "assets/images/ce/sh/sh-424-2.jpg", "assets/images/ce/sh/sh-424-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3970, unit: "per person", range: "¥3970 / person" },
@@ -9939,7 +9942,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-437", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Suzhou & Wuxi & Nanjing & Shaoxing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-437-1.jpg", "assets/images/ce/sh/sh-437-2.jpg", "assets/images/ce/sh/sh-437-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 2400, unit: "per person", range: "¥2400 / person" },
@@ -10083,7 +10086,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-449", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Hangzhou & Suzhou & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-449-1.jpg", "assets/images/ce/sh/sh-449-2.jpg", "assets/images/ce/sh/sh-449-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2970, unit: "per person", range: "¥2970 / person" },
@@ -10107,7 +10110,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-451", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Yangzhou & Wuxi & Suzhou & Hangzhou · Route 451",
-    images: [],
+    images: ["assets/images/ce/sh/sh-451-1.jpg", "assets/images/ce/sh/sh-451-2.jpg", "assets/images/ce/sh/sh-451-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 2380, unit: "per person", range: "¥2380 / person" },
@@ -10155,7 +10158,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-455", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Hangzhou & Suzhou & Wuxi & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-455-1.jpg", "assets/images/ce/sh/sh-455-2.jpg", "assets/images/ce/sh/sh-455-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4950, unit: "per person", range: "¥4950 / person" },
@@ -10515,7 +10518,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-485", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Suzhou & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-485-1.jpg", "assets/images/ce/sh/sh-485-2.jpg", "assets/images/ce/sh/sh-485-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3420, unit: "per person", range: "¥3420 / person" },
@@ -10539,7 +10542,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-487", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Wuxi & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-487-1.jpg", "assets/images/ce/sh/sh-487-2.jpg", "assets/images/ce/sh/sh-487-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3180, unit: "per person", range: "¥3180 / person" },
@@ -10575,7 +10578,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-490", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Hangzhou & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-490-1.jpg", "assets/images/ce/sh/sh-490-2.jpg", "assets/images/ce/sh/sh-490-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5340, unit: "per person", range: "¥5340 / person" },
@@ -10611,7 +10614,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-493", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Suzhou & Wuxi & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-493-1.jpg", "assets/images/ce/sh/sh-493-2.jpg", "assets/images/ce/sh/sh-493-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4030, unit: "per person", range: "¥4030 / person" },
@@ -10767,7 +10770,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-506", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Suzhou & Yangzhou & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-506-1.jpg", "assets/images/ce/sh/sh-506-2.jpg", "assets/images/ce/sh/sh-506-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3390, unit: "per person", range: "¥3390 / person" },
@@ -10935,7 +10938,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-520", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Yangzhou & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-520-1.jpg", "assets/images/ce/sh/sh-520-2.jpg", "assets/images/ce/sh/sh-520-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2620, unit: "per person", range: "¥2620 / person" },
@@ -11223,7 +11226,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-544", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Hangzhou & Suzhou & Yangzhou & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-544-1.jpg", "assets/images/ce/sh/sh-544-2.jpg", "assets/images/ce/sh/sh-544-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4090, unit: "per person", range: "¥4090 / person" },
@@ -11247,7 +11250,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-546", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Hangzhou & Putuo Mountain & Suzhou & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-546-1.jpg", "assets/images/ce/sh/sh-546-2.jpg", "assets/images/ce/sh/sh-546-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4780, unit: "per person", range: "¥4780 / person" },
@@ -11583,7 +11586,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-574", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Hangzhou · Route 574",
-    images: [],
+    images: ["assets/images/ce/sh/sh-574-1.jpg", "assets/images/ce/sh/sh-574-2.jpg", "assets/images/ce/sh/sh-574-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 880, unit: "per person", range: "¥880 / person" },
@@ -11763,7 +11766,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-589", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Wuxi & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-589-1.jpg", "assets/images/ce/sh/sh-589-2.jpg", "assets/images/ce/sh/sh-589-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3870, unit: "per person", range: "¥3870 / person" },
@@ -11775,7 +11778,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-590", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Wuxi & Yangzhou & Nanjing",
-    images: [],
+    images: ["assets/images/ce/sh/sh-590-1.jpg", "assets/images/ce/sh/sh-590-2.jpg", "assets/images/ce/sh/sh-590-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4620, unit: "per person", range: "¥4620 / person" },
@@ -12579,7 +12582,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-657", subcat: "tour", name: "Shanghai 9-Day Small-Group Tour · Hangzhou & Suzhou & Nanjing & Yangzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-657-1.jpg", "assets/images/ce/sh/sh-657-2.jpg", "assets/images/ce/sh/sh-657-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 13610, unit: "per person", range: "¥13610 / person" },
@@ -13539,7 +13542,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-737", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Suzhou & Wuxi",
-    images: [],
+    images: ["assets/images/ce/sh/sh-737-1.jpg", "assets/images/ce/sh/sh-737-2.jpg", "assets/images/ce/sh/sh-737-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4680, unit: "per person", range: "¥4680 / person" },
@@ -13575,7 +13578,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-740", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Yangzhou & Nanjing & Suzhou & Hangzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-740-1.jpg", "assets/images/ce/sh/sh-740-2.jpg", "assets/images/ce/sh/sh-740-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4550, unit: "per person", range: "¥4550 / person" },
@@ -13587,7 +13590,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-741", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Yangzhou & Nanjing & Suzhou & Wuxi",
-    images: [],
+    images: ["assets/images/ce/sh/sh-741-1.jpg", "assets/images/ce/sh/sh-741-2.jpg", "assets/images/ce/sh/sh-741-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4650, unit: "per person", range: "¥4650 / person" },
@@ -13635,7 +13638,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-745", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Nanjing & Sun Yat-sen Mausoleum & Suzhou & Humble Administrator's Garden",
-    images: [],
+    images: ["assets/images/ce/sh/sh-745-1.jpg", "assets/images/ce/sh/sh-745-2.jpg", "assets/images/ce/sh/sh-745-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 5280, unit: "per person", range: "¥5280 / person" },
@@ -13659,7 +13662,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-747", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Nanjing & Sun Yat-sen Mausoleum & Suzhou & Humble Administrator's Garden",
-    images: [],
+    images: ["assets/images/ce/sh/sh-747-1.jpg", "assets/images/ce/sh/sh-747-2.jpg", "assets/images/ce/sh/sh-747-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3290, unit: "per person", range: "¥3290 / person" },
@@ -13671,7 +13674,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-748", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Sun Yat-sen Mausoleum & Suzhou & Humble Administrator's Garden",
-    images: [],
+    images: ["assets/images/ce/sh/sh-748-1.jpg", "assets/images/ce/sh/sh-748-2.jpg", "assets/images/ce/sh/sh-748-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3870, unit: "per person", range: "¥3870 / person" },
@@ -13683,7 +13686,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-749", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Sun Yat-sen Mausoleum & Suzhou & Humble Administrator's Garden & Hangzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-749-1.jpg", "assets/images/ce/sh/sh-749-2.jpg", "assets/images/ce/sh/sh-749-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4080, unit: "per person", range: "¥4080 / person" },
@@ -13695,7 +13698,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-750", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Sun Yat-sen Mausoleum & Suzhou & Humble Administrator's Garden",
-    images: [],
+    images: ["assets/images/ce/sh/sh-750-1.jpg", "assets/images/ce/sh/sh-750-2.jpg", "assets/images/ce/sh/sh-750-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5090, unit: "per person", range: "¥5090 / person" },
@@ -13719,7 +13722,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-752", subcat: "tour", name: "Shanghai 10-Day Guided Group Tour · Nanjing & Sun Yat-sen Mausoleum & Suzhou & Humble Administrator's Garden",
-    images: [],
+    images: ["assets/images/ce/sh/sh-752-1.jpg", "assets/images/ce/sh/sh-752-2.jpg", "assets/images/ce/sh/sh-752-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 6570, unit: "per person", range: "¥6570 / person" },
@@ -13731,7 +13734,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-753", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Nanjing & Sun Yat-sen Mausoleum & Suzhou & Humble Administrator's Garden",
-    images: [],
+    images: ["assets/images/ce/sh/sh-753-1.jpg", "assets/images/ce/sh/sh-753-2.jpg", "assets/images/ce/sh/sh-753-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5550, unit: "per person", range: "¥5550 / person" },
@@ -13743,7 +13746,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-754", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Nanjing & Sun Yat-sen Mausoleum & Suzhou & Humble Administrator's Garden & Wuxi",
-    images: [],
+    images: ["assets/images/ce/sh/sh-754-1.jpg", "assets/images/ce/sh/sh-754-2.jpg", "assets/images/ce/sh/sh-754-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5820, unit: "per person", range: "¥5820 / person" },
@@ -13803,7 +13806,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-759", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Presidential Palace & Suzhou & Humble Administrator's Garden",
-    images: [],
+    images: ["assets/images/ce/sh/sh-759-1.jpg", "assets/images/ce/sh/sh-759-2.jpg", "assets/images/ce/sh/sh-759-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5490, unit: "per person", range: "¥5490 / person" },
@@ -13827,7 +13830,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-761", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Nanjing & Wuxi",
-    images: [],
+    images: ["assets/images/ce/sh/sh-761-1.jpg", "assets/images/ce/sh/sh-761-2.jpg", "assets/images/ce/sh/sh-761-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3340, unit: "per person", range: "¥3340 / person" },
@@ -13839,7 +13842,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-762", subcat: "tour", name: "Shanghai 10-Day Guided Group Tour · Nanjing & Yangzhou & Wuxi & Suzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-762-1.jpg", "assets/images/ce/sh/sh-762-2.jpg", "assets/images/ce/sh/sh-762-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 6790, unit: "per person", range: "¥6790 / person" },
@@ -13887,7 +13890,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-766", subcat: "tour", name: "Shanghai 10-Day Guided Group Tour · Nanjing & Suzhou & Wuxi & Hangzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-766-1.jpg", "assets/images/ce/sh/sh-766-2.jpg", "assets/images/ce/sh/sh-766-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 6390, unit: "per person", range: "¥6390 / person" },
@@ -13983,7 +13986,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-774", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Nanjing & Suzhou & Hangzhou & Putuo Mountain",
-    images: [],
+    images: ["assets/images/ce/sh/sh-774-1.jpg", "assets/images/ce/sh/sh-774-2.jpg", "assets/images/ce/sh/sh-774-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 5200, unit: "per person", range: "¥5200 / person" },
@@ -14007,7 +14010,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-776", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Nanjing & Suzhou & Wuxi & Hangzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-776-1.jpg", "assets/images/ce/sh/sh-776-2.jpg", "assets/images/ce/sh/sh-776-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 5180, unit: "per person", range: "¥5180 / person" },
@@ -14223,7 +14226,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-794", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Yangzhou & Suzhou",
-    images: [],
+    images: ["assets/images/ce/sh/sh-794-1.jpg", "assets/images/ce/sh/sh-794-2.jpg", "assets/images/ce/sh/sh-794-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3900, unit: "per person", range: "¥3900 / person" },
