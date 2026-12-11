@@ -57368,6 +57368,18 @@ window.PRODUCTS = [
     note: "平台 Viator；供应商 Memento Italy In Style；4.8/5、112 条评论、94% 推荐；约55分钟；英语；现场艺术史向导；耳机；团上限29人；套餐不可退款、不可更改。集合 Piazza di Santa Maria delle Grazie, 2, 20123 Milano MI（教堂正门前，导游持卡牌姓名+出发时间），提前5分钟到，门票由导游发放；终点返回集合点。行程：Il Cenacolo 15min → Piazza Santa Maria Delle Grazie 40min。需带证件（护照/驾照/身份证，手机照片可），预订姓名须与证件一致；馆内无储物柜、勿带大件行李；展厅内最多15分钟、禁止闪光拍照；18岁以下需成人陪同；轮椅可达。平台档位 ₹13,348.99/人起（印度站）。",
     guide: { location: "Piazza di Santa Maria delle Grazie, 2, 20123 Milano，教堂正门前与导游会合；终点返回集合点。", audience: "艺术与历史爱好者、情侣同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
     related: ["IT-20", "IT-21", "FR-11"], standalone: false
+  },
+  {
+    id: "IS-11", name: "雷克雅未克北极光小巴追光团（暗空保护区·酒店接送·热巧克力·摄影师免费纪念照·未见可重订）",
+    city: "雷克雅未克", region: "冰岛 · 雷克雅未克", country: "冰岛", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "couple", dur: "约3小时25分", slot: "night" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "乘带 WiFi 的暖气小巴离开雷克雅未克市区灯光，由专业导游依据即时极光预报与天气云图前往人烟稀少的暗空保护区追光；在观赏点品尝现煮热巧克力与点心，专业摄影师在极光下为客人免费拍摄纪念照。若当晚未见极光，可免费重新预订；全程约 3 小时 25 分钟，含酒店接送，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "雷克雅未克市区酒店往返接送", "暖气小巴（WiFi）", "专业导游追光选点", "现煮热巧克力与点心", "摄影师免费纪念照"],
+    excluded: ["晚餐与其他餐饮", "小费", "个人防寒装备租赁", "其他个人消费"],
+    note: "平台 Klook；activity 146794；4.7/5、9 条评价、100+ 参加过；约3小时25分；英文；拼团小团；酒店接送；WiFi 暖气小巴；暗空保护区；专业导游按极光/天气选点；摄影师免费纪念照；未见极光可免费重新预订。集合/接送点与供应商未取到，标待核。",
+    guide: { location: "雷克雅未克市区酒店接送，具体接送点与出发时间以平台确认为准；前往郊外暗空保护区。", audience: "情侣与朋友同行；夜间户外寒冷，请备好防寒衣物；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
+    related: ["IS-10", "IT-22", "FR-11"], standalone: false
   }
 ];
 
