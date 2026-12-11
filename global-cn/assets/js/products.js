@@ -58388,6 +58388,18 @@ window.PRODUCTS = [
     note: "平台 Viator 5902PORTOWALK；4.9/5，2883 条评论，97% 推荐，Excellence 徽章；3 小时；电子凭证；英文；小团每团至多 15 人（另可选私人团）；提前 24 小时免费取消全额退款；平均提前 40 天预订；供应商 Bluedragon Porto City；集合点 R. de Alexandre Herculano 251, 4000-053 Porto（店铺），终点回同址；行程 UNESCO 历史中心、波尔图大教堂、圣克拉拉教堂、Aliados 大道、Liberdade 广场、佩德罗四世纪念碑、Dom Luís I 大桥、Cais de Gaia 酒窖街、Ribeira 广场，途经 São Bento 火车站 10min 免费；含 3 小时现场讲解、责任险与意外险、向导、行前说明；不含酒店接送、餐饮饮品、小费、门票；不可轮椅，不建议腰背问题/孕妇/心脏病游客；近公交，雨天照常；需提前 15 分钟签到；最少 2 人成团；下午 3:00 PM 时段。",
     guide: { location: "波尔图 R. de Alexandre Herculano 251 店铺前集合，具体以平台通知为准。", audience: "古城建筑与杜罗河风光爱好者；徒步为主，含缓坡。", arrival: "管家对接下午游览时段，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "CH-02", name: "卢塞恩老城徒步（卡佩尔廊桥·八角水塔·耶稣会教堂·KKL 文化会议中心·老城广场·英文向导）",
+    city: "卢塞恩", region: "瑞士 · 卢塞恩", country: "瑞士", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "1小时30分钟", slot: "morning" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "由英文向导带领拼团步行游览卢塞恩老城，途经卡佩尔廊桥与八角水塔、耶稣会教堂与 KKL 文化会议中心，漫步老城广场，全程约一个半小时。",
+    included: ["行程对接协助", "本地英文向导讲解"],
+    excluded: ["景点门票", "餐饮饮品", "小费"],
+    note: "平台 Klook 23556；4.2/5，5 条评价（样本极少，出行前再核口碑），100+ 人参加；可持续合作伙伴认证；英文；拼团导览；自行前往指定地点会合导游；活动时长 1 小时 30 分钟；上午时段；行程卡佩尔廊桥（卡贝尔桥）与八角形水塔、1666 年耶稣会教堂（瑞士首座巴洛克式教堂）、KKL 卢塞恩文化会议中心、老城小巷与城镇广场；集合点明细、含/不含、取消政策、供应商、团规模、门票餐饮、无障碍、平台价格页面未展示，待核；不可轮椅等无障碍信息待核。",
+    guide: { location: "卢塞恩指定集合点，具体以平台通知为准。", audience: "古城建筑与湖城风光爱好者；短途徒步。", arrival: "管家对接上午游览时段，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
