@@ -58436,6 +58436,18 @@ window.PRODUCTS = [
     note: "平台 Viator 464471P16；本产品暂无评价（213 条为运营商 Tripadvisor 总评价，非本产品，出行前再核口碑）；约 2 小时；电子凭证；英文；可选接送（司机前一日 WhatsApp 联系集合点、车号与车牌）；提前 24 小时免费取消全额退款；供应商 Icarus Mykonos；终点回集合点；行程小威尼斯 Little Venice（20min）、Kato Milli 风车（20min）、Paraportiani 教堂（20min）；含政府税费、瓶装水、私人交通、空调车；不含午餐；近公交；活动强度 Challenging，需较强体能；婴儿车可及；本产品集合点明细页面未明示。平台档位 IDR 1,841,911/人（台账留档，产品库不展示）。",
     guide: { location: "米科诺斯可选接送，集合点由司机提前一日联系确认，以平台通知为准。", audience: "爱琴海海岛与白墙小镇爱好者；老城平缓街巷步行。", arrival: "管家对接灵活时段，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "HR-01", name: "杜布罗夫尼克老城徒步（派勒门·圣依纳爵教堂·总督宫·老港·Stradun 大街·圣布莱斯教堂·权游拍摄点·英文向导）",
+    city: "杜布罗夫尼克", region: "克罗地亚 · 杜布罗夫尼克", country: "克罗地亚", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "1小时", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "由英文向导带领私人导览漫步杜布罗夫尼克 UNESCO 老城，途经派勒门、圣依纳爵教堂、总督宫、老港与 Stradun 大街，了解拉古萨共和国历史，全程约一小时。",
+    included: ["行程对接协助", "本地英文向导讲解"],
+    excluded: ["景点门票", "餐饮饮品", "小费"],
+    note: "平台 Klook 120745；页面暂无评分与评论（暂无评价，出行前再核口碑）；英文；私人导览；自行前往指定地点集合；活动时长 1 小时；行程派勒门、耶稣会阶梯与圣依纳爵教堂、总督宫、老港、Gundulićeva Poljana 市场、Onofrio 大喷泉、Stradun 大街、圣布莱斯教堂、Lazzaretti 隔离建筑及《权力的游戏》拍摄点；集合点明细、含/不含、取消政策、供应商、团规模、门票餐饮、无障碍、平台价格页面未展示，待核。",
+    guide: { location: "杜布罗夫尼克指定集合点，具体以平台通知为准。", audience: "古城建筑、亚得里亚海风光与影视取景地爱好者；老城平缓步行。", arrival: "管家对接灵活时段，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
