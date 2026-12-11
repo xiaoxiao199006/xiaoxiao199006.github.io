@@ -58064,6 +58064,18 @@ window.PRODUCTS = [
     note: "平台 Klook 127635；5.0/5，5 条评论，100+ 预订（评论样本极少，口碑待核，出行前再核）；地址 Piazza Pio XI, 2, 20123 Milano MI, Italia。馆藏含卡拉瓦乔《水果篮》、拉斐尔《雅典学院》草图、布勒哲尔花卉、达芬奇《音乐家肖像》，17 世纪历史阅览室展出大西洋古抄本；另含圣墓地宫 Cripta San Sepolcro，中世纪地下教堂，铺古罗马 Mediolanum 广场石地板。含美术馆与地宫入场；游览时长、集合方式、取消政策、运营商页面未完整列明，待核。不含导览讲解、个人额外消费。",
     guide: { location: "Piazza Pio XI, 2, 20123 Milano MI, Italia，具体场次以平台通知为准。", audience: "艺术爱好者与家庭；室内参观，步行量适中。", arrival: "管家对接入场时段，开放时间以供应商通知为准。" },
     related: ["IT-17", "IT-24", "IT-25"], standalone: false
+  },
+  {
+    id: "NL-18", name: "阿姆斯特丹伦勃朗故居博物馆门票（Museum Het Rembrandthuis·版画与素描收藏·17 世纪陈设·13 语多媒体导览·现场版画演示·约1小时）",
+    city: "阿姆斯特丹", region: "荷兰 · 阿姆斯特丹", country: "荷兰", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "约1小时", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "参观伦勃朗故居博物馆，走进画家保存完好的故居与工作室，欣赏伦勃朗及同时代画家的版画、素描与 17 世纪陈设器物，配合 13 语言多媒体导览与现场版画演示，了解荷兰黄金时代的生活与艺术。建议游览约 1 小时，适合艺术爱好者与家庭，档期与门票以咨询为准。",
+    included: ["行程对接协助", "伦勃朗故居博物馆入场", "13 语言多媒体导览", "现场版画演示/工坊", "亲子多媒体导览"],
+    excluded: ["个人额外消费", "小费"],
+    note: "平台 Viator 68017P1；4.6/5，393 条评论（5星287/4星67/3星20/2星8/1星11），约 1 小时，手机票，英语+12 种语言，最多 15 人；集合 Museum Het Rembrandthuis, Jodenbreestraat 4, 1011 NK Amsterdam The Netherlands；运营商 Rembrandt House Museum；24 小时前免费取消；非轮椅无障碍，近公共交通。含博物馆入场、多媒体导览、现场演示/工坊、亲子导览；馆藏含伦勃朗及同时代画家版画、素描、17 世纪陈设与器物、版画制作演示。不含个人消费、小费。楼梯较多较陡，步行量中等。",
+    guide: { location: "Museum Het Rembrandthuis, Jodenbreestraat 4, 1011 NK Amsterdam The Netherlands，具体场次以平台通知为准。", audience: "艺术爱好者与家庭；室内参观，楼梯较多较陡。", arrival: "管家对接入场时段，开放时间以供应商通知为准。" },
+    related: ["NL-01", "NL-02", "NL-17"], standalone: false
   }
 ];
 
