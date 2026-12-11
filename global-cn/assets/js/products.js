@@ -57236,6 +57236,18 @@ window.PRODUCTS = [
     note: "平台 Viator；供应商待核；4.7/5、130 条评论；约 2 小时；免费取消；集合点、语言、含片明细与资格限制待核。",
     guide: { location: "集合点待核（按平台现场指引集合）；行程覆盖布雷拉街区与布雷拉画廊。", audience: "艺术爱好者与情侣同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "IT-18", name: "米兰斯卡拉歌剧院博物馆 + 剧院后台导览（威尔第·托斯卡尼尼·歌剧院包厢·乐器与戏服文物）",
+    city: "米兰", region: "意大利 · 米兰", country: "意大利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "couple", dur: "约1小时", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "在持证英语导游带领下走进米兰斯卡拉歌剧院幕后，参观博物馆内收藏的乐器、戏服、乐谱与歌剧文物，并可进入歌剧院包厢，聆听威尔第、托斯卡尼尼与意大利歌剧的历史故事；包厢如因演出制作需要可能临时关闭。行程约 1 小时，自行前往集合点，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "斯卡拉博物馆门票", "持证英语导游", "剧院包厢参观"],
+    excluded: ["其余餐饮", "接送服务", "其他个人消费"],
+    note: "平台 Viator；供应商待核；4.0/5、6 条评论；约 1 小时；英语；24 小时前免费取消；上限 25 人；轮椅/婴儿车可达。集合点 Piazza della Scala 斯卡拉博物馆入口前，提前 15 分钟集合。",
+    guide: { location: "集合点 Piazza della Scala（斯卡拉博物馆入口前）；行程覆盖斯卡拉博物馆与剧院包厢。", audience: "歌剧与艺术爱好者、情侣同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
