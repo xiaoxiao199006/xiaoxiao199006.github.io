@@ -58412,6 +58412,18 @@ window.PRODUCTS = [
     note: "平台 Viator 21559P9；5.0/5，85 条评论，99% 推荐，Excellence 徽章；约 4 小时；电子凭证；英文及另一语种；小团每团至多 12 人；提前 24 小时免费取消全额退款；平均提前 94 天预订；供应商 SantoriniExperts；集合点 Fira 缆车站（向导举 Caldera Walk 牌），终点回集合点；9:00 AM 出发；行程 Fira 沿火山崖壁经传统村庄、洞穴屋、观景点与 St Nicholas 城堡，最终抵 Oia；含小吃、瓶装水、本地英文向导；页面另列小费、午餐、交通（含返程 Fira 交通），个人消费不含；不可轮椅；需中等体能；12 岁以上；雨天照常；徒步约 9.5 公里、部分上坡较艰苦。平台档位 R$607.18/人（台账留档，产品库不展示）。",
     guide: { location: "圣托里尼 Fira 缆车站前集合，具体以平台通知为准。", audience: "体能良好、喜爱火山地貌与海岛徒步的年轻及成年游客；含连续上坡。", arrival: "管家对接上午 9:00 出发时段，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "CH-03", name: "因特拉肯山城本地向导短途漫步（雅什·乔普拉纪念碑·维多利亚少女峰酒店·归正城堡教堂·Husi Bierhaus）",
+    city: "因特拉肯", region: "瑞士 · 因特拉肯", country: "瑞士", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "1-2小时", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "由本地向导带领拼团漫步因特拉肯山城，途经雅什·乔普拉纪念碑、维多利亚少女峰酒店、归正城堡教堂与 Husi Bierhaus，远眺阿尔卑斯山景，全程约一至两小时。",
+    included: ["行程对接协助", "本地向导讲解"],
+    excluded: ["景点门票", "餐饮饮品", "小费"],
+    note: "平台 Klook 112250；页面暂无评分与评论（暂无评价，出行前再核口碑）；英文/德语；拼团导览；自行前往指定地点会合导游；活动时长 1 至 2 小时；行程雅什·乔普拉（Yash Chopra）纪念碑、维多利亚少女峰（Victoria Jungfrau）酒店、归正城堡教堂（Reformed Castle Church）、Husi Bierhaus；集合点明细、含/不含、取消政策、供应商、团规模、门票餐饮、无障碍、平台价格页面未展示，待核；时段未明示。",
+    guide: { location: "因特拉肯指定集合点，具体以平台通知为准。", audience: "山城风光与阿尔卑斯小镇爱好者；短途平缓步行。", arrival: "管家对接灵活时段，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
