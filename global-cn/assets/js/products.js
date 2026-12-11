@@ -57956,6 +57956,18 @@ window.PRODUCTS = [
     note: "平台 Klook 172044；公开评论样本仅 1 条 2.0，样本极少、口碑待核，不采信页面营销好评。时长 1 天；08:00 集合、08:30 准时出发，约 19:00 返回伦敦 Victoria 火车站；英/中双语向导；拼团 10–25 人（2026-04-01 起可选 25 人小团或 50 人大团）；集合 258 Vauxhall Bridge Road, London SW1V 1BS。不含餐食、司机向导小费、保险、个人消费。24 小时前可全额退、可改期。行程：剑桥国王学院 → 午餐自费 30 分钟 → 牛津基督教堂学院 → 返回伦敦；各段车程约 2 小时。最低成团不足时中英合并团；不成团取消可全额退。3 岁以上参加，3–16 岁需成人陪同。",
     guide: { location: "258 Vauxhall Bridge Road, London SW1V 1BS，08:00 集合、08:30 准时出发，具体场次以平台通知为准。", audience: "家庭与文化游览客群；全日大巴团，车程较长，步行量适中。", arrival: "管家对接集合时间与门票衔接，开放时段以供应商通知为准。" },
     related: ["GB-085", "GB-074", "GB-081"], standalone: false
+  },
+  {
+    id: "IT-33", name: "罗马出发高铁庞贝考古公园全日游（免排队·考古学家向导·维苏威山坡酒庄品酒+农场午餐·那不勒斯空调接驳·≤20人·09:15 Termini 集合）",
+    city: "罗马", region: "意大利 · 罗马", country: "意大利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "约9小时", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "从罗马 Termini 乘高铁赴那不勒斯，转空调接驳到庞贝，由考古学家向导免排队走入被火山灰封存的考古公园；午后到维苏威山坡酒庄参观品酒、享农场午餐，再乘高铁返回罗马。全程高铁与接驳衔接，小团最多 20 人，小费与个人消费自理，档期与报价以咨询为准。",
+    included: ["行程对接协助", "罗马↔那不勒斯往返高铁", "那不勒斯↔庞贝私人空调接驳", "庞贝免排队考古学家向导导览", "维苏威山坡酒庄参观与品酒", "农场午餐"],
+    excluded: ["小费", "个人额外消费", "保险"],
+    note: "平台 Viator 5831P90；4.5/5，217 条（5星183/4星15/3星11/2星2/1星6），Likely to Sell Out；约 9 小时；英语；手机凭证；最多 20 人；09:15 出发；集合 CAFFÈ VERGNANO 1882, Via Marsala 29/Binario 1, 00185 Roma（Termini 站 departures 层，ItaliaTours 标识），返回集合点；运营商 ItaliaTours。不含小费、个人额外消费。24 小时前可全额退。行程：Termini → 那不勒斯中央站 → 庞贝 2 小时导览 → 庞贝考古公园 2.5 小时（含门票）→ 返 Termini。轮椅不可达，近公交，多数人可参加。最低成团不足取消可改期或全额退。",
+    guide: { location: "Via Marsala 29/Binario 1, 00185 Roma（Termini 站 departures 层），09:15 集合，具体场次以平台通知为准。", audience: "家庭与历史考古爱好者；全日高铁团，车程较长，庞贝步行量大、注意防晒与脚下。", arrival: "管家对接集合时间与门票衔接，开放时段以供应商通知为准。" },
+    related: ["IT-01", "IT-04", "IT-19"], standalone: false
   }
 ];
 
