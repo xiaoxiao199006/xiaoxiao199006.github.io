@@ -58016,6 +58016,18 @@ window.PRODUCTS = [
     note: "平台 Viator 212148P14；4.6/5，43 条（5星30/4星9/3星3/2星0/1星1），91% 推荐；约 1 小时 45 分；英语；手机凭证；最多 20 人；13:00 场次；集合 The Bridgewater Hall, Lower Mosley St, Manchester M2 3WS（开场前 10 分钟入口外集合），终点返集合点；运营商 Brit Music Tours。含本地专业向导。不含小费（可选）、个人额外消费。主题：Oasis、The Smiths、Madchester 1980 年代音乐场景。服务犬可带；近公交；非轮椅无障碍；婴儿车可通行；中等体能。24 小时前可全额退。",
     guide: { location: "The Bridgewater Hall, Lower Mosley St, Manchester M2 3WS（开场前 10 分钟入口外集合），具体场次以平台通知为准。", audience: "音乐爱好者与青年游客；城市步行，中等体能。", arrival: "管家对接集合时间与场次，开放时段以供应商通知为准。" },
     related: ["GB-041", "GB-045", "GB-086"], standalone: false
+  },
+  {
+    id: "DE-18", name: "慕尼黑出发鹰巢（Kehlstein 山）+ 贝希特斯加登全日游（阿尔卑斯公路·专用巴士电梯登 1834m 观景·小镇步行·英语拼团·约10小时）",
+    city: "慕尼黑", region: "德国 · 慕尼黑", country: "德国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "约10小时", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "从慕尼黑出发沿德国阿尔卑斯公路前往贝希特斯加登山区，乘专用巴士与电梯登上海拔 1,834 米的 Kehlstein 山历史建筑观景台俯瞰阿尔卑斯全景，随后走访贝希特斯加登小镇；天气不利无法登顶时，行程改为 Obersalzberg 文献中心与小镇步行。英语拼团往返慕尼黑，适合家庭与山地景观爱好者，档期与报价以咨询为准。",
+    included: ["行程对接协助", "慕尼黑往返交通", "英语随车向导", "阿尔卑斯山区观景与小镇步行"],
+    excluded: ["餐食", "门票明细（待核）", "小费", "个人额外消费"],
+    note: "平台 Klook 32567；4.7/5，24 条评论，600+ 预订（评论样本偏少，出行前再核口碑）；英语；拼团；约 10 小时。行程：沿德国阿尔卑斯公路，专用巴士+电梯登 1,834 米鹰巢（Kehlstein 山历史建筑）山顶观景，之后走访贝希特斯加登小镇；天气不利无法登鹰巢时，改往 Obersalzberg 文献中心与贝希特斯加登小镇。含慕尼黑往返交通、英语向导。门票明细（鹰巢/文献中心是否含入场）、集合点、运营商、取消政策页面未完整列明，待核。不含餐食、小费、个人额外消费。",
+    guide: { location: "慕尼黑市区集合点，具体地址与场次以平台通知为准。", audience: "家庭与山地景观爱好者；全日车览+步行，行程较长。", arrival: "管家对接集合时间与车次，开放时段以供应商通知为准。" },
+    related: ["DE-07", "DE-12", "DE-10"], standalone: false
   }
 ];
 
