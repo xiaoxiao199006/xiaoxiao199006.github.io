@@ -58316,6 +58316,18 @@ window.PRODUCTS = [
     note: "平台 Viator 62056P37；4.8/5，209 条评论，95% 推荐；约 2 小时 30 分钟；电子凭证；英文（另有 2 种语言待核）；小团（每团至多 6 人）；提前 24 小时可全额退款；供应商 Legends of Bruges Free & Private Tours；集合点大广场（Grote Markt, 1000 Brussel，市政厅前红伞），终点艺术山 Mont des Arts 1, 1000 Bruxelles；途经大广场（UNESCO 世界遗产）、撒尿小童 Manneken Pis、漫画博物馆等；不含餐饮饮品、小费；近公共交通；活动强度 Easy；轮椅可及；全天候进行；平均提前约 27 天预订；向导为志愿者，小费另行自愿。",
     guide: { location: "布鲁塞尔大广场市政厅前集合，具体集合点以供应商通知为准。", audience: "城市历史与文化爱好者；步行强度轻松。", arrival: "管家对接游览时段，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "CH-01", name: "苏黎世城市亮点与老城徒步（格罗斯大教堂·圣母大教堂·林登霍夫·班霍夫大街·Niederdorf区·英中向导）",
+    city: "苏黎世", region: "瑞士 · 苏黎世", country: "瑞士", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "2小时", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "由向导带领步行穿越苏黎世老城，从 Paradeplatz 金融中心出发，途经格罗斯大教堂与夏加尔彩窗的圣母大教堂，登上林登霍夫山顶公园俯瞰城市，再漫步班霍夫大街与 Niederdorf 老城巷弄，约两小时。",
+    included: ["行程对接协助", "向导徒步讲解"],
+    excluded: ["餐饮饮品", "小费", "个人消费"],
+    note: "平台 Klook 111747；本产品页面未展示评分与评论数（出行前再核口碑）；英文/中文；拼团与私人团；自行前往指定地点集合；2 小时；途经 Paradeplatz 金融中心、格罗斯大教堂 Grossmünster、圣母大教堂 Fraumünster（夏加尔彩窗）、林登霍夫 Lindenhof 山顶公园、班霍夫大街 Bahnhofstrasse、Niederdorf 区、Münsterhof、St. Peterhofstatt；行程含免费 eSIM；门票是否包含、餐饮饮品、小费、取消政策、供应商、集合地址明细待核。",
+    guide: { location: "苏黎世指定集合点，具体集合点以平台通知为准。", audience: "城市文化与建筑爱好者；徒步为主，含少量室内参观。", arrival: "管家对接游览时段，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
