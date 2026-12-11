@@ -57284,6 +57284,18 @@ window.PRODUCTS = [
     note: "平台 Klook；供应商 Elding Adventure at Sea；约3小时；英语导游；24小时前免费取消；大船1-150人；无年龄限制，0-6岁免费，0-15岁需成人陪同，16岁以上同成人价。集合点 Ægisgarður 5c（Elding 票务处），提前15分钟。行程：Elding Whale Watching 野生动物展示 → 午夜阳光观鲸。",
     guide: { location: "集合点 Ægisgarður 5c（雷克雅未克老港 Elding 票务处）；行程在 Faxaflói 湾海域进行。", audience: "亲子家庭、海洋生物与自然爱好者；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "IT-20", name: "米兰时尚四边形步行导览（Via Montenapoleone·Spiga·Gesù·Sant'Andrea·大牌旗舰·宅邸建筑·长廊终点）",
+    city: "米兰", region: "意大利 · 米兰", country: "意大利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "couple", dur: "约2.5小时", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "跟随时尚专家向导走访米兰时尚四边形（Quadrilatero della Moda）：沿 Via della Spiga、Via Gesù、Via Sant'Andrea 与 Via Montenapoleone 穿行，看 Armani、Prada、Dolce & Gabbana、Chanel、Hermès、Gucci、Versace 等旗舰门店与优雅宅邸建筑，聆听米兰时装史与街区轶事，终点抵达 Piazza della Scala 的埃马努埃莱二世长廊。行程约 2.5 小时，自行前往出发点集合，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "专业时尚向导", "酒店接送"],
+    excluded: ["购物消费", "小费", "餐饮酒水", "其他个人消费"],
+    note: "平台 Viator；供应商 Zani Viaggi；约2.5小时；英语；24小时前免费取消。出发点 Zani Viaggi Day Tours（20121 Milan），行程自 Montenapoleone 站附近开始。平台列小费含在套餐。行程：Via della Spiga → Via Gesù → Via Sant'Andrea → Via Montenapoleone → Via Manzoni → Piazza della Scala / 埃马努埃莱二世长廊。",
+    guide: { location: "出发点 Zani Viaggi Day Tours（20121 Milan）；行程覆盖时尚四边形各条名店街与斯卡拉广场长廊。", audience: "时尚与购物爱好者、情侣同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
