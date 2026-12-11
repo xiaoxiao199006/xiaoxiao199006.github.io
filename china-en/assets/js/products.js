@@ -1690,6 +1690,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-45",
+    images: ["assets/images/ce/bj/bj-45-1.jpg", "assets/images/ce/bj/bj-45-2.jpg", "assets/images/ce/bj/bj-45-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Universal Beijing Resort",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -1754,6 +1755,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-50",
+    images: ["assets/images/ce/bj/bj-50-1.jpg", "assets/images/ce/bj/bj-50-2.jpg", "assets/images/ce/bj/bj-50-3.jpg"],
     subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Universal Beijing Resort",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -1844,6 +1846,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-57",
+    images: ["assets/images/ce/bj/bj-57-1.jpg", "assets/images/ce/bj/bj-57-2.jpg", "assets/images/ce/bj/bj-57-3.jpg"],
     subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Universal Beijing Resort",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -1881,6 +1884,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-60",
+    images: ["assets/images/ce/bj/bj-60-1.jpg", "assets/images/ce/bj/bj-60-2.jpg", "assets/images/ce/bj/bj-60-3.jpg"],
     subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Universal Beijing Resort",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -2633,6 +2637,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-78",
+    images: ["assets/images/ce/bj/bj-78-1.jpg", "assets/images/ce/bj/bj-78-2.jpg", "assets/images/ce/bj/bj-78-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Universal Beijing Resort",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -2645,6 +2650,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-79",
+    images: ["assets/images/ce/bj/bj-79-1.jpg", "assets/images/ce/bj/bj-79-2.jpg", "assets/images/ce/bj/bj-79-3.jpg"],
     subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Universal Beijing Resort",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -2696,6 +2702,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-83",
+    images: ["assets/images/ce/bj/bj-83-1.jpg", "assets/images/ce/bj/bj-83-2.jpg", "assets/images/ce/bj/bj-83-3.jpg"],
     subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Universal Beijing Resort",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -2708,6 +2715,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-84",
+    images: ["assets/images/ce/bj/bj-84-1.jpg", "assets/images/ce/bj/bj-84-2.jpg", "assets/images/ce/bj/bj-84-3.jpg"],
     subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Universal Beijing Resort",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -3588,7 +3596,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-121", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Universal Beijing Resort",
-    images: [],
+    images: ["assets/images/ce/bj/bj-121-1.jpg", "assets/images/ce/bj/bj-121-2.jpg", "assets/images/ce/bj/bj-121-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 6760, unit: "per person", range: "¥6760 / person" },
@@ -3612,7 +3620,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-123", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Universal Beijing Resort",
-    images: [],
+    images: ["assets/images/ce/bj/bj-123-1.jpg", "assets/images/ce/bj/bj-123-2.jpg", "assets/images/ce/bj/bj-123-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4160, unit: "per person", range: "¥4160 / person" },
@@ -3660,7 +3668,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-127", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Universal Beijing Resort",
-    images: [],
+    images: ["assets/images/ce/bj/bj-127-1.jpg", "assets/images/ce/bj/bj-127-2.jpg", "assets/images/ce/bj/bj-127-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4060, unit: "per person", range: "¥4060 / person" },
@@ -3684,7 +3692,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-129", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Universal Beijing Resort",
-    images: [],
+    images: ["assets/images/ce/bj/bj-129-1.jpg", "assets/images/ce/bj/bj-129-2.jpg", "assets/images/ce/bj/bj-129-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6030, unit: "per person", range: "¥6030 / person" },
@@ -3708,7 +3716,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-131", subcat: "tour", name: "Beijing 7-Day Small-Group Tour · Universal Beijing Resort",
-    images: [],
+    images: ["assets/images/ce/bj/bj-131-1.jpg", "assets/images/ce/bj/bj-131-2.jpg", "assets/images/ce/bj/bj-131-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6450, unit: "per person", range: "¥6450 / person" },
@@ -3720,7 +3728,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-132", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Universal Beijing Resort",
-    images: [],
+    images: ["assets/images/ce/bj/bj-132-1.jpg", "assets/images/ce/bj/bj-132-2.jpg", "assets/images/ce/bj/bj-132-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5690, unit: "per person", range: "¥5690 / person" },
@@ -4092,7 +4100,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-163", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Universal Beijing Resort",
-    images: [],
+    images: ["assets/images/ce/bj/bj-163-1.jpg", "assets/images/ce/bj/bj-163-2.jpg", "assets/images/ce/bj/bj-163-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 5610, unit: "per person", range: "¥5610 / person" },
@@ -4224,7 +4232,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-174", subcat: "tour", name: "Beijing 4-Day Small-Group Tour · Universal Beijing Resort",
-    images: [],
+    images: ["assets/images/ce/bj/bj-174-1.jpg", "assets/images/ce/bj/bj-174-2.jpg", "assets/images/ce/bj/bj-174-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 4960, unit: "per person", range: "¥4960 / person" },
@@ -5100,7 +5108,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-247", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Universal Beijing Resort · Route 247",
-    images: [],
+    images: ["assets/images/ce/bj/bj-247-1.jpg", "assets/images/ce/bj/bj-247-2.jpg", "assets/images/ce/bj/bj-247-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 6130, unit: "per person", range: "¥6130 / person" },
@@ -14461,7 +14469,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-324", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Universal Beijing Resort",
-    images: [],
+    images: ["assets/images/ce/bj/bj-324-1.jpg", "assets/images/ce/bj/bj-324-2.jpg", "assets/images/ce/bj/bj-324-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5370, unit: "per person", range: "¥5370 / person" },
@@ -14485,7 +14493,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-326", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Universal Beijing Resort",
-    images: [],
+    images: ["assets/images/ce/bj/bj-326-1.jpg", "assets/images/ce/bj/bj-326-2.jpg", "assets/images/ce/bj/bj-326-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4500, unit: "per person", range: "¥4500 / person" },
@@ -14533,7 +14541,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-330", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Universal Beijing Resort",
-    images: [],
+    images: ["assets/images/ce/bj/bj-330-1.jpg", "assets/images/ce/bj/bj-330-2.jpg", "assets/images/ce/bj/bj-330-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4330, unit: "per person", range: "¥4330 / person" },
@@ -14557,7 +14565,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-332", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Universal Beijing Resort",
-    images: [],
+    images: ["assets/images/ce/bj/bj-332-1.jpg", "assets/images/ce/bj/bj-332-2.jpg", "assets/images/ce/bj/bj-332-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6120, unit: "per person", range: "¥6120 / person" },
@@ -14569,7 +14577,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-333", subcat: "tour", name: "Beijing 7-Day Small-Group Tour · Universal Beijing Resort",
-    images: [],
+    images: ["assets/images/ce/bj/bj-333-1.jpg", "assets/images/ce/bj/bj-333-2.jpg", "assets/images/ce/bj/bj-333-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6500, unit: "per person", range: "¥6500 / person" },
@@ -14581,7 +14589,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-334", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Universal Beijing Resort",
-    images: [],
+    images: ["assets/images/ce/bj/bj-334-1.jpg", "assets/images/ce/bj/bj-334-2.jpg", "assets/images/ce/bj/bj-334-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5970, unit: "per person", range: "¥5970 / person" },
@@ -15353,7 +15361,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-398", subcat: "tour", name: "Beijing 7-Day Small-Group Tour · Forbidden City & Badaling Great Wall & Universal Beijing Resort",
-    images: [],
+    images: ["assets/images/ce/bj/bj-398-1.jpg", "assets/images/ce/bj/bj-398-2.jpg", "assets/images/ce/bj/bj-398-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 10610, unit: "per person", range: "¥10610 / person" },
