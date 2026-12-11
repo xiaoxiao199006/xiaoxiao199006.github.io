@@ -58340,6 +58340,18 @@ window.PRODUCTS = [
     note: "平台 Viator 15693P280；本产品页面暂无评价（出行前再核口碑），运营商 Walks - Italy & Spain 在 Tripadvisor 有 2524 条整体评价（Viator 未核验）；2 小时 30 分；电子凭证；英文；小团每团至多 18 人；提前 24 小时免费取消全额退款；平均提前 18 天预订；集合点 San Marco 广场 Fanti 雕像（向导举黄色 WalksDevour 牌），终点圣母百花大教堂；行程领主广场 30min、大教堂广场 20min、圣乔凡尼洗礼堂 10min、圣母百花大教堂 1h30min（含预留门票）；外观途经 Vecchio 宫、Orsanmichele 教堂、共和国广场、老桥 Ponte Vecchio；轮椅/婴儿车可及（预订时需告知安排），服务犬可，近公交；须带证件，教堂内需遮肩膝、禁拖鞋高跟。",
     guide: { location: "佛罗伦萨 San Marco 广场 Fanti 雕像前集合，具体以平台通知为准。", audience: "文艺复兴艺术与建筑爱好者；徒步为主，中等步行强度。", arrival: "管家对接上午游览时段，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "IT-39", name: "威尼斯半日观光徒步（圣马可广场·博沃洛府螺旋楼梯·坎波马宁·凤凰歌剧院·五语种向导拼团）",
+    city: "威尼斯", region: "意大利 · 威尼斯", country: "意大利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "2小时", slot: "morning" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "由现场向导带领拼团步行穿越威尼斯历史街区，从圣马可广场出发，经博沃洛府螺旋楼梯、坎波马宁、奥尔比街，抵达凤凰歌剧院，约两小时，了解水城的建筑与历史脉络。",
+    included: ["行程对接协助", "现场向导（英/意/西/德/法语）", "景点入场"],
+    excluded: ["餐饮饮品", "小费", "个人消费"],
+    note: "平台 Klook 164989；本产品页面未展示本产品评分与评论数（出行前再核口碑），供应商 Tiqets International B.V. 运营商总评价 14916 条、好评率 89%（非本产品评价）；2 小时；09:15 / 11:10 时段；拼团；现场向导英文（另可意/西/德/法语）；集合点 Venice Tours Srl，Calle S. Gallo, 1093/b, 30124 Venezia VE（近圣马可广场）；提前 48 小时可退改；行程圣马可广场、博沃洛府螺旋楼梯 Scala Contarini del Bovolo、Campo Manin、Calle degli Orbi、凤凰歌剧院 Teatro La Fenice，景点免费入场；不含其他个人消费、小费、餐饮饮品；不适合婴儿车与轮椅；含大量步行与阶梯攀爬，建议穿舒适鞋；电子凭证。平台档位参考 ¥209，具体以详询为准。",
+    guide: { location: "威尼斯近圣马可广场 Calle S. Gallo, 1093/b 集合，具体以平台通知为准。", audience: "城市建筑与历史爱好者；徒步为主，含阶梯攀爬。", arrival: "管家对接上午游览时段，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
