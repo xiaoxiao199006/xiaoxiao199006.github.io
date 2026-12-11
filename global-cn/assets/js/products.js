@@ -57776,6 +57776,18 @@ window.PRODUCTS = [
     note: "平台 Viator；product 8656P1；5.0/5、207 条评价（5星183/4星15/3星6/2星3/1星0）；约3小时15分；英文及另外4种；手机票；24h 前免费全额取消。集合：圣卢德米拉教堂（Bazilika sv. Ludmily）前，Náměstí Míru 1219/2, Vinohrady, 120 00 Praha-Praha 2；终点 Loď Pivovar（Štefánikův most, Dvořákovo nábřeží Kotviště 19, 110 00 Praha 1），终点视酒厂档期可能变动；页面另列酒店接送，出行前与供应商核实。最低18岁、最少2人成团；不建议孕妇；轮椅不可达；婴儿须坐腿上；最多50人；路线视当日酒厂档期变动；最低人数未达成可改期或全额退款。供应商待核。",
     guide: { location: "圣卢德米拉教堂前集合（Náměstí Míru 1219/2, Vinohrady, 布拉格 2 区），步行往返多家微型啤酒厂。", audience: "成人啤酒爱好者与历史文化游客；最低 18 岁。", arrival: "管家对接集合与导览衔接，开放时段以平台确认为准。" },
     related: ["CZ-009", "CZ-011", "CZ-013"], standalone: false
+  },
+  {
+    id: "AT-016", name: "维也纳内城自行车导览游（环城大道·英雄广场·霍夫堡皇宫·米夏埃尔广场·国家歌剧院·含头盔租车·约3小时·12岁以上）",
+    city: "维也纳", region: "奥地利 · 维也纳", country: "奥地利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "young", dur: "约3小时", slot: "morning" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "跟随向导骑自行车游览维也纳内城，沿环城大道经英雄广场、霍夫堡皇宫、米夏埃尔广场至国家歌剧院，了解哈布斯堡王朝与城市建筑历史；含自行车租赁与头盔，约 10–15 km、3 小时，适合能舒适骑车的青少年与成人，档期与报价以咨询为准。",
+    included: ["行程对接协助", "英/荷语向导", "自行车租赁", "头盔与车篮", "3 小时内城自行车导览"],
+    excluded: ["餐食饮料", "个人消费", "小费", "保险"],
+    note: "平台 Klook；activity 130967；评分/评论数页面未取到（待核，出行前再核口碑）；约3小时；英/荷语；拼团；24h 前免费全额退款；天气/不可抗力供应商可改期或退款；即时确认。集合：PEDALPOWER Bike & Segway Tours 门店前台，10:00 出发（可选时段，按预订选择），提前15分钟到店，迟到/缺席不退。路线：环城大道、英雄广场、霍夫堡皇宫、米夏埃尔广场、国家歌剧院，约 10–15 km。12 岁以上参加，12+ 同成人价；团 1–18 人；需能舒适骑车，体能初/中级；轮椅不可达。运营商 PEDALPOWER Bike & Segway Tours。",
+    guide: { location: "PEDALPOWER Bike & Segway Tours 门店前台集合，骑行内城环城大道与皇宫广场。", audience: "12 岁以上青少年与成人，能舒适骑行、体能初/中级。", arrival: "管家对接集合与导览衔接，出发时段以平台确认为准。" },
+    related: ["AT-05", "AT-014", "AT-015"], standalone: false
   }
 ];
 
