@@ -58268,6 +58268,18 @@ window.PRODUCTS = [
     note: "平台 Viator 474321P4；4.8/5，471 条评论；约 2 小时；电子凭证；英文；公共团（非私人团），每团最多 27 人；提前 24 小时可全额退款；供应商 NORDIC FREEDOM TOURS；集合点 The Tiger 虎雕像，Jernbanetorget, 0154 Oslo（中央火车站前，向导举 NORDIC FREEDOM TOURS 牌）；终点皇家宫殿 Slottsplassen 1, 0010 Oslo；途经虎雕像、阿克斯胡斯城堡（中世纪堡垒/博物馆，外观）、Aker Brygge 餐饮购物区、奥斯陆歌剧院、奥斯陆大教堂、挪威议会；不含任何建筑内参观；不可轮椅，服务犬可，近公共交通，多数人可参加；平均提前约 26 天预订。",
     guide: { location: "奥斯陆中央火车站前虎雕像旁集合，具体集合点以供应商通知为准。", audience: "城市观光与历史爱好者；步行较多，路面以平地为主。", arrival: "管家对接游览时段，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "SE-01", name: "斯德哥尔摩皇宫与老城区半日徒步（皇家宫殿·Gamla Stan·Stortorget·大教堂·诺贝尔博物馆·市政厅·议会大厦·英中日韩向导）",
+    city: "斯德哥尔摩", region: "瑞典 · 斯德哥尔摩", country: "瑞典", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "2小时", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "由向导带领步行游览斯德哥尔摩老城，从宏伟的瑞典皇宫出发，漫步 Gamla Stan 鹅卵石街道，途经历史悠久的 Stortorget 大广场、斯德哥尔摩大教堂、诺贝尔博物馆，再到斯德哥尔摩市政厅与瑞典议会大厦，串联瑞典皇室建筑与老城历史，约两小时。",
+    included: ["行程对接协助", "向导徒步讲解"],
+    excluded: ["餐饮饮品", "小费", "个人消费"],
+    note: "平台 Klook 131946；本产品页面未展示评分与评论数（出行前再核口碑）；英文/中文/日语/韩语；拼团与私人团；自行前往指定地点集合；2 小时；途经瑞典皇宫、Gamla Stan 老城区鹅卵石街道、Stortorget 大广场、斯德哥尔摩大教堂、诺贝尔博物馆、斯德哥尔摩市政厅、瑞典议会大厦（Riksdagshuset）；门票是否包含、餐饮饮品、小费、取消政策、供应商、集合点明细待核。",
+    guide: { location: "斯德哥尔摩指定集合点，具体集合点以平台通知为准。", audience: "城市文化与建筑爱好者；徒步为主，含少量室内参观。", arrival: "管家对接游览时段，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
