@@ -57296,6 +57296,18 @@ window.PRODUCTS = [
     note: "平台 Viator；供应商 Zani Viaggi；约2.5小时；英语；24小时前免费取消。出发点 Zani Viaggi Day Tours（20121 Milan），行程自 Montenapoleone 站附近开始。平台列小费含在套餐。行程：Via della Spiga → Via Gesù → Via Sant'Andrea → Via Montenapoleone → Via Manzoni → Piazza della Scala / 埃马努埃莱二世长廊。",
     guide: { location: "出发点 Zani Viaggi Day Tours（20121 Milan）；行程覆盖时尚四边形各条名店街与斯卡拉广场长廊。", audience: "时尚与购物爱好者、情侣同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "IT-21", name: "罗马斗兽场 VR 虚拟现实体验（斗兽场·古罗马广场·帕拉蒂尼山·Oculus 头显·六语语音解说）",
+    city: "罗马", region: "意大利 · 罗马", country: "意大利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "约2-3小时", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "在罗马斗兽场凭 Oculus VR 头显与英/西/葡/德/法/意六语语音解说，透过 3D 重建与历史重演沉浸式见证斗兽场昔日盛况；免排队漫步 1、2 层，随后自行游览古罗马广场（古罗马生活中心）与帕拉蒂尼山（罗马传说诞生地考古公园）。行程为自助游览，不含导游讲解，建议时长约 2-3 小时，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "斗兽场/古罗马广场/帕拉蒂尼山门票", "Oculus VR 头显及六语语音解说", "实体票、预订服务与手续费", "第三方保险", "英语 VR 助手"],
+    excluded: ["地下层/竞技场楼层/第三环门票", "导游讲解", "交通接送", "其他个人消费", "小费"],
+    note: "平台 Klook；供应商名详情页未显示，待核；平台档位 ¥488（门票+VR 套餐，所选日期当天有效）。建议时长约2-3小时；套餐标注不可取消。0-17岁需付费成人陪同，婴儿儿童计入人数；轮椅可达；VR 体验在古迹外部进行；建议徒步鞋、护照（有效期6个月以上）或儿童证件；不提供行李寄存。集合：Piazza del Colosseo（君士坦丁凯旋门旁），提前15分钟抵达；地铁 B 线 Colosseo 站步行约8分钟；现场找手持黑色旗帜“Virtual Reality Tour—Ancient and Recent”的工作人员。",
+    guide: { location: "Piazza del Colosseo（君士坦丁凯旋门旁），提前15分钟抵达；地铁 B 线 Colosseo 站步行约8分钟；现场找手持黑色旗帜“Virtual Reality Tour—Ancient and Recent”的工作人员。", audience: "家庭、历史与考古爱好者；儿童、长者与行动不便者请咨询时说明。", arrival: "管家对接当地资源与入场衔接，档期以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
