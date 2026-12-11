@@ -15817,7 +15817,7 @@ window.PRODUCTS = [
 ,
   {
     id: "SH-824", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Oriental Pearl Tower & Huangpu River Cruise",
-    images: [],
+    images: ["assets/images/ce/sh/sh-824-1.jpg", "assets/images/ce/sh/sh-824-2.jpg", "assets/images/ce/sh/sh-824-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1500, unit: "per person", range: "¥1500 / person" },
@@ -15853,7 +15853,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-827", subcat: "tour", name: "Shanghai 3-Day Small-Group Tour · Oriental Pearl Tower & Huangpu River Cruise & The Bund",
-    images: [],
+    images: ["assets/images/ce/sh/sh-827-1.jpg", "assets/images/ce/sh/sh-827-2.jpg", "assets/images/ce/sh/sh-827-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 3000, unit: "per person", range: "¥3000 / person" },
@@ -16467,7 +16467,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-878", subcat: "tour", name: "Shanghai 2-Day Guided Group Tour · Oriental Pearl Tower & The Bund",
-    images: [],
+    images: ["assets/images/ce/sh/sh-878-1.jpg", "assets/images/ce/sh/sh-878-2.jpg", "assets/images/ce/sh/sh-878-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 1, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 1200, unit: "per person", range: "¥1200 / person" },
@@ -16527,7 +16527,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-883", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Maglev Train & Oriental Pearl Tower & Huangpu River & Shanghai Wild Animal Park",
-    images: [],
+    images: ["assets/images/ce/sh/sh-883-1.jpg", "assets/images/ce/sh/sh-883-2.jpg", "assets/images/ce/sh/sh-883-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1710, unit: "per person", range: "¥1710 / person" },
@@ -16552,7 +16552,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-885", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Oriental Pearl Tower & Huangpu River Cruise & The Bund",
-    images: [],
+    images: ["assets/images/ce/sh/sh-885-1.jpg", "assets/images/ce/sh/sh-885-2.jpg", "assets/images/ce/sh/sh-885-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 3, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1950, unit: "per person", range: "¥1950 / person" },
@@ -16564,7 +16564,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-886", subcat: "tour", name: "Shanghai 2-Day Guided Group Tour · The Bund & Oriental Pearl Tower",
-    images: [],
+    images: ["assets/images/ce/sh/sh-886-1.jpg", "assets/images/ce/sh/sh-886-2.jpg", "assets/images/ce/sh/sh-886-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 1350, unit: "per person", range: "¥1350 / person" },
@@ -16660,7 +16660,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-894", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Huangpu River Cruise & Haichang Ocean Park",
-    images: [],
+    images: ["assets/images/ce/sh/sh-894-1.jpg", "assets/images/ce/sh/sh-894-2.jpg", "assets/images/ce/sh/sh-894-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2250, unit: "per person", range: "¥2250 / person" },
@@ -16732,7 +16732,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-900", subcat: "tour", name: "Shanghai 2-Day Guided Group Tour · Oriental Pearl Tower & Huangpu River Cruise",
-    images: [],
+    images: ["assets/images/ce/sh/sh-900-1.jpg", "assets/images/ce/sh/sh-900-2.jpg", "assets/images/ce/sh/sh-900-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 1100, unit: "per person", range: "¥1100 / person" },
@@ -16913,7 +16913,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-915", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Shanghai Wild Animal Park & Nanjing & The Bund",
-    images: [],
+    images: ["assets/images/ce/sh/sh-915-1.jpg", "assets/images/ce/sh/sh-915-2.jpg", "assets/images/ce/sh/sh-915-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2820, unit: "per person", range: "¥2820 / person" },
