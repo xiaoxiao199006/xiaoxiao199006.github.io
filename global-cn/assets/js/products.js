@@ -58304,6 +58304,18 @@ window.PRODUCTS = [
     note: "平台 Klook 101699；4.5/5，20 条评价，500+ 人参加（评论样本偏少，出行前再核口碑）；英文；拼团导览；自行前往指定地点会合；3 小时 30 分钟；清晨时段；集合点 Key Tours 办公室（具体地址待核）；行程含卫城南坡狄俄尼索斯剧场、雅典卫城（帕德嫩神庙、伊瑞克提翁神庙）、普拉卡区、阿纳菲奥蒂卡街区；门票是否包含、餐饮饮品、小费、取消政策、供应商、集合地址明细待核。",
     guide: { location: "雅典 Key Tours 办公室集合，具体集合点以平台通知为准。", audience: "历史与古文明爱好者；徒步为主，含卫城上下坡。", arrival: "管家对接清晨游览时段，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "BE-01", name: "布鲁塞尔历史街区小团徒步（大广场·撒尿小童·漫画博物馆·艺术山·英文向导）",
+    city: "布鲁塞尔", region: "比利时 · 布鲁塞尔", country: "比利时", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "2小时30分", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "由本地向导带领小团步行游览布鲁塞尔老城，从联合国教科文组织世界遗产大广场出发，途经撒尿小童雕像与漫画博物馆一带，最终登上艺术山俯瞰城市，串联比利时首都的历史建筑与街区传说，约两小时三十分钟。",
+    included: ["行程对接协助", "向导徒步讲解", "税费"],
+    excluded: ["餐饮饮品", "小费", "个人消费"],
+    note: "平台 Viator 62056P37；4.8/5，209 条评论，95% 推荐；约 2 小时 30 分钟；电子凭证；英文（另有 2 种语言待核）；小团（每团至多 6 人）；提前 24 小时可全额退款；供应商 Legends of Bruges Free & Private Tours；集合点大广场（Grote Markt, 1000 Brussel，市政厅前红伞），终点艺术山 Mont des Arts 1, 1000 Bruxelles；途经大广场（UNESCO 世界遗产）、撒尿小童 Manneken Pis、漫画博物馆等；不含餐饮饮品、小费；近公共交通；活动强度 Easy；轮椅可及；全天候进行；平均提前约 27 天预订；向导为志愿者，小费另行自愿。",
+    guide: { location: "布鲁塞尔大广场市政厅前集合，具体集合点以供应商通知为准。", audience: "城市历史与文化爱好者；步行强度轻松。", arrival: "管家对接游览时段，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
