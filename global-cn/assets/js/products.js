@@ -57452,6 +57452,18 @@ window.PRODUCTS = [
     note: "平台 Klook；供应商 Vox City；4.6/5、9 条评论（样本较少，出行前再核口碑）、2K+ 参加；建议2-3小时；24小时前免费取消；立即确认；全年龄一价，婴儿儿童需计入人数。兑票集合 Piazza Castello 1（城堡正前方 Autostradale，深蓝 VOX 制服代表），提前5分钟到；地址 Piazza Castello, 20121 Milano MI。开放周二至周六 07:00-19:30，周一/周日公休。含城堡/博物馆/临时展览门票与多语种自助语音导览；不含手机/耳机/交通票/个人消费/小费。平台档位零售¥144、Klook¥137。",
     guide: { location: "Piazza Castello 1 斯福尔扎城堡正前方兑票入场，详细以供应商确认为准。", audience: "历史与艺术爱好者；城堡内部步行量大，长者请咨询时说明。", arrival: "管家对接自助门票与入场衔接，开放时间以平台确认为准。" },
     related: ["IT-22", "IT-17", "IT-18"], standalone: false
+  },
+  {
+    id: "DE-12", name: "慕尼黑出发萨尔茨堡一日游（火车往返·莫扎特出生地·霍亨萨尔茨堡要塞·米拉贝尔花园·音乐之声·≤25人）",
+    city: "慕尼黑", region: "德国 · 慕尼黑", country: "德国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "约10小时", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "从慕尼黑 Radius Tours 办公室集合，乘区域火车往返奥地利萨尔茨堡；向导带领步行游览联合国教科文组织老城，参观主教座堂、莫扎特出生地、米拉贝尔宫花园（《音乐之声》取景地）与霍亨萨尔茨堡要塞外观，随后留约 3 小时自由时间自行探索；约 10 小时全日行程，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "往返区域火车票", "专业英文向导与老城步行导览", "萨尔茨堡城市地图"],
+    excluded: ["霍亨萨尔茨堡要塞等景点门票", "餐食", "小费", "酒店接送"],
+    note: "平台 Viator；供应商 Radius Tours GmbH；4.6/5、3670 条评论、92% 推荐、Badge of Excellence；约10小时；英文；小团上限25人；24小时前免费取消。集合 Dachauer Str. 4, 80335 München（Radius Tours Office，玻璃橱窗小店北面，提前20分钟到）；终点同集合点。行程：Radius Tours 10min → Salzburger Altstadt 1h30min → Salzburg 3h 自由活动 → 返回集合点。含往返火车票/英文向导/老城步行导览/城市地图；不含要塞等景点门票/餐食/小费/酒店接送。需有效护照（德奥边境抽查）；不可轮椅；婴儿车可推；服务犬可；近公共交通。平台档位 £67.17/人起（儿童折扣）。",
+    guide: { location: "Dachauer Str. 4 Radius Tours 办公室集合，提前 20 分钟到，行程结束返回此处。", audience: "历史与音乐文化爱好者；全日步行与火车往返，长者请咨询时说明。", arrival: "管家对接当地向导与往返衔接，档期以平台确认为准。" },
+    related: ["DE-11", "DE-07", "DE-05"], standalone: false
   }
 ];
 
