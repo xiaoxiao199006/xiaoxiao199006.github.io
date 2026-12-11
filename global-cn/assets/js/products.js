@@ -57728,6 +57728,18 @@ window.PRODUCTS = [
     note: "平台 Viator；product 9455P18；4.6/5、233 条评价、90% 推荐、Badge of Excellence；约2小时（可选1或2小时团）；英语；24h 前免费全额取消；最大20人；轮椅不可达，近公共交通，中等体能，需爬楼梯至露台；购票需填每位参与者全名（与证件一致），当天带护照/证件；票仅限指定日期时段；迟到/不到不退。集合 Lungotevere Castello 50, 00193 Roma，协调员持 LOVING ROME SIGN 牌，提前15分钟；终点返回集合点。官方门票成人 €18、18岁以下免费。供应商 Loving Rome（待核）。",
     guide: { location: "Lungotevere Castello 50, 00193 Roma 主入口前集合（协调员持 LOVING ROME SIGN 牌，提前15分钟），终点返回集合点。", audience: "历史与建筑爱好者；需爬楼梯并具备中等体能，长者请咨询时说明。", arrival: "管家对接当地行程衔接，出发时段以平台确认为准。" },
     related: ["IT-01", "IT-04", "IT-16"], standalone: false
+  },
+  {
+    id: "IS-15", name: "雷克雅未克鲸鱼博物馆门票（25座等身鲸模型·现场导览·《声纳海》影片·多语言讲解·亲子1-2小时）",
+    city: "雷克雅未克", region: "冰岛 · 雷克雅未克", country: "冰岛", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "约1-2小时", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "参观雷克雅未克鲸鱼博物馆，看 25 个等身大小鲸鱼模型，了解冰岛海域鲸鱼种类与历史；互动展览、水下氛围灯光与鲸声，含现场导览与获奖影片《声纳海》放映；建议 1-2 小时，适合亲子家庭，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "鲸鱼博物馆入场", "现场导览", "《声纳海》影片放映", "多语言语音讲解"],
+    excluded: ["耳机（建议自带）", "餐食饮料（咖啡馆另购）", "交通", "个人消费", "保险"],
+    note: "平台 Klook；activity 115482；50+ 预订；建议1-2小时；开放 10:00-17:00；24h 前免费取消、立即确认；0-6岁免费，16岁以上成人同价，婴儿儿童计入人数；轮椅/婴儿车可达；多语言语音讲解，建议自带耳机；凭证仅限指定日期。地址 Fiskislóð 23-25, 101 Reykjavík，距旧港步行约15分钟。Klook 评分/评论数页面未取到，待核；第三方 GYG 4.4 仅参考。供应商 Whales of Iceland。",
+    guide: { location: "Fiskislóð 23-25, 101 Reykjavík，距雷克雅未克旧港步行约15分钟，凭凭证直接入场。", audience: "亲子家庭与海洋生物爱好者；室内参观，步行量小。", arrival: "管家对接门票与入场衔接，开放时间以平台确认为准。" },
+    related: ["IS-09", "IS-12", "IS-14"], standalone: false
   }
 ];
 
