@@ -58556,6 +58556,18 @@ window.PRODUCTS = [
     note: "Viator d489-265432P431；页面未展示本产品星级与本产品评论（35 条为 Tripadvisor 运营商总评，不采信为本产品评分；保守兜底 4 星）；2 小时（约）；英语及 1 语种；活动开始前 24 小时可免费取消；供应商 Rosotravel - Munich；集合点 Taunustor 1（FITSEVENELEVEN TAUNUSTURM WHITE）前，返回集合点；1-25 人小团，最多 25 人；含老城亮点导览、持证导游、主塔门票（提前预订免排队）、历史文化讲解；不含交通、餐饮、小费；可轮椅，婴儿车可及，近公共交通，多数人可参加，婴儿抱腿，不适合残疾人士，不可携宠，提前 10 分钟到；行程 Taunustor 1、法兰克福中央火车站、Römer 广场；平台 US$22 起/人，仅留台账，产品库走历史参考价。",
     guide: { location: "Taunustor 1（FITSEVENELEVEN TAUNUSTURM WHITE）前集合，具体以平台通知为准。", audience: "德国老城、市政广场与城市建筑历史爱好者；小团步行节奏。", arrival: "时段待核，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "FR-20", name: "里昂旧城区与半岛区半日步行探索（英文导览·点心·雅各宾广场集合）",
+    city: "里昂", region: "法国 · 里昂", country: "法国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "2小时", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "英文导游带领步行法国里昂老城与半岛区，约 2 小时，途经历史街区与城市广场，行程含零食点心，15:00 自雅各宾广场集合出发。",
+    included: ["行程对接协助", "英文导游讲解", "零食点心"],
+    excluded: ["交通", "保险", "小费"],
+    note: "Klook 150412；页面未展示本产品星级与本产品评论（运营商总评价数 6、好评率 83%，不采信为本产品评分；仅展示一条 5.0 评价，样本极少；保守兜底 4 星）；15:00-17:00，约 2 小时；英文导览；活动开始前 24 小时可免费取消、24 小时前可改；供应商 DO EAT BETTER SRL；集合点雅各宾广场 1 号 ARMAND THIERY HOMME 服饰店前，下车点 Pl. Saint-Jean 69005；含现场英文导游、零食点心；不含交通、保险；婴儿儿童计入乘客数；团规模待核；行程里昂旧城区、半岛区；平台 ¥358.2 起/人，仅留台账，产品库走历史参考价。",
+    guide: { location: "雅各宾广场 1 号 ARMAND THIERY HOMME 服饰店前集合，具体以平台通知为准。", audience: "法国老城、城市历史与街巷风味爱好者；步行节奏。", arrival: "15:00 出发，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
