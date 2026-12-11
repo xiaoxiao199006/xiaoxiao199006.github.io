@@ -58328,6 +58328,18 @@ window.PRODUCTS = [
     note: "平台 Klook 111747；本产品页面未展示评分与评论数（出行前再核口碑）；英文/中文；拼团与私人团；自行前往指定地点集合；2 小时；途经 Paradeplatz 金融中心、格罗斯大教堂 Grossmünster、圣母大教堂 Fraumünster（夏加尔彩窗）、林登霍夫 Lindenhof 山顶公园、班霍夫大街 Bahnhofstrasse、Niederdorf 区、Münsterhof、St. Peterhofstatt；行程含免费 eSIM；门票是否包含、餐饮饮品、小费、取消政策、供应商、集合地址明细待核。",
     guide: { location: "苏黎世指定集合点，具体集合点以平台通知为准。", audience: "城市文化与建筑爱好者；徒步为主，含少量室内参观。", arrival: "管家对接游览时段，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "IT-38", name: "佛罗伦萨大教堂与历史中心预留入场徒步（圣母百花大教堂·领主广场·洗礼堂·老桥·英文小团）",
+    city: "佛罗伦萨", region: "意大利 · 佛罗伦萨", country: "意大利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "2小时30分", slot: "morning" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "由英文向导带领小团步行穿越佛罗伦萨历史中心，预留入场参观圣母百花大教堂，途经领主广场、圣乔凡尼洗礼堂、Vecchio 宫外观、共和国广场与老桥，约两小时半，了解文艺复兴发源地的建筑与艺术脉络。",
+    included: ["行程对接协助", "圣母百花大教堂预留入场票", "本地英文向导", "酒店接送", "小费"],
+    excluded: ["餐饮饮品", "个人消费"],
+    note: "平台 Viator 15693P280；本产品页面暂无评价（出行前再核口碑），运营商 Walks - Italy & Spain 在 Tripadvisor 有 2524 条整体评价（Viator 未核验）；2 小时 30 分；电子凭证；英文；小团每团至多 18 人；提前 24 小时免费取消全额退款；平均提前 18 天预订；集合点 San Marco 广场 Fanti 雕像（向导举黄色 WalksDevour 牌），终点圣母百花大教堂；行程领主广场 30min、大教堂广场 20min、圣乔凡尼洗礼堂 10min、圣母百花大教堂 1h30min（含预留门票）；外观途经 Vecchio 宫、Orsanmichele 教堂、共和国广场、老桥 Ponte Vecchio；轮椅/婴儿车可及（预订时需告知安排），服务犬可，近公交；须带证件，教堂内需遮肩膝、禁拖鞋高跟。",
+    guide: { location: "佛罗伦萨 San Marco 广场 Fanti 雕像前集合，具体以平台通知为准。", audience: "文艺复兴艺术与建筑爱好者；徒步为主，中等步行强度。", arrival: "管家对接上午游览时段，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
