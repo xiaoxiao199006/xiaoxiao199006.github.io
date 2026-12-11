@@ -58208,6 +58208,18 @@ window.PRODUCTS = [
     note: "平台 Klook 120782；4.8/5，4 条评价（样本极少，出行前再核口碑）；英文；10:00/13:00；活动开始 24 小时前全额退款；供应商 Insider Tour Berlin（整体 23 条评价、好评率 95%，仅供参考）；途经博物馆岛、洪堡大学、新岗哨、洪堡论坛、倍倍尔广场、御林广场、查理检查哨、柏林墙、前空军总部、元首地堡位置、欧洲被害犹太人纪念碑、国会大厦、勃兰登堡门；含英语向导、外观/免费入场；不含餐食、小费、个人消费；每团 1-25 人；0-6 岁免费；具体时长、集合点地址待核。",
     guide: { location: "柏林市中心指定集合点，具体集合点与场次以平台通知为准。", audience: "历史文化爱好者；步行与台阶较多，需一定体力。", arrival: "管家对接游览时段，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "IE-01", name: "都柏林利伯蒂街区故事式历史徒步（基督教堂·库克街·托马斯街·圣凯瑟琳教堂·Pimlico·米斯街·弗朗西斯街·英文向导）",
+    city: "都柏林", region: "爱尔兰 · 都柏林", country: "爱尔兰", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "半日", slot: "morning" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "由本地向导带领故事式步行穿越都柏林利伯蒂（Liberties）老街区，途经基督教堂大教堂、库克街、托马斯街、圣凯瑟琳教堂、Pimlico、米斯街与弗朗西斯街，串联街区历史、建筑与本地人物故事。行程不入建筑内部，以户外街区与外观参观为主，约两小时。",
+    included: ["行程对接协助", "本地向导故事式徒步讲解"],
+    excluded: ["景点门票", "交通", "饮品与个人消费"],
+    note: "平台 Viator 5655306P2；本产品页面未展示评分与评论数（出行前再核口碑）；英文；约 2 小时；电子凭证；提前 24 小时取消全额退款；供应商 The Dublin Insider；集合点 Darkey Kelly's 酒馆（19 Fishamble St, Temple Bar, Dublin 8），终点 Francis Street Iveagh Market 外；途经基督教堂大教堂（门票不含）、库克街、托马斯街、圣凯瑟琳爱尔兰教堂（门票不含）、Pimlico、米斯街、弗朗西斯街；不入建筑内；每团最多 12 人；不含景点门票、交通、饮品、个人消费；不可轮椅，推车可，服务犬可；近公共交通。",
+    guide: { location: "都柏林 Temple Bar 区 Fishamble Street 酒馆外集合，具体集合点以供应商通知为准。", audience: "历史与街区文化爱好者；步行较多，不入建筑内。", arrival: "管家对接游览时段，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
