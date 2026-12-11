@@ -57752,6 +57752,18 @@ window.PRODUCTS = [
     note: "平台 Viator；product 32635P1；4.8/5、434 条评价、94% 推荐；约1小时15分（75分钟球场导览）；英语及另外7种语言；24h 前免费全额取消；轮椅可达；儿童需成人陪同；确认后须电话博物馆预约时段（+44 161 868 8000 选项3），时段视档期。起点 Old Trafford, Stretford；兑票点 Sir Matt Busby Way, Stretford, Manchester。纪念照片另购。供应商待核。",
     guide: { location: "Sir Matt Busby Way, Stretford, Manchester 老特拉福德球场兑票入场，时段需提前电话博物馆预约。", audience: "曼联球迷与足球爱好者；室内为主，步行量小。", arrival: "管家对接门票与入场衔接，开放时段以平台确认为准。" },
     related: ["GB-043", "GB-050", "GB-040"], standalone: false
+  },
+  {
+    id: "GB-084", name: "牛津大学 & 比斯特购物村全日私人之旅（伦敦出发·中文司机·MPV 6 人·酒店接送·两段自助游览）",
+    city: "牛津", region: "英国 · 牛津", country: "英国", continent: "欧洲", cat: "car",
+    tags: { stars: 4, age: "all", dur: "约10小时", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "伦敦出发的私人包车全天行程，往返牛津大学与比斯特购物村，中文司机、酒店接送，MPV 最多 6 人；牛津大学与购物村两段均为自助游览，景点门票现场支付，约 09:00–18:00，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文司机", "MPV 全天用车", "酒店接送"],
+    excluded: ["景点门票（牛津大学/购物村现场支付）", "餐食饮料", "住宿", "个人消费", "保险", "小费"],
+    note: "平台 Klook；activity 209842；评分/评论数页面未取到（待核，出行前再核口碑）；约10小时（09:00–18:00）；中文；酒店接送；私人团 1–6（MPV，载客 6 不含司机，行李 3 件标准）；24h 前免费全额取消；天气/不可抗力供应商可改期或退款；订单 24h 内确认；无年龄限制、限 75 岁以下；不建议行动不便者与孕妇。行程含伦敦往返牛津大学（约2h 自助导览，门票现场支付）与比斯特购物村（约2h 自助导览，门票现场支付）。供应商页面未列，待核。",
+    guide: { location: "伦敦市区酒店或指定地点接送，往返牛津大学与比斯特购物村。", audience: "家庭、情侣与小团体购物游览；私人团节奏自主。", arrival: "管家对接用车与行程衔接，出发时段以平台确认为准。" },
+    related: ["GB-074", "GB-079", "GB-082"], standalone: false
   }
 ];
 
