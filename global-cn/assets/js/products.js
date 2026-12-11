@@ -58544,6 +58544,18 @@ window.PRODUCTS = [
     note: "Klook 114276；详情未展示本产品评分与评论（评价区为空，保守兜底 4 星）；英文私人团 1-4 人；2 小时；集合点 Pl. de Neuve，可选 10:00/12:00/14:00/16:00/18:00，提前 15 分钟到；终点 Hotel de Ville；活动开始前 24 小时可免费取消；即时确认；含英文向导；不含交通、餐饮、个人开销、小费；可轮椅；0-5 岁免费，6 岁起同成人价；行程 Place de Neuve、巴斯蒂永公园（宗教改革墙）、Bourg-de-Four 广场、圣彼得大教堂、Hotel de Ville；供应商未展示待核；平台 AUD 676.09/组（1-4 人），仅留台账，产品库走历史参考价。",
     guide: { location: "Pl. de Neuve 集合，具体以平台通知为准。", audience: "瑞士老城、宗教改革历史与城市建筑爱好者；私人小团节奏从容，老城平缓步行。", arrival: "多时段可选，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "DE-20", name: "法兰克福主塔与老城 Römerberg 团体徒步（主塔观景台·中央火车站·Römer 广场·小团导览）",
+    city: "法兰克福", region: "德国 · 法兰克福", country: "德国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "2小时", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "由持证导游带领小团（1-25 人）步行德国法兰克福老城，提前预订主塔门票免排队登观景台，途经中央火车站与 Römer 广场，了解城市历史与文化轶事，全程约 2 小时。",
+    included: ["行程对接协助", "持证导游讲解", "主塔观景台门票（提前预订免排队）"],
+    excluded: ["交通", "餐饮饮品", "小费"],
+    note: "Viator d489-265432P431；页面未展示本产品星级与本产品评论（35 条为 Tripadvisor 运营商总评，不采信为本产品评分；保守兜底 4 星）；2 小时（约）；英语及 1 语种；活动开始前 24 小时可免费取消；供应商 Rosotravel - Munich；集合点 Taunustor 1（FITSEVENELEVEN TAUNUSTURM WHITE）前，返回集合点；1-25 人小团，最多 25 人；含老城亮点导览、持证导游、主塔门票（提前预订免排队）、历史文化讲解；不含交通、餐饮、小费；可轮椅，婴儿车可及，近公共交通，多数人可参加，婴儿抱腿，不适合残疾人士，不可携宠，提前 10 分钟到；行程 Taunustor 1、法兰克福中央火车站、Römer 广场；平台 US$22 起/人，仅留台账，产品库走历史参考价。",
+    guide: { location: "Taunustor 1（FITSEVENELEVEN TAUNUSTURM WHITE）前集合，具体以平台通知为准。", audience: "德国老城、市政广场与城市建筑历史爱好者；小团步行节奏。", arrival: "时段待核，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
