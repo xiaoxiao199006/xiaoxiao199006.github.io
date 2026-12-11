@@ -57608,6 +57608,18 @@ window.PRODUCTS = [
     note: "平台 Viator；供应商 National Museum of Iceland（馆方自营）；4.3/5、127 条评论；约1.5小时；英语及另外8种；小团上限10人；24小时前免费全额取消；开放周一至周日10:00-17:00；集合 Suðurgata 41, Reykjavik 102；含免排队入场、Wi-Fi、储物柜、现场免费手机音频导览；不含人工讲解、餐食饮料、个人消费、小费、保险；无障碍/婴儿车/服务犬允许。平台档位 ₹2,061.90/人起，仅留台账。",
     guide: { location: "Suðurgata 41, Reykjavik 102，冰岛国家博物馆入口凭电子门票入场。", audience: "历史文化爱好者与家庭游客；室内参观，步行量适中，长者可正常参加。", arrival: "管家对接当地行程衔接，开放时段与门票以平台确认为准。" },
     related: ["IS-12", "IS-13", "IS-05"], standalone: false
+  },
+  {
+    id: "IT-27", name: "罗马万神殿门票（独立入场·语音导览可选·市中心徒步导览套餐·约1小时）",
+    city: "罗马", region: "意大利 · 罗马", country: "意大利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "约1小时", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "凭所选日期当天有效的电子门票进入罗马万神殿，参观古罗马保存最完整的穹顶建筑与拉斐尔墓；可选语音导览自行细读，或参加英语徒步导览，串起特雷维喷泉、纳沃纳广场与藏有卡拉瓦乔画作的圣路易吉教堂；参观约 1 小时，着装需符合教堂规定，档期与套餐报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "万神殿入场门票（所选日期当天有效）", "可选语音导览（语音导览套餐）", "可选英语徒步导览（徒步导览套餐，含特雷维喷泉·纳沃纳广场·圣路易吉教堂）"],
+    excluded: ["酒店接送", "前往集合点交通", "餐食", "个人消费", "小费", "保险"],
+    note: "平台 Klook；供应商页面未列，徒步导览方为 Towns of Italy（集合点名称），待核；3.6/5、597 条评价（评分偏低，出行前再核口碑）；50K+ 参加；建议时长约1小时；开放周一至周日09:00-19:00（8月特殊时段另列）。套餐：仅门票（24h前免费取消）、门票+语音导览（24h前取消）、含英语导览入场（不可取消）、万神殿+市中心徒步导览（英语导游，5人以上配耳机）。集合 Via Quattro Novembre 139, Rome（Towns of Italy Tourist HUB）；不含酒店接送、前往集合点交通、小费。着装规定：禁露肩/短裤/迷你裙/低胸/暴露/透明衣物。平台档位 ¥87–426 起，仅留台账。",
+    guide: { location: "Via Quattro Novembre 139, Rome（Towns of Italy Tourist HUB）集合，凭电子门票参加。", audience: "历史建筑与艺术爱好者；室内参观量适中，长者可正常参加。", arrival: "管家对接当地行程衔接，开放时段与套餐以平台确认为准。" },
+    related: ["IT-23", "IT-26", "IT-05"], standalone: false
   }
 ];
 
