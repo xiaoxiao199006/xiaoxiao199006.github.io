@@ -57224,6 +57224,18 @@ window.PRODUCTS = [
     note: "平台 Klook；主办方待核；评论数待核；讲解语言英/中/西/俄/德/法/意；集合点 Lungotevere Tor di Nona, 00186 Roma RM；五站可选 24h 无限次；取消政策与票价待核。",
     guide: { location: "Lungotevere Tor di Nona, 00186 Roma RM，按现场指引登船；五站 Isola Tiberina、Ponte Sant'Angelo、Castel Sant'Angelo、Justice Palace、Piazza del Popolo。", audience: "家庭与游船观光客同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地船务与行程衔接，档期以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "IT-17", name: "米兰布雷拉街区步行 + 布雷拉画廊导览（拉斐尔·卡拉瓦乔·海耶兹《吻》·画室与精品店漫步）",
+    city: "米兰", region: "意大利 · 米兰", country: "意大利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "couple", dur: "约2小时", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "先漫步布雷拉街区，看历史画室、精品店与咖啡馆；再进入布雷拉画廊，由向导带领欣赏拉斐尔、卡拉瓦乔、海耶兹《吻》等 13 至 20 世纪名作，讲解作品技法与艺术家故事。行程约 2 小时，自行前往集合点，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "布雷拉画廊门票", "专业向导", "街区步行导览"],
+    excluded: ["其余餐饮", "接送服务", "其他个人消费"],
+    note: "平台 Viator；供应商待核；4.7/5、130 条评论；约 2 小时；免费取消；集合点、语言、含片明细与资格限制待核。",
+    guide: { location: "集合点待核（按平台现场指引集合）；行程覆盖布雷拉街区与布雷拉画廊。", audience: "艺术爱好者与情侣同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
