@@ -1872,6 +1872,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-59",
+    images: ["assets/images/ce/bj/bj-59-1.jpg", "assets/images/ce/bj/bj-59-2.jpg", "assets/images/ce/bj/bj-59-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Beidaihe & Chengde",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -2741,6 +2742,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-86",
+    images: ["assets/images/ce/bj/bj-86-1.jpg", "assets/images/ce/bj/bj-86-2.jpg", "assets/images/ce/bj/bj-86-3.jpg"],
     subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Qinhuangdao & Beidaihe",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -2766,6 +2768,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-88",
+    images: ["assets/images/ce/bj/bj-88-1.jpg", "assets/images/ce/bj/bj-88-2.jpg", "assets/images/ce/bj/bj-88-3.jpg"],
     subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Beidaihe",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -2816,6 +2819,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-92",
+    images: ["assets/images/ce/bj/bj-92-1.jpg", "assets/images/ce/bj/bj-92-2.jpg", "assets/images/ce/bj/bj-92-3.jpg"],
     subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Beidaihe",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -2841,6 +2845,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-94",
+    images: ["assets/images/ce/bj/bj-94-1.jpg", "assets/images/ce/bj/bj-94-2.jpg", "assets/images/ce/bj/bj-94-3.jpg"],
     subcat: "tour", name: "Beijing 8-Day Guided Group Tour · Beidaihe & Chengde",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "8 days", slot: "allday" },
@@ -4004,7 +4009,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-155", subcat: "tour", name: "Beijing 7-Day Small-Group Tour · Qinhuangdao & Beidaihe & Chengde",
-    images: [],
+    images: ["assets/images/ce/bj/bj-155-1.jpg", "assets/images/ce/bj/bj-155-2.jpg", "assets/images/ce/bj/bj-155-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -4016,7 +4021,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-156", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Beidaihe",
-    images: [],
+    images: ["assets/images/ce/bj/bj-156-1.jpg", "assets/images/ce/bj/bj-156-2.jpg", "assets/images/ce/bj/bj-156-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4800, unit: "per person", range: "¥4800 / person" },
@@ -4604,7 +4609,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-205", subcat: "tour", name: "Beijing 8-Day Guided Group Tour · Chengde & Beidaihe",
-    images: [],
+    images: ["assets/images/ce/bj/bj-205-1.jpg", "assets/images/ce/bj/bj-205-2.jpg", "assets/images/ce/bj/bj-205-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 7900, unit: "per person", range: "¥7900 / person" },
@@ -4616,7 +4621,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-206", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Qinhuangdao & Beidaihe",
-    images: [],
+    images: ["assets/images/ce/bj/bj-206-1.jpg", "assets/images/ce/bj/bj-206-2.jpg", "assets/images/ce/bj/bj-206-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6100, unit: "per person", range: "¥6100 / person" },
@@ -4676,7 +4681,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-211", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Beidaihe",
-    images: [],
+    images: ["assets/images/ce/bj/bj-211-1.jpg", "assets/images/ce/bj/bj-211-2.jpg", "assets/images/ce/bj/bj-211-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5580, unit: "per person", range: "¥5580 / person" },
@@ -4724,7 +4729,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-215", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Chengde & Beidaihe",
-    images: [],
+    images: ["assets/images/ce/bj/bj-215-1.jpg", "assets/images/ce/bj/bj-215-2.jpg", "assets/images/ce/bj/bj-215-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4980, unit: "per person", range: "¥4980 / person" },
@@ -4748,7 +4753,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-217", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Chengde & Beidaihe",
-    images: [],
+    images: ["assets/images/ce/bj/bj-217-1.jpg", "assets/images/ce/bj/bj-217-2.jpg", "assets/images/ce/bj/bj-217-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5280, unit: "per person", range: "¥5280 / person" },
@@ -5060,7 +5065,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-243", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Beidaihe",
-    images: [],
+    images: ["assets/images/ce/bj/bj-243-1.jpg", "assets/images/ce/bj/bj-243-2.jpg", "assets/images/ce/bj/bj-243-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 7200, unit: "per person", range: "¥7200 / person" },
@@ -14710,7 +14715,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-344", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Beidaihe",
-    images: [],
+    images: ["assets/images/ce/bj/bj-344-1.jpg", "assets/images/ce/bj/bj-344-2.jpg", "assets/images/ce/bj/bj-344-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5240, unit: "per person", range: "¥5240 / person" },
@@ -15011,7 +15016,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-369", subcat: "tour", name: "Beijing 8-Day Guided Group Tour · Chengde & Beidaihe",
-    images: [],
+    images: ["assets/images/ce/bj/bj-369-1.jpg", "assets/images/ce/bj/bj-369-2.jpg", "assets/images/ce/bj/bj-369-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 7480, unit: "per person", range: "¥7480 / person" },
@@ -15023,7 +15028,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-370", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Qinhuangdao & Beidaihe",
-    images: [],
+    images: ["assets/images/ce/bj/bj-370-1.jpg", "assets/images/ce/bj/bj-370-2.jpg", "assets/images/ce/bj/bj-370-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6100, unit: "per person", range: "¥6100 / person" },
@@ -15084,7 +15089,7 @@ window.PRODUCTS = [
 ,
   {
     id: "BJ-375", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Beidaihe",
-    images: [],
+    images: ["assets/images/ce/bj/bj-375-1.jpg", "assets/images/ce/bj/bj-375-2.jpg", "assets/images/ce/bj/bj-375-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6460, unit: "per person", range: "¥6460 / person" },
@@ -15132,7 +15137,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-379", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Chengde & Beidaihe",
-    images: [],
+    images: ["assets/images/ce/bj/bj-379-1.jpg", "assets/images/ce/bj/bj-379-2.jpg", "assets/images/ce/bj/bj-379-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5330, unit: "per person", range: "¥5330 / person" },
@@ -15168,7 +15173,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-382", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Chengde & Beidaihe",
-    images: [],
+    images: ["assets/images/ce/bj/bj-382-1.jpg", "assets/images/ce/bj/bj-382-2.jpg", "assets/images/ce/bj/bj-382-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4760, unit: "per person", range: "¥4760 / person" },
@@ -15276,7 +15281,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-391", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Beidaihe",
-    images: [],
+    images: ["assets/images/ce/bj/bj-391-1.jpg", "assets/images/ce/bj/bj-391-2.jpg", "assets/images/ce/bj/bj-391-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6360, unit: "per person", range: "¥6360 / person" },
