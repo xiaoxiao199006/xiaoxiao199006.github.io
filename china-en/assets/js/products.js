@@ -14660,7 +14660,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-339", subcat: "tour", name: "Beijing 4-Day Small-Group Tour · Forbidden City & Prince Gong's Mansion & Badaling Great Wall & Summer Palace",
-    images: [],
+    images: ["assets/images/ce/bj/bj-339-1.jpg", "assets/images/ce/bj/bj-339-2.jpg", "assets/images/ce/bj/bj-339-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 4590, unit: "per person", range: "¥4590 / person" },
@@ -14865,7 +14865,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-356", subcat: "tour", name: "Beijing 3-Day Small-Group Tour · Forbidden City & Badaling Great Wall",
-    images: [],
+    images: ["assets/images/ce/bj/bj-356-1.jpg", "assets/images/ce/bj/bj-356-2.jpg", "assets/images/ce/bj/bj-356-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 4090, unit: "per person", range: "¥4090 / person" },
@@ -14877,7 +14877,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-357", subcat: "tour", name: "Beijing 3-Day Guided Group Tour · Forbidden City & Badaling Great Wall",
-    images: [],
+    images: ["assets/images/ce/bj/bj-357-1.jpg", "assets/images/ce/bj/bj-357-2.jpg", "assets/images/ce/bj/bj-357-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 3260, unit: "per person", range: "¥3260 / person" },
@@ -14889,7 +14889,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-358", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Forbidden City & Badaling Great Wall",
-    images: [],
+    images: ["assets/images/ce/bj/bj-358-1.jpg", "assets/images/ce/bj/bj-358-2.jpg", "assets/images/ce/bj/bj-358-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 4470, unit: "per person", range: "¥4470 / person" },
@@ -14985,7 +14985,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-366", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Badaling Great Wall",
-    images: [],
+    images: ["assets/images/ce/bj/bj-366-1.jpg", "assets/images/ce/bj/bj-366-2.jpg", "assets/images/ce/bj/bj-366-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4490, unit: "per person", range: "¥4490 / person" },
@@ -15069,7 +15069,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-373", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Summer Palace & Badaling Great Wall",
-    images: [],
+    images: ["assets/images/ce/bj/bj-373-1.jpg", "assets/images/ce/bj/bj-373-2.jpg", "assets/images/ce/bj/bj-373-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5620, unit: "per person", range: "¥5620 / person" },
@@ -15359,7 +15359,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-397", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Forbidden City & Summer Palace & Badaling Great Wall",
-    images: [],
+    images: ["assets/images/ce/bj/bj-397-1.jpg", "assets/images/ce/bj/bj-397-2.jpg", "assets/images/ce/bj/bj-397-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 5060, unit: "per person", range: "¥5060 / person" },
@@ -15419,7 +15419,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-402", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Forbidden City & Badaling Great Wall & Summer Palace & Tiananmen Square",
-    images: [],
+    images: ["assets/images/ce/bj/bj-402-1.jpg", "assets/images/ce/bj/bj-402-2.jpg", "assets/images/ce/bj/bj-402-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 7520, unit: "per person", range: "¥7520 / person" },
@@ -15431,7 +15431,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-403", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Badaling Great Wall & Forbidden City & Summer Palace & Old Summer Palace",
-    images: [],
+    images: ["assets/images/ce/bj/bj-403-1.jpg", "assets/images/ce/bj/bj-403-2.jpg", "assets/images/ce/bj/bj-403-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5660, unit: "per person", range: "¥5660 / person" },
@@ -15455,7 +15455,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-405", subcat: "tour", name: "Beijing 9-Day Guided Group Tour · Forbidden City & Badaling Great Wall & Summer Palace",
-    images: [],
+    images: ["assets/images/ce/bj/bj-405-1.jpg", "assets/images/ce/bj/bj-405-2.jpg", "assets/images/ce/bj/bj-405-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 6520, unit: "per person", range: "¥6520 / person" },
@@ -15467,7 +15467,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-406", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Badaling Great Wall & Summer Palace",
-    images: [],
+    images: ["assets/images/ce/bj/bj-406-1.jpg", "assets/images/ce/bj/bj-406-2.jpg", "assets/images/ce/bj/bj-406-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4780, unit: "per person", range: "¥4780 / person" },
