@@ -58400,6 +58400,18 @@ window.PRODUCTS = [
     note: "平台 Klook 23556；4.2/5，5 条评价（样本极少，出行前再核口碑），100+ 人参加；可持续合作伙伴认证；英文；拼团导览；自行前往指定地点会合导游；活动时长 1 小时 30 分钟；上午时段；行程卡佩尔廊桥（卡贝尔桥）与八角形水塔、1666 年耶稣会教堂（瑞士首座巴洛克式教堂）、KKL 卢塞恩文化会议中心、老城小巷与城镇广场；集合点明细、含/不含、取消政策、供应商、团规模、门票餐饮、无障碍、平台价格页面未展示，待核；不可轮椅等无障碍信息待核。",
     guide: { location: "卢塞恩指定集合点，具体以平台通知为准。", audience: "古城建筑与湖城风光爱好者；短途徒步。", arrival: "管家对接上午游览时段，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "GR-02", name: "圣托里尼费拉至伊亚火山崖壁小团徒步（Firostefani·Imerovigli·Finikia·Oia·洞穴屋·观景点·本地英文向导）",
+    city: "圣托里尼", region: "希腊 · 圣托里尼", country: "希腊", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "young", dur: "4小时", slot: "morning" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "由本地英文向导带领小团沿圣托里尼火山崖壁徒步，从费拉经 Firostefani、Imerovigli、Finikia 抵伊亚，途经传统村庄、洞穴屋与火山口观景点，全程约四小时。",
+    included: ["行程对接协助", "本地英文向导讲解", "行程小吃与瓶装水"],
+    excluded: ["午餐", "个人消费", "小费"],
+    note: "平台 Viator 21559P9；5.0/5，85 条评论，99% 推荐，Excellence 徽章；约 4 小时；电子凭证；英文及另一语种；小团每团至多 12 人；提前 24 小时免费取消全额退款；平均提前 94 天预订；供应商 SantoriniExperts；集合点 Fira 缆车站（向导举 Caldera Walk 牌），终点回集合点；9:00 AM 出发；行程 Fira 沿火山崖壁经传统村庄、洞穴屋、观景点与 St Nicholas 城堡，最终抵 Oia；含小吃、瓶装水、本地英文向导；页面另列小费、午餐、交通（含返程 Fira 交通），个人消费不含；不可轮椅；需中等体能；12 岁以上；雨天照常；徒步约 9.5 公里、部分上坡较艰苦。平台档位 R$607.18/人（台账留档，产品库不展示）。",
+    guide: { location: "圣托里尼 Fira 缆车站前集合，具体以平台通知为准。", audience: "体能良好、喜爱火山地貌与海岛徒步的年轻及成年游客；含连续上坡。", arrival: "管家对接上午 9:00 出发时段，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
