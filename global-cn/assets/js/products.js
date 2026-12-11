@@ -57380,6 +57380,18 @@ window.PRODUCTS = [
     note: "平台 Klook；activity 146794；4.7/5、9 条评价、100+ 参加过；约3小时25分；英文；拼团小团；酒店接送；WiFi 暖气小巴；暗空保护区；专业导游按极光/天气选点；摄影师免费纪念照；未见极光可免费重新预订。集合/接送点与供应商未取到，标待核。",
     guide: { location: "雷克雅未克市区酒店接送，具体接送点与出发时间以平台确认为准；前往郊外暗空保护区。", audience: "情侣与朋友同行；夜间户外寒冷，请备好防寒衣物；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
     related: ["IS-10", "IT-22", "FR-11"], standalone: false
+  },
+  {
+    id: "GB-078", name: "牛津大学校友向导步行导览（博德利图书馆·拉德克利夫圆顶·三一学院·圣母教堂·哈利波特取景地·小团）",
+    city: "牛津", region: "英国 · 牛津", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "约2小时", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "由牛津大学校友/学生向导带领步行游览世界最古老大学之一：外观并进入博德利图书馆、拉德克利夫圆顶、三一学院、圣母大学教堂、莫顿学院、奥里尔学院、万灵学院、赫特福德学院与韦斯顿图书馆，途经哈利波特取景地，聆听校史、校友轶事与学院制度介绍。约 2 小时小团，含部分学院/礼堂门票，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "牛津校友/学生向导讲解", "博德利图书馆区域参观", "三一学院 / Divinity School 入场", "税费与手续费"],
+    excluded: ["伦敦往返接送（加价可选）", "午餐与其他餐饮", "其他个人消费"],
+    note: "平台 Viator；供应商 Footprints Tours Limited；4.9/5、7695 条评论、97% 推荐、Badge of Excellence；约2小时；英语；小团；团上限100人；手机票；开始前24小时免费取消。集合 15-16 Broad St, Oxford OX1 3AS（Oxford Tourist Information 前台，16 Broad Street），提前15分钟报到；终点返回集合点。行程站点：University of Oxford → Merton College → Bodleian Library → University Church of St. Mary the Virgin → Oriel College → The Divinity School → Radcliffe Camera → Trinity College → All Souls College → Hertford College → Weston Library。部分学院/礼堂当日可能不开放，罕见不可入场可全额退款；旺季 Divinity School 或关闭。轮椅/婴儿车/服务犬可达；中等体能。平台档位 US$47.70/人起（儿童折扣）；可选伦敦往返接送加价档。",
+    guide: { location: "15-16 Broad St, Oxford OX1 3AS（牛津旅游信息中心前台），提前15分钟报到；终点返回集合点。", audience: "家庭与学生同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
+    related: ["GB-077", "IS-11", "FR-11"], standalone: false
   }
 ];
 
