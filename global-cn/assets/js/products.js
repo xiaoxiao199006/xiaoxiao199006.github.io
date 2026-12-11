@@ -57944,6 +57944,18 @@ window.PRODUCTS = [
     note: "平台 Viator 3943BOUTIQUE；4.8/5，654 条（5星571/4星58/3星10/2星8/1星7），96% 推荐，Badge of Excellence；约 8.5 小时；英语；手机凭证；最多 8 人小团；9:00 出发；集合 Vienna Explorer, Franz-Josefs-Kai 45, 1010 Wien（U2/U4 Schottenring），返回集合点；运营商 Vienna Explorer。24 小时前可全额退。轮椅不可达，婴儿车可达，近公交，婴儿座椅可用。",
     guide: { location: "Franz-Josefs-Kai 45, 1010 Wien（U2/U4 Schottenring 站），具体场次以平台通知为准。", audience: "情侣与品酒爱好者；全日乡村行程，步行量适中，车程较长。", arrival: "管家对接集合时间与门票衔接，开放时段以供应商通知为准。" },
     related: ["AT-009", "AT-010", "AT-014"], standalone: false
+  },
+  {
+    id: "GB-088", name: "伦敦往返牛津 + 剑桥双大学一日游（剑桥国王学院·牛津基督教堂学院门票·中英双语向导·两校步行导览·258 Vauxhall Bridge Road 集合·08:30 出发·约19:00 返回维多利亚站）",
+    city: "牛津", region: "英国 · 牛津", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "约1天", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "从伦敦出发一日内走访牛津与剑桥两所学府：先到剑桥国王学院看中世纪哥特式礼拜堂与扇形拱顶，午餐自费后赴牛津基督教堂学院（哈利波特取景地），配中英双语向导与两校步行导览，往返大巴含学院门票；行程车程较长，餐食小费保险自理，档期与报价以咨询为准。",
+    included: ["行程对接协助", "往返观光大巴", "中英双语专业向导", "牛津基督教堂学院门票", "剑桥国王学院门票", "两校步行导览"],
+    excluded: ["餐食", "司机向导小费", "保险", "个人消费"],
+    note: "平台 Klook 172044；公开评论样本仅 1 条 2.0，样本极少、口碑待核，不采信页面营销好评。时长 1 天；08:00 集合、08:30 准时出发，约 19:00 返回伦敦 Victoria 火车站；英/中双语向导；拼团 10–25 人（2026-04-01 起可选 25 人小团或 50 人大团）；集合 258 Vauxhall Bridge Road, London SW1V 1BS。不含餐食、司机向导小费、保险、个人消费。24 小时前可全额退、可改期。行程：剑桥国王学院 → 午餐自费 30 分钟 → 牛津基督教堂学院 → 返回伦敦；各段车程约 2 小时。最低成团不足时中英合并团；不成团取消可全额退。3 岁以上参加，3–16 岁需成人陪同。",
+    guide: { location: "258 Vauxhall Bridge Road, London SW1V 1BS，08:00 集合、08:30 准时出发，具体场次以平台通知为准。", audience: "家庭与文化游览客群；全日大巴团，车程较长，步行量适中。", arrival: "管家对接集合时间与门票衔接，开放时段以供应商通知为准。" },
+    related: ["GB-085", "GB-074", "GB-081"], standalone: false
   }
 ];
 
