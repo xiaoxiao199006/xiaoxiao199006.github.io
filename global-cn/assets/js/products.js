@@ -57416,6 +57416,18 @@ window.PRODUCTS = [
     note: "平台 Viator；供应商 City Wonders Ltd；4.4/5、677 条评论、Badge of Excellence；约2.5小时；英语；拼团/可选私人；团上限25人；24小时前免费取消。集合 Via Giuseppe Zanardelli, 21, 00186 Roma RM（Piazza di Tor Sanguigna，Anni 60 餐厅前，City Wonders 旗帜/牌）；终点 Piazza di Spagna 西班牙台阶。行程：Piazza Navona 20min → Pantheon 30min（含票）→ Column of Marcus Aurelius 15min → Trevi Fountain 15min → Gelato in Trevi 15min → Spanish Steps 20min（外观）。万神殿门票仅团游档含；需护照/有效证件过安检；不可轮椅；中等体能；无心脏病/严重疾病。平台档位 $34.10/人起（儿童折扣）。",
     guide: { location: "Via Giuseppe Zanardelli, 21, 00186 Roma RM（Tor Sanguigna 广场，Anni 60 餐厅前）集合；终点西班牙台阶（Piazza di Spagna）。", audience: "家庭与首次到访游客；步行量大、有台阶，长者与行动不便者请咨询时说明。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
     related: ["IT-22", "DE-11", "FR-11"], standalone: false
+  },
+  {
+    id: "FR-12", name: "巴黎卢浮宫半日小团免排队导览（英文向导·蒙娜丽莎·维纳斯·胜利女神·≤6人）",
+    city: "巴黎", region: "法国 · 巴黎", country: "法国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "约2.5小时", slot: "morning" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "英文专业向导带领小团（≤6 人）免排队进入卢浮宫，按定时入场参观《蒙娜丽莎》《米洛的维纳斯》《萨莫色雷斯胜利女神》等镇馆名作，了解从中世纪堡垒到皇宫再到博物馆的建筑与艺术史；约 2.5 小时快节奏讲解，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "英文现场向导", "卢浮宫入场与定时入场"],
+    excluded: ["交通", "餐食", "住宿", "额外费用", "酒店接送"],
+    note: "平台 Klook；供应商 The Tour Guy；New Activity、2 条评论、50% 好评率（样本极少，出行前再核口碑）；约2.5小时快节奏；英文；小团1-6人；24小时前免费取消；迟到5分钟及以上不退不改。集合 Place du Carrousel 卢浮宫玻璃金字塔附近（详细门址以供应商确认为准，待核）。不含交通、餐食、住宿、额外费用、酒店接送。无年龄限制；0-17岁需付费成人陪同；不可轮椅/婴儿车；步行与台阶较多；需有效证件或护照；大包留住处；馆内禁烟禁酒。平台档位 US$153.49/人起。",
+    guide: { location: "卢浮宫玻璃金字塔（Place du Carrousel）附近集合，详细门址以供应商确认为准。", audience: "艺术爱好者与首次到访游客；步行量大、有台阶，长者与行动不便者请咨询时说明。", arrival: "管家对接当地向导与入场衔接，档期以平台确认为准。" },
+    related: ["FR-11", "IT-23", "IT-22"], standalone: false
   }
 ];
 
