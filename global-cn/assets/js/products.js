@@ -58040,6 +58040,18 @@ window.PRODUCTS = [
     note: "平台 Viator 3058TIVOLI；4.5/5，1,480 条（5星1012/4星309/3星83/2星48/1星28），Badge of Excellence；约 7 小时；英语（+1）；手机凭证；最多 32 人；09:30 出发。集合 Via Cavour 224, 00184 Roma RM（Cavour 地铁站 B 线附近，提前 20 分钟到），终点返集合点。行程：Villa Adriana 哈德良别墅遗迹约 1.5h、Villa d'Este 埃斯特别墅园林与喷泉约 1.5h（入场含）。含专业向导、空调车辆、讲解耳机。酒店接送是否含、哈德良别墅入场明细页面表述待核；不含餐食、小费、个人额外消费。24 小时前可全额退；非轮椅无障碍；两别墅台阶较陡、步行量中等；婴儿车可通行；近公交；运营商未列明，待核。",
     guide: { location: "Via Cavour 224, 00184 Roma RM（Cavour 地铁站 B 线附近，提前 20 分钟到），具体场次以平台通知为准。", audience: "家庭与历史文化爱好者；全日车览+步行，行程较长。", arrival: "管家对接集合时间与车次，开放时段以供应商通知为准。" },
     related: ["IT-33", "IT-10", "IT-16"], standalone: false
+  },
+  {
+    id: "AT-18", name: "维也纳百水博物馆（Museum Hundertwasser）门票（Friedensreich Hundertwasser 画作·摄影·版画收藏·生态主题·临时展·约1-2小时）",
+    city: "维也纳", region: "奥地利 · 维也纳", country: "奥地利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "约1-2小时", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "参观百水博物馆（Kunst Haus Wien. Museum Hundertwasser），欣赏奥地利艺术家 Friedensreich Hundertwasser 色彩鲜明、自然风格的画作、摄影与版画收藏，了解其生态与建筑主题创作及常设、临时展览。建议游览 1–2 小时，适合艺术爱好者与家庭，档期与门票以咨询为准。",
+    included: ["行程对接协助", "百水博物馆入场", "常设展与临时展参观"],
+    excluded: ["导览讲解", "个人额外消费"],
+    note: "平台 Klook 129554；4.3/5，3 条评论，50+ 预订（评论样本极少，口碑待核，出行前再核）；建议时长 1-2 小时；地址 Untere Weißgerberstraße 13, 1030 Wien, Austria。馆藏为世界最大规模 Hundertwasser 自然风格作品收藏，含画作、摄影、版画等常设展与生态主题临时展；博物馆为奥地利首个获生态标签的环保博物馆。含博物馆入场；门票明细、集合方式、取消政策、运营商页面未完整列明，待核。不含导览讲解、个人消费。",
+    guide: { location: "Untere Weißgerberstraße 13, 1030 Wien, Austria，具体场次以平台通知为准。", audience: "艺术爱好者与家庭；室内参观，步行量适中。", arrival: "管家对接入场时段，开放时间以供应商通知为准。" },
+    related: ["AT-04", "AT-06", "AT-16"], standalone: false
   }
 ];
 
