@@ -57320,6 +57320,18 @@ window.PRODUCTS = [
     note: "平台 Viator；供应商 Revel & Roam；平台档位 £118.18/人起（儿童有折扣）。约2小时；英语；私人团；套餐不可退款、不可更改。集合 Wasserspiele Steinquader（Helene-Mayer-Ring 1, 80809 München-Milbertshofen-Am Hart），地铁 U bahn 往 1972 Olympiadorf 方向出口喷泉绿地汇合；出租车可停 Helene-Mayer-Ring 出租车站。终点 BMW Museum（Am Olympiapark 2, 80809 München），馆内结束后可自由探索。轮椅/婴儿车/服务犬可达，近公共交通；中等体能。博物馆与工厂内向导非官方内部向导。行程：Olympiapark 45min → Olympiaturm 10min → BMW Welt 5min → BMW Museum。平均提前67天预订。",
     guide: { location: "集合 Wasserspiele Steinquader（Helene-Mayer-Ring 1, 80809 München-Milbertshofen-Am Hart）；终点 BMW Museum（Am Olympiapark 2, 80809 München）。", audience: "汽车与工业爱好者、家庭同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "IS-10", name: "雷克雅未克出发 丝浮拉裂缝浮潜 & 熔岩洞穴一日游（板块裂缝·水下漂浮·熔岩管探险·酒店接送·水下照片）",
+    city: "雷克雅未克", region: "冰岛 · 雷克雅未克", country: "冰岛", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "young", dur: "约9小时", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "从雷克雅未克出发，先深入辛格韦德利国家公园（Þingvellir）的 Raufarhólshellir 熔岩管，探索古老熔岩洞；午餐休息后转入丝浮拉裂缝（Silfra Fissure），在晶莹剔透的蓝绿色水下沿欧亚与北美板块之间漂浮。导游提供全部浮潜与洞穴装备、安全装备，并免费拍摄水下照片。全日拼团约 9 小时，含酒店往返接送，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "丝浮拉裂缝入场", "英语导游", "酒店往返接送", "浮潜与洞穴全部装备", "安全装备", "热巧克力与饼干", "导游免费水下照片"],
+    excluded: ["午餐", "小费", "其他个人消费"],
+    note: "平台 Klook；运营 Arctic Adventures（Silfra Fissure Arctic Adventures）；平台档位 US$298.55/人。约9小时；英语拼团；24小时前免费取消。12岁及以上参加，12+ 同成人价；18岁以下需监护人同意；中等体能；体重 45-120kg、身高至少 150cm；会游泳、能在水中自如。不建议癫痫/心脏病/其他严重疾病/孕妇/残障人士；轮椅与婴儿车不可达。出发时段 07:45/08:15，提前15分钟抵达；返程约16:45/17:15。近视请戴隐形或自备处方泳镜（框架眼镜不兼容）；可租徒步鞋与防水装备。行程：Raufarhólshellir 熔岩洞 → 午餐 → 丝浮拉裂缝浮潜。",
+    guide: { location: "雷克雅未克市区酒店接送集合，出发时段 07:45/08:15，提前15分钟抵达；具体接送点由运营方预订后确认。", audience: "有游泳基础的青少年与成人；有严重疾病、孕妇及行动不便者请咨询时说明。", arrival: "管家对接当地向导与接送衔接，档期以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
