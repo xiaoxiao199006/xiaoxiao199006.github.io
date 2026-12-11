@@ -58124,6 +58124,18 @@ window.PRODUCTS = [
     note: "平台 Viator 3731OSTIA；5.0/5，424 条（5星356/4星50/3星7/2星3/1星8）；约 4 小时，英语，手机票，≤12 人半私家；09:00 出发；集合点 Cafe Piramide，面对 Piramide B 线地铁站右手边红伞咖啡馆；终点返回集合点。含英语向导、往返火车票、古港遗址入场票；不含小费、酒店接送、餐食。24h 前免费取消；非轮椅无障碍，需中等体力；18 岁以下入场可能需出示身份证件。运营商页面未列明，待核。遗址含圆形剧场、行会广场、海神浴场、公共浴场、酒馆与宅邸等。",
     guide: { location: "Cafe Piramide，面对 Piramide B 线地铁站右手边红伞咖啡馆，具体集合点与场次以平台通知为准。", audience: "历史爱好者与家庭出行；步行较多，需中等体力，建议穿舒适鞋。", arrival: "管家对接出发时段，开放时间以供应商通知为准。" },
     related: ["IT-33", "IT-35", "IT-19"], standalone: false
+  },
+  {
+    id: "AT-19", name: "维也纳多瑙河塔（Donauturm）观景台免排队门票（150米360°全景·望远镜·多瑙河沿岸地标·约1-2小时）",
+    city: "维也纳", region: "奥地利 · 维也纳", country: "奥地利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "约1.5小时", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "登上维也纳多瑙河塔（Donauturm）150 米高观景台，360° 俯瞰维也纳市区与多瑙河沿岸全景，配有望远镜便于观景。塔高约 252 米，1964 年竣工，是多瑙河沿岸地标，建议游览 1–2 小时，适合自由行与家庭游客，日期与场次以咨询为准。",
+    included: ["行程对接协助", "观景台免排队入场"],
+    excluded: ["餐食", "个人额外消费"],
+    note: "平台 Klook 105103；4.9/5，7 条评价，200+ 人参加（评论样本偏少，口碑待核，出行前再核）；建议时长 1–2 小时；观景台高约 150 米，360° 全景，配望远镜；塔高约 252 米，1964 年竣工，多瑙河沿岸地标；地址 Donauturmplatz 1, 1220 Wien, Austria。套餐为免排队票，选定日期有效，不可取消；即时确认。运营商页面未列明，待核。含观景台入场；不含餐食与额外消费。",
+    guide: { location: "Donauturmplatz 1, 1220 Wien, Austria，具体集合点与场次以平台通知为准。", audience: "自由行与家庭游客；观景台为室内高空观景，建议穿舒适鞋。", arrival: "管家对接游览时段，开放时间以供应商通知为准。" },
+    related: ["AT-02", "AT-04", "AT-06"], standalone: false
   }
 ];
 
