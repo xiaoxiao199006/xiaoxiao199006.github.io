@@ -57908,6 +57908,18 @@ window.PRODUCTS = [
     note: "平台 Klook 125678；时长 30–45 分钟；拼团导览；自行前往指定地点集合；英/西/葡/德/法/意/荷 7 语。内容：语音导览了解埃丹（Edam）奶酪历史，短片了解荷兰奶酪传统，与亨利·威利格芝士家族成员会面，农场商店品尝多种奶酪（配蘸酱与芥末）。运营商 Henry Willig（亨利·威利格）。本产品评分/评论数、具体集合地址、取消政策、价格档位未取到，待核；对外不承诺免费退改。",
     guide: { location: "自行前往阿姆斯特丹亨利·威利格工坊集合，具体地址与场次以平台确认为准。", audience: "美食体验与亲子游客；室内短时体验，步行量小。", arrival: "管家对接场次与门票衔接，开放时段以供应商通知为准。" },
     related: ["NL-16", "NL-05", "NL-07"], standalone: false
+  },
+  {
+    id: "DE-17", name: "慕尼黑城市自行车游 + 啤酒花园停靠（国王广场·英国花园·Eisbach 浪点·Odeonsplatz·巴伐利亚议会大楼·向导自行车导览·约4小时·私人小团）",
+    city: "慕尼黑", region: "德国 · 慕尼黑", country: "德国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "约4小时", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "跟随向导以自行车轻松游览慕尼黑，途经国王广场、英国花园、Eisbach 浪点、Odeonsplatz 与巴伐利亚议会大楼，中途在啤酒花园停靠歇脚；路况平缓、节奏轻松，约 4 小时，啤酒与点心自费，档期与报价以咨询为准。",
+    included: ["行程对接协助", "向导自行车导览与城市讲解", "路线规划与自行车道指引"],
+    excluded: ["啤酒与点心（自费）", "交通", "保险", "个人消费"],
+    note: "平台 Viator product 128691P2；4.9/5、316 条评价（5星303/4星6/3星5/2星1/1星1），98% 推荐，Badge of Excellence；约4小时；英语；手机凭证；私人向导自行车游。路线：国王广场、英国花园、Eisbach 浪点、巴伐利亚议会大楼、Odeonsplatz；中途啤酒花园停靠，啤酒与点心自费。24h 前全额退款。集合点、自行车是否含、其他语言、运营商未取全，待核。平台档位 USD 46.53/人起，仅留台账。",
+    guide: { location: "慕尼黑市区集合出发，具体集合点与场次以平台确认为准。", audience: "城市观光与户外活动爱好者；骑行强度平缓，需具备基本骑车能力。", arrival: "管家对接场次与车辆衔接，开放时段以供应商通知为准。" },
+    related: ["DE-05", "DE-11", "DE-16"], standalone: false
   }
 ];
 
