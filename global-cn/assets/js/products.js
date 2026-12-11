@@ -58088,6 +58088,18 @@ window.PRODUCTS = [
     note: "平台 Klook 107483；100+ 预订；页面未展示总评分与评论数，口碑待核，出行前再核；开放 10:00-18:00；地址 Cihelná 2b, 118 00 Praha 1-Malá Strana, Czechia；48 小时前免费取消，即时确认。含博物馆入场、入场前介绍；不含导游。馆藏为卡夫卡（1883-1924）作品初版、书信、日记、手稿、照片与画作，配 3D 装置、视听作品与展览定制配乐。游览时长、集合方式、运营商页面未完整列明，待核。",
     guide: { location: "Cihelná 2b, 118 00 Praha 1-Malá Strana, Czechia，具体场次以平台通知为准。", audience: "文学爱好者与家庭；室内参观，步行量适中。", arrival: "管家对接入场时段，开放时间以供应商通知为准。" },
     related: ["CZ-006", "CZ-015", "CZ-008"], standalone: false
+  },
+  {
+    id: "FR-18", name: "巴黎拉雪兹神父公墓半私人步行团（Père Lachaise·肖邦墓·莫里哀与拉封丹墓·吉姆·莫里森墓·伊迪丝·琵雅芙墓·本地向导·约2小时）",
+    city: "巴黎", region: "法国 · 巴黎", country: "法国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "约2小时", slot: "afternoon" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "跟随本地向导漫步拉雪兹神父公墓，走访肖邦、莫里哀与拉封丹、吉姆·莫里森、伊迪丝·琵雅芙等名人墓，听墓园背后的法国历史与人物故事。小团人数不超过 8 人，约 2 小时，适合对历史与文学感兴趣的家庭，档期以咨询为准。",
+    included: ["行程对接协助", "本地专业向导", "小团步行导览（≤8 人）"],
+    excluded: ["小费", "酒店接送", "个人额外消费"],
+    note: "平台 Viator 343759P28；5.0/5，23 条评论（5星23/其余0），100% 推荐，Badge of Excellence（评论样本偏少，出行前再核口碑）；约 2 小时，手机票，英语+2 种语言，最多 8 人（可升级私人团）；集合 1 Av. du Père Lachaise, 75020 Paris（Pilo's Coffee Shop 前），终点 15 Bd de Ménilmontant, 75011 Paris；运营商 Dayin；24 小时前免费取消；非轮椅无障碍，不建议背部问题/孕妇，风雨无阻。含本地向导、小团步行导览；不含小费、酒店接送。路线：墓园约 1h、吉姆·莫里森墓 10min、肖邦墓 20min、伊迪丝·琵雅芙墓 20min、莫里哀与拉封丹墓 10min。",
+    guide: { location: "1 Av. du Père Lachaise, 75020 Paris, France（Pilo's Coffee Shop 前），终点 15 Bd de Ménilmontant, 75011 Paris，具体场次以平台通知为准。", audience: "历史与文学爱好者、家庭；户外步行，墓园台阶与坡路较多。", arrival: "管家对接集合时段，开放时间以供应商通知为准。" },
+    related: ["FR-02", "FR-16", "FR-14"], standalone: false
   }
 ];
 
