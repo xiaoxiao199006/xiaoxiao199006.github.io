@@ -57248,6 +57248,18 @@ window.PRODUCTS = [
     note: "平台 Viator；供应商待核；4.0/5、6 条评论；约 1 小时；英语；24 小时前免费取消；上限 25 人；轮椅/婴儿车可达。集合点 Piazza della Scala 斯卡拉博物馆入口前，提前 15 分钟集合。",
     guide: { location: "集合点 Piazza della Scala（斯卡拉博物馆入口前）；行程覆盖斯卡拉博物馆与剧院包厢。", audience: "歌剧与艺术爱好者、情侣同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "IT-19", name: "罗马卡拉卡拉浴场 + 大竞技场小团导览（考古学家向导·罗马沐浴仪式·战车竞赛遗迹·耳机讲解）",
+    city: "罗马", region: "意大利 · 罗马", country: "意大利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "约1.5小时", slot: "morning" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "跟随本地考古学家向导走访罗马保存最完好的卡拉卡拉浴场遗迹，穿过巨大拱墙与浴场大厅，了解公元3世纪罗马人一天沐浴、社交与健身的仪式流程；随后前往大竞技场（Circo Massimo），在战车竞赛与角斗士搏斗的历史场地上聆听解说。小团出行、配消毒耳机讲解，行程约 1.5 小时，自行前往集合点，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "考古学家向导", "卡拉卡拉浴场门票", "消毒耳机讲解", "现场协助", "酒店接送"],
+    excluded: ["餐饮酒水", "其他个人消费"],
+    note: "平台 Viator；供应商 TOURIKS；4.8/5、167 条评论；约1.5小时；英语及5种语言；24小时前免费取消；上限16人；婴儿座椅/服务犬/婴儿车/轮椅可达。集合点 Viale Aventino 3，地铁 Circo Massimo 站出口 FAO 楼前，提前5分钟；终点卡拉卡拉浴场内部。行程：Circo Massimo 30分钟（免费）→ Terme di Caracalla 1小时（含门票）。",
+    guide: { location: "集合点 Viale Aventino 3（地铁 Circo Massimo 站出口 FAO 楼前）；行程覆盖大竞技场与卡拉卡拉浴场。", audience: "历史与考古爱好者、家庭同行；长者、行动不便者与特殊需求请咨询时说明。", arrival: "管家对接当地向导与行程衔接，档期以平台确认为准。" },
+    related: [], standalone: false
   }
 ];
 
