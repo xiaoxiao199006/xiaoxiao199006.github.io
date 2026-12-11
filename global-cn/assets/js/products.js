@@ -57488,6 +57488,18 @@ window.PRODUCTS = [
     note: "平台 Viator；供应商名称页面未列（待核）；4.5/5、728 条评论；约1小时；英语；小团上限4人；24小时前免费取消，不足24h不退。集合 45 Oxford Castle, Oxford OX1 1BY（咖啡馆左侧礼品店入口）；终点返回集合点。含入场门票、古装向导讲解、导览手册（所选档位）、纪念照（另购）；不含餐食、个人消费、小费。轮椅可达；5岁以下儿童不可登圣乔治塔；婴儿推车需留前台；导盲犬外禁犬。平台档位 from $41/人起（票价以平台/现场为准）。",
     guide: { location: "45 Oxford Castle, Oxford OX1 1BY 集合（咖啡馆左侧礼品店入口），行程结束返回此处。", audience: "历史与古堡爱好者；登塔需攀爬台阶，长者与带幼童家庭请咨询时说明。", arrival: "管家对接当地行程衔接，档期以平台确认为准。" },
     related: ["GB-077", "GB-076", "GB-078"], standalone: false
+  },
+  {
+    id: "IS-13", name: "雷克雅内斯半岛熔岩海岸一日游（Eyrarbakki古镇·Krýsuvík/Gunnuhver地热区·Reykjanesviti灯塔·酒店接送·约8小时）",
+    city: "雷克雅未克", region: "冰岛 · 雷克雅未克", country: "冰岛", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "约8小时", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "从雷克雅未克出发，约 8 小时拼团导览探访雷克雅内斯半岛熔岩海岸与地热地貌：途经 Eyrarbakki 古镇与 Strandakirkja 教堂，参观 Krýsuvík、Gunnuhver 两处地热区，停留 Grindavík 小镇，远眺 Reykjanesviti 灯塔并沿海岸徒步；含酒店接送，英语进行，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "酒店接送", "拼团向导讲解", "半岛地热区与海岸徒步导览"],
+    excluded: ["龙虾汤（可选）", "餐食", "个人消费", "蓝湖门票（如纳入行程）", "小费"],
+    note: "平台 Klook；供应商名称页面未列（待核）；4.7/5、7 条评价（样本较少，出行前再核口碑）；600+ 人参加；约8小时；英语；拼团导览；含酒店接送。行程：Eyrarbakki 小镇与 Strandakirkja 教堂 → Krýsuvík、Gunnuhver 两处地热区 → Grindavík 小镇（龙虾汤可选）→ Reykjanesviti 灯塔 → 半岛熔岩海岸漫步。集合点、取消政策、含/不含明细页面未取全，待核；蓝湖门票如需另购，以平台为准。",
+    guide: { location: "雷克雅未克酒店接送，具体集合点以供应商确认为准（待核）。", audience: "自然与火山地貌爱好者；全日户外步行，长者与带幼童家庭请咨询时说明。", arrival: "管家对接当地司机与行程衔接，档期以平台确认为准。" },
+    related: ["IS-08", "IS-05", "IS-10"], standalone: false
   }
 ];
 
