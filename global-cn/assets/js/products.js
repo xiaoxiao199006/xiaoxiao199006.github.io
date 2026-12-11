@@ -57716,6 +57716,18 @@ window.PRODUCTS = [
     note: "平台 Klook；activity 20400；3.8/5、5 条评价（样本极少、评分偏低，出行前再核口碑）、400+ 参加；建议1-2小时；门票套餐时限内免费取消、立即确认；照片通票套餐不可取消；0-1岁免费，2-14岁儿童票，15岁以上成人同价，0-14岁需付费成人陪同；仅导盲犬可入；凭证仅限指定日期。地址 Willi-Daume-Platz 1, 80809 München；地铁 U3/U8 Olympiazentrum 站步行8分钟。供应商页面未列，待核。",
     guide: { location: "Willi-Daume-Platz 1, 80809 München 奥林匹克公园内，凭纸质/电子凭证入场。", audience: "亲子家庭与海洋生物爱好者；室内参观，步行量小。", arrival: "管家对接门票与入场衔接，开放时间以平台确认为准。" },
     related: ["DE-10", "DE-08", "DE-05"], standalone: false
+  },
+  {
+    id: "IT-30", name: "罗马圣天使城堡导览团（哈德良陵墓·教皇居所·露台全景·台伯河俯瞰·可选1/2小时）",
+    city: "罗马", region: "意大利 · 罗马", country: "意大利", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "约2小时", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "跟随专业本地向导参观罗马圣天使城堡（哈德良陵墓），了解它从陵墓、堡垒到教皇居所的演变，登上露台俯瞰台伯河与罗马全景；含入场与露台全景导览，可选 1 或 2 小时团；约 2 小时，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "圣天使城堡入场", "露台全景", "专业本地向导步行团", "必要时耳机", "酒店接送", "语音导览"],
+    excluded: ["餐食饮料", "个人消费", "保险"],
+    note: "平台 Viator；product 9455P18；4.6/5、233 条评价、90% 推荐、Badge of Excellence；约2小时（可选1或2小时团）；英语；24h 前免费全额取消；最大20人；轮椅不可达，近公共交通，中等体能，需爬楼梯至露台；购票需填每位参与者全名（与证件一致），当天带护照/证件；票仅限指定日期时段；迟到/不到不退。集合 Lungotevere Castello 50, 00193 Roma，协调员持 LOVING ROME SIGN 牌，提前15分钟；终点返回集合点。官方门票成人 €18、18岁以下免费。供应商 Loving Rome（待核）。",
+    guide: { location: "Lungotevere Castello 50, 00193 Roma 主入口前集合（协调员持 LOVING ROME SIGN 牌，提前15分钟），终点返回集合点。", audience: "历史与建筑爱好者；需爬楼梯并具备中等体能，长者请咨询时说明。", arrival: "管家对接当地行程衔接，出发时段以平台确认为准。" },
+    related: ["IT-01", "IT-04", "IT-16"], standalone: false
   }
 ];
 
