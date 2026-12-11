@@ -57740,6 +57740,18 @@ window.PRODUCTS = [
     note: "平台 Klook；activity 115482；50+ 预订；建议1-2小时；开放 10:00-17:00；24h 前免费取消、立即确认；0-6岁免费，16岁以上成人同价，婴儿儿童计入人数；轮椅/婴儿车可达；多语言语音讲解，建议自带耳机；凭证仅限指定日期。地址 Fiskislóð 23-25, 101 Reykjavík，距旧港步行约15分钟。Klook 评分/评论数页面未取到，待核；第三方 GYG 4.4 仅参考。供应商 Whales of Iceland。",
     guide: { location: "Fiskislóð 23-25, 101 Reykjavík，距雷克雅未克旧港步行约15分钟，凭凭证直接入场。", audience: "亲子家庭与海洋生物爱好者；室内参观，步行量小。", arrival: "管家对接门票与入场衔接，开放时间以平台确认为准。" },
     related: ["IS-09", "IS-12", "IS-14"], standalone: false
+  },
+  {
+    id: "GB-083", name: "曼彻斯特老特拉福德曼联博物馆 & 球场导览（奖杯室·更衣室·球员通道·教练替补席·75分钟）",
+    city: "曼彻斯特", region: "英国 · 曼彻斯特", country: "英国", continent: "欧洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "约1小时15分", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "跟随专业向导参观老特拉福德曼联博物馆与球场，看奖杯室、球员更衣室、球员通道、草皮与教练替补席，了解俱乐部 130 余年历史与传奇；含博物馆参观与 75 分钟球场导览，约 1 小时 15 分，档期与报价以咨询为准。",
+    included: ["行程对接协助", "中文行程建议", "曼联博物馆参观", "75 分钟球场导览", "专业向导"],
+    excluded: ["纪念照片（另购）", "餐食饮料", "个人消费", "保险"],
+    note: "平台 Viator；product 32635P1；4.8/5、434 条评价、94% 推荐；约1小时15分（75分钟球场导览）；英语及另外7种语言；24h 前免费全额取消；轮椅可达；儿童需成人陪同；确认后须电话博物馆预约时段（+44 161 868 8000 选项3），时段视档期。起点 Old Trafford, Stretford；兑票点 Sir Matt Busby Way, Stretford, Manchester。纪念照片另购。供应商待核。",
+    guide: { location: "Sir Matt Busby Way, Stretford, Manchester 老特拉福德球场兑票入场，时段需提前电话博物馆预约。", audience: "曼联球迷与足球爱好者；室内为主，步行量小。", arrival: "管家对接门票与入场衔接，开放时段以平台确认为准。" },
+    related: ["GB-043", "GB-050", "GB-040"], standalone: false
   }
 ];
 
