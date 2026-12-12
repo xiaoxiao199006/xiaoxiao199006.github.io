@@ -18443,7 +18443,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-37", subcat: "tour", name: "Chengdu Panda Base & Leshan Giant Buddha Day Tour",
-    images: [],
+    images: ["assets/images/ce/cd/cd-37-1.jpg", "assets/images/ce/cd/cd-37-2.jpg", "assets/images/ce/cd/cd-37-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19187,7 +19187,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-31", subcat: "ticket", name: "Guangzhou Chen Clan Academy 1-Hour Guided Tour (Admission Included)",
-    images: [],
+    images: ["assets/images/ce/gz/gz-31-1.jpg", "assets/images/ce/gz/gz-31-2.jpg", "assets/images/ce/gz/gz-31-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19259,7 +19259,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-37", subcat: "tour", name: "Guangzhou Self-Driving Robotaxi Experience with Guide",
-    images: [],
+    images: ["assets/images/ce/gz/gz-37-1.jpg", "assets/images/ce/gz/gz-37-2.jpg", "assets/images/ce/gz/gz-37-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19763,7 +19763,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-31", subcat: "tour", name: "Hunan Zhangjiajie Three Days and Two Nights (Round trip from Changsha)",
-    images: [],
+    images: ["assets/images/ce/cs/cs-31-1.jpg", "assets/images/ce/cs/cs-31-2.jpg", "assets/images/ce/cs/cs-31-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19919,7 +19919,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-05", subcat: "ticket", name: "Shenzhen Door-to-Door Private One-way Transfer",
-    images: [],
+    images: ["assets/images/ce/sz/sz-05-1.jpg", "assets/images/ce/sz/sz-05-2.jpg", "assets/images/ce/sz/sz-05-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 360, unit: "per person", range: "¥360 / person" },
@@ -20471,7 +20471,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-14", subcat: "ticket", name: "Shaanxi History Museum Admission Ticket (Xi'an, Treasure Hall Available)",
-    images: [],
+    images: ["assets/images/ce/xa/xa-14-1.jpg", "assets/images/ce/xa/xa-14-2.jpg", "assets/images/ce/xa/xa-14-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 190, unit: "per person", range: "¥190 / person" },
@@ -20855,7 +20855,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-46", subcat: "show", name: "Xi'an Terracotta Warriors & Huaqing Palace & \"The Legend of Camel Bell\" / \"Song of Everlasting Sorrow\" Show 1-Day Tour (Small Group of 15)",
-    images: [],
+    images: ["assets/images/ce/xa/xa-46-1.jpg", "assets/images/ce/xa/xa-46-2.jpg", "assets/images/ce/xa/xa-46-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "1 day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23699,7 +23699,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-32", subcat: "dining", name: "Guilin Yangshuo Qixianfeng Scenic Area Tea Picking and Production",
-    images: [],
+    images: ["assets/images/ce/gl/gl-32-1.jpg", "assets/images/ce/gl/gl-32-2.jpg", "assets/images/ce/gl/gl-32-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23856,7 +23856,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-74", subcat: "show", name: "Chengdu East Suburb Memory Teahouse Sichuan Opera Experience",
-    images: [],
+    images: ["assets/images/ce/cd/cd-74-1.jpg", "assets/images/ce/cd/cd-74-2.jpg", "assets/images/ce/cd/cd-74-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23952,7 +23952,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-82", subcat: "dining", name: "Chengdu People's Park & Du Fu Thatched Cottage Half-Day Tour with Street Food",
-    images: [],
+    images: ["assets/images/ce/cd/cd-82-1.jpg", "assets/images/ce/cd/cd-82-2.jpg", "assets/images/ce/cd/cd-82-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24000,7 +24000,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-54", subcat: "dining", name: "Guangzhou Old Town Half-Day Small Group Food Tour",
-    images: [],
+    images: ["assets/images/ce/gz/gz-54-1.jpg", "assets/images/ce/gz/gz-54-2.jpg", "assets/images/ce/gz/gz-54-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24853,7 +24853,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-45", subcat: "show", name: "Zhangjiajie \"Tianmen Fox Fairy\" Show + Optional Round-Trip Private Car Transfer (Fantasy Real-Scene Landscape, Stunning Audiovisual Feast)",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-45-1.jpg", "assets/images/ce/zjj/zjj-45-2.jpg", "assets/images/ce/zjj/zjj-45-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
