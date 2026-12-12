@@ -59540,6 +59540,20 @@ window.PRODUCTS = [
     related: ["KE-01", "KE-05"], standalone: false,
     img: "assets/images/ke/ke06.jpg",
     gallery: ["assets/images/ke/ke06-2.jpg", "assets/images/ke/ke06-3.jpg"],
+  },
+  {
+    id: "AU-16", name: "Adelaide Zoo Admission",
+    city: "阿德莱德", region: "澳大利亚 · 阿德莱德", country: "澳大利亚", continent: "大洋洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "约 2–3 小时", slot: "allday" },
+    price: { mode: "reference", currency: "AUD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "Adelaide Zoo sits on Frome Road, near the River Torrens in central Adelaide, with entry from Frome Road or Plane Tree Drive beside the Adelaide Botanic Garden. Opened in 1883, it is the second oldest zoo in Australia and the only major metropolitan zoo owned and operated by the conservation charity Zoos SA; its eight hectares of botanic grounds are home to more than 2,400 animals and around 200–250 species of mammals, birds, reptiles and fish. The collection includes Australia’s only pair of giant pandas, together with giraffes, Sumatran tigers, Komodo dragons, orangutans, lemurs and penguins, and daily free keeper talks and animal feeds are held throughout the grounds. From 10:00 to 15:00, free volunteer walking tours depart each hour from the meeting point near the main entrance, and the site also has Nature’s Playground, cafés, a restaurant and a zoo shop. The zoo is open every day from 9:30 to 17:00, including Christmas Day and public holidays; certain indoor houses open at 10:00, and the walk-through rainforest and wetlands aviary is currently closed. No pre-booking is required for general admission; member cards are scanned at the gate. Opening terms, exhibits and animal access may vary, and the latest admission details should be confirmed on the official site before travel.",
+    included: ["Entry to Adelaide Zoo and its botanic grounds", "Daily free keeper talks and animal feeds", "Free volunteer walking tour (hourly 10:00–15:00, subject to guide availability)"],
+    excluded: ["Refreshments, meals and drinks at the cafés and restaurant", "Animal Experience upgrades such as giraffe feed, panda and friends, and meerkat encounter", "Souvenirs and gift-shop merchandise", "Transfers to and from the zoo or accommodation"],
+    note: "Sourced from the Adelaide Zoo official website (home, visitor information and tickets pages). Admission tiers, opening hours and facilities are quoted on the official site and may change; confirm the latest amounts and booking terms before travel. No third-party platform rating was approved; ratings are not displayed pending source review.",
+    guide: { location: "Frome Road, Adelaide, SA 5000, near the River Torrens; entry via Frome Road or Plane Tree Drive.", audience: "Families, animal lovers and visitors of all ages; plan about 2–3 hours outdoors.", arrival: "Open daily 9:30–17:00 including Christmas and public holidays; indoor houses open 10:00. No pre-booking required; members scan their card at the gate. Bus 271/273 stops outside on Frome Road." },
+    related: ["AU-15", "AU-14"], standalone: false,
+    img: "assets/images/au/au16.jpg",
+    gallery: ["assets/images/au/au16-2.jpg", "assets/images/au/au16-3.jpg"],
   }
 ];
 
