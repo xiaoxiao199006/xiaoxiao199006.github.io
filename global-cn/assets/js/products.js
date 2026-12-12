@@ -59568,6 +59568,20 @@ window.PRODUCTS = [
     related: ["ZA-02"], standalone: false,
     img: "assets/images/za/za04.jpg",
     gallery: ["assets/images/za/za04-2.jpg", "assets/images/za/za04-3.jpg"],
+  },
+  {
+    id: "TH-05", name: "Wat Pho (Temple of the Reclining Buddha) Admission",
+    city: "曼谷", region: "泰国 · 曼谷", country: "泰国", continent: "亚洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "详询", slot: "allday" },
+    price: { mode: "reference", currency: "THB", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "Wat Pho, formally Wat Phra Chetuphon Wimon Mangkhalaram Rajwaramahawihan and commonly known as the Temple of the Reclining Buddha, sits on Sanamchai Road in the Phranakorn district of central Bangkok, just south of the Grand Palace. It is one of the oldest monasteries in the capital and is traditionally regarded as the birthplace of traditional Thai massage. The compound contains a row of gilded prang and chedi, white monastic buildings with orange-tiled roofs, and a large reclining Buddha image. The temple is generally open from 08:00 to 19:30; admission is charged, and children under 120 cm in height enter free. Visitors are asked to dress respectfully, without shorts. In-temple massage and other on-site services are priced separately. Opening hours, admission terms and facilities may change, so confirm the latest details on the official site before travel.",
+    included: ["Temple ground and compound admission", "Self-guided visit to the prang, chedi and temple courtyards"],
+    excluded: ["Traditional Thai or foot massage on site (booked and priced separately)", "Meals, drinks and souvenirs", "Transfers to and from the temple or accommodation", "Guided commentary, if arranged separately"],
+    note: "Sourced from the Wat Pho official website (home, visit-plan, contact and trip pages). Admission and opening hours are quoted on the official site and may change; confirm the latest amounts and terms before travel. Children under 120 cm enter free. No third-party platform rating was approved; ratings are not displayed pending source review.",
+    guide: { location: "2 Sanamchai Road, Grand Palace Subdistrict, Phranakorn District, Bangkok 10200, south of the Grand Palace.", audience: "Culture and city travellers interested in Thai Buddhist temples, traditional architecture and Bangkok history; visitors should follow the temple dress code.", arrival: "Open 08:00–19:30 per the visit-plan page (contact page lists working time 08:30–19:30); admission paid at the entrance; on-site massage booked separately." },
+    related: ["TH-01"], standalone: false,
+    img: "assets/images/th/th05.jpg",
+    gallery: ["assets/images/th/th05-2.jpg", "assets/images/th/th05-3.jpg"],
   }
 ];
 
