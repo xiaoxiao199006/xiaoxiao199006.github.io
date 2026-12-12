@@ -59582,6 +59582,20 @@ window.PRODUCTS = [
     related: ["TH-01"], standalone: false,
     img: "assets/images/th/th05.jpg",
     gallery: ["assets/images/th/th05-2.jpg", "assets/images/th/th05-3.jpg"],
+  },
+  {
+    id: "IN-02", name: "Taj Mahal Admission",
+    city: "阿格拉", region: "印度 · 阿格拉", country: "印度", continent: "亚洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "详询", slot: "allday" },
+    price: { mode: "reference", currency: "INR", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "The Taj Mahal stands on the banks of the Yamuna River in Agra, Uttar Pradesh, commissioned by the Mughal Emperor Shah Jahan in memory of his wife Mumtaz Mahal after her death in 1631. The main mausoleum was completed in 1648, with the surrounding buildings and gardens finished in 1653. Built of white Makrana marble inlaid with semi-precious stones, the complex brings together Persian, Turkish, Indian and Islamic architectural traditions, and is a UNESCO World Heritage Site. The Taj Mahal opens about 30 minutes before sunrise and closes about 30 minutes before sunset, and is closed on Fridays; children under 15 enter free. An additional ticket is required to enter the main mausoleum inner chamber. Opening hours, admission terms and facilities may change, so confirm the latest details on the official site before travel.",
+    included: ["Admission to the mausoleum complex and charbagh garden", "Self-guided visit to the white marble mausoleum, four minarets and surrounding courtyards"],
+    excluded: ["Additional ticket for the main mausoleum inner chamber", "Transfers to and from the site or accommodation", "Meals, drinks and souvenirs", "Guided commentary, if arranged separately"],
+    note: "Sourced from the Taj Mahal official website (home, ticketing, visiting hours, history and creation pages). Admission and opening hours are quoted on the official site and may change; confirm the latest amounts and terms before travel. Children under 15 enter free; the site is closed on Fridays. No third-party platform rating was approved; ratings are not displayed pending source review.",
+    guide: { location: "Taj Road, Agra, Uttar Pradesh 282001, on the banks of the Yamuna River.", audience: "History, architecture and cultural travellers who wish to see one of the best-known Mughal monuments; suitable for couples, families and international visitors.", arrival: "Open about 30 minutes before sunrise to 30 minutes before sunset; closed Fridays; children under 15 free; an extra ticket applies to the main mausoleum inner chamber." },
+    related: [], standalone: false,
+    img: "assets/images/in/in02.jpg",
+    gallery: ["assets/images/in/in02-2.jpg", "assets/images/in/in02-3.jpg"],
   }
 ];
 
