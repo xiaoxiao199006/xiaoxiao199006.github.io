@@ -18095,7 +18095,7 @@ window.PRODUCTS = [
 ,
   {
     id: "CD-08", subcat: "show", name: "Chengdu Sichuan Opera Evening Show Ticket (Shu Feng Yan Yun)",
-    images: [],
+    images: ["assets/images/ce/cd/cd-08-1.jpg", "assets/images/ce/cd/cd-08-2.jpg", "assets/images/ce/cd/cd-08-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 1060, unit: "per person", range: "¥1060 / person" },
@@ -18107,7 +18107,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-09", subcat: "dining", name: "Tuktuk Food Tour Through Chengdu Local Eats",
-    images: [],
+    images: ["assets/images/ce/cd/cd-09-1.jpg", "assets/images/ce/cd/cd-09-2.jpg", "assets/images/ce/cd/cd-09-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 1800, unit: "per person", range: "¥1800 / person" },
@@ -18155,7 +18155,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-13", subcat: "ticket", name: "Chengdu Night Cruise on Jinjiang River (Choice of Three Piers)",
-    images: [],
+    images: ["assets/images/ce/cd/cd-13-1.jpg", "assets/images/ce/cd/cd-13-2.jpg", "assets/images/ce/cd/cd-13-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 160, unit: "per person", range: "¥160 / person" },
@@ -18263,7 +18263,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-22", subcat: "tour", name: "Chengdu Private Day Charter",
-    images: [],
+    images: ["assets/images/ce/cd/cd-22-1.jpg", "assets/images/ce/cd/cd-22-2.jpg", "assets/images/ce/cd/cd-22-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -18875,7 +18875,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-05", subcat: "ticket", name: "Guangzhou Pearl River Night Cruise (Tianzi Pier, Premium Vessel)",
-    images: [],
+    images: ["assets/images/ce/gz/gz-05-1.jpg", "assets/images/ce/gz/gz-05-2.jpg", "assets/images/ce/gz/gz-05-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 190, unit: "per person", range: "¥190 / person" },
@@ -18887,7 +18887,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-06", subcat: "dining", name: "Guangzhou Chimelong International Circus (Multiple Seating Tiers)",
-    images: [],
+    images: ["assets/images/ce/gz/gz-06-1.jpg", "assets/images/ce/gz/gz-06-2.jpg", "assets/images/ce/gz/gz-06-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 440, unit: "per person", range: "¥440 / person" },
@@ -18923,7 +18923,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-09", subcat: "show", name: "Guangzhou Yue Yan · Millennium Lingnan Cultural Banquet Dinner Show",
-    images: [],
+    images: ["assets/images/ce/gz/gz-09-1.jpg", "assets/images/ce/gz/gz-09-2.jpg", "assets/images/ce/gz/gz-09-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 570, unit: "per person", range: "¥570 / person" },
@@ -18971,7 +18971,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-13", subcat: "tour", name: "Yongqing Fang Hanfu Travel Photography Experience (Fanhua Hanfu Museum)",
-    images: [],
+    images: ["assets/images/ce/gz/gz-13-1.jpg", "assets/images/ce/gz/gz-13-2.jpg", "assets/images/ce/gz/gz-13-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -28072,7 +28072,7 @@ window.PRODUCTS = [
 ,
   {
     id: "MO-10", subcat: "transfer", name: "Macau Private Alphard Chartered Day Tour, 2-8 Seater Door-to-Door Pickup",
-    images: [],
+    images: ["assets/images/ce/mo/mo-10-1.jpg", "assets/images/ce/mo/mo-10-2.jpg", "assets/images/ce/mo/mo-10-3.jpg"],
     city: "Macau", region: "Macau", country: "China", cat: "transfer",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -28097,7 +28097,7 @@ window.PRODUCTS = [
 ,
   {
     id: "SZ-84", subcat: "univ", name: "Harbin Institute of Technology (Shenzhen) Campus Visit & Robot Dog Interactive Tour",
-    images: [],
+    images: ["assets/images/ce/sz/sz-84-1.jpg", "assets/images/ce/sz/sz-84-2.jpg", "assets/images/ce/sz/sz-84-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "univ",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -28109,7 +28109,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-59", subcat: "transfer", name: "Hong Kong Private Alphard Chartered Day Tour, 2-6 Seater Door-to-Door Pickup",
-    images: [],
+    images: ["assets/images/ce/hk/hk-59-1.jpg", "assets/images/ce/hk/hk-59-2.jpg", "assets/images/ce/hk/hk-59-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "transfer",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -28195,7 +28195,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-61", subcat: "cooking", name: "Maxim's Dim Sum Academy: Cantonese Dim Sum Cooking Class",
-    images: [],
+    images: ["assets/images/ce/hk/hk-61-1.jpg", "assets/images/ce/hk/hk-61-2.jpg", "assets/images/ce/hk/hk-61-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "dining",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 670, unit: "per person", range: "¥670 / person" },
