@@ -27820,5 +27820,54 @@ window.PRODUCTS = [
     note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
     related: [], standalone: false
   }
+,
+  {
+    id: "GL-78", subcat: "ticket", name: "Gudong Waterfall & Yaoshan Cable Car Day Tour from Guilin",
+    images: [],
+    city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
+    tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: null, unit: "per person", range: "" },
+    desc: "A ticket experience based in Guilin. The route, inclusions and departure times are arranged for confirmed departures; final itinerary, meals and dates are confirmed on inquiry.",
+    included: ["Route planning","Guide escort on confirmed departures"],
+    excluded: ["Meals not listed in the itinerary","Personal expenses","Optional upgrades"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  },
+  {
+    id: "GL-79", subcat: "tour", name: "Mao'er Mountain Li River Source Rafting / SUP Paddle Day Tour from Guilin",
+    images: [],
+    city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
+    tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: null, unit: "per person", range: "" },
+    desc: "A guided experience based in Guilin. The route, inclusions and departure times are arranged for confirmed departures; final itinerary, meals and dates are confirmed on inquiry.",
+    included: ["Route planning","Guide escort on confirmed departures"],
+    excluded: ["Meals not listed in the itinerary","Personal expenses","Optional upgrades"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  },
+  {
+    id: "GL-80", subcat: "tour", name: "Huixian Wetland · Glass Fields & Zhuangyuan Bridge Family Private Day Tour",
+    images: [],
+    city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
+    tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: null, unit: "per person", range: "" },
+    desc: "A guided experience based in Guilin. The route, inclusions and departure times are arranged for confirmed departures; final itinerary, meals and dates are confirmed on inquiry.",
+    included: ["Route planning","Guide escort on confirmed departures"],
+    excluded: ["Meals not listed in the itinerary","Personal expenses","Optional upgrades"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  },
+  {
+    id: "YS-03", subcat: "tour", name: "Moon Water Cave Karst Exploration & Underground River Tour, Yangshuo",
+    images: [],
+    city: "Yangshuo", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
+    tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: null, unit: "per person", range: "" },
+    desc: "A guided experience based in Yangshuo. The route, inclusions and departure times are arranged for confirmed departures; final itinerary, meals and dates are confirmed on inquiry.",
+    included: ["Route planning","Guide escort on confirmed departures"],
+    excluded: ["Meals not listed in the itinerary","Personal expenses","Optional upgrades"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  }
 
 ];
