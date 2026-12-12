@@ -27745,5 +27745,30 @@ window.PRODUCTS = [
     note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
     related: [], standalone: false
   }
+,
+  {
+    id: "HZ-58", subcat: "dining", name: "Hangzhou Jiuchuanghui Tea Space | Qianjiang Century City Store",
+    images: [],
+    city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
+    tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: null, unit: "per person", range: "" },
+    desc: "A dining experience based in Hangzhou. The route, inclusions and departure times are arranged for confirmed departures; final itinerary, meals and dates are confirmed on inquiry.",
+    included: ["Route planning","Guide escort on confirmed departures"],
+    excluded: ["Meals not listed in the itinerary","Personal expenses","Optional upgrades"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  },
+  {
+    id: "MO-09", subcat: "ticket", name: "teamLab SuperNature Macao Immersive Art Exhibition Ticket",
+    images: [],
+    city: "Macau", region: "Macau", country: "China", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: 80, unit: "per person", range: "¥80 / person" },
+    desc: "A ticket experience based in Macau. The route, inclusions and departure times are arranged for confirmed departures; final itinerary, meals and dates are confirmed on inquiry.",
+    included: ["teamLab SuperNature Macao admission ticket"],
+    excluded: ["Other personal expenses"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  }
 
 ];
