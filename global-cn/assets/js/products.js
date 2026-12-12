@@ -58676,6 +58676,18 @@ window.PRODUCTS = [
     note: "Viator d314-16564P1；4.6/5 分，72 条评论，90% 推荐；上月 10+ 预订；平均行程 35 分钟；手机票；24 小时前免费取消、可先订后付；供应商 Sandton Taxi Cabs；覆盖 OR Tambo 国际机场（JNB）与约翰内斯堡、桑顿（Sandton）、比勒陀利亚（Pretoria）之间门到门接送，含酒店上车；车型档位含轿车/MPV/行政/迷你巴士单程或往返，最低档最多 3 人；举牌接站、行李上限、轮椅无障碍、儿童座椅待核；平台档位价格仅留台账，产品库走历史参考价。",
     guide: { location: "OR Tambo 国际机场（JNB）或市区酒店/指定地址，门到门接送，具体接站点以供应商通知为准。", audience: "抵达或离境约翰内斯堡、桑顿、比勒陀利亚的旅客，需按航班时段安排。", arrival: "时段随航班，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "NZ-04", name: "罗托鲁瓦蒂普亚地热谷 · 奇异鸟保育中心 · 毛利艺术工艺学院导览（可选文化表演/晚宴）",
+    city: "罗托鲁瓦", region: "新西兰 · 罗托鲁瓦", country: "新西兰", continent: "大洋洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "90分钟", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "新西兰罗托鲁瓦蒂普亚地热谷导览，走访波胡图间歇泉、冒泡泥浆池与奇异鸟保育中心，参观毛利艺术工艺学院，了解编织与雕刻传统；可选文化表演、hāngī 自助晚宴或夜间灯光步道档位。",
+    included: ["行程对接协助", "地热谷导览", "奇异鸟保育中心参观", "毛利艺术工艺学院导览"],
+    excluded: ["文化表演/晚宴（按档位另计）", "餐饮小吃", "个人消费", "小费"],
+    note: "Klook 2215；4.6/5 分，354 条评论，10K+ 已订；Certified Sustainable Partner；地点 Te Puia - Rotorua, NZ；档位含 Te Rā 90 分钟导览（地热谷、奇异鸟保育中心、毛利艺术工艺学院）、+Haka 加 30 分钟文化表演、Tuku Iho Trail 2h15m 含温泉甜玉米品鉴与表演、Te Pō 晚间 hāngī 自助晚餐+表演、组合档、Mārama 夜间灯光步道；免费取消政策、集合/到达方式、语言、团规模、年龄与无障碍要求、供应商名待核；平台档位价格仅留台账，产品库走历史参考价。",
+    guide: { location: "Te Puia 园区（罗托鲁瓦），到达方式与集合点以供应商通知为准。", audience: "地热自然奇观、毛利文化与奇异鸟保育主题体验者；档位含晚间与徒步项目，需评估体力。", arrival: "时段随档位，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
