@@ -58700,6 +58700,18 @@ window.PRODUCTS = [
     note: "Viator d335-20961P15；4.9/5 分，1131 条评论，97% 推荐，Badge of Excellence；约 8 小时；英语；私人团（仅本团参加）；手机票；24 小时前免费取消、可先订后付；供应商 Travelvago；含双子塔门票、英语司机/向导、吉隆坡酒店接送；若双子塔票不可用替换 KL Tower Sky Box；行程黑风洞、双子塔、唐人街、独立广场、中央市场、湖滨植物园、国家清真寺、国家纪念碑、国家皇宫、天后宫；婴儿需抱膝上，女士需长裙/裤过膝；巴生港/机场接送另计；平台 From US$110/人（儿童折扣）档位仅留台账，产品库走历史参考价。",
     guide: { location: "吉隆坡市区酒店接送，含门到门，具体接站点以供应商通知为准。", audience: "首次到访吉隆坡的家庭、团队与自助游客；私人团可按人数安排。", arrival: "全天时段，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "TZ-01", name: "桑给巴尔海豚观测 · 萨拉姆洞穴 · 乔扎尼国家公园全日探险",
+    city: "桑给巴尔", region: "坦桑尼亚 · 桑给巴尔", country: "坦桑尼亚", continent: "非洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "9.5小时", slot: "morning" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "坦桑尼亚桑给巴尔全日自然探险，Kizimkazi Mkunguni 出海观测海豚，走访萨拉姆洞穴，深入乔扎尼国家公园游猎红树林与红疣猴，多语言向导陪同，含车辆接驳与三处门票。",
+    included: ["行程对接协助", "多语言向导", "车辆接驳", "三处门票", "必要装备"],
+    excluded: ["餐饮", "住宿", "额外费用", "个人消费", "小费"],
+    note: "Klook 225329；新活动，无整体评分，评论样本 1 条（样本极少，出行前再核口碑）；约 9.5 小时，06:00–15:30；多语言向导（英/中/西/阿/俄/葡/日/韩/德/意/波/乌）；集合或接送；私团 1–30、小团 1–20、大团 1–100 档位；24 小时前免费取消、即时确认；运营商 suley zanz excursion；行程 Kizimkazi Mkunguni 观海豚 3h、Salaam Cave Tours 2h、Jozani National Park 3h 游猎，三处门票与必要装备含；含车辆接驳；不含餐饮、住宿、额外费用；孕妇不推荐；无年龄限制；平台 NZ$211.89 档位仅留台账，产品库走历史参考价。",
+    guide: { location: "桑给巴尔南部/中部集合点或酒店接送，具体上车点以供应商通知为准。", audience: "非洲海岛野生动物、洞穴与自然观览体验者；全日行程含出海与徒步，需评估体力。", arrival: "上午 06:00 出发，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
