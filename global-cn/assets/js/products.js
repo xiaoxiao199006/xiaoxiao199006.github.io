@@ -59386,6 +59386,20 @@ window.PRODUCTS = [
     related: ["JP-09", "JP-11"], standalone: false,
     img: "assets/images/jp/jp12.jpg",
     gallery: ["assets/images/jp/jp12-2.jpg", "assets/images/jp/jp12-3.jpg", "assets/images/jp/jp12-4.jpg"],
+  },
+  {
+    id: "JP-13", name: "Himeji Castle (White Egret Castle) Admission",
+    city: "姬路", region: "日本 · 姬路", country: "日本", continent: "亚洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "1–2 小时", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "Himeji Castle (Himeji-jō), known as the White Egret Castle (Shirasagi-jo), stands on a hill in central Himeji, Hyogo Prefecture. In 1993 it became one of Japan's first UNESCO World Heritage Sites and is designated a National Treasure; its white plasterwork, layered gables and elegant silhouette are regarded among the finest surviving examples of early 17th-century Japanese castle architecture. The preserved complex includes the main keep, turrets, gates, earthen walls, stone walls and moat, and the main keep was restored and conserved in 2015. From the keep you can look out over Himeji city and the distant mountains, and in spring the cherry trees along the moat and the castle boat rides are a seasonal highlight. The castle opens at 9:00, stays open until 17:00 from late April to the end of August, and closes earlier from September to late April; it is closed on 29–30 December, and hours may change for events or maintenance, so check the official site before travel.",
+    included: ["Entry to Himeji Castle grounds and main keep", "Self-guided tour of the keep, turrets and stone walls", "On-site facilities and exhibition spaces"],
+    excluded: ["Guided tour and meals", "Hotel transfers", "Koko-en Garden (separate admission)"],
+    note: "Sourced from the Himeji official tourism website and the Himeji Castle handbook. Ticket categories and prices follow the official 2026 schedule; confirm current opening times, closures and conditions with the official website before travel. No third-party platform rating was approved; ratings are not displayed pending source review.",
+    guide: { location: "68 Honmachi, Himeji, Hyogo 670-0012, on Himeji Hill in central Himeji.", audience: "History and castle travelers; allow around 1–2 hours for the keep, turrets and grounds, with optional time in Koko-en Garden.", arrival: "About a 15–20 minute walk north from Himeji Station (JR/Sanyo Electric Railway), or a short Shinki Bus ride to the Himeji Castle Otemon-mae stop." },
+    related: ["JP-11", "JP-12"], standalone: false,
+    img: "assets/images/jp/jp13.jpg",
+    gallery: ["assets/images/jp/jp13-2.jpg", "assets/images/jp/jp13-3.jpg", "assets/images/jp/jp13-4.jpg"],
   }
 ];
 
