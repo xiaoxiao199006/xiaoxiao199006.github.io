@@ -59414,6 +59414,20 @@ window.PRODUCTS = [
     related: ["KE-03"], standalone: false,
     img: "assets/images/ke/ke04.jpg",
     gallery: ["assets/images/ke/ke04-2.jpg", "assets/images/ke/ke04-3.jpg", "assets/images/ke/ke04-4.jpg"],
+  },
+  {
+    id: "AU-13", name: "Phillip Island Penguin Parade Admission",
+    city: "菲利普岛", region: "澳大利亚 · 菲利普岛", country: "澳大利亚", continent: "大洋洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "傍晚–夜间", slot: "evening" },
+    price: { mode: "reference", currency: "AUD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "The Penguin Parade on Phillip Island, in Victoria's Summerland Peninsula, is one of Australia's most popular wildlife attractions: every evening at sunset, the world's smallest little penguins come ashore and waddle up the beach to their burrows. Run by Phillip Island Nature Parks, the site offers several viewing options, from the beachfront General Viewing stands and boardwalks to the closer Penguins Plus grandstand, the Underground viewing area, the secluded Penguins Premium boardwalk, and ranger-guided tours. The Visitor Centre opens at midday each day (from 2 pm on Christmas Day), and penguins arrive at sunset; General and Plus ticket holders are advised to arrive about an hour before arrival time, and Underground holders about 30 minutes. The reserve is about a 90-minute drive from Melbourne, with free on-site parking; the V-line bus reaches the main town of Cowes but does not serve the parade, and there is no evening return service, so visitors should plan to self-drive, take a taxi or join a tour. Tickets are required for everyone aged 4 and over, the venue is cashless, and night viewing areas are no-photography; peak periods sell out, so book ahead and check current opening conditions on the official website.",
+    included: ["Entry to the Penguin Parade viewing area for the booked session", "General beachfront stands and boardwalk access (by ticket type)", "Visitor centre displays and on-site facilities"],
+    excluded: ["Transfers, accommodation, meals and tour upgrades", "Penguins Plus, Underground, Premium and ranger-guided tours (separate tickets)", "Photography in night viewing areas"],
+    note: "Sourced from the Phillip Island Nature Parks official Penguin Parade page and FAQ. Ticket categories and prices follow the official 2026 schedule; viewing options, arrival times and rules may change for works or events, so confirm current conditions at booking or the official website. No third-party platform rating was approved; ratings are not displayed pending source review.",
+    guide: { location: "1019 Ventnor Rd, Summerlands, Victoria 3922, on the Summerland Peninsula of Phillip Island.", audience: "Families, couples and wildlife travelers; allow an evening for sunset penguin viewing, with arrival before sunset according to ticket type.", arrival: "About 90 minutes' drive from Melbourne, with free on-site parking; the V-line bus goes to Cowes but not the parade, and there is no evening return bus, so self-drive, taxi or an organised tour is required." },
+    related: ["AU-03"], standalone: false,
+    img: "assets/images/au/au13.jpg",
+    gallery: ["assets/images/au/au13-2.jpg", "assets/images/au/au13-3.jpg", "assets/images/au/au13-4.jpg"],
   }
 ];
 
