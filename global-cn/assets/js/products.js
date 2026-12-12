@@ -59442,6 +59442,20 @@ window.PRODUCTS = [
     related: ["AU-01"], standalone: false,
     img: "assets/images/au/au14.jpg",
     gallery: ["assets/images/au/au14-2.jpg", "assets/images/au/au14-3.jpg", "assets/images/au/au14-4.jpg"],
+  },
+  {
+    id: "JP-14", name: "Kiyomizu-dera Temple Admission",
+    city: "京都", region: "日本 · 京都", country: "日本", continent: "亚洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "约 1.5–2 小时", slot: "allday" },
+    price: { mode: "reference", currency: "JPY", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "Kiyomizu-dera is a celebrated Buddhist temple on the eastern hills of Kyoto and a UNESCO World Heritage Site, approached along the traditional wooden-lined streets of Higashiyama. Its main hall, the Hondo, houses the iconic Kiyomizu Stage: a large wooden terrace suspended about 13 metres above the slope on tall pillars, built without a single nail and famous for its views over the city. The main hall enshrines an eleven-faced thousand-armed Kannon statue. Within the grounds visitors can follow the path to the Otowa Waterfall, whose clear spring water is said to have long medicinal properties, and pass the Jishu Shrine, a small shrine closely associated with seeking a good match in love. The temple is open year-round; in spring, summer and autumn special evening viewing sessions are held for limited periods, when the grounds are lit up after dark. The approach and temple grounds consist of stone steps, slopes and uneven paving, so comfortable walking shoes are recommended; the visit suits culture travelers, couples and families who can walk at a gentle pace.",
+    included: ["Entry to the temple grounds and the main open areas", "Viewing of the Kiyomizu Stage and the main hall exterior", "Visit to the Otowa Waterfall and the Jishu Shrine area"],
+    excluded: ["Guided tour commentary, omamori amulets, goshuin stamps and temple-shop purchases", "Meals, drinks and any shrine or temple-shop spending", "Round-trip transfers to and from the temple"],
+    note: "Sourced from the Kiyomizu-dera official English website. Ticket categories follow the official schedule in JPY; the reference price shown on the site does not list a converted RMB figure. Opening hours vary by season, with special evening viewing periods in late March to early April, mid-August and late November; exact dates and closing times follow official announcements. The grounds are stepped and sloped. No third-party platform rating was approved; ratings are not displayed pending source review.",
+    guide: { location: "1-294, Kiyomizu, Higashiyama-ku, Kyoto-shi, Kyoto 605-0862, Japan.", audience: "Culture and history travelers, couples and families; the site has stone steps and slopes, and visitors should be comfortable walking on uneven ground.", arrival: "About a 10-minute walk from the Gojo-zaka or Kiyomizu-michi bus stop; around a 25-minute walk from Keihan Kiyomizu-Gojo Station. Street congestion near the entrance can be busy in peak periods." },
+    related: ["JP-09"], standalone: false,
+    img: "assets/images/jp/jp14.jpg",
+    gallery: ["assets/images/jp/jp14-2.jpg", "assets/images/jp/jp14-3.jpg", "assets/images/jp/jp14-4.jpg"],
   }
 ];
 
