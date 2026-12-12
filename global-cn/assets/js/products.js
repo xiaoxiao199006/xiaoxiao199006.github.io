@@ -59290,6 +59290,19 @@ window.PRODUCTS = [
     related: ["SG-01", "SG-02", "JP-01"], standalone: false,
     img: "assets/images/sg/sg03.jpg",
     gallery: ["assets/images/sg/sg03-2.jpg", "assets/images/sg/sg03-3.jpg", "assets/images/sg/sg03-4.jpg"],
+  },
+  {
+    id: "QA-01", name: "Museum of Islamic Art (MIA) – Doha Admission",
+    city: "多哈", region: "卡塔尔 · 多哈", country: "卡塔尔", continent: "亚洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "1.5–2 小时", slot: "flexible" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "The Museum of Islamic Art (MIA) is Qatar’s flagship museum, set on a purpose-built island beside the Doha Corniche. The stone building was designed by Pritzker Prize-winning architect I.M. Pei, combining traditional Islamic arches, geometric patterns and water features with a modern architectural form. It displays 14 centuries of Islamic art and artefacts from across the Islamic world, including the Shahnameh Manuscript, the 10th-century Planispheric Astrolabe and the Carved Emerald Plaque. The museum has four floors of permanent and temporary exhibitions, a gift shop and a café; IDAM by Alain Ducasse, the haute cuisine restaurant, sits on the fifth floor, and a heritage library holds about 21,000 books including rare Arabic and English editions. The surrounding MIA Park offers lawns for walks and picnics overlooking the Arabian Gulf and the Doha skyline. Allow around 1.5–2 hours for the visit; the museum is closed on Wednesdays.",
+    included: ["Admission to the permanent and temporary exhibitions of the Museum of Islamic Art"],
+    excluded: ["IDAM restaurant meals and café drinks", "Gift shop purchases", "MIA Park guided walks and weekend bazaar", "Hotel transfers"],
+    note: "Sourced from the official Visit Qatar website. Non-resident adult admission, free entry for children aged 16 and under, Qatar and GCC residents and One Pass holders are subject to the official website and on-site confirmation; conflicting third-party prices should be rechecked before travel. The museum is closed on Wednesdays. No third-party platform rating was available; ratings are not displayed pending source review.",
+    guide: { location: "MIA Park, the Corniche, Doha; nearest metro Qatar National Museum station (Gold Line).", audience: "Couples, culture travelers and families; allow around 1.5–2 hours.", arrival: "About 15 minutes by car or taxi from Hamad International Airport." },
+    related: ["AE-01", "TR-01"], standalone: false,
+    img: "assets/images/qa/qa01.jpg",
   }
 ];
 
