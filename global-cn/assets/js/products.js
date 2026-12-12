@@ -59303,6 +59303,19 @@ window.PRODUCTS = [
     guide: { location: "MIA Park, the Corniche, Doha; nearest metro Qatar National Museum station (Gold Line).", audience: "Couples, culture travelers and families; allow around 1.5–2 hours.", arrival: "About 15 minutes by car or taxi from Hamad International Airport." },
     related: ["AE-01", "TR-01"], standalone: false,
     img: "assets/images/qa/qa01.jpg",
+  },
+  {
+    id: "OM-01", name: "Sultan Qaboos Grand Mosque – Muscat Visit",
+    city: "马斯喀特", region: "阿曼 · 马斯喀特", country: "阿曼", continent: "亚洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "1–1.5 小时", slot: "morning" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "The Sultan Qaboos Grand Mosque stands in Bawshar, on the road into central Muscat, and is Oman’s most recognisable religious landmark. Opened in 2001 after six years of construction, the site covers about 416,000 square metres and can hold around 20,000 worshippers in total; the main square-shaped prayer hall seats about 6,500 beneath a central dome rising 50 metres. Five minarets mark the boundaries of the site and symbolise the five pillars of Islam. The prayer hall floor is covered by a single hand-knotted Persian carpet of about 4,200 square metres, made of 1.7 billion knots, weighing 21 tons and using 28 plant or natural-dye colours. The complex also houses a library of about 20,000 reference volumes, an Institute of Islamic Sciences and a 300-seat seminar hall. Non-Muslim visitors are welcome every day except Friday between 8:30 and 11:00 in the morning; modest dress is required, and women should cover their hair. Allow around 1–1.5 hours.",
+    included: ["Entry to the mosque grounds and prayer hall during public visitor hours"],
+    excluded: ["Guided tour (booked separately)", "Photography of worshippers without permission", "Hotel transfers"],
+    note: "Sourced from the official Sultan Qaboos Grand Mosque website. Non-Muslim visitor hours are every day except Friday, 8:30–11:00 am; Friday visits are not available, and hours may change during Ramadan and public holidays. Admission figures differ across sources (free entry versus OMR 8 on the Arabic Experience Oman page); confirm the latest terms with the official website before travel. Modest dress is required, with women covering their hair. No third-party platform rating was approved; ratings are not displayed pending source review.",
+    guide: { location: "Bawshar, Muscat, Oman.", audience: "Couples, culture travelers and families; allow around 1–1.5 hours.", arrival: "Reachable by car or taxi from central Muscat; arrive in the morning for the non-Muslim visitor window." },
+    related: ["QA-01", "AE-01"], standalone: false,
+    img: "assets/images/om/om01.jpg",
   }
 ];
 
