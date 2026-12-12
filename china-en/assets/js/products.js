@@ -28229,5 +28229,18 @@ window.PRODUCTS = [
     note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
     related: [], standalone: false
   }
+,
+  {
+    id: "SU-77", subcat: "tour", name: "Suzhou Mahjong Workshop: Wet Market Visit & Biluochun Tea Tasting",
+    images: [],
+    city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
+    tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: 950, unit: "per person", range: "¥950 / person" },
+    desc: "A 3-hour Suzhou culture workshop: visit a traditional wet market to learn about local snacks, taste Biluochun tea, and learn mahjong rules to feel the city's slow-life philosophy; session times are confirmed on inquiry.",
+    included: ["Wet market guided walk","Biluochun tea tasting","Mahjong rules session with local host"],
+    excluded: ["Meals beyond the tasting","Hotel pickup and drop-off","Personal expenses"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  }
 
 ];
