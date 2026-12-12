@@ -59554,6 +59554,20 @@ window.PRODUCTS = [
     related: ["AU-15", "AU-14"], standalone: false,
     img: "assets/images/au/au16.jpg",
     gallery: ["assets/images/au/au16-2.jpg", "assets/images/au/au16-3.jpg"],
+  },
+  {
+    id: "ZA-04", name: "Apartheid Museum Admission",
+    city: "约翰内斯堡", region: "南非 · 约翰内斯堡", country: "南非", continent: "非洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "详询", slot: "allday" },
+    price: { mode: "reference", currency: "ZAR", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "The Apartheid Museum stands at the corner of Northern Parkway and Gold Reef Roads in Ormonde, Johannesburg, next to the Gold Reef City precinct. Opened in 2001 on a seven-hectare stand, it is recognised as the world’s leading museum devoted to 20th-century South Africa and the story of apartheid. Its permanent displays use archival photographs, documents, objects and oral history to trace the origins, daily operation and eventual dismantling of the apartheid system, with dedicated exhibitions on figures such as Nelson Mandela, Desmond Tutu and the actor and activist John Kani. The museum is open from Tuesday to Sunday, 09:00 to 17:00, and on most public holidays; it is closed on Mondays, and closes at 12:00 on 16 December (Day of Reconciliation). Guided tours are arranged for groups of 15 or more and must be booked in advance. Because the exhibitions contain graphic documentary material, the museum advises that the content is not suitable for children under the age of 11. Tickets are available at the door or can be reserved online through the official ticketing platform; opening hours, exhibition arrangements and admission terms may change, so confirm the latest details on the official site before travel.",
+    included: ["Admission to the Apartheid Museum permanent exhibitions and grounds", "Self-guided walk-through of the museum galleries"],
+    excluded: ["Guided tour (booked separately, for groups of 15 or more)", "Refreshments, meals and drinks at the museum café or shop", "Souvenirs and gift-shop merchandise", "Transfers to and from the museum or accommodation"],
+    note: "Sourced from the Apartheid Museum official website (home, about and visitor-information pages). Admission tiers, opening hours and facilities are quoted on the official site and may change; confirm the latest amounts and booking terms before travel. The exhibitions contain graphic material and are not deemed suitable for children under 11. No third-party platform rating was approved; ratings are not displayed pending source review.",
+    guide: { location: "Cnr Northern Parkway & Gold Reef Roads, Ormonde, Johannesburg, South Africa, adjacent to the Gold Reef City precinct.", audience: "History and culture travellers, students and adult visitors; the content is not suitable for children under 11.", arrival: "Open Tuesday to Sunday 09:00–17:00 and most public holidays; closed Mondays. Tickets sold at the door or reserved via the official Webtickets platform; guided tours for groups of 15+ booked in advance." },
+    related: ["ZA-02"], standalone: false,
+    img: "assets/images/za/za04.jpg",
+    gallery: ["assets/images/za/za04-2.jpg", "assets/images/za/za04-3.jpg"],
   }
 ];
 
