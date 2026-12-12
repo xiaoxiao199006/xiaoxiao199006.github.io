@@ -28242,5 +28242,30 @@ window.PRODUCTS = [
     note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
     related: [], standalone: false
   }
+,
+  {
+    id: "GZ-86", subcat: "ticket", name: "Guangzhou Xuelei Fragrance Museum Visit",
+    images: [],
+    city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: 60, unit: "per person", range: "¥60 / person" },
+    desc: "A visit to the Xuelei Fragrance Museum, a fragrance-themed museum in Guangzhou with guided interpretation and several experience packages; opening hours are 10:00–20:00, last entry 19:00, and package details are confirmed on inquiry.",
+    included: ["Museum entry","Guided fragrance interpretation where available"],
+    excluded: ["Meals and personal expenses","Optional add-on perfume-making packages","Hotel pickup and drop-off"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  },
+  {
+    id: "GZ-87", subcat: "tour", name: "Yuequ Space: Cantonese Arts Study Center · Heritage Exhibition & Handicraft",
+    images: [],
+    city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
+    tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: 170, unit: "per person", range: "¥170 / person" },
+    desc: "A visit to Yuequ Space, a public Cantonese arts and cultural study center integrating intangible heritage exhibitions, handicraft experiences, art training and small salons; session and workshop details are confirmed on inquiry.",
+    included: ["Heritage exhibition entry","Handicraft experience where available","Access to art studio spaces"],
+    excluded: ["Meals and personal expenses","Private one-on-one training","Hotel pickup and drop-off"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  }
 
 ];
