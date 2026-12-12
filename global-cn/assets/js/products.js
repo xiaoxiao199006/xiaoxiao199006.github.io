@@ -59470,6 +59470,20 @@ window.PRODUCTS = [
     related: ["AU-01"], standalone: false,
     img: "assets/images/au/au15.jpg",
     gallery: ["assets/images/au/au15-2.jpg", "assets/images/au/au15-3.jpg", "assets/images/au/au15-4.jpg"],
+  },
+  {
+    id: "JP-15", name: "Kinkaku-ji Rokuon-ji Temple Admission",
+    city: "京都", region: "日本 · 京都", country: "日本", continent: "亚洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "约 1.5–2 小时", slot: "allday" },
+    price: { mode: "reference", currency: "JPY", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "Kinkaku-ji, formally Rokuon-ji, is a Zen temple of the Shokoku-ji lineage in the Kita ward of Kyoto, best known for its Shariden (Golden Pavilion) whose exterior is covered in gold leaf and stands beside the Mirror Pond (Kyoko-chi), where its reflection is mirrored on the water. The pavilion is a representative monument of the Kitayama culture of the Muromachi period, and a golden phoenix ornament crowns its thatched roof. The temple garden borrows the backdrop of Mt. Kinugasa in a stroll pond layout, with paths winding through pines, maples and stone arrangements. Within the grounds visitors can also see the temple bell pavilion, the maple-shaded courtyard and the approach leading to the hall. The visit is focused on the temple and garden; the site includes gravel paths, steps and gentle slopes, so comfortable walking shoes are recommended. It suits culture travelers, couples and families who can walk at a relaxed pace.",
+    included: ["Entry to the temple grounds and the open garden areas", "Viewing of the Golden Pavilion and its reflection on the Mirror Pond", "Access to the bell pavilion, maple courtyard and temple approach"],
+    excluded: ["Guided tour commentary, omamori amulets and goshuin stamps", "Meals, drinks and any temple-shop spending", "Round-trip transfers to and from the temple"],
+    note: "Sourced from the Shokoku-ji / Kinkaku-ji official website. Ticket categories follow the official schedule in JPY; the reference price shown on the site does not list a converted RMB figure. The temple is open 9:00–17:00 year-round; no group discount applies, though parties of 30 or more enter as a group. Cash and major cashless payments are accepted, except for omamori amulets and goshuin stamps. No third-party platform rating was approved; ratings are not displayed pending source review.",
+    guide: { location: "1 Kinkakuji-cho, Kita-ku, Kyoto 603-8361, Japan.", audience: "Culture and history travelers, couples and families; the grounds have gravel paths, steps and gentle slopes, and visitors should be comfortable walking on uneven ground.", arrival: "Get off the city bus at Kinkakuji-michi (routes 12, 59, 205 and M1); paid on-site parking is available from 8:40 to 17:10." },
+    related: ["JP-09"], standalone: false,
+    img: "assets/images/jp/jp15.jpg",
+    gallery: ["assets/images/jp/jp15-2.jpg", "assets/images/jp/jp15-3.jpg", "assets/images/jp/jp15-4.jpg"],
   }
 ];
 
