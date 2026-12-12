@@ -18203,7 +18203,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-17", subcat: "show", name: "Chengdu Shuyanfu · Ancient Han Culture Immersive Theme Dining Show",
-    images: [],
+    images: ["assets/images/ce/cd/cd-17-1.jpg", "assets/images/ce/cd/cd-17-2.jpg", "assets/images/ce/cd/cd-17-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 260, unit: "per person", range: "¥260 / person" },
@@ -18227,7 +18227,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-19", subcat: "ticket", name: "Dujiangyan Panda Valley Admission Ticket",
-    images: [],
+    images: ["assets/images/ce/cd/cd-19-1.jpg", "assets/images/ce/cd/cd-19-2.jpg", "assets/images/ce/cd/cd-19-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 60, unit: "per person", range: "¥60 / person" },
@@ -18323,7 +18323,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-27", subcat: "tour", name: "Chengdu Leshan Giant Buddha and Mount Emei Full-Day Tour",
-    images: [],
+    images: ["assets/images/ce/cd/cd-27-1.jpg", "assets/images/ce/cd/cd-27-2.jpg", "assets/images/ce/cd/cd-27-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -18611,7 +18611,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-51", subcat: "dining", name: "Chengdu Liyuan Hall (Chunxi Road Taikoo Li) Theater Ticket",
-    images: [],
+    images: ["assets/images/ce/cd/cd-51-1.jpg", "assets/images/ce/cd/cd-51-2.jpg", "assets/images/ce/cd/cd-51-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -18947,7 +18947,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-11", subcat: "ticket", name: "Guangzhou Haizhu Tram Line 1 Ride Ticket",
-    images: [],
+    images: ["assets/images/ce/gz/gz-11-1.jpg", "assets/images/ce/gz/gz-11-2.jpg", "assets/images/ce/gz/gz-11-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19091,7 +19091,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-23", subcat: "tour", name: "One-Day Tour to Guangzhou Baiyun Mountain & Whampoa Military Academy",
-    images: [],
+    images: ["assets/images/ce/gz/gz-23-1.jpg", "assets/images/ce/gz/gz-23-2.jpg", "assets/images/ce/gz/gz-23-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19499,7 +19499,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-09", subcat: "ticket", name: "Changsha Xiangjiang Ice and Snow World Indoor Park Admission",
-    images: [],
+    images: ["assets/images/ce/cs/cs-09-1.jpg", "assets/images/ce/cs/cs-09-2.jpg", "assets/images/ce/cs/cs-09-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 190, unit: "per person", range: "¥190 / person" },
@@ -19595,7 +19595,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-17", subcat: "tour", name: "Tongguan Kiln Ancient Town · Tianxin Pavilion · Huangxing Road · Pozi Street Private Charter Day Tour",
-    images: [],
+    images: ["assets/images/ce/cs/cs-17-1.jpg", "assets/images/ce/cs/cs-17-2.jpg", "assets/images/ce/cs/cs-17-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19991,7 +19991,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-11", subcat: "dining", name: "Xuyan Immersive Ancient Chinese Court Banquet Dining Experience (Shenzhen)",
-    images: [],
+    images: ["assets/images/ce/sz/sz-11-1.jpg", "assets/images/ce/sz/sz-11-2.jpg", "assets/images/ce/sz/sz-11-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20411,7 +20411,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-09", subcat: "show", name: "Xi'an 'Song of Everlasting Sorrow' (Chang Hen Ge) Evening Show Ticket",
-    images: [],
+    images: ["assets/images/ce/xa/xa-09-1.jpg", "assets/images/ce/xa/xa-09-2.jpg", "assets/images/ce/xa/xa-09-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 140, unit: "per person", range: "¥140 / person" },
@@ -20555,7 +20555,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-21", subcat: "dining", name: "Xi'an Terracotta Army All-Inclusive Half-Day Tour with Local Family Lunch",
-    images: [],
+    images: ["assets/images/ce/xa/xa-21-1.jpg", "assets/images/ce/xa/xa-21-2.jpg", "assets/images/ce/xa/xa-21-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20891,7 +20891,7 @@ window.PRODUCTS = [
   },
   {
     id: "LS-06", subcat: "show", name: "Lhasa Princess Wencheng Real-Scene Performance Ticket",
-    images: [],
+    images: ["assets/images/ce/ls/ls-06-1.jpg", "assets/images/ce/ls/ls-06-2.jpg", "assets/images/ce/ls/ls-06-3.jpg"],
     city: "Lhasa", region: "Tibet · Lhasa", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 480, unit: "per person", range: "¥480 / person" },
