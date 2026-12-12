@@ -58604,6 +58604,18 @@ window.PRODUCTS = [
     note: "Viator d22130-59425P18；4.8 星、22 条评论、95% 推荐、Badge of Excellence；小团最多 15 人；4-5 小时；英文；活动开始前 24 小时可免费取消；供应商 Nordic Adventures Oy；集合点 Rovaniemi Tourist Information（Koskikatu 12, 96200 Rovaniemi），可选市中心酒店/圣诞老人村接送，返回集合点；09:00 出发；含酒店接送、北极圈跨越证书、与圣诞老人见面、驯鹿 safari 500m、哈士奇 safari 1-2km（视雪况）、农场篝火热莓果汁、英文导游、冬季衣物、小费；行程 Santa Claus Village、Santa Claus Reindeer、Arctic Circle Husky Park；不可轮椅，不建议腰背问题、孕妇、心脏病等严重疾病人群，多数人可参加；平台 EUR 237.00/人起（儿童有折扣），仅留台账，产品库走历史参考价。",
     guide: { location: "Rovaniemi Tourist Information（Koskikatu 12, 96200 Rovaniemi）集合，可选市中心酒店接送，具体以平台通知为准。", audience: "亲子家庭、圣诞与北极圈主题爱好者；小团雪橇体验。", arrival: "09:00 出发，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "ZA-01", name: "开普敦桌山缆车 · 克斯坦布希植物园 · 酒庄品酒 · V&A 海滨日落游船一日游",
+    city: "开普敦", region: "南非 · 开普敦", country: "南非", continent: "非洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "10小时", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "南非开普敦全日行程，乘缆车登上桌山俯瞰城市与大西洋，走访世界遗产克斯坦布希国家植物园，安排酒庄品酒，傍晚在 V&A 海滨搭乘日落香槟游船，含酒店接送，约 10 小时。",
+    included: ["行程对接协助", "酒店接送", "桌山缆车", "植物园导览", "酒庄品酒", "日落游船"],
+    excluded: ["正餐餐饮", "保险", "小费"],
+    note: "Klook 168684；页面未展示本产品星级、评论数、取消政策、供应商、集合点、出发时段、团规模与年龄/无障碍要求，均待核；保守兜底 4 星；活动约 10 小时；英文/法语；可选拼团或私人团；含酒店接送；行程桌山缆车（受大风/能见度影响可能关闭）、克斯坦布希国家植物园（世界遗产）、Constantia Uitsig 酒庄品酒、V&A 海滨日落香槟游船；平台 ¥2,596/人起，仅留台账，产品库走历史参考价。",
+    guide: { location: "酒店接送，具体集合点与上车点以平台通知为准。", audience: "南非城市风光、山地观景、花园与海岸游船体验者；全日步行节奏。", arrival: "时段待核，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
