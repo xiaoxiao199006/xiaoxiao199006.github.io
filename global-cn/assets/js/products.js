@@ -58628,6 +58628,18 @@ window.PRODUCTS = [
     note: "Viator d5280-44482P2；4.8 分 / 1,155 条评论（Viator+Tripadvisor 合并）；时长约 5 小时 30 分，园内 Game Drive 4–5 小时；英语及另外 4 种语言；最多 15 人；含酒店接送、瓶装水、免费 WiFi、小费；国家公园门票在门口另付（不含）；不可轮椅通行；儿童须成人陪同、婴儿抱腿上；出行当日需有效护照；出发前 24 小时可免费取消；供应商 Kenya Bush Expeditions Tour and Travel；行程内罗毕国家公园、Karen 马赛伊市场集合；评价两极，多条反馈接送延迟、水上 WiFi 实际体验与门口另付门票，出行前需再核口碑与付款方式。平台 £29 起，仅留台账，产品库走历史参考价。",
     guide: { location: "酒店接送，具体上车点以供应商通知为准。", audience: "非洲城市野生观景、半日 Safari 体验者；园内以乘车观景为主。", arrival: "时段待核，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "NZ-03", name: "奥克兰城市观光团：使命湾 · 一树山 · 伊甸山火山观景（CBD 接送）",
+    city: "奥克兰", region: "新西兰 · 奥克兰", country: "新西兰", continent: "大洋洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "3小时", slot: "morning" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "新西兰奥克兰城市半日观光，途经使命湾、Bastion Point 纪念公园与 Achilles Point，登上一树山与伊甸山火山锥俯瞰城市、豪拉基湾与朗伊托托岛，CBD 往返接送，约 3 小时。",
+    included: ["行程对接协助", "CBD 往返接送", "英语向导", "小吃", "行程观景"],
+    excluded: ["餐饮饮料", "个人消费", "小费"],
+    note: "Klook 122596；页面双评分 4.7/4.8，未展示评论条数（待核）；时长约 3 小时；英语；拼团；集合点出发，奥克兰 CBD 住宿往返接送；48 小时前免费取消、即时确认；含英语向导、小吃、往返接送；不含餐饮饮料、个人消费、小费；行程 Mission Bay、MJ Savage Memorial Park（Bastion Point）、Achilles Point、One Tree Hill（182m）、Mount Eden Summit，远眺 Rangitoto Island、豪拉基湾与海港大桥；供应商、团规模、年龄与无障碍要求待核。平台 US$92.35（折扣档），仅留台账，产品库走历史参考价。",
+    guide: { location: "集合点出发，奥克兰 CBD 住宿往返接送，具体上车点以供应商通知为准。", audience: "城市风光、火山地标与海湾观景体验者；半日步行节奏。", arrival: "时段待核，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
