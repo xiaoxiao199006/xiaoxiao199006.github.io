@@ -18503,7 +18503,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-42", subcat: "tour", name: "1-Day Nature Tour at Xiling Snow Mountain, Chengdu",
-    images: [],
+    images: ["assets/images/ce/cd/cd-42-1.jpg", "assets/images/ce/cd/cd-42-2.jpg", "assets/images/ce/cd/cd-42-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "1 day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19343,7 +19343,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-44", subcat: "tour", name: "Guangzhou Baomo Garden & Shawan Ancient Town Half-Day Private Tour",
-    images: [],
+    images: ["assets/images/ce/gz/gz-44-1.jpg", "assets/images/ce/gz/gz-44-2.jpg", "assets/images/ce/gz/gz-44-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19391,7 +19391,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-48", subcat: "ticket", name: "Guangzhou Pearl River Night Cruise (Departing from Canton Tower Pier)",
-    images: [],
+    images: ["assets/images/ce/gz/gz-48-1.jpg", "assets/images/ce/gz/gz-48-2.jpg", "assets/images/ce/gz/gz-48-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19811,7 +19811,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-35", subcat: "tour", name: "Changsha Half-Day Hanfu Rental & Photography",
-    images: [],
+    images: ["assets/images/ce/cs/cs-35-1.jpg", "assets/images/ce/cs/cs-35-2.jpg", "assets/images/ce/cs/cs-35-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19979,7 +19979,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-10", subcat: "tour", name: "KP-FUN Trendy Playground Immersive Entertainment Complex (Shenzhen First Store)",
-    images: [],
+    images: ["assets/images/ce/sz/sz-10-1.jpg", "assets/images/ce/sz/sz-10-2.jpg", "assets/images/ce/sz/sz-10-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20039,7 +20039,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-15", subcat: "ticket", name: "Shenzhen Xiaomeisha Ocean World Admission Ticket",
-    images: [],
+    images: ["assets/images/ce/sz/sz-15-1.jpg", "assets/images/ce/sz/sz-15-2.jpg", "assets/images/ce/sz/sz-15-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 260, unit: "per person", range: "¥260 / person" },
@@ -20843,7 +20843,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-45", subcat: "ticket", name: "Shaanxi Xi'an Museum/Small Wild Goose Pagoda Ticket + Guide (Professional Chinese Guide + Ancient Building Exploration + Tang Dynasty Culture In-depth Tour)",
-    images: [],
+    images: ["assets/images/ce/xa/xa-45-1.jpg", "assets/images/ce/xa/xa-45-2.jpg", "assets/images/ce/xa/xa-45-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20879,7 +20879,7 @@ window.PRODUCTS = [
   },
   {
     id: "LS-05", subcat: "ticket", name: "Norbulingka Admission Ticket (Lhasa)",
-    images: [],
+    images: ["assets/images/ce/ls/ls-05-1.jpg", "assets/images/ce/ls/ls-05-2.jpg", "assets/images/ce/ls/ls-05-3.jpg"],
     city: "Lhasa", region: "Tibet · Lhasa", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 240, unit: "per person", range: "¥240 / person" },
@@ -24072,7 +24072,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-49", subcat: "dining", name: "Xi'an Xiangrui Furong Banquet - An Immersive Experience",
-    images: [],
+    images: ["assets/images/ce/xa/xa-49-1.jpg", "assets/images/ce/xa/xa-49-2.jpg", "assets/images/ce/xa/xa-49-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24144,7 +24144,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-48", subcat: "dining", name: "Tea Room Tasting Experience: Introductory Tea Ceremony, Sheung Wan",
-    images: [],
+    images: ["assets/images/ce/hk/hk-48-1.jpg", "assets/images/ce/hk/hk-48-2.jpg", "assets/images/ce/hk/hk-48-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24192,7 +24192,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-44", subcat: "dining", name: "Hangzhou Longwu Spring Tea Tour: Half-day Experience of Tea Mountain",
-    images: [],
+    images: ["assets/images/ce/hz/hz-44-1.jpg", "assets/images/ce/hz/hz-44-2.jpg", "assets/images/ce/hz/hz-44-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24228,7 +24228,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-39", subcat: "dining", name: "Zhangjiajie Tea Picking & Making, Fruit Wine DIY, Baijiu Tasting",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-39-1.jpg", "assets/images/ce/zjj/zjj-39-2.jpg", "assets/images/ce/zjj/zjj-39-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
