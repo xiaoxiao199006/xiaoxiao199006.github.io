@@ -58952,6 +58952,18 @@ window.PRODUCTS = [
     note: "Klook 232448；New Activity（新品），页面未公示评分与评论，星级兜底 4，样本极少，出行前再核口碑。09:00-16:00 全日；小团 1-8 人；英/法双语向导；24 小时前免费取消；2026-11-04 起可用。运营商 Serenité Voyages（serenitevoyages.sc）。集合 People's Stadium, Seychelles 09:00，16:00 返同一地点。行程：Bel Air 观景点、Mission Lodge、茶厂、国家生物多样性中心、Takamaka 朗姆酒庄园、手工艺村。包含：向导、小巴、门票、保险、本地果汁与水、冷毛巾、小食、拍立得。不含：正餐、住宿、额外费用、装备、税费折扣。限制：不可轮椅/婴儿车，无儿童座椅；心脏病/癫痫/行动不便/高血压等不建议；饮酒需满 18 岁并带证件；迟到 30 分钟以上不退；需备帽子、现金、证件。平台档位价格未坐实，产品库走历史参考价。",
     guide: { location: "People's Stadium, Seychelles 09:00 集合，16:00 返同一地点，具体以当日安排为准。", audience: "想一日了解塞舌尔克里奥尔文化、种植园历史与朗姆酒庄园的家庭、情侣与文化爱好者。", arrival: "全日约 7 小时，需步行与上下台阶；备帽子、防晒、现金与证件；行程受天气与路况影响。" },
     related: [], standalone: false
+  },
+  {
+    id: "AU-07", name: "北斯特德布鲁克岛（Minjerribah）野生动物全日小团：北峡谷步道 · 圆筒海滩 · 瞭望角 · 阿米蒂角 · 轮渡往返",
+    city: "布里斯班", region: "澳大利亚 · 布里斯班", country: "澳大利亚", continent: "大洋洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "全日", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "乘轮渡登上世界最大沙岛之一的北斯特德布鲁克岛，小团不超过 11 人，由本地向导带走北峡谷步道、圆筒海滩、瞭望角与阿米蒂角，在野生栖息地寻找考拉、袋鼠、海豚、海龟与季节性鲸鱼；含空调车辆、往返轮渡与午餐，适合想在布里斯班周边用一天亲近自然与澳洲原生动物的家庭与情侣。",
+    included: ["行程对接协助", "本地向导讲解", "空调车辆", "往返轮渡票", "瓶装水", "午餐（向导推荐外卖海滩野餐，亦可自带）"],
+    excluded: ["个人消费", "额外活动与装备", "小费"],
+    note: "Viator d363-72740P12；523 条评论，4.9/5，推荐 98%；约 9.5 小时全日；英文；移动票；小团不超过 11 人；开场前 24 小时免费取消。集合 Adina Apartment Hotel Brisbane Anzac Square, 255 Ann St, Brisbane City QLD 4000，7:45 AM 门口等候，终点返集合点。行程点：North Gorge Walk、Cylinder Beach、Point Lookout、Amity Point、Brown Beach/湖；沿途观察野生考拉、袋鼠、海豚、海龟、鲸鱼（季节性）与海鹰。包含：瓶装水、空调车辆、往返轮渡票、午餐。不含：个人消费、额外活动与装备。运营商名称页面未直接公示，以平台详情页为准。评论提示：有步行与基础体能要求，关节不好需常停；全天约 3 小时自由时间；部分区域手机信号弱。平台档位价格未坐实，产品库走历史参考价。",
+    guide: { location: "Adina Apartment Hotel Brisbane Anzac Square 门口 7:45 AM 集合，终点返集合点，具体以当日安排为准。", audience: "想一日在布里斯班周边观察澳洲野生考拉、袋鼠、海豚与海岛风光的家庭、情侣与自然爱好者。", arrival: "全日约 9.5 小时，含海岸步行与台阶；备舒适鞋、防晒、帽子与饮水；野生动物为野生邂逅，能否看到取决于季节与天气。" },
+    related: [], standalone: false
   }
 ];
 
