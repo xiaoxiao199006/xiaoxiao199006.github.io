@@ -18119,7 +18119,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-10", subcat: "dining", name: "Half-day Private Mahjong Course in Local Tea House",
-    images: [],
+    images: ["assets/images/ce/cd/cd-10-1.jpg", "assets/images/ce/cd/cd-10-2.jpg", "assets/images/ce/cd/cd-10-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: 1530, unit: "per person", range: "¥1530 / person" },
@@ -18131,7 +18131,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-11", subcat: "show", name: "Sichuan Opera House - Shufeng Yayun Ticket",
-    images: [],
+    images: ["assets/images/ce/cd/cd-11-1.jpg", "assets/images/ce/cd/cd-11-2.jpg", "assets/images/ce/cd/cd-11-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 190, unit: "per person", range: "¥190 / person" },
@@ -18167,7 +18167,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-14", subcat: "ticket", name: "Chengdu East Railway Station Private Transfer (Choice of Vehicle Class)",
-    images: [],
+    images: ["assets/images/ce/cd/cd-14-1.jpg", "assets/images/ce/cd/cd-14-2.jpg", "assets/images/ce/cd/cd-14-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -18287,7 +18287,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-24", subcat: "tour", name: "Chengdu Bipenggou Full-Day Mountain Tour with Hiking",
-    images: [],
+    images: ["assets/images/ce/cd/cd-24-1.jpg", "assets/images/ce/cd/cd-24-2.jpg", "assets/images/ce/cd/cd-24-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -18899,7 +18899,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-07", subcat: "ticket", name: "Guangzhou Chimelong Safari Park Admission Ticket",
-    images: [],
+    images: ["assets/images/ce/gz/gz-07-1.jpg", "assets/images/ce/gz/gz-07-2.jpg", "assets/images/ce/gz/gz-07-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 280, unit: "per person", range: "¥280 / person" },
@@ -18959,7 +18959,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-12", subcat: "dining", name: "Summer Palace Chinese Restaurant (Shangri-La Guangzhou) — Michelin Cantonese Cuisine",
-    images: [],
+    images: ["assets/images/ce/gz/gz-12-1.jpg", "assets/images/ce/gz/gz-12-2.jpg", "assets/images/ce/gz/gz-12-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -18983,7 +18983,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-14", subcat: "tour", name: "Guangzhou Downtown Private Car Charter (4h / 8h, Multiple Vehicle Sizes)",
-    images: [],
+    images: ["assets/images/ce/gz/gz-14-1.jpg", "assets/images/ce/gz/gz-14-2.jpg", "assets/images/ce/gz/gz-14-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19079,7 +19079,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-22", subcat: "show", name: "Guangxiu Ao Lion · Lingnan Intangible Cultural Heritage Grand Show",
-    images: [],
+    images: ["assets/images/ce/gz/gz-22-1.jpg", "assets/images/ce/gz/gz-22-2.jpg", "assets/images/ce/gz/gz-22-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 280, unit: "per person", range: "¥280 / person" },
@@ -19463,7 +19463,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-06", subcat: "ticket", name: "Changsha Mawangdui Han Tomb Site (Ticket + Group Guide)",
-    images: [],
+    images: ["assets/images/ce/cs/cs-06-1.jpg", "assets/images/ce/cs/cs-06-2.jpg", "assets/images/ce/cs/cs-06-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19523,7 +19523,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-11", subcat: "tour", name: "Orange Isle · Yuelu Mountain · May First Square Private Charter Day Tour",
-    images: [],
+    images: ["assets/images/ce/cs/cs-11-1.jpg", "assets/images/ce/cs/cs-11-2.jpg", "assets/images/ce/cs/cs-11-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19547,7 +19547,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-13", subcat: "show", name: "Changsha Dongqu Kingdom Theme Park Admission Ticket (Pet Interaction · Shows)",
-    images: [],
+    images: ["assets/images/ce/cs/cs-13-1.jpg", "assets/images/ce/cs/cs-13-2.jpg", "assets/images/ce/cs/cs-13-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 160, unit: "per person", range: "¥160 / person" },
@@ -19559,7 +19559,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-14", subcat: "dining", name: "Orange Isle Jiangtian Muxue (River Evening Snow) Live-Action Theater Ticket",
-    images: [],
+    images: ["assets/images/ce/cs/cs-14-1.jpg", "assets/images/ce/cs/cs-14-2.jpg", "assets/images/ce/cs/cs-14-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 190, unit: "per person", range: "¥190 / person" },
