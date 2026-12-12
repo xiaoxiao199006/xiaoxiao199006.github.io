@@ -18383,7 +18383,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-32", subcat: "tour", name: "Mount Siguniang + Shuangqiao Valley In-depth One-Day Tour",
-    images: [],
+    images: ["assets/images/ce/cd/cd-32-1.jpg", "assets/images/ce/cd/cd-32-2.jpg", "assets/images/ce/cd/cd-32-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -18803,7 +18803,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-67", subcat: "ticket", name: "Chengdu to/from Wolong China Giant Panda Garden Shenshuping Base Bus ticket",
-    images: [],
+    images: ["assets/images/ce/cd/cd-67-1.jpg", "assets/images/ce/cd/cd-67-2.jpg", "assets/images/ce/cd/cd-67-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19067,7 +19067,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-21", subcat: "ticket", name: "Guangzhou Zhengjia Rainforest Ecological Botanical Garden Ticket",
-    images: [],
+    images: ["assets/images/ce/gz/gz-21-1.jpg", "assets/images/ce/gz/gz-21-2.jpg", "assets/images/ce/gz/gz-21-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 150, unit: "per person", range: "¥150 / person" },
@@ -19199,7 +19199,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-32", subcat: "tour", name: "Xpeng Guangzhou Smart Manufacturing Base",
-    images: [],
+    images: ["assets/images/ce/gz/gz-32-1.jpg", "assets/images/ce/gz/gz-32-2.jpg", "assets/images/ce/gz/gz-32-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19679,7 +19679,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-24", subcat: "tour", name: "Hunan Changsha Zhangjiajie Fenghuang Panoramic Light Luxury Multi-Day Tour",
-    images: [],
+    images: ["assets/images/ce/cs/cs-24-1.jpg", "assets/images/ce/cs/cs-24-2.jpg", "assets/images/ce/cs/cs-24-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19703,7 +19703,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-26", subcat: "ticket", name: "Changsha Orange Island Cruise Experience",
-    images: [],
+    images: ["assets/images/ce/cs/cs-26-1.jpg", "assets/images/ce/cs/cs-26-2.jpg", "assets/images/ce/cs/cs-26-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20507,7 +20507,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-17", subcat: "show", name: "THE GREAT QIN (Jiu Jiu Da Qin) Immersive Stage Show Ticket",
-    images: [],
+    images: ["assets/images/ce/xa/xa-17-1.jpg", "assets/images/ce/xa/xa-17-2.jpg", "assets/images/ce/xa/xa-17-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 390, unit: "per person", range: "¥390 / person" },
@@ -21923,7 +21923,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-33", subcat: "dining", name: "Hangzhou Day Tour: Longjing Village Tea Experience + Qingshan Lake Water Forest",
-    images: [],
+    images: ["assets/images/ce/hz/hz-33-1.jpg", "assets/images/ce/hz/hz-33-2.jpg", "assets/images/ce/hz/hz-33-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22055,7 +22055,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-04", subcat: "show", name: "Charming Xiangxi Ethnic Song and Dance Show Admission Ticket",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-04-1.jpg", "assets/images/ce/zjj/zjj-04-2.jpg", "assets/images/ce/zjj/zjj-04-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22691,7 +22691,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-21", subcat: "dining", name: "Suzhou Shen De Tang Pingtan Teahouse (Free tea bowl + snacks)",
-    images: [],
+    images: ["assets/images/ce/su/su-21-1.jpg", "assets/images/ce/su/su-21-2.jpg", "assets/images/ce/su/su-21-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22895,7 +22895,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-02", subcat: "show", name: "Chongqing Huguang Guild Hall Ticket + Drunken Bayu Intangible Heritage Show",
-    images: [],
+    images: ["assets/images/ce/cq/cq-02-1.jpg", "assets/images/ce/cq/cq-02-2.jpg", "assets/images/ce/cq/cq-02-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 140, unit: "per person", range: "¥140 / person" },
@@ -23075,7 +23075,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-17", subcat: "dining", name: "Chongqing Banquet of Ba: a Thousand-Year-Old Court Feast",
-    images: [],
+    images: ["assets/images/ce/cq/cq-17-1.jpg", "assets/images/ce/cq/cq-17-2.jpg", "assets/images/ce/cq/cq-17-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
