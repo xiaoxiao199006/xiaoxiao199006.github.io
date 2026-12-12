@@ -59400,6 +59400,20 @@ window.PRODUCTS = [
     related: ["JP-11", "JP-12"], standalone: false,
     img: "assets/images/jp/jp13.jpg",
     gallery: ["assets/images/jp/jp13-2.jpg", "assets/images/jp/jp13-3.jpg", "assets/images/jp/jp13-4.jpg"],
+  },
+  {
+    id: "KE-04", name: "Masai Mara National Reserve Entry",
+    city: "马赛马拉", region: "肯尼亚 · 马赛马拉", country: "肯尼亚", continent: "非洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "半日–全日", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "The Masai Mara National Reserve is a county-run national reserve of about 1,510 km² in Narok County, south-western Kenya, on the Tanzanian border, and forms the northern end of the Serengeti–Mara ecosystem. Managed by the County Government of Narok rather than the Kenya Wildlife Service, it is split by the Mara River into the Mara Triangle (run by the Mara Conservancy) and the larger Narok sector, and is one of Africa's most celebrated wildlife sanctuaries. The reserve is known for a high lion density, cheetah on the short-grass plains, leopard along the rivers, and resident elephant, buffalo, giraffe, hippo, crocodile and more than 500 bird species; the wildebeest migration passes through from about July to October, with Mara River crossings mostly in August and September. The gates are open daily from 06:00 to 18:00, and each ticket is valid for 12 hours on the same day; under the reserve's rules, private vehicles are not admitted for game drives, and only registered safari vehicles with licensed guides may enter. Entry fees are charged per person per day by visitor category, and rules or arrangements may change for events or maintenance, so confirm current conditions at the gate or official sources before travel.",
+    included: ["Entry to the Masai Mara National Reserve for the booked day", "Game drive in a registered safari vehicle with a licensed guide", "Access to reserve gates and common viewing areas"],
+    excluded: ["Conservancy fees, night drives and walks in surrounding private conservancies", "Accommodation, meals and hot-air balloon safari", "Personal vehicle self-drive"],
+    note: "Sourced from the Masai Mara reserve guide and the official 2026 fee schedule. Entry fees are charged per person per day by visitor category (non-resident, East African resident, Kenyan citizen); ticket validity and gate rules follow the Narok County management plan. Confirm current opening times, closures and conditions with the official gate before travel. No third-party platform rating was approved; ratings are not displayed pending source review.",
+    guide: { location: "Narok County, SW Kenya, on the Tanzanian border, about 230 km west of Nairobi by road; enter at Sekenani, Talek, Ololaimutia, Musiara or Oloololo gate.", audience: "Safari and wildlife travelers; most road safaris spend two to three nights, with morning and afternoon game drives.", arrival: "About 5–6 hours by road from Nairobi to Sekenani Gate, or a 45–60 minute flight from Wilson Airport to a reserve airstrip; transfers and safari vehicles are arranged through licensed operators." },
+    related: ["KE-03"], standalone: false,
+    img: "assets/images/ke/ke04.jpg",
+    gallery: ["assets/images/ke/ke04-2.jpg", "assets/images/ke/ke04-3.jpg", "assets/images/ke/ke04-4.jpg"],
   }
 ];
 
