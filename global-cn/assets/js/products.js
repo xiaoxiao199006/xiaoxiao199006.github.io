@@ -59526,6 +59526,20 @@ window.PRODUCTS = [
     related: ["KE-01", "KE-04"], standalone: false,
     img: "assets/images/ke/ke05.jpg",
     gallery: ["assets/images/ke/ke05-2.jpg", "assets/images/ke/ke05-3.jpg"],
+  },
+  {
+    id: "KE-06", name: "Nairobi Giraffe Centre Public Visit",
+    city: "内罗毕", region: "肯尼亚 · 内罗毕", country: "肯尼亚", continent: "非洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "约 1.5–2 小时", slot: "morning" },
+    price: { mode: "reference", currency: "KES", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "The Giraffe Centre, operated by the African Fund for Endangered Wildlife Kenya (AFEW), is a conservation and education centre dedicated to the Rothschild’s giraffe, located in the Lang’ata suburb of Nairobi on Nyumbi Road, off Duma Road, about 15 kilometres from the city centre. Visitors are invited to the feeding platform for an up-close encounter, where giraffes reach out to take pellets by hand, and can join a conservation talk that explains the Centre’s breeding and rescue work. There is a walk through the serene Nature Conservancy grounds, a Tea House for light refreshments, and a gift shop on site. The centre is open daily from 9:00 to 17:00, including weekends and public holidays; a fulfilling visit is expected to take about 1.5 to two hours, with weekdays between 11:00 and 13:00 the busiest period. Admission is paid by M-Pesa, Visa or Mastercard only; cash is not accepted. Child rates apply to visitors aged 3 to 12, and students under 23 with a valid student ID from a recognised learning institution also pay the child rate; children under 3 enter free. Resident rates apply to Kenyan and East African Community citizens or permit holders, who should show a Kenyan/East African ID, passport or alien card. School groups are asked to book their free visit at least one week in advance through the contact page. Peak-hour crowds and animal behaviour may vary with the day; confirm the latest opening terms and amounts on the official site before travel.",
+    included: ["Up-close feeding encounter with the giraffes at the feeding platform", "Conservation talk on the Centre’s Rothschild’s giraffe work", "Self-guided walk in the Nature Conservancy grounds"],
+    excluded: ["Refreshments, snacks and drinks at the Tea House", "Souvenirs and gift-shop merchandise", "Transfers to and from the centre or accommodation", "Tips for volunteer educator guides (optional)"],
+    note: "Sourced from the Giraffe Centre official website (home and FAQs pages). Admission tiers, payment methods and opening hours are quoted on the official site and may change; confirm the latest amounts and booking terms before travel. No third-party platform rating was approved; ratings are not displayed pending source review.",
+    guide: { location: "Nyumbi Road, off Duma Road, Lang’ata suburb, Nairobi, about 15 km from the city centre.", audience: "Families, wildlife lovers and conservation travelers; allow about 1.5 to two hours outdoors.", arrival: "Open daily 9:00–17:00 including weekends and public holidays; arrive earlier in the morning to avoid the 11:00–13:00 weekday peak. Pay by M-Pesa, Visa or Mastercard; bring ID for the resident rate." },
+    related: ["KE-01", "KE-05"], standalone: false,
+    img: "assets/images/ke/ke06.jpg",
+    gallery: ["assets/images/ke/ke06-2.jpg", "assets/images/ke/ke06-3.jpg"],
   }
 ];
 
