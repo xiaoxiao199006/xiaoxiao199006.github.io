@@ -28069,5 +28069,30 @@ window.PRODUCTS = [
     note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
     related: [], standalone: false
   }
+,
+  {
+    id: "MO-10", subcat: "transfer", name: "Macau Private Alphard Chartered Day Tour, 2-8 Seater Door-to-Door Pickup",
+    images: [],
+    city: "Macau", region: "Macau", country: "China", cat: "transfer",
+    tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: null, unit: "per person", range: "" },
+    desc: "A private Alphard charter for up to 8 guests with door-to-door pickup across Macau; driver-guide and route arranged for confirmed departures. Final itinerary, stops and dates are confirmed on inquiry.",
+    included: ["Private Alphard vehicle charter","Door-to-door pickup","Driver-guide escort on confirmed departures"],
+    excluded: ["Meals and admission tickets not listed in the itinerary","Personal expenses","Optional upgrades"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  },
+  {
+    id: "MO-11", subcat: "dining", name: "Macau Tower 360° Revolving Restaurant Dinner Buffet",
+    images: [],
+    city: "Macau", region: "Macau", country: "China", cat: "other",
+    tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: null, unit: "per person", range: "" },
+    desc: "A dinner buffet at the 360° revolving restaurant atop Macau Tower, with city and harbour views; reserved seating on confirmed departures. The observation deck ticket can be added if selected.",
+    included: ["Dinner buffet at the revolving restaurant","Reserved seating on confirmed departures"],
+    excluded: ["Macau Tower observation deck admission (if not selected)","Drinks beyond the buffet","Personal expenses"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  }
 
 ];
