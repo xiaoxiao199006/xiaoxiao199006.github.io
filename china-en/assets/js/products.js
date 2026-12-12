@@ -18359,7 +18359,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-30", subcat: "tour", name: "Leshan Giant Buddha & Huanglongxi Old Town Full-Day Tour",
-    images: [],
+    images: ["assets/images/ce/cd/cd-30-1.jpg", "assets/images/ce/cd/cd-30-2.jpg", "assets/images/ce/cd/cd-30-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -18563,7 +18563,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-47", subcat: "show", name: "Sichuan Opera Face Changing - Fu Rong Guo Cui Ticket",
-    images: [],
+    images: ["assets/images/ce/cd/cd-47-1.jpg", "assets/images/ce/cd/cd-47-2.jpg", "assets/images/ce/cd/cd-47-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -18659,7 +18659,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-55", subcat: "ticket", name: "Chengdu to Four Girls Mountain/Bipenggou one-way private transfer",
-    images: [],
+    images: ["assets/images/ce/cd/cd-55-1.jpg", "assets/images/ce/cd/cd-55-2.jpg", "assets/images/ce/cd/cd-55-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19043,7 +19043,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-19", subcat: "ticket", name: "Shawan Ancient Town Admission Ticket",
-    images: [],
+    images: ["assets/images/ce/gz/gz-19-1.jpg", "assets/images/ce/gz/gz-19-2.jpg", "assets/images/ce/gz/gz-19-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 50, unit: "per person", range: "¥50 / person" },
@@ -19139,7 +19139,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-27", subcat: "tour", name: "Shantou Nan'ao Island one-day small group tour",
-    images: [],
+    images: ["assets/images/ce/gz/gz-27-1.jpg", "assets/images/ce/gz/gz-27-2.jpg", "assets/images/ce/gz/gz-27-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19607,7 +19607,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-18", subcat: "ticket", name: "Orange Island (Juzizhou) Admission Ticket",
-    images: [],
+    images: ["assets/images/ce/cs/cs-18-1.jpg", "assets/images/ce/cs/cs-18-2.jpg", "assets/images/ce/cs/cs-18-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 190, unit: "per person", range: "¥190 / person" },
@@ -19655,7 +19655,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-22", subcat: "tour", name: "Classic One-Day Tour of Changsha Yuelu Mountain & Orange Isle",
-    images: [],
+    images: ["assets/images/ce/cs/cs-22-1.jpg", "assets/images/ce/cs/cs-22-2.jpg", "assets/images/ce/cs/cs-22-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 300, unit: "per person", range: "¥300 / person" },
@@ -20363,7 +20363,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-42", subcat: "dining", name: "Shenzhen Half-Day Food Parent-Child Baking Tour",
-    images: [],
+    images: ["assets/images/ce/sz/sz-42-1.jpg", "assets/images/ce/sz/sz-42-2.jpg", "assets/images/ce/sz/sz-42-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20447,7 +20447,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-12", subcat: "show", name: "Xi'an Empress Wu Feast · Immersive Ancient Imperial Dining Show",
-    images: [],
+    images: ["assets/images/ce/xa/xa-12-1.jpg", "assets/images/ce/xa/xa-12-2.jpg", "assets/images/ce/xa/xa-12-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 520, unit: "per person", range: "¥520 / person" },
@@ -21467,7 +21467,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-37", subcat: "dining", name: "Sai Kung & Sharp Island Half-Day Seafood & Boat Tour",
-    images: [],
+    images: ["assets/images/ce/hk/hk-37-1.jpg", "assets/images/ce/hk/hk-37-2.jpg", "assets/images/ce/hk/hk-37-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21623,7 +21623,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-08", subcat: "show", name: "Hangzhou Palace Banquet: Immersive Imperial Feast & Hanfu Styling Show",
-    images: [],
+    images: ["assets/images/ce/hz/hz-08-1.jpg", "assets/images/ce/hz/hz-08-2.jpg", "assets/images/ce/hz/hz-08-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 220, unit: "per person", range: "¥220 / person" },
@@ -21683,7 +21683,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-13", subcat: "dining", name: "Hangzhou Longjing Village tea picking + tea frying + tea tasting + optional Song Dynasty diancha experience",
-    images: [],
+    images: ["assets/images/ce/hz/hz-13-1.jpg", "assets/images/ce/hz/hz-13-2.jpg", "assets/images/ce/hz/hz-13-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 310, unit: "per person", range: "¥310 / person" },
