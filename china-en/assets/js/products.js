@@ -18467,7 +18467,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-39", subcat: "tour", name: "One-day tour of Chengdu Xiling Snow Mountain (including ropeway)",
-    images: [],
+    images: ["assets/images/ce/cd/cd-39-1.jpg", "assets/images/ce/cd/cd-39-2.jpg", "assets/images/ce/cd/cd-39-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19223,7 +19223,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-34", subcat: "ticket", name: "Guangzhou Pearl River Night Cruise (Boarding at Haixinsha Wharf)",
-    images: [],
+    images: ["assets/images/ce/gz/gz-34-1.jpg", "assets/images/ce/gz/gz-34-2.jpg", "assets/images/ce/gz/gz-34-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19271,7 +19271,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-38", subcat: "tour", name: "Full-Day Private Chartered Tour of Guangzhou's Four Classic Attractions",
-    images: [],
+    images: ["assets/images/ce/gz/gz-38-1.jpg", "assets/images/ce/gz/gz-38-2.jpg", "assets/images/ce/gz/gz-38-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19775,7 +19775,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-32", subcat: "tour", name: "Changsha Zhangjiajie Tianmen Mountain Fenghuang VIP Panoramic Luxury 6-Day Tour",
-    images: [],
+    images: ["assets/images/ce/cs/cs-32-1.jpg", "assets/images/ce/cs/cs-32-2.jpg", "assets/images/ce/cs/cs-32-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19955,7 +19955,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-08", subcat: "ticket", name: "Shenzhen Huafa Qianhai Ice and Snow World Ski & Snow Park Ticket",
-    images: [],
+    images: ["assets/images/ce/sz/sz-08-1.jpg", "assets/images/ce/sz/sz-08-2.jpg", "assets/images/ce/sz/sz-08-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 330, unit: "per person", range: "¥330 / person" },
@@ -20483,7 +20483,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-15", subcat: "ticket", name: "Xi'an City Wall Admission Ticket (Ming City Wall, Cycling Available)",
-    images: [],
+    images: ["assets/images/ce/xa/xa-15-1.jpg", "assets/images/ce/xa/xa-15-2.jpg", "assets/images/ce/xa/xa-15-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 380, unit: "per person", range: "¥380 / person" },
@@ -23723,7 +23723,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-34", subcat: "dining", name: "Li River 6-Hour Small Group Cruise with Lunch",
-    images: [],
+    images: ["assets/images/ce/gl/gl-34-1.jpg", "assets/images/ce/gl/gl-34-2.jpg", "assets/images/ce/gl/gl-34-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23868,7 +23868,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-75", subcat: "show", name: "Chengdu Golden Age Brocade City Hot Pot · Intangible Cultural Heritage Sichuan Opera Face-Changing",
-    images: [],
+    images: ["assets/images/ce/cd/cd-75-1.jpg", "assets/images/ce/cd/cd-75-2.jpg", "assets/images/ce/cd/cd-75-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23988,7 +23988,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-85", subcat: "dining", name: "Qingcheng Outer Mountain Day Trip: Hike and Explore Ancient Trails on Shangdao Mountain, Descend and Discover Culinary Delights in a Charming Town - Eatwith",
-    images: [],
+    images: ["assets/images/ce/cd/cd-85-1.jpg", "assets/images/ce/cd/cd-85-2.jpg", "assets/images/ce/cd/cd-85-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24012,7 +24012,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-55", subcat: "dining", name: "Hidden Flavors of Xihua Road: A 2-Hour Local Food Tasting",
-    images: [],
+    images: ["assets/images/ce/gz/gz-55-1.jpg", "assets/images/ce/gz/gz-55-2.jpg", "assets/images/ce/gz/gz-55-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24084,7 +24084,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-50", subcat: "show", name: "Xi'an Chang'an Preface Banquet · Immersive Palace Performance Dinner Show",
-    images: [],
+    images: ["assets/images/ce/xa/xa-50-1.jpg", "assets/images/ce/xa/xa-50-2.jpg", "assets/images/ce/xa/xa-50-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25129,7 +25129,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-50", subcat: "show", name: "Guilin Yangshuo One-Day Tour (2-8 Person Group + Optional Butterfly Spring/Silver Cave/Xianggong Mountain/Shangri-La/Ten-Mile Gallery/Eternal Love Show/Impression Sanjie Liu Show, choose 1 out of 7)",
-    images: [],
+    images: ["assets/images/ce/gl/gl-50-1.jpg", "assets/images/ce/gl/gl-50-2.jpg", "assets/images/ce/gl/gl-50-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
