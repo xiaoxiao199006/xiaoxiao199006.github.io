@@ -18251,7 +18251,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-21", subcat: "ticket", name: "Dujiangyan Irrigation Project Scenic Area Admission Ticket",
-    images: [],
+    images: ["assets/images/ce/cd/cd-21-1.jpg", "assets/images/ce/cd/cd-21-2.jpg", "assets/images/ce/cd/cd-21-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 20, unit: "per person", range: "¥20 / person" },
@@ -18335,7 +18335,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-28", subcat: "tour", name: "Chengdu Xiling Snow Mountain Sightseeing Day Tour (Round Trip from Chengdu)",
-    images: [],
+    images: ["assets/images/ce/cd/cd-28-1.jpg", "assets/images/ce/cd/cd-28-2.jpg", "assets/images/ce/cd/cd-28-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -18395,7 +18395,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-33", subcat: "show", name: "Dujiangyan & Panda Valley Day Tour in Chengdu + Sichuan Opera Performance",
-    images: [],
+    images: ["assets/images/ce/cd/cd-33-1.jpg", "assets/images/ce/cd/cd-33-2.jpg", "assets/images/ce/cd/cd-33-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19019,7 +19019,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-17", subcat: "ticket", name: "Canton Tower (Guangzhou Tower) Observation Deck Ticket",
-    images: [],
+    images: ["assets/images/ce/gz/gz-17-1.jpg", "assets/images/ce/gz/gz-17-2.jpg", "assets/images/ce/gz/gz-17-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 220, unit: "per person", range: "¥220 / person" },
@@ -19103,7 +19103,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-24", subcat: "tour", name: "1-Day Tour to Gulong Gorge departing from Guangzhou/Shenzhen · Glass Grand Canyon & Cliff Racing & Canyon Racing & VIP Rafting, different packages available",
-    images: [],
+    images: ["assets/images/ce/gz/gz-24-1.jpg", "assets/images/ce/gz/gz-24-2.jpg", "assets/images/ce/gz/gz-24-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "1 day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19511,7 +19511,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-10", subcat: "ticket", name: "Changsha Xiangjiang Ocean Kingdom Marine Theme Park Admission",
-    images: [],
+    images: ["assets/images/ce/cs/cs-10-1.jpg", "assets/images/ce/cs/cs-10-2.jpg", "assets/images/ce/cs/cs-10-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 320, unit: "per person", range: "¥320 / person" },
@@ -19631,7 +19631,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-20", subcat: "tour", name: "Jinggang Ancient Town",
-    images: [],
+    images: ["assets/images/ce/cs/cs-20-1.jpg", "assets/images/ce/cs/cs-20-2.jpg", "assets/images/ce/cs/cs-20-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20243,7 +20243,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-32", subcat: "dining", name: "Huaqiangbei Electronics Market & Dongmen Old Street Private Half-Day Tour (Includes Local Stories)",
-    images: [],
+    images: ["assets/images/ce/sz/sz-32-1.jpg", "assets/images/ce/sz/sz-32-2.jpg", "assets/images/ce/sz/sz-32-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20423,7 +20423,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-10", subcat: "show", name: "Xi'an Daming Palace Banquet (Immersive Tang Dynasty Feast & Performance)",
-    images: [],
+    images: ["assets/images/ce/xa/xa-10-1.jpg", "assets/images/ce/xa/xa-10-2.jpg", "assets/images/ce/xa/xa-10-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 270, unit: "per person", range: "¥270 / person" },
@@ -20615,7 +20615,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-26", subcat: "dining", name: "Xi'an in A Day: Terracotta Army, City Wall, Pagoda & Family Lunch",
-    images: [],
+    images: ["assets/images/ce/xa/xa-26-1.jpg", "assets/images/ce/xa/xa-26-2.jpg", "assets/images/ce/xa/xa-26-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21395,7 +21395,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-31", subcat: "dining", name: "Hong Kong Victoria Harbour Sunset Cruise & Dim Sum Dinner",
-    images: [],
+    images: ["assets/images/ce/hk/hk-31-1.jpg", "assets/images/ce/hk/hk-31-2.jpg", "assets/images/ce/hk/hk-31-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21551,7 +21551,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-44", subcat: "show", name: "HK CNY Parade Show(reserved seat), Wishing Tree and Dim Sum tasting",
-    images: [],
+    images: ["assets/images/ce/hk/hk-44-1.jpg", "assets/images/ce/hk/hk-44-2.jpg", "assets/images/ce/hk/hk-44-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
