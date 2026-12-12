@@ -27869,5 +27869,42 @@ window.PRODUCTS = [
     note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
     related: [], standalone: false
   }
+,
+  {
+    id: "SU-74", subcat: "tour", name: "Couple's Retreat Garden & Ke Garden 1-Hour Guided Tour, Suzhou",
+    images: [],
+    city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
+    tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: null, unit: "per person", range: "" },
+    desc: "A guided experience based in Suzhou. The route, inclusions and departure times are arranged for confirmed departures; final itinerary, meals and dates are confirmed on inquiry.",
+    included: ["Route planning","Guide escort on confirmed departures"],
+    excluded: ["Meals not listed in the itinerary","Personal expenses","Optional upgrades"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  },
+  {
+    id: "SU-75", subcat: "tour", name: "Fengqiao Scenic Area & Hanshan Temple 2-Hour Guided Private Tour",
+    images: [],
+    city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
+    tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: null, unit: "per person", range: "" },
+    desc: "A guided experience based in Suzhou. The route, inclusions and departure times are arranged for confirmed departures; final itinerary, meals and dates are confirmed on inquiry.",
+    included: ["Route planning","Guide escort on confirmed departures"],
+    excluded: ["Meals not listed in the itinerary","Personal expenses","Optional upgrades"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  },
+  {
+    id: "SU-76", subcat: "tour", name: "Jinji Lake & Suzhou Museum City Highlights Day Tour",
+    images: [],
+    city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
+    tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: null, unit: "per person", range: "" },
+    desc: "A guided experience based in Suzhou. The route, inclusions and departure times are arranged for confirmed departures; final itinerary, meals and dates are confirmed on inquiry.",
+    included: ["Route planning","Guide escort on confirmed departures"],
+    excluded: ["Meals not listed in the itinerary","Personal expenses","Optional upgrades"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  }
 
 ];
