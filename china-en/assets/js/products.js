@@ -27919,5 +27919,18 @@ window.PRODUCTS = [
     note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
     related: [], standalone: false
   }
+,
+  {
+    id: "GZ-85", subcat: "tour", name: "Sun Yat-sen University South Campus Half-Day Guided Family Study Tour, Guangzhou",
+    images: [],
+    city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
+    tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
+    price: { fixed: null, unit: "per person", range: "" },
+    desc: "A guided experience based in Guangzhou. The route, inclusions and departure times are arranged for confirmed departures; final itinerary, meals and dates are confirmed on inquiry.",
+    included: ["Route planning","Guide escort on confirmed departures"],
+    excluded: ["Meals not listed in the itinerary","Personal expenses","Optional upgrades"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  }
 
 ];
