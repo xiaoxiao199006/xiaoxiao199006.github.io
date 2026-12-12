@@ -59358,6 +59358,20 @@ window.PRODUCTS = [
     related: ["AU-03", "AU-10"], standalone: false,
     img: "assets/images/au/au12.jpg",
     gallery: ["assets/images/au/au12-2.jpg", "assets/images/au/au12-3.jpg", "assets/images/au/au12-4.jpg"],
+  },
+  {
+    id: "JP-11", name: "Osaka Castle Main Tower Museum Admission",
+    city: "大阪", region: "日本 · 大阪", country: "日本", continent: "亚洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "1–2 小时", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "Osaka Castle (Osaka-jō) stands in central Osaka Castle Park, Osaka City, and the main tower operates as a history museum. The present keep is the third reconstruction, completed in 1931 through public donation; its eighth-floor observation deck overlooks the park and the Osaka Plain. Inside, permanent and special exhibitions present the history of Toyotomi Hideyoshi and the Sengoku period, including replicas of the golden shachi (tiger-fish) roof ornaments. Admission also covers the adjacent Toyotomi Stone Wall Museum. The castle grounds, moats and stone walls, together with surviving historic gates and turrets, form a nationally designated special historic site; the park itself is open 24 hours, while tower admission runs 9:00–18:00 with last entry at 17:30, closed 28 December to 1 January. Opening hours may change for exhibition swaps or maintenance; check the official site before travel.",
+    included: ["Main tower museum admission", "Eighth-floor observation deck", "Toyotomi Stone Wall Museum entry (with the tower ticket)"],
+    excluded: ["Guided tour and meals", "Hotel transfers", "West Garden (Nishinomaru Garden) separate ticket"],
+    note: "Sourced from the Osaka Castle official website. Tower ticket covers the main tower museum and Toyotomi Stone Wall Museum; the West Garden is a separate admission. Hours and closures can change for exhibition swaps or maintenance. Confirm current opening times, ticket types and conditions with the official website before travel. No third-party platform rating was approved; ratings are not displayed pending source review.",
+    guide: { location: "Osaka Castle, 1-1 Osaka-jō, Chūō-ku, Osaka City, within Osaka Castle Park.", audience: "History and castle travelers; allow around 1–2 hours for the museum and observation deck, with optional time in the park.", arrival: "Reached on foot or by local train from Morinomiya, Osaka-jō-kōen or Tenmabashi stations; tickets sold at the tower ticket windows or the official web ticket site." },
+    related: ["JP-01", "JP-09"], standalone: false,
+    img: "assets/images/jp/jp11.jpg",
+    gallery: ["assets/images/jp/jp11-2.jpg", "assets/images/jp/jp11-3.jpg", "assets/images/jp/jp11-4.jpg"],
   }
 ];
 
