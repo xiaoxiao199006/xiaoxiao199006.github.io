@@ -18431,7 +18431,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-36", subcat: "tour", name: "Panda Base & Leshan Giant Buddha Full-Day Guided Tour",
-    images: [],
+    images: ["assets/images/ce/cd/cd-36-1.jpg", "assets/images/ce/cd/cd-36-2.jpg", "assets/images/ce/cd/cd-36-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19175,7 +19175,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-30", subcat: "ticket", name: "Guangzhou Zhengjia Penguin Ice and Snow World Tickets",
-    images: [],
+    images: ["assets/images/ce/gz/gz-30-1.jpg", "assets/images/ce/gz/gz-30-2.jpg", "assets/images/ce/gz/gz-30-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19247,7 +19247,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-36", subcat: "tour", name: "Canton Tower and Pearl River Sunset 3.5-Hour Private Guided Tour",
-    images: [],
+    images: ["assets/images/ce/gz/gz-36-1.jpg", "assets/images/ce/gz/gz-36-2.jpg", "assets/images/ce/gz/gz-36-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19739,7 +19739,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-29", subcat: "tour", name: "Changsha Museum Half-Day Private Cultural Tour",
-    images: [],
+    images: ["assets/images/ce/cs/cs-29-1.jpg", "assets/images/ce/cs/cs-29-2.jpg", "assets/images/ce/cs/cs-29-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19907,7 +19907,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-04", subcat: "ticket", name: "Shenzhen Science and Technology Museum (New Site) Admission Ticket",
-    images: [],
+    images: ["assets/images/ce/sz/sz-04-1.jpg", "assets/images/ce/sz/sz-04-2.jpg", "assets/images/ce/sz/sz-04-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20459,7 +20459,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-13", subcat: "ticket", name: "Xi'an Terracotta Warriors and Horses Museum Admission Ticket",
-    images: [],
+    images: ["assets/images/ce/xa/xa-13-1.jpg", "assets/images/ce/xa/xa-13-2.jpg", "assets/images/ce/xa/xa-13-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20795,7 +20795,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-41", subcat: "show", name: "Tang Dynasty Song and Dance Performance by Tang Music Palace \"Empress of the Tang Dynasty\" (Dumpling Banquet/Palace Banquet)",
-    images: [],
+    images: ["assets/images/ce/xa/xa-41-1.jpg", "assets/images/ce/xa/xa-41-2.jpg", "assets/images/ce/xa/xa-41-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23219,7 +23219,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-29", subcat: "dining", name: "Chongqing Manhattan Rooftop | Tea Stall · BBQ",
-    images: [],
+    images: ["assets/images/ce/cq/cq-29-1.jpg", "assets/images/ce/cq/cq-29-2.jpg", "assets/images/ce/cq/cq-29-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23627,7 +23627,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-26", subcat: "dining", name: "Guilin Li River Essence Half-Day Tour (Includes Hotel Pickup & Drop-off & 4-Star Cruise & Buffet Lunch)",
-    images: [],
+    images: ["assets/images/ce/gl/gl-26-1.jpg", "assets/images/ce/gl/gl-26-2.jpg", "assets/images/ce/gl/gl-26-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23844,7 +23844,7 @@ window.PRODUCTS = [
 ,
   {
     id: "CD-73", subcat: "show", name: "Brocade Palace Banquet · Panoramic Ritual and Music Theme Dinner Show | Chunxi Road, Chengdu",
-    images: [],
+    images: ["assets/images/ce/cd/cd-73-1.jpg", "assets/images/ce/cd/cd-73-2.jpg", "assets/images/ce/cd/cd-73-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23916,7 +23916,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-79", subcat: "dining", name: "Chengdu Taikoo Li & Jinjiang Green Half-Day Local Food Tour",
-    images: [],
+    images: ["assets/images/ce/cd/cd-79-1.jpg", "assets/images/ce/cd/cd-79-2.jpg", "assets/images/ce/cd/cd-79-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24360,7 +24360,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-42", subcat: "show", name: "Guilin Yangshuo Eternal Love Show Evening Viewing Activity",
-    images: [],
+    images: ["assets/images/ce/gl/gl-42-1.jpg", "assets/images/ce/gl/gl-42-2.jpg", "assets/images/ce/gl/gl-42-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
