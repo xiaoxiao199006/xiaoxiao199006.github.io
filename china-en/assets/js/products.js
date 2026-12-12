@@ -18407,7 +18407,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-34", subcat: "tour", name: "Chengdu Sanxingdui Museum & Half-Day Guided Tour with Live Guide",
-    images: [],
+    images: ["assets/images/ce/cd/cd-34-1.jpg", "assets/images/ce/cd/cd-34-2.jpg", "assets/images/ce/cd/cd-34-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -18815,7 +18815,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-68", subcat: "ticket", name: "Chongqing - Chengdu Private Car Transfer Service",
-    images: [],
+    images: ["assets/images/ce/cd/cd-68-1.jpg", "assets/images/ce/cd/cd-68-2.jpg", "assets/images/ce/cd/cd-68-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19115,7 +19115,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-25", subcat: "ticket", name: "Guangzhou Pearl River Night Cruise (Canton Tower Pier)",
-    images: [],
+    images: ["assets/images/ce/gz/gz-25-1.jpg", "assets/images/ce/gz/gz-25-2.jpg", "assets/images/ce/gz/gz-25-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19211,7 +19211,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-33", subcat: "tour", name: "Guangzhou: Chen Clan Academy In-Depth 2-Hour Guided Tour",
-    images: [],
+    images: ["assets/images/ce/gz/gz-33-1.jpg", "assets/images/ce/gz/gz-33-2.jpg", "assets/images/ce/gz/gz-33-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19691,7 +19691,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-25", subcat: "tour", name: "Changsha Yuelu Mountain & Orange Isle Full-Day History Tour",
-    images: [],
+    images: ["assets/images/ce/cs/cs-25-1.jpg", "assets/images/ce/cs/cs-25-2.jpg", "assets/images/ce/cs/cs-25-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19715,7 +19715,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-27", subcat: "ticket", name: "Ticket to Changsha Van Gogh Starry Sky Art Museum",
-    images: [],
+    images: ["assets/images/ce/cs/cs-27-1.jpg", "assets/images/ce/cs/cs-27-2.jpg", "assets/images/ce/cs/cs-27-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20543,7 +20543,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-20", subcat: "show", name: "1-Day Tour of Xi'an Emperor Qin Shi Huang's Mausoleum Site Museum & Huaqing Palace & Eternal Love Local Characteristic Performances, etc.",
-    images: [],
+    images: ["assets/images/ce/xa/xa-20-1.jpg", "assets/images/ce/xa/xa-20-2.jpg", "assets/images/ce/xa/xa-20-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "1 day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21995,7 +21995,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-39", subcat: "dining", name: "OMG Heartbeat Paradise",
-    images: [],
+    images: ["assets/images/ce/hz/hz-39-1.jpg", "assets/images/ce/hz/hz-39-2.jpg", "assets/images/ce/hz/hz-39-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22079,7 +22079,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-06", subcat: "show", name: "Zhangjiajie Eternal Love Grand Song-and-Dance Performance Ticket",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-06-1.jpg", "assets/images/ce/zjj/zjj-06-2.jpg", "assets/images/ce/zjj/zjj-06-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 200, unit: "per person", range: "¥200 / person" },
@@ -22979,7 +22979,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-09", subcat: "show", name: "\"Chongqing 1949\" Hongyan Performance (360-Degree Rotating Auditorium)",
-    images: [],
+    images: ["assets/images/ce/cq/cq-09-1.jpg", "assets/images/ce/cq/cq-09-2.jpg", "assets/images/ce/cq/cq-09-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 310, unit: "per person", range: "¥310 / person" },
@@ -23111,7 +23111,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-20", subcat: "dining", name: "Chongqing Feiyue Chongqing Theater Tickets (Raffles City Shopping Mall)",
-    images: [],
+    images: ["assets/images/ce/cq/cq-20-1.jpg", "assets/images/ce/cq/cq-20-2.jpg", "assets/images/ce/cq/cq-20-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23435,7 +23435,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-10", subcat: "dining", name: "Guilin to Yangshuo: Li River 4-Star Cruise Half-Day Tour / Includes Buffet Lunch + 5-9 Seater Car Hotel Transfer",
-    images: [],
+    images: ["assets/images/ce/gl/gl-10-1.jpg", "assets/images/ce/gl/gl-10-2.jpg", "assets/images/ce/gl/gl-10-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
