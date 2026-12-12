@@ -59024,6 +59024,18 @@ window.PRODUCTS = [
     note: "Klook 116953；页面双来源评分 4.7/4.8，评论总数未公示、详情仅展开 1 条（样本极少，出行前再核口碑，星级兜底 4）；约 8 小时；08:00 出发、16:00 返；全市区酒店免费往返接送（下单页填酒店名房号，出行前 WhatsApp 确认时间）；拼团；语言：英/西/阿/俄/意；24 小时免费取消；参与者须 5 岁及以上；不建议心脏病/其他重病/孕妇参加。行程：Ras Mohamed 国家公园珊瑚礁浮潜、White Island 停留、15 分钟体验潜水。包含：景点入园、酒店接送、浮潜导览、PADI 认证教练、8 小时游船、午餐与饮料、体验潜水及 SCUBA 装备。不含：浮潜装备、国家公园费 5€/人（现金船付）、照片视频、个人消费。运营商名称页面未公示（船身标识 Masa Tours），以平台详情页为准。平台档位价格未坐实，产品库走历史参考价。",
     guide: { location: "沙姆沙伊赫全市区酒店接送，08:00 出发，具体接送点与时间以当日 WhatsApp 确认为准。", audience: "想在红海浮潜、看珊瑚礁与热带鱼，并尝试一次体验潜水的家庭、情侣与水上活动爱好者。", arrival: "全日约 8 小时，含船上转场与下水活动；参与者须 5 岁及以上，不建议心脏病/重病/孕妇；海上活动受天气与海况影响。" },
     related: [], standalone: false
+  },
+  {
+    id: "NZ-06", name: "惠灵顿首都全日导览：Mt Victoria 瞭望台 · 缆车 · 植物园与玫瑰园 · 议会 · 老圣保罗教堂 · Te Papa 国家博物馆（Weta 工坊或 Zealandia 二选一）",
+    city: "惠灵顿", region: "新西兰 · 惠灵顿", country: "新西兰", continent: "大洋洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "全日", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "向导带览新西兰首都惠灵顿：登 Mount Victoria 俯瞰港湾与城市，乘 Wellington Cable Car 上植物园，逛原生林与玫瑰园，途经议会与老圣保罗教堂，参观 Te Papa 国家博物馆；Weta 工坊或 Zealandia 野生动物保护区二选一，适合初次到惠灵顿、想一天概览城市地标与自然人文的家庭、情侣与文化爱好者。",
+    included: ["行程对接协助", "英文向导讲解", "酒店/港口接送", "缆车门票与老圣保罗教堂门票", "Te Papa 博物馆馆内导览"],
+    excluded: ["餐食与个人消费", "二选一项目门票（以套餐为准）"],
+    note: "Viator d399-66479P4；65 条评论，4.8/5，推荐 94%；约 6 小时 27 分至 7 小时；酒店/港口接送；英文；24 小时免费取消；儿童有折扣价。运营商：Xplor Tours。行程：Te Papa 国家博物馆（馆内约 1 小时）、Mount Victoria 瞭望台、Otari-Wilton's Bush 原生植物园、Wellington Cable Car 缆车、Wellington Botanic Garden、Lady Norwood Rose Garden、新西兰议会（外观）、Old St. Paul's 老圣保罗教堂；Weta Workshop Studios 或 Zealandia 野生动物保护区二选一。包含：接送、缆车门票、教堂门票、向导讲解、博物馆导览。不含：餐食、个人消费、二选一项目门票。评论提示：车程占比较长，博物馆停留约 1 小时；多为小团/拼团，邮轮客人可在港口上车。平台档位价格未坐实，产品库走历史参考价。",
+    guide: { location: "酒店或惠灵顿港口接送，出发时间按当日安排，具体集合点以当日确认为准。", audience: "想一天概览首都港湾、缆车、植物园、博物馆与历史教堂的家庭、情侣与文化爱好者。", arrival: "全日约 6.5-7 小时，含车内转场与步行；博物馆停留约 1 小时；行程受天气与交通影响。" },
+    related: [], standalone: false
   }
 ];
 
