@@ -28316,5 +28316,18 @@ window.PRODUCTS = [
     note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
     related: [], standalone: false
   }
+,
+  {
+    id: "YS-04", subcat: "tour", name: "Yangshuo Hot Air Balloon Flight over Karst Landscape",
+    images: [],
+    city: "Yangshuo", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
+    tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: 3070, unit: "per person", range: "¥3070 / person" },
+    desc: "A 1.5-hour hot air balloon flight over the Yangshuo karst peaks, meeting near West Street with hotel pickup included; the group flies in the morning subject to wind and weather, and the confirmed session is arranged on inquiry.",
+    included: ["Balloon flight session","Hotel pickup near West Street","Group briefing and safety instructions"],
+    excluded: ["Meals and personal expenses","Private charter of the balloon","Photo packages beyond the group session"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  }
 
 ];
