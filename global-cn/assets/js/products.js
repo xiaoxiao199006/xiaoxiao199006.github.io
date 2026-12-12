@@ -58760,6 +58760,18 @@ window.PRODUCTS = [
     note: "Viator d351-16035P5；4.3/5，10 条评论（评论样本偏少，出行前再核口碑）；私人包车；约 8 小时；河内市区酒店大堂或指定地址接送；移动票；私人团。全日专用车包车、行程可自行定制，司机陪同、无专人讲解；可选停靠：胡志明陵、还剑湖、民族学博物馆、镇国寺、一柱寺、文庙、火炉监狱、玉山祠等，景点门票另计。含酒店接送、所有税费、司机、私人交通；不含餐饮、小费、导游讲解。24 小时前免费取消；婴儿座椅可用；轮椅不可达；运营商 Vietnam Car Rental Services - Vietnam Ground & Transfer Services；平台未公示档位价格，产品库走历史参考价。",
     guide: { location: "河内市区酒店大堂或指定地址接送，具体上车点以供应商通知为准。", audience: "想按自身节奏游览河内市区的家庭、情侣与小团体，行程可灵活定制。", arrival: "全天包车，时段与停靠顺序出发前沟通确认。" },
     related: [], standalone: false
+  },
+  {
+    id: "AU-04", name: "凯恩斯大堡礁 Moore Reef 活动平台全日游（浮潜 · 半潜艇 · 水下观测站 · 自助午餐）",
+    city: "凯恩斯", region: "澳大利亚 · 凯恩斯", country: "澳大利亚", continent: "大洋洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "7小时", slot: "morning" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "澳大利亚凯恩斯出发的大堡礁全日游船，抵达外堡礁 Moore Reef 活动平台，浮潜与珊瑚鱼群近距离接触，可乘半潜艇观览珊瑚、参观水下观测站并听生态讲解；双体快船往返，含自助午餐与茶点，适合家庭与海岛爱好者。",
+    included: ["行程对接协助", "双体快船往返", "活动平台停留", "浮潜装备", "自助午餐", "半潜艇观览", "水下观测站", "生态讲解", "茶点"],
+    excluded: ["直升机/深潜/Scuba Doo 升级", "燃油附加费", "个人消费", "小费"],
+    note: "Klook 1931；4.5/5，128 条评论、2K+ 预订；英语；团体；约 7 小时，10:30–17:30；凯恩斯 Reef Fleet Terminal 集合，酒店往返接送。外堡礁 Moore Reef 活动平台停留约 3 小时，双体快船往返；含早茶咖啡、浮潜装备、浮力衣与防晒水母衣、礁区讲解、冷热自助午餐、半潜艇珊瑚观览、水下观测站、生态讲解、下午茶咖啡与回程奶酪饼干；另付费升级直升机观光、Scuba Doo、深潜等；燃油附加费当日码头收取（成人 AUD$10、儿童 AUD$5）。24 小时前免费取消；即时确认；移动票；运营商 Great Adventures；平台 AUD 312.00 档位仅留台账，产品库走历史参考价。",
+    guide: { location: "凯恩斯 Reef Fleet Terminal 集合，或酒店往返接送，具体上车点以供应商通知为准。", audience: "大堡礁浮潜、海洋生物与海岛自然风光爱好者，家庭与小团体均可参与。", arrival: "上午 10:30 出发，建议提前 30 分钟到码头办理登船。" },
+    related: [], standalone: false
   }
 ];
 
