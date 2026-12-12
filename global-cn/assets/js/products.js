@@ -59428,6 +59428,20 @@ window.PRODUCTS = [
     related: ["AU-03"], standalone: false,
     img: "assets/images/au/au13.jpg",
     gallery: ["assets/images/au/au13-2.jpg", "assets/images/au/au13-3.jpg", "assets/images/au/au13-4.jpg"],
+  },
+  {
+    id: "AU-14", name: "Sydney Opera House Official Guided Tour",
+    city: "悉尼", region: "澳大利亚 · 悉尼", country: "澳大利亚", continent: "大洋洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "约 1 小时", slot: "flexible" },
+    price: { mode: "reference", currency: "AUD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "The Sydney Opera House Official Guided Tour is a roughly one-hour guided walk through one of the world's best-known performing arts centres, on Bennelong Point in Sydney Harbour. A trained guide introduces the building's contested history, landmark performances and future plans, with views of the interiors and venues as they are available on the day. The tour involves walking up to about 2.5 km and climbing and descending around 300 stairs; there is no lift or escalator access and limited seating, so guests should be comfortable standing and walking for the full hour. Venues may differ from visit to visit, and entry to the Concert Hall cannot be guaranteed. The meeting point is the Welcome Centre on the Lower Concourse; arrive 15 minutes early for check-in and bag storage, and arrivals more than 5 minutes after the start time are forfeited with no refund. The Opera House is a 7–10 minute walk from Circular Quay, reachable by train, ferry or bus; cameras are permitted but video recording is not, and phones must be switched off or silenced. This tour is not suitable for wheelchair or walker users; a stair-free accessible tour can be booked separately.",
+    included: ["About one hour's official guided tour with a trained guide", "Interior viewing of venues, subject to daily availability", "Headset/guide commentary equipment for the tour"],
+    excluded: ["Theatre and concert performance tickets, meals and drinks", "Transfers to and from the Opera House", "Luggage or large-bag storage; the accessible stair-free tour"],
+    note: "Sourced from the Sydney Opera House official tour page. Ticket categories and prices follow the official schedule, with a separate rate from 1 April 2027; tour times, venues and rules may change for events or operations, so confirm current conditions at booking or the official website. No third-party platform rating was approved; ratings are not displayed pending source review.",
+    guide: { location: "Bennelong Point NSW 2000, Australia; meeting point at the Welcome Centre, Lower Concourse.", audience: "Architecture and culture travelers, couples and families; the tour has stairs and a steady walking pace, and is not suitable for wheelchair or walker users.", arrival: "A 7–10 minute walk from Circular Quay, accessible by train, ferry or bus; self-driving visitors can use the Opera House Wilson Parking car park." },
+    related: ["AU-01"], standalone: false,
+    img: "assets/images/au/au14.jpg",
+    gallery: ["assets/images/au/au14-2.jpg", "assets/images/au/au14-3.jpg", "assets/images/au/au14-4.jpg"],
   }
 ];
 
