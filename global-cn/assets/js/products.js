@@ -59484,6 +59484,20 @@ window.PRODUCTS = [
     related: ["JP-09"], standalone: false,
     img: "assets/images/jp/jp15.jpg",
     gallery: ["assets/images/jp/jp15-2.jpg", "assets/images/jp/jp15-3.jpg", "assets/images/jp/jp15-4.jpg"],
+  },
+  {
+    id: "NZ-16", name: "Hobbiton Movie Set Signature Guided Tour",
+    city: "马塔马塔", region: "新西兰 · 马塔马塔", country: "新西兰", continent: "大洋洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "约 4 小时", slot: "allday" },
+    price: { mode: "reference", currency: "NZD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "Set in the rolling green hills of a 1,250-acre sheep and beef farm outside Matamata, on New Zealand's North Island, the Hobbiton Movie Set is the filming location built for The Lord of the Rings and The Hobbit trilogies. A guided walking tour takes visitors along the Shire paths past the round-door hobbit holes, colourful flower gardens and the large oak tree, with time inside the Bagshot Row interior. The experience includes a short bus transfer from the departure point, a roughly 1.5-hour guided walk, and a 20-minute stop at the Green Dragon™ Inn with a complimentary beverage. The signature tour runs as a shared group service with a maximum group size of 41, and paths include grass, gravel and steps, so comfortable walking shoes are recommended. It suits film fans, couples and families who can walk at a relaxed pace.",
+    included: ["Guided walking tour of the Hobbiton Movie Set and its hobbit holes", "Entry to the Bagshot Row interior space", "A 20-minute stop at the Green Dragon™ Inn with one complimentary beverage"],
+    excluded: ["Meals, drinks beyond the complimentary beverage, souvenirs and merchandise", "Round-trip transfers to and from Matamata or the farm entrance", "Private tour upgrades, photography packages and special event tickets"],
+    note: "Sourced from the Hobbiton Movie Set official website. Ticket categories follow the official schedule in NZD; the reference price shown on the site does not list a converted RMB figure. Tours depart daily from The Shire's Rest and Matamata Information Centre; children must be booked in advance and accompanied by a full-paying adult. No third-party platform rating was approved; ratings are not displayed pending source review.",
+    guide: { location: "501 Buckland Road, Hinuera, Matamata 3472, New Zealand.", audience: "Film fans, couples and families; the grounds have grass, gravel paths and steps, and visitors should be comfortable walking on uneven ground.", arrival: "Daily departures from The Shire's Rest visitor centre and the Matamata Information Centre; short bus transfers connect the departure point to the movie set." },
+    related: ["NZ-04"], standalone: false,
+    img: "assets/images/nz/nz16.jpg",
+    gallery: ["assets/images/nz/nz16-2.jpg", "assets/images/nz/nz16-3.jpg", "assets/images/nz/nz16-4.jpg"],
   }
 ];
 
