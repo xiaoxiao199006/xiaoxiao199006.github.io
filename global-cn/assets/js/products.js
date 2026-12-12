@@ -59498,6 +59498,20 @@ window.PRODUCTS = [
     related: ["NZ-04"], standalone: false,
     img: "assets/images/nz/nz16.jpg",
     gallery: ["assets/images/nz/nz16-2.jpg", "assets/images/nz/nz16-3.jpg", "assets/images/nz/nz16-4.jpg"],
+  },
+  {
+    id: "NZ-17", name: "Waitomo Glowworm Caves Guided Tour & Underground Boat Ride",
+    city: "怀托摩", region: "新西兰 · 怀托摩", country: "新西兰", continent: "大洋洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "约 45 分钟", slot: "morning" },
+    price: { mode: "reference", currency: "NZD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "Set in the Waitomo district of New Zealand's North Island, the Waitomo Glowworm Caves are one of the country's best-known natural attractions. A guided tour leads visitors through limestone caverns past stalactites and stalagmites before boarding a small underground boat that floats beneath a glowing ceiling of thousands of native glowworms. The classic tour lasts about 45 minutes and includes both cave walking and the underground boat ride. Pathways include steps and some damp footing, so comfortable walking shoes are recommended; the website advises booking in advance to avoid disappointment. It suits nature lovers, couples and families who can walk at a relaxed pace.",
+    included: ["Guided walking tour through the Waitomo Glowworm Caves and limestone formations", "Underground boat ride beneath the glowworm grotto"],
+    excluded: ["Refreshments, photography and souvenirs", "Transfers to and from the Waitomo village or accommodation", "Other cave experiences such as Ruakuri, Aranui and Black Water Rafting"],
+    note: "Sourced from the Discover Waitomo official website. The reference price shown does not list a converted RMB figure; official tour categories and combinations are priced in NZD. The cave reception and assembly point is on 39 Waitomo Village Road, Waitomo Caves. No third-party platform rating was approved; ratings are not displayed pending source review.",
+    guide: { location: "39 Waitomo Village Road, Waitomo Caves, New Zealand.", audience: "Nature lovers, couples and families; the cave has steps, damp footing and a steady walking pace, and visitors should be comfortable on uneven ground.", arrival: "Daily tours between 9:00 and 17:00; the classic glowworm cave tour runs about 45 minutes. Book in advance through the official site; departure times follow the daily schedule." },
+    related: ["NZ-16", "NZ-04"], standalone: false,
+    img: "assets/images/nz/nz17.jpg",
+    gallery: ["assets/images/nz/nz17-2.jpg", "assets/images/nz/nz17-3.jpg"],
   }
 ];
 
