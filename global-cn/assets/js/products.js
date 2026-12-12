@@ -59060,6 +59060,18 @@ window.PRODUCTS = [
     note: "Viator d50542-261396P3；5.0/5，105 条评论（101 五星/4 四星），100% 推荐；约 7 小时；私人小团；英文；可选哈兹维区域酒店接送；24 小时免费取消；移动票；儿童折扣。行程：Phabeni Gate 进入 → Skukuza 途经 → Doispane Road 游猎 → 返回哈兹维。包含：瓶装水、私人交通、向导/司机。不含：早餐与餐食、小费、Sanparks 国家公园费（南非成人 R128、国际成人 R535，儿童半价）、部分营地接送附加费。运营商：Kruger Gateway Safaris（绿色敞篷游猎车，猎豹标识）；集合点 Perry's Bridge Trading Post。野生动物出没受季节与天气影响，不能保证见到特定动物。平台档位价格未坐实，产品库走历史参考价。",
     guide: { location: "哈兹维区域酒店可选接送，集合点 Perry's Bridge Trading Post；部分远端营地接送加收单程现金附加费，具体以平台下单页确认为准。", audience: "首次赴非洲看野生动物的家庭、情侣与游客，想在半日清晨时段进入克鲁格国家公园游猎寻踪 Big Five。", arrival: "半日约 7 小时，清晨出发；游猎为敞篷车、受天气与路况影响；野生动物出没存在不确定性，不能保证见到特定动物。" },
     related: [], standalone: false
+  },
+  {
+    id: "NZ-07", name: "达尼丁奥塔哥半岛：皇家信天翁中心导览·观测台近距离看世界唯一大陆繁殖栖息地（可选 Fort Taiaroa 炮台）",
+    city: "达尼丁", region: "新西兰 · 达尼丁", country: "新西兰", continent: "大洋洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "半日", slot: "morning" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "在达尼丁奥塔哥半岛（Otago Peninsula）的皇家信天翁中心参加导览：先观看信天翁主题短片，再到观测台近距离观测世界唯一在大陆繁殖的皇家信天翁及其繁殖栖息地，英文向导讲解大型海鸟的历史与日常管护；半岛上偶见蓝企鹅，行程约 1 小时，适合自然爱好者、家庭与亲子游客。可加费参观邻近的 Fort Taiaroa 炮台与 1889 年复原的 Armstrong Disappearing Gun。",
+    included: ["行程对接协助", "皇家信天翁中心导览", "英文向导讲解", "观测台观鸟"],
+    excluded: ["Fort Taiaroa 炮台加费参观", "达尼丁往返接送（加费可选）", "个人消费", "照片与视频（禁闪光灯惊扰野生动物）"],
+    note: "Klook 9186；4.8/5，仅 4 条评论（样本极少，出行前再核口碑，星级兜底 4）；200+ 预订；英文；集合见面；导览约 1 小时（页面时长区间 1–4 小时）；可选达尼丁往返接送（加费）；Fort Taiaroa 为加费选项。行程：短片介绍 → 观测台观测皇家信天翁及繁殖栖息地，向导讲解海鸟历史与管护；半岛偶见蓝企鹅；加费可参观 Fort Taiaroa 与复原 Armstrong Disappearing Gun。包含：中心导览、英文向导、观测台观鸟。不含：Fort Taiaroa 加费参观、往返接送加费、个人消费、照片视频。运营商：Royal Albatross Centre（中心自营）。野生动物出没受季节影响，不能保证见到特定鸟类。平台档位价格未坐实，产品库走历史参考价。",
+    guide: { location: "达尼丁奥塔哥半岛 Royal Albatross Centre，集合时间为所选场次前 15 分钟；往返接送为加费可选，具体以平台下单页确认为准。", audience: "自然爱好者、家庭与亲子游客，想近距离观看皇家信天翁等新西兰特有海鸟。", arrival: "导览约 1 小时；观测与参观须遵守保育规定，禁止闪光灯；野生动物出没受季节影响，存在不确定性。" },
+    related: [], standalone: false
   }
 ];
 
