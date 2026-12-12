@@ -18347,7 +18347,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-29", subcat: "tour", name: "One-day tour experience of Chengdu Dujiangyan and Panda Valley",
-    images: [],
+    images: ["assets/images/ce/cd/cd-29-1.jpg", "assets/images/ce/cd/cd-29-2.jpg", "assets/images/ce/cd/cd-29-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -18455,7 +18455,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-38", subcat: "show", name: "Chengdu Dujiangyan and Mount Qingcheng Day Tour (Including Sichuan Opera Performance)",
-    images: [],
+    images: ["assets/images/ce/cd/cd-38-1.jpg", "assets/images/ce/cd/cd-38-2.jpg", "assets/images/ce/cd/cd-38-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -18647,7 +18647,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-54", subcat: "ticket", name: "Chengdu - Siguniang Mountain/Jiuzhaigou Valley/Wawu Mountain/Bipenggou Bus Ticket",
-    images: [],
+    images: ["assets/images/ce/cd/cd-54-1.jpg", "assets/images/ce/cd/cd-54-2.jpg", "assets/images/ce/cd/cd-54-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19031,7 +19031,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-18", subcat: "ticket", name: "Guangzhou Chimelong Paradise Admission Ticket",
-    images: [],
+    images: ["assets/images/ce/gz/gz-18-1.jpg", "assets/images/ce/gz/gz-18-2.jpg", "assets/images/ce/gz/gz-18-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19127,7 +19127,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-26", subcat: "tour", name: "Xpeng Global Headquarters",
-    images: [],
+    images: ["assets/images/ce/gz/gz-26-1.jpg", "assets/images/ce/gz/gz-26-2.jpg", "assets/images/ce/gz/gz-26-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19535,7 +19535,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-12", subcat: "ticket", name: "Du Fu Pavilion (Du Fu Jiang Ge) Admission Ticket",
-    images: [],
+    images: ["assets/images/ce/cs/cs-12-1.jpg", "assets/images/ce/cs/cs-12-2.jpg", "assets/images/ce/cs/cs-12-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 30, unit: "per person", range: "¥30 / person" },
@@ -19643,7 +19643,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-21", subcat: "tour", name: "Shaoshan 1-Day Tour of Comrade Mao Zedong's Former Residence (Changsha Departure and Return)",
-    images: [],
+    images: ["assets/images/ce/cs/cs-21-1.jpg", "assets/images/ce/cs/cs-21-2.jpg", "assets/images/ce/cs/cs-21-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "1 day", slot: "allday" },
     price: { fixed: 380, unit: "per person", range: "¥380 / person" },
@@ -20339,7 +20339,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-40", subcat: "dining", name: "Shenzhen Nanshan 2-Hour Private Culture and Street Food Tour",
-    images: [],
+    images: ["assets/images/ce/sz/sz-40-1.jpg", "assets/images/ce/sz/sz-40-2.jpg", "assets/images/ce/sz/sz-40-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20435,7 +20435,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-11", subcat: "show", name: "Xi'an Chang'an Imperial Feast: Immersive Palace Banquet & Performance",
-    images: [],
+    images: ["assets/images/ce/xa/xa-11-1.jpg", "assets/images/ce/xa/xa-11-2.jpg", "assets/images/ce/xa/xa-11-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 410, unit: "per person", range: "¥410 / person" },
@@ -20639,7 +20639,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-28", subcat: "dining", name: "Half Day Mini Group Xi'an Tours to Terracotta Army with Entry Ticket & Lunch",
-    images: [],
+    images: ["assets/images/ce/xa/xa-28-1.jpg", "assets/images/ce/xa/xa-28-2.jpg", "assets/images/ce/xa/xa-28-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21443,7 +21443,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-35", subcat: "dining", name: "Ding Ding Foodie Tour | Hong Kong Tramways",
-    images: [],
+    images: ["assets/images/ce/hk/hk-35-1.jpg", "assets/images/ce/hk/hk-35-2.jpg", "assets/images/ce/hk/hk-35-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21575,7 +21575,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-04", subcat: "show", name: "Impression West Lake (Enduring Memories of Hangzhou) Show Ticket",
-    images: [],
+    images: ["assets/images/ce/hz/hz-04-1.jpg", "assets/images/ce/hz/hz-04-2.jpg", "assets/images/ce/hz/hz-04-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 490, unit: "per person", range: "¥490 / person" },
