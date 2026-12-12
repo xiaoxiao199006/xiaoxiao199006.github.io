@@ -59276,6 +59276,20 @@ window.PRODUCTS = [
     note: "Viator d4449-28135P2；4.7/5，55 条评价（42 五星/11 四星/2 三星/0 二星/0 一星，96% 推荐）；约 7 小时；英文；小团最多 10 人；酒店接送；电子凭证；24 小时前免费取消。行程：达喀尔市区（非洲复兴纪念碑、天主大教堂等）→ 轮渡戈雷岛 → 奴隶屋博物馆。运营商 Diallo Tours Services。无障碍：非轮椅可达、婴儿车可达；婴幼儿需成人抱持；不建议孕妇或有严重心脏病等疾病的旅客；儿童需成人陪同；素食可选需提前告知；着装偏正式。按留档口径不整理、不对外展示电话邮箱。平台档位价格仅留台账，产品库走历史参考价。",
     guide: { location: "达喀尔酒店接送点集合，往返接送；集合时间以下单页确认为准。", audience: "想在一日内集中了解塞内加尔历史与西非海岸文化的休闲游客。", arrival: "全日约 7 小时；门票、餐饮与接送等以详询为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "SG-03", name: "Gardens by the Bay – Flower Dome & Cloud Forest Tickets",
+    city: "新加坡", region: "新加坡 · 新加坡", country: "新加坡", continent: "亚洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "2–3 小时", slot: "flexible" },
+    price: { fixed: 422, unit: "每人", range: "Adult ¥422 / Child (3–12) ¥293" },
+    desc: "Gardens by the Bay is a large waterfront garden in downtown Singapore. This admission ticket covers two cooled conservatories: the Flower Dome, with rotating floral displays and plants from dry-climate regions, and the Cloud Forest, a lush vertical garden featuring a mountain waterfall, elevated walkways and the Jurassic World: The Experience. The conservatories are open daily; the Flower Dome typically stops admitting visitors at 8:30 pm and the Cloud Forest at 8:00 pm, with scheduled maintenance closure dates throughout the year. Tickets can be booked via the official Gardens by the Bay website, the on-site counters at The Canopy, or the official mobile app. The OCBC Skyway, Supertree Observatory and Floral Fantasy are separate tickets; food, drinks and souvenirs inside the gardens are not included. The visit suits families, couples and first-time visitors; allow around 2–3 hours for the two conservatories.",
+    included: ["Admission to the Flower Dome", "Admission to the Cloud Forest (Jurassic World: The Experience)"],
+    excluded: ["OCBC Skyway", "Supertree Observatory", "Floral Fantasy (Disney Garden of Wonder)", "Food, drinks and souvenirs", "Hotel transfers"],
+    note: "Sourced from the official Gardens by the Bay website. The Cloud Forest features Jurassic World: The Experience. Opening hours and scheduled maintenance closure dates are subject to the official website; the OCBC Skyway operates subject to weather conditions. Ticket prices shown are converted from the official non-resident admission rates and are subject to on-site confirmation. No third-party platform rating was available; ratings are not displayed pending source review.",
+    guide: { location: "Gardens by the Bay, Marina Bay, Singapore; the Flower Dome and Cloud Forest stand beside The Canopy near Bayfront Plaza.", audience: "Families, couples and first-time visitors to Singapore; allow around 2–3 hours for the two conservatories.", arrival: "Take the MRT to Bayfront Station and walk into the gardens; tickets are collected at The Canopy counters or scanned from the official app." },
+    related: ["SG-01", "SG-02", "JP-01"], standalone: false,
+    img: "assets/images/sg/sg03.jpg",
+    gallery: ["assets/images/sg/sg03-2.jpg", "assets/images/sg/sg03-3.jpg", "assets/images/sg/sg03-4.jpg"],
   }
 ];
 
