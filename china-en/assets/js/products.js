@@ -28180,5 +28180,54 @@ window.PRODUCTS = [
     note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
     related: [], standalone: false
   }
+,
+  {
+    id: "HK-60", subcat: "tour", name: "Pineapple Farm: Alpaca & Farm Experience, Kam Sheung Road",
+    images: [],
+    city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: 200, unit: "per person", range: "¥200 / person" },
+    desc: "A family-friendly farm experience at Pineapple Farm, Kam Sheung Road, Yuen Long, where visitors can get close to Australian alpacas and meet other farm animals; session times are confirmed on inquiry.",
+    included: ["Farm entry and alpaca encounter","Farm animal feeding where available"],
+    excluded: ["Hotel pickup and drop-off","Meals and personal expenses","Optional animal souvenirs"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  },
+  {
+    id: "HK-61", subcat: "cooking", name: "Maxim's Dim Sum Academy: Cantonese Dim Sum Cooking Class",
+    images: [],
+    city: "Hong Kong", region: "Hong Kong", country: "China", cat: "dining",
+    tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: 670, unit: "per person", range: "¥670 / person" },
+    desc: "A 2-hour Cantonese dim sum cooking class at Maxim's Dim Sum Academy, led by Chinese cuisine chefs, where guests learn to make two traditional dim sum dishes; class times are confirmed on inquiry.",
+    included: ["Cooking class with Maxim's chefs","Two traditional dim sum dishes prepared by guests","Ingredients and kitchen tools"],
+    excluded: ["Hotel pickup and drop-off","Meals beyond the prepared dim sum","Personal expenses"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  },
+  {
+    id: "HK-62", subcat: "tour", name: "Dirty Hand Studio: Copper & Sterling Silver Bangle Workshop, Kwai Chung",
+    images: [],
+    city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: 670, unit: "per person", range: "¥670 / person" },
+    desc: "A handmade bangle workshop at Dirty Hand Studio in Kwai Chung, where guests forge a copper or sterling silver bangle and can engrave a personal message; session times are confirmed on inquiry.",
+    included: ["Workshop instruction and tools","One copper or sterling silver bangle to take home","Engraving of a personal message where available"],
+    excluded: ["Hotel pickup and drop-off","Additional jewelry pieces","Personal expenses"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  },
+  {
+    id: "HK-63", subcat: "ticket", name: "Harbour Cruise Bauhinia: Victoria Harbour Cruise with Symphony of Lights",
+    images: [],
+    city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: 280, unit: "per person", range: "¥280 / person" },
+    desc: "A 1.5–2.1 hour Victoria Harbour cruise aboard the Bauhinia, boarding at North Point (East) Ferry Pier, with harbour views toward the A Symphony of Lights; sailing times are confirmed on inquiry.",
+    included: ["One harbour cruise ticket aboard the Bauhinia","Seated harbour viewing"],
+    excluded: ["Food and drinks","Hotel pickup and drop-off","Personal expenses"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  }
 
 ];
