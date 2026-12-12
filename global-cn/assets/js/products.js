@@ -59596,6 +59596,20 @@ window.PRODUCTS = [
     related: [], standalone: false,
     img: "assets/images/in/in02.jpg",
     gallery: ["assets/images/in/in02-2.jpg", "assets/images/in/in02-3.jpg"],
+  },
+  {
+    id: "KH-02", name: "Angkor Temples Park Pass (Angkor Pass)",
+    city: "暹粒", region: "柬埔寨 · 暹粒", country: "柬埔寨", continent: "亚洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "详询", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "The Angkor Archaeological Park lies outside Siem Reap in Cambodia, one of the most important temple complexes of the former Khmer Empire. The Angkor Pass is the official admission ticket for entering the park, which covers more than 90 accessible temples including Angkor Wat, the Bayon and Ta Prohm. Passes are sold in one-day, three-day and seven-day options, with different validity windows; separate tickets are required for outlying sites such as Koh Ker, Beng Mealea and Kbal Spean. According to the official ticket page, Angkor Wat opens at 05:00 and closes at 18:30, while other sites open at 06:00 and close at 18:30. The official site does not publish a child entry-fee or height rule, so confirm the latest terms at the ticket office or on the official website before travel.",
+    included: ["Admission to the Angkor temple park for the chosen pass validity", "Self-guided visit to the included temples within the park"],
+    excluded: ["Separate tickets for Koh Ker, Beng Mealea, Kbal Spean and other outlying sites", "Transfers to and from the park or accommodation", "Meals, drinks and souvenirs", "Guided commentary, if arranged separately"],
+    note: "Sourced from the Angkor Enterprise official website (home and available-tickets pages). Pass durations and opening hours are quoted on the official site and may change; confirm the latest amounts and terms before travel. The official site does not publish a child entry-fee or height rule. No third-party platform rating was approved; ratings are not displayed pending source review.",
+    guide: { location: "Angkor Archaeological Park, Siem Reap, Cambodia; the park entrance and ticket counters are a short drive from Siem Reap town.", audience: "History, architecture and cultural travellers interested in Khmer temple ruins, stone carving and Cambodian heritage; suitable for couples, families and international visitors.", arrival: "Angkor Wat 05:00–18:30, other sites 06:00–18:30 per the ticket page; choose the 1/3/7-day pass to match the itinerary; outlying sites require separate tickets." },
+    related: ["KH-01"], standalone: false,
+    img: "assets/images/kh/kh02.jpg",
+    gallery: ["assets/images/kh/kh02-2.jpg", "assets/images/kh/kh02-3.jpg"],
   }
 ];
 
