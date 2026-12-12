@@ -59456,6 +59456,20 @@ window.PRODUCTS = [
     related: ["JP-09"], standalone: false,
     img: "assets/images/jp/jp14.jpg",
     gallery: ["assets/images/jp/jp14-2.jpg", "assets/images/jp/jp14-3.jpg", "assets/images/jp/jp14-4.jpg"],
+  },
+  {
+    id: "AU-15", name: "Taronga Zoo Sydney Admission",
+    city: "悉尼", region: "澳大利亚 · 悉尼", country: "澳大利亚", continent: "大洋洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "约 2–3 小时", slot: "allday" },
+    price: { mode: "reference", currency: "AUD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "Taronga Zoo Sydney sits on the bush-covered north shore of Sydney Harbour in Mosman, a non-profit wildlife conservation society with views over the water and the city skyline. The zoo is home to more than 5,000 animals across over 350 species, ranging from Australian icons such as koalas, kangaroos, wallabies and the platypus to giraffes, African lions, tigers, red pandas, meerkats and Sumatran tiger exhibits. Distinct precincts include Nura Diya Australia for native animals, the Tiger Trek rainforest walk and the African savannah area, alongside a wildlife hospital and conservation displays. The site follows sloped bushland paths with steps and uneven surfaces, so comfortable walking shoes are recommended; a relaxed visit generally takes two to three hours. The zoo is cashless, so on-site spending is by card or mobile payment. It suits families, animal lovers and visitors looking for a harbour-side wildlife experience.",
+    included: ["General admission to the zoo and its open walk-through precincts", "Viewing of the koala, kangaroo, giraffe, lion, tiger and other animal exhibits", "Access to zoo trails, viewpoints and conservation displays"],
+    excluded: ["On-site meals, drinks, souvenirs, keeper talks and any paid animal encounters", "Round-trip transfers to and from the zoo", "Membership, parking fees and special event tickets"],
+    note: "Sourced from the Taronga Zoo official website. Ticket categories follow the official schedule in AUD; the reference price shown does not list a converted RMB figure. The zoo is open 365 days a year, with summer (September–April) and winter (May–August) closing times, and operates cashless. Terrain includes sloped bushland paths and steps. No third-party platform rating was approved; ratings are not displayed pending source review.",
+    guide: { location: "Bradleys Head Road, Mosman, Sydney Harbour, Australia.", audience: "Families, couples and animal lovers; the site has sloped bushland paths and steps, so visitors should be comfortable walking on uneven ground.", arrival: "About a 12-minute ferry from Circular Quay Wharf 4; paid on-site parking is available with the first 90 minutes free, and bus services also serve the Mosman entrance." },
+    related: ["AU-01"], standalone: false,
+    img: "assets/images/au/au15.jpg",
+    gallery: ["assets/images/au/au15-2.jpg", "assets/images/au/au15-3.jpg", "assets/images/au/au15-4.jpg"],
   }
 ];
 
