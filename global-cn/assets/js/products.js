@@ -58616,6 +58616,18 @@ window.PRODUCTS = [
     note: "Klook 168684；页面未展示本产品星级、评论数、取消政策、供应商、集合点、出发时段、团规模与年龄/无障碍要求，均待核；保守兜底 4 星；活动约 10 小时；英文/法语；可选拼团或私人团；含酒店接送；行程桌山缆车（受大风/能见度影响可能关闭）、克斯坦布希国家植物园（世界遗产）、Constantia Uitsig 酒庄品酒、V&A 海滨日落香槟游船；平台 ¥2,596/人起，仅留台账，产品库走历史参考价。",
     guide: { location: "酒店接送，具体集合点与上车点以平台通知为准。", audience: "南非城市风光、山地观景、花园与海岸游船体验者；全日步行节奏。", arrival: "时段待核，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "KE-01", name: "内罗毕国家公园半日游（Game Drive 观景 · 酒店接送）",
+    city: "内罗毕", region: "肯尼亚 · 内罗毕", country: "肯尼亚", continent: "非洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "5.5小时", slot: "morning" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "肯尼亚内罗毕国家公园半日行程，乘车入园开展 Game Drive 观赏犀牛、狮子、长颈鹿、羚羊与鸟类等野生动物，安排酒店接送，约 5 小时 30 分，适合时间有限的城市观景体验。",
+    included: ["行程对接协助", "酒店接送", "园内 Game Drive 观景", "瓶装水", "免费 WiFi", "小费"],
+    excluded: ["国家公园门票（门口另付）", "正餐", "个人消费"],
+    note: "Viator d5280-44482P2；4.8 分 / 1,155 条评论（Viator+Tripadvisor 合并）；时长约 5 小时 30 分，园内 Game Drive 4–5 小时；英语及另外 4 种语言；最多 15 人；含酒店接送、瓶装水、免费 WiFi、小费；国家公园门票在门口另付（不含）；不可轮椅通行；儿童须成人陪同、婴儿抱腿上；出行当日需有效护照；出发前 24 小时可免费取消；供应商 Kenya Bush Expeditions Tour and Travel；行程内罗毕国家公园、Karen 马赛伊市场集合；评价两极，多条反馈接送延迟、水上 WiFi 实际体验与门口另付门票，出行前需再核口碑与付款方式。平台 £29 起，仅留台账，产品库走历史参考价。",
+    guide: { location: "酒店接送，具体上车点以供应商通知为准。", audience: "非洲城市野生观景、半日 Safari 体验者；园内以乘车观景为主。", arrival: "时段待核，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
