@@ -18191,7 +18191,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-16", subcat: "show", name: "Red Diyan · Hot Pot Chinese Culture Performance Brand (Immersive Dining Show)",
-    images: [],
+    images: ["assets/images/ce/cd/cd-16-1.jpg", "assets/images/ce/cd/cd-16-2.jpg", "assets/images/ce/cd/cd-16-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 310, unit: "per person", range: "¥310 / person" },
@@ -18215,7 +18215,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-18", subcat: "ticket", name: "Chengdu Research Base of Giant Panda Breeding Admission Ticket",
-    images: [],
+    images: ["assets/images/ce/cd/cd-18-1.jpg", "assets/images/ce/cd/cd-18-2.jpg", "assets/images/ce/cd/cd-18-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 70, unit: "per person", range: "¥70 / person" },
@@ -18275,7 +18275,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-23", subcat: "dining", name: "Chengdu Sanxingdui & Dujiangyan Day Tour (including Blue Tears experience)",
-    images: [],
+    images: ["assets/images/ce/cd/cd-23-1.jpg", "assets/images/ce/cd/cd-23-2.jpg", "assets/images/ce/cd/cd-23-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 460, unit: "per person", range: "¥460 / person" },
@@ -18311,7 +18311,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-26", subcat: "tour", name: "Bipenggou Valley Full-Day Sightseeing Tour from Chengdu",
-    images: [],
+    images: ["assets/images/ce/cd/cd-26-1.jpg", "assets/images/ce/cd/cd-26-2.jpg", "assets/images/ce/cd/cd-26-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -18935,7 +18935,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-10", subcat: "ticket", name: "Guangzhou Sunac Snow Miracle Indoor Ski & Snow Entertainment Park Ticket",
-    images: [],
+    images: ["assets/images/ce/gz/gz-10-1.jpg", "assets/images/ce/gz/gz-10-2.jpg", "assets/images/ce/gz/gz-10-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 290, unit: "per person", range: "¥290 / person" },
@@ -19007,7 +19007,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-16", subcat: "tour", name: "Xunhuajian Hanfu Photo Shoot Experience (Quyi Garden, Lingnan Classical Garden)",
-    images: [],
+    images: ["assets/images/ce/gz/gz-16-1.jpg", "assets/images/ce/gz/gz-16-2.jpg", "assets/images/ce/gz/gz-16-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19451,7 +19451,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-53", subcat: "show", name: "Foshan Private 1-Day Tour | Awakening Lion Dance Performance & Wong Fei-hung Memorial Hall",
-    images: [],
+    images: ["assets/images/ce/gz/gz-53-1.jpg", "assets/images/ce/gz/gz-53-2.jpg", "assets/images/ce/gz/gz-53-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "1 day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19487,7 +19487,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-08", subcat: "ticket", name: "Tongguan Kiln National Style Park Admission Ticket",
-    images: [],
+    images: ["assets/images/ce/cs/cs-08-1.jpg", "assets/images/ce/cs/cs-08-2.jpg", "assets/images/ce/cs/cs-08-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 130, unit: "per person", range: "¥130 / person" },
@@ -19583,7 +19583,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-16", subcat: "tour", name: "Tongguan Kiln Tang-Style Travel Photography Experience (Senior Photographer)",
-    images: [],
+    images: ["assets/images/ce/cs/cs-16-1.jpg", "assets/images/ce/cs/cs-16-2.jpg", "assets/images/ce/cs/cs-16-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19967,7 +19967,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-09", subcat: "dining", name: "Private One-Way Transfer Between Shenzhen and Hong Kong (7-Seater MPV)",
-    images: [],
+    images: ["assets/images/ce/sz/sz-09-1.jpg", "assets/images/ce/sz/sz-09-2.jpg", "assets/images/ce/sz/sz-09-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20279,7 +20279,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-35", subcat: "show", name: "Shenzhen YuJianyanli immersive ancient style dining show",
-    images: [],
+    images: ["assets/images/ce/sz/sz-35-1.jpg", "assets/images/ce/sz/sz-35-2.jpg", "assets/images/ce/sz/sz-35-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20519,7 +20519,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-18", subcat: "dining", name: "Xi'an Imperial Tang Banquet Single Dining Experience (Song & Dance with Tang Cuisine)",
-    images: [],
+    images: ["assets/images/ce/xa/xa-18-1.jpg", "assets/images/ce/xa/xa-18-2.jpg", "assets/images/ce/xa/xa-18-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
