@@ -59344,6 +59344,20 @@ window.PRODUCTS = [
     related: ["TR-01", "TR-03"], standalone: false,
     img: "assets/images/tr/tr06.jpg",
     gallery: ["assets/images/tr/tr06-2.jpg", "assets/images/tr/tr06-3.jpg", "assets/images/tr/tr06-4.jpg"],
+  },
+  {
+    id: "AU-12", name: "Uluru-Kata Tjuta National Park Pass",
+    city: "乌鲁鲁", region: "澳大利亚 · 乌鲁鲁", country: "澳大利亚", continent: "大洋洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "2.5–4 小时", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "Uluru-Kata Tjuta National Park lies in the Red Centre of the Northern Territory, about 450 kilometres southwest of Alice Springs. It is a UNESCO World Heritage site recognized for both its natural landscape and its cultural significance to the Anangu Traditional Owners, and a park pass is required for entry. The pass covers access to the park’s public walking trails and lookouts; the Cultural Centre is free to enter and introduces the area’s Indigenous history, plants and animals, and rock formation. Around Uluru, the Base Walk is a roughly 10.6 kilometre loop that takes about 3.5 hours to complete at a relaxed pace, passing the foot of the rock and its surrounding desert vegetation. At Kata Tjuta, the Valley of the Winds walk leads between the red rock domes to two lookouts over the range. The park is a no-drone zone, and in hot summer weather some trails may be closed after midday for safety; carry drinking water, sunscreen and sturdy shoes, and check the official Parks Australia site for current opening hours and trail conditions before travel.",
+    included: ["Park pass for Uluru-Kata Tjuta National Park", "Access to the park public walking trails and lookouts", "Entry to the Cultural Centre"],
+    excluded: ["Guided tour, ranger program and meals", "Hotel transfers", "Photography and personal expenses"],
+    note: "Sourced from the Parks Australia official website. The park pass is valid for Uluru-Kata Tjuta National Park only; the Cultural Centre is free entry. The park is a no-drone zone, and trail access can change in hot weather. Confirm current hours, pass types and conditions with the official website before travel. No third-party platform rating was approved; ratings are not displayed pending source review.",
+    guide: { location: "Uluru-Kata Tjuta National Park, Northern Territory, about 450 km southwest of Alice Springs.", audience: "Families, walkers and landscape travelers; allow around 2.5–4 hours on the trails, with exposed rock and desert paths.", arrival: "Reached by road from Alice Springs or via the nearby Ayers Rock/Yulara resort; passes are sold online or at the entry station." },
+    related: ["AU-03", "AU-10"], standalone: false,
+    img: "assets/images/au/au12.jpg",
+    gallery: ["assets/images/au/au12-2.jpg", "assets/images/au/au12-3.jpg", "assets/images/au/au12-4.jpg"],
   }
 ];
 
