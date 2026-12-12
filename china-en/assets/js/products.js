@@ -18143,7 +18143,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-12", subcat: "show", name: "Shu Palace Banquet · Immersive Shu Culture Performance and Dining Show (Chunxi Road)",
-    images: [],
+    images: ["assets/images/ce/cd/cd-12-1.jpg", "assets/images/ce/cd/cd-12-2.jpg", "assets/images/ce/cd/cd-12-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 450, unit: "per person", range: "¥450 / person" },
@@ -18179,7 +18179,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-15", subcat: "ticket", name: "Xiling Snow Mountain Scenic Area (Admission + Sightseeing Bus + Cable Car Options)",
-    images: [],
+    images: ["assets/images/ce/cd/cd-15-1.jpg", "assets/images/ce/cd/cd-15-2.jpg", "assets/images/ce/cd/cd-15-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 440, unit: "per person", range: "¥440 / person" },
@@ -18239,7 +18239,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-20", subcat: "dining", name: "Du Fu Thatched Cottage & Wuhou Shrine Full-Day Food Tour",
-    images: [],
+    images: ["assets/images/ce/cd/cd-20-1.jpg", "assets/images/ce/cd/cd-20-2.jpg", "assets/images/ce/cd/cd-20-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: 880, unit: "per person", range: "¥880 / person" },
@@ -18299,7 +18299,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-25", subcat: "tour", name: "Full-Day Nature Exploration Tour of Bipenggou",
-    images: [],
+    images: ["assets/images/ce/cd/cd-25-1.jpg", "assets/images/ce/cd/cd-25-2.jpg", "assets/images/ce/cd/cd-25-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -18911,7 +18911,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-08", subcat: "ticket", name: "Guangzhou South Railway Station to City Center Private One-way Transfer",
-    images: [],
+    images: ["assets/images/ce/gz/gz-08-1.jpg", "assets/images/ce/gz/gz-08-2.jpg", "assets/images/ce/gz/gz-08-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 390, unit: "per person", range: "¥390 / person" },
@@ -18995,7 +18995,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-15", subcat: "tour", name: "Baomo Garden Hanfu Travel Photography Experience (Lingnan Garden Setting)",
-    images: [],
+    images: ["assets/images/ce/gz/gz-15-1.jpg", "assets/images/ce/gz/gz-15-2.jpg", "assets/images/ce/gz/gz-15-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19307,7 +19307,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-41", subcat: "dining", name: "Guangzhou Zhongda Textile Market 2-Hour Tour with Factory Visit",
-    images: [],
+    images: ["assets/images/ce/gz/gz-41-1.jpg", "assets/images/ce/gz/gz-41-2.jpg", "assets/images/ce/gz/gz-41-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19319,7 +19319,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-42", subcat: "show", name: "Guangzhou: Half-Day Tech Showroom Tour & Robotaxi Ride",
-    images: [],
+    images: ["assets/images/ce/gz/gz-42-1.jpg", "assets/images/ce/gz/gz-42-2.jpg", "assets/images/ce/gz/gz-42-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19475,7 +19475,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-07", subcat: "ticket", name: "Huayi Brothers (Changsha) Movie Town Admission Ticket",
-    images: [],
+    images: ["assets/images/ce/cs/cs-07-1.jpg", "assets/images/ce/cs/cs-07-2.jpg", "assets/images/ce/cs/cs-07-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19571,7 +19571,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-15", subcat: "tour", name: "Hunan 5-Day In-Depth Group Tour: Changsha · Zhangjiajie · Tianmen Mountain · Fenghuang Ancient Town",
-    images: [],
+    images: ["assets/images/ce/cs/cs-15-1.jpg", "assets/images/ce/cs/cs-15-2.jpg", "assets/images/ce/cs/cs-15-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19931,7 +19931,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-06", subcat: "dining", name: "Shekou Sea World Minghua Ship Immersive Physical Theatre \"Trading Life\"",
-    images: [],
+    images: ["assets/images/ce/sz/sz-06-1.jpg", "assets/images/ce/sz/sz-06-2.jpg", "assets/images/ce/sz/sz-06-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20135,7 +20135,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-23", subcat: "show", name: "Bay Area Cruise Ticket (Ocean View of the Hong Kong-Zhuhai-Macao Bridge & Deck Music Show & Magic Performance)",
-    images: [],
+    images: ["assets/images/ce/sz/sz-23-1.jpg", "assets/images/ce/sz/sz-23-2.jpg", "assets/images/ce/sz/sz-23-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
