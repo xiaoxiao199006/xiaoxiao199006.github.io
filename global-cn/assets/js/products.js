@@ -58712,6 +58712,18 @@ window.PRODUCTS = [
     note: "Klook 225329；新活动，无整体评分，评论样本 1 条（样本极少，出行前再核口碑）；约 9.5 小时，06:00–15:30；多语言向导（英/中/西/阿/俄/葡/日/韩/德/意/波/乌）；集合或接送；私团 1–30、小团 1–20、大团 1–100 档位；24 小时前免费取消、即时确认；运营商 suley zanz excursion；行程 Kizimkazi Mkunguni 观海豚 3h、Salaam Cave Tours 2h、Jozani National Park 3h 游猎，三处门票与必要装备含；含车辆接驳；不含餐饮、住宿、额外费用；孕妇不推荐；无年龄限制；平台 NZ$211.89 档位仅留台账，产品库走历史参考价。",
     guide: { location: "桑给巴尔南部/中部集合点或酒店接送，具体上车点以供应商通知为准。", audience: "非洲海岛野生动物、洞穴与自然观览体验者；全日行程含出海与徒步，需评估体力。", arrival: "上午 06:00 出发，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "ID-01", name: "巴厘岛乌布猴林 · 德加拉朗梯田 · 丛林秋千 · 圣泉庙 · 蒂布马纳瀑布全日私人团",
+    city: "巴厘岛", region: "印度尼西亚 · 巴厘岛", country: "印度尼西亚", continent: "亚洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "8小时", slot: "morning" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "巴厘岛乌布全日私人团，走访神圣猴林、德加拉朗梯田、丛林秋千、蒂尔塔埃姆普尔圣泉庙与蒂布马纳瀑布，多语言向导陪同，酒店往返接送，行程节奏灵活。",
+    included: ["行程对接协助", "多语言向导", "景点内导览", "往返接送", "交通", "过路费 · 停车费 · 油费"],
+    excluded: ["景点门票", "餐饮饮料", "个人消费", "小费"],
+    note: "Klook 49143；5.0/5，546 条评论、2K+ 预订；私人团；向导语言英/印尼/马来语；酒店接送；约 8 小时，08:00–16:00；24 小时前免费取消、可改期、即时确认；平台未公示供应商名称。行程：神圣猴林 → Tegalalang 梯田 → Happy Swing Bali 丛林秋千 → D Alas Warung 餐厅（午餐不含）→ Tirta Empul 圣泉庙 → Segara Windhu 咖啡种植园品鉴 → Tibumana 瀑布，16:00 送回。含向导、景点内导览、往返接送、交通、过路费、停车费、油费；不含景点门票、餐饮饮料。建议携带换洗衣物、防晒、泳衣、毛巾；婴幼儿须计入乘客人数；平台 US$16.79 档位仅留台账，产品库走历史参考价。",
+    guide: { location: "巴厘岛南部/乌布周边酒店接送，具体上车点以供应商通知为准。", audience: "海岛文化、自然景观与亲子家庭；全日行程含徒步与观景，需评估体力。", arrival: "上午 08:00 出发，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
