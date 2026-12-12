@@ -59512,6 +59512,20 @@ window.PRODUCTS = [
     related: ["NZ-16", "NZ-04"], standalone: false,
     img: "assets/images/nz/nz17.jpg",
     gallery: ["assets/images/nz/nz17-2.jpg", "assets/images/nz/nz17-3.jpg"],
+  },
+  {
+    id: "KE-05", name: "Nairobi Nursery Elephant Orphanage Public Visit",
+    city: "内罗毕", region: "肯尼亚 · 内罗毕", country: "肯尼亚", continent: "非洲", cat: "attraction",
+    tags: { stars: 4, age: "family", dur: "约 1 小时", slot: "morning" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "The Sheldrick Wildlife Trust (SWT) is a conservation organisation founded over 49 years ago in East Africa, dedicated to rescuing, rehabilitating and reintegrating orphaned elephants and rhinos back into the wild. Its Nairobi Nursery sits inside Nairobi National Park, where visitors are invited to the daily public visiting hour to watch the orphaned elephants at their midday milk feed and mud bath. The visit is led by a senior keeper, who introduces each orphan, shares its story and personality, and explains the Trust’s wider conservation work across Kenya. The public session runs daily from 11:00 to 12:00, except 25 December, and is strictly by advance booking through the Nairobi office; same-day bookings are not accepted, and only dates within the next three months can be reserved. Booking confirmations issued only by the Sheldrick Wildlife Trust are valid entry; third-party platform reservations are not accepted. Entry requires a nursery entry donation, payable in cash on arrival and not prepaid, and a separate Nairobi National Park entry fee mandated by the Kenya Wildlife Service (KWS); the two are charged independently and SWT cannot process KWS fees. Visitors should arrive by about 10:30 to clear the KWS Mbagathi Gate (also known as the KWS Workshop Gate) on Magadi Road. The visit is outdoors, so sun protection and suitable footwear are advised; there is no on-site refreshment, no public Wi-Fi, smoking and vaping are prohibited, phones should be kept silent, and photos or video are for personal use only with no commercial reuse.",
+    included: ["Guided public visit to the Nairobi Nursery orphaned elephant herd", "Keeper introduction to each orphan elephant and its story", "Viewing the midday milk feed and mud bath from the designated viewing areas"],
+    excluded: ["Nairobi National Park KWS entry fee, charged separately by the Kenya Wildlife Service", "Refreshments, snacks and drinks", "Transfers to and from the nursery or accommodation", "Adoption of an orphan, souvenirs and SWT merchandise"],
+    note: "Sourced from the Sheldrick Wildlife Trust official website (nursery-visit, visiting and FAQs pages). Entry donation tiers and KWS park fees are quoted on the official site and may change; confirm the latest amounts and booking terms before travel. The Ithumba, Voi and Umani Springs Reintegration Units are accessible only to guests staying at SWT Eco Lodges; the Kaluku Neonate Nursery is not open to public visitation. No third-party platform rating was approved; ratings are not displayed pending source review.",
+    guide: { location: "Inside Nairobi National Park, accessed via the KWS Mbagathi Gate (KWS Workshop Gate), Magadi Road, Nairobi.", audience: "Families, wildlife lovers and conservation travelers; the session is about one hour outdoors.", arrival: "Daily 11:00–12:00 except 25 December; book in advance by email through the Nairobi office, bring the official confirmation, and aim to arrive by 10:30." },
+    related: ["KE-01", "KE-04"], standalone: false,
+    img: "assets/images/ke/ke05.jpg",
+    gallery: ["assets/images/ke/ke05-2.jpg", "assets/images/ke/ke05-3.jpg"],
   }
 ];
 
