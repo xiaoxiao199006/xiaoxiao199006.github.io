@@ -28155,5 +28155,30 @@ window.PRODUCTS = [
     note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
     related: [], standalone: false
   }
+,
+  {
+    id: "SZ-85", subcat: "tour", name: "Mission Hills Handicraft Workshop: Pottery, Glass Blowing & Tie-Dye Experience",
+    images: [],
+    city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: 150, unit: "per person", range: "¥150 / person" },
+    desc: "A handicraft workshop at Mission Hills covering pottery, glass blowing and indigo tie-dye, with instructors guiding beginners; finished pieces can be taken home. Sessions run 1–3 hours; final schedule is confirmed on inquiry.",
+    included: ["Workshop materials and instructor guidance","One finished handmade piece to take home","Choice of pottery / glass blowing / tie-dye"],
+    excluded: ["Meals and personal expenses","Optional add-on crafts","Hotel pickup and drop-off"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  },
+  {
+    id: "SZ-86", subcat: "ticket", name: "Karoo Ice and Snow World Admission Ticket",
+    images: [],
+    city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: 140, unit: "per person", range: "¥140 / person" },
+    desc: "Admission ticket to Karoo Ice and Snow World, an indoor snow park in Shenzhen. The same ID can buy up to 3 tickets per day across platforms; entry and ticket collection times are confirmed on inquiry.",
+    included: ["One admission ticket to the ice and snow world"],
+    excluded: ["Snow gear rental and warm clothing","Food and drinks","Personal expenses"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  }
 
 ];
