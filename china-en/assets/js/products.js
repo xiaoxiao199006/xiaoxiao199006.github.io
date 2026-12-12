@@ -23314,18 +23314,6 @@ window.PRODUCTS = [
     related: [], standalone: false
   },
   {
-    id: "CQ-37", subcat: "dining", name: "All-inclusive tour: Tiananmen Square, Forbidden City, Great Wall",
-    images: [],
-    city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
-    tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
-    price: { fixed: null, unit: "per person", range: "" },
-    desc: "A dining experience based in Chongqing. The route, inclusions and departure times are arranged for confirmed departures; final itinerary, meals and dates are confirmed on inquiry.",
-    included: ["Route planning","Guide escort on confirmed departures"],
-    excluded: ["Meals not listed in the itinerary","Personal expenses","Optional upgrades"],
-    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
-    related: [], standalone: false
-  },
-  {
     id: "MO-04", subcat: "ticket", name: "Macau Tower Observation Deck Ticket",
     images: [],
     city: "Macau", region: "Macau", country: "China", cat: "attraction",
