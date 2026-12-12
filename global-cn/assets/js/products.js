@@ -59372,6 +59372,20 @@ window.PRODUCTS = [
     related: ["JP-01", "JP-09"], standalone: false,
     img: "assets/images/jp/jp11.jpg",
     gallery: ["assets/images/jp/jp11-2.jpg", "assets/images/jp/jp11-3.jpg", "assets/images/jp/jp11-4.jpg"],
+  },
+  {
+    id: "JP-12", name: "Fukuoka Castle Ruins (Maizuru Park) with Korokan Site",
+    city: "福冈", region: "日本 · 福冈", country: "日本", continent: "亚洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "1–2 小时", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "Fukuoka Castle (Fukuoka-jō) was the seat of the Kuroda clan in the Edo period, and its ruins now lie within Maizuru Park in central Fukuoka City. The original keep no longer survives, but large stone walls, the Tamon-yagura turret, the Shimonohashi-gomon gate and the restored Shiomi-yagura turret remain, together with the keep platform that offers views over the city and the Ohori Pond. The free Mukashi-Tanboukan history museum explains the castle layout through old maps, reconstructed models and scale dioramas. The adjacent Korokan Ruins Exhibition Hall is built on the excavated site of the ancient diplomatic guesthouse, displaying foundation remains, wooden tablets and trade goods from China and the Korean Peninsula. The park grounds are open 24 hours; the museums run 9:00–17:00 with last entry at 16:30, and some halls may close for renewal or maintenance, so check the official site before travel.",
+    included: ["Entry to the castle ruins and Maizuru Park", "Fukuoka Castle Mukashi-Tanboukan history museum", "Korokan Ruins Exhibition Hall (when open)"],
+    excluded: ["Guided tour and meals", "Hotel transfers", "Ohori Park Japanese Garden separate admission"],
+    note: "Sourced from the Fukuoka Castle and Korokan official website. The castle grounds and Maizuru Park are free; the history museum and Korokan exhibition hall are free subject to opening hours and possible renewal closures. Confirm current opening times, closures and conditions with the official website before travel. No third-party platform rating was approved; ratings are not displayed pending source review.",
+    guide: { location: "Castle ruins, 1-1 Jonai, Chūō-ku, Fukuoka City, within Maizuru Park.", audience: "History and castle travelers; allow around 1–2 hours for the ruins, museum and Korokan site, with optional time in Maizuru and Ohori Parks.", arrival: "About a 10-minute walk from Akasaka Station or Ohorikoen Station on the Fukuoka City Subway Airport Line; sites are reached on foot within the park." },
+    related: ["JP-09", "JP-11"], standalone: false,
+    img: "assets/images/jp/jp12.jpg",
+    gallery: ["assets/images/jp/jp12-2.jpg", "assets/images/jp/jp12-3.jpg", "assets/images/jp/jp12-4.jpg"],
   }
 ];
 
