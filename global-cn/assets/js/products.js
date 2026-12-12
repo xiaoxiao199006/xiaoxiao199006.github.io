@@ -59330,6 +59330,20 @@ window.PRODUCTS = [
     related: ["KE-01", "KE-02"], standalone: false,
     img: "assets/images/ke/ke03.jpg",
     gallery: ["assets/images/ke/ke03-2.jpg", "assets/images/ke/ke03-3.jpg", "assets/images/ke/ke03-4.jpg"],
+  },
+  {
+    id: "TR-06", name: "Hierapolis-Pamukkale Admission",
+    city: "棉花堡", region: "土耳其 · 棉花堡", country: "土耳其", continent: "亚洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "1.5–3 小时", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "The Hierapolis-Pamukkale site is a UNESCO World Heritage Site listed in 1988, set on the hillside north of Denizli in western Turkey. A single combined ticket covers the white travertine terraces and the ruins of Hierapolis, an ancient Greco-Roman spa city, together with the on-site archaeology museum. The travertines are layered shallow mineral pools formed over thousands of years by calcium-rich thermal springs; the water stays around 35°C, and visitors walk the terraces barefoot. Above the terraces, Hierapolis preserves a large Roman theatre that once seated around 15,000 spectators, an extensive necropolis, and carved stone porticoes. The Cleopatra’s Antique Pool, a thermal pool with submerged ancient columns, is a separate paid attraction within the grounds and reopened after restoration in 2026. Allow around 1.5 to 3 hours for the visit, and confirm current opening hours and ticket rates on the official Turkish Museums website before travel.",
+    included: ["Admission to the Pamukkale travertine terraces and the Hierapolis ancient city", "Access to the on-site archaeology museum"],
+    excluded: ["Cleopatra’s Antique Pool swimming entry (separate ticket)", "Guided tour and hotel transfers", "Refreshments and personal expenses"],
+    note: "Sourced from the Turkish Ministry of Culture and Tourism Turkish Museums official website. Combined entry covers the travertines, Hierapolis ruins and the museum; the Antique Pool is charged separately and is not covered by the main ticket. Confirm the latest rates, seasonal hours and terms with the official website before travel. No third-party platform rating was approved; ratings are not displayed pending source review.",
+    guide: { location: "Pamukkale Mahallesi, Pamukkale ilçesi, Denizli; about 18 km north of Denizli city.", audience: "Families, culture and history travelers; allow around 1.5–3 hours, with stone steps and uneven paths.", arrival: "Reached by road from Denizli; the site has south gate, north gate and town gate entrances, with visitor facilities on site." },
+    related: ["TR-01", "TR-03"], standalone: false,
+    img: "assets/images/tr/tr06.jpg",
+    gallery: ["assets/images/tr/tr06-2.jpg", "assets/images/tr/tr06-3.jpg", "assets/images/tr/tr06-4.jpg"],
   }
 ];
 
