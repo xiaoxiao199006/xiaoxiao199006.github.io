@@ -18479,7 +18479,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-40", subcat: "tour", name: "Chengdu Xiling Snow Mountain Full-Day Nature Tour",
-    images: [],
+    images: ["assets/images/ce/cd/cd-40-1.jpg", "assets/images/ce/cd/cd-40-2.jpg", "assets/images/ce/cd/cd-40-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19283,7 +19283,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-39", subcat: "ticket", name: "Guangzhou Baiyun Mountain half-day tour + optional Pearl River night cruise",
-    images: [],
+    images: ["assets/images/ce/gz/gz-39-1.jpg", "assets/images/ce/gz/gz-39-2.jpg", "assets/images/ce/gz/gz-39-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19295,7 +19295,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-40", subcat: "tour", name: "Foshan Ancestral Temple & Qinghui Garden Private Day Tour",
-    images: [],
+    images: ["assets/images/ce/gz/gz-40-1.jpg", "assets/images/ce/gz/gz-40-2.jpg", "assets/images/ce/gz/gz-40-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19787,7 +19787,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-33", subcat: "tour", name: "Hunan Changsha Zhangjiajie Tianmen Mountain Fenghuang｜Stay at the Summit Luxury Homestay · VIP Sunrise Cloud Sea Private Six-Day Tour",
-    images: [],
+    images: ["assets/images/ce/cs/cs-33-1.jpg", "assets/images/ce/cs/cs-33-2.jpg", "assets/images/ce/cs/cs-33-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20015,7 +20015,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-13", subcat: "ticket", name: "Shenzhen Happy Valley Admission Ticket",
-    images: [],
+    images: ["assets/images/ce/sz/sz-13-1.jpg", "assets/images/ce/sz/sz-13-2.jpg", "assets/images/ce/sz/sz-13-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 350, unit: "per person", range: "¥350 / person" },
@@ -20807,7 +20807,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-42", subcat: "ticket", name: "Huaqinggong Relic Site Ticket",
-    images: [],
+    images: ["assets/images/ce/xa/xa-42-1.jpg", "assets/images/ce/xa/xa-42-2.jpg", "assets/images/ce/xa/xa-42-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23940,7 +23940,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-81", subcat: "show", name: "Visit Michelin Chefs, Enjoy a Local Hot Pot Show_Eatwith",
-    images: [],
+    images: ["assets/images/ce/cd/cd-81-1.jpg", "assets/images/ce/cd/cd-81-2.jpg", "assets/images/ce/cd/cd-81-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24024,7 +24024,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-56", subcat: "dining", name: "Guangzhou: Visit Market, Authentic Eats, Tea Culture with Locals",
-    images: [],
+    images: ["assets/images/ce/gz/gz-56-1.jpg", "assets/images/ce/gz/gz-56-2.jpg", "assets/images/ce/gz/gz-56-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24048,7 +24048,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-47", subcat: "dining", name: "Xi'an Dongxin Street & Yongxingfang 3-Hour Food Tour",
-    images: [],
+    images: ["assets/images/ce/xa/xa-47-1.jpg", "assets/images/ce/xa/xa-47-2.jpg", "assets/images/ce/xa/xa-47-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24120,7 +24120,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-46", subcat: "dining", name: "2.5-Hour Small Group Central Hong Kong Street Food Tour",
-    images: [],
+    images: ["assets/images/ce/hk/hk-46-1.jpg", "assets/images/ce/hk/hk-46-2.jpg", "assets/images/ce/hk/hk-46-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26246,7 +26246,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-60", subcat: "show", name: "Chongqing 8D Magic City & Wulong 5-Day Discovery with Sichuan Opera",
-    images: [],
+    images: ["assets/images/ce/cq/cq-60-1.jpg", "assets/images/ce/cq/cq-60-2.jpg", "assets/images/ce/cq/cq-60-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -28270,7 +28270,7 @@ window.PRODUCTS = [
 ,
   {
     id: "MO-12", subcat: "show", name: "Macau 2049: Zhang Yimou Technology & Art Show (MGM Cotai)",
-    images: [],
+    images: ["assets/images/ce/mo/mo-12-1.jpg", "assets/images/ce/mo/mo-12-2.jpg", "assets/images/ce/mo/mo-12-3.jpg"],
     city: "Macau", region: "Macau", country: "China", cat: "show",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 340, unit: "per person", range: "¥340 / person" },
