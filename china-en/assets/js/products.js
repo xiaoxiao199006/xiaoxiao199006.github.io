@@ -18419,7 +18419,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-35", subcat: "tour", name: "Chengdu Panda & Leshan Giant Buddha Day Tour",
-    images: [],
+    images: ["assets/images/ce/cd/cd-35-1.jpg", "assets/images/ce/cd/cd-35-2.jpg", "assets/images/ce/cd/cd-35-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19151,7 +19151,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-28", subcat: "ticket", name: "[Near Canton Tower & Haixinsha] Guangzhou Pearl River Night Cruise (Dashatou Pier)",
-    images: [],
+    images: ["assets/images/ce/gz/gz-28-1.jpg", "assets/images/ce/gz/gz-28-2.jpg", "assets/images/ce/gz/gz-28-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19235,7 +19235,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-35", subcat: "tour", name: "Klook Private Guangdong Tour from China (Shenzhen/Guangzhou)",
-    images: [],
+    images: ["assets/images/ce/gz/gz-35-1.jpg", "assets/images/ce/gz/gz-35-2.jpg", "assets/images/ce/gz/gz-35-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19727,7 +19727,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-28", subcat: "tour", name: "Shaoshan Liu Shaoqi & Mao Zedong Former Residence Day Tour",
-    images: [],
+    images: ["assets/images/ce/cs/cs-28-1.jpg", "assets/images/ce/cs/cs-28-2.jpg", "assets/images/ce/cs/cs-28-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19751,7 +19751,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-30", subcat: "ticket", name: "Yuelu Academy Tickets",
-    images: [],
+    images: ["assets/images/ce/cs/cs-30-1.jpg", "assets/images/ce/cs/cs-30-2.jpg", "assets/images/ce/cs/cs-30-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19895,7 +19895,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-03", subcat: "ticket", name: "Shenzhen Window of the World Admission Ticket",
-    images: [],
+    images: ["assets/images/ce/sz/sz-03-1.jpg", "assets/images/ce/sz/sz-03-2.jpg", "assets/images/ce/sz/sz-03-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 180, unit: "per person", range: "¥180 / person" },
@@ -20699,7 +20699,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-33", subcat: "show", name: "Xi'an Emperor Qin Shi Huang's Mausoleum Site Museum & Empress of the Great Tang / Xi'an Eternal Love / Song of Everlasting Regret / Legend of Camel Bells Show 1-Day Tour",
-    images: [],
+    images: ["assets/images/ce/xa/xa-33-1.jpg", "assets/images/ce/xa/xa-33-2.jpg", "assets/images/ce/xa/xa-33-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "1 day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23183,7 +23183,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-26", subcat: "dining", name: "Chongqing Qingyu Banquet · Royal Feast Experience",
-    images: [],
+    images: ["assets/images/ce/cq/cq-26-1.jpg", "assets/images/ce/cq/cq-26-2.jpg", "assets/images/ce/cq/cq-26-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23339,7 +23339,7 @@ window.PRODUCTS = [
   },
   {
     id: "MO-06", subcat: "show", name: "House of Dancing Water Aquatic Show Ticket (City of Dreams, Cotai)",
-    images: [],
+    images: ["assets/images/ce/mo/mo-06-1.jpg", "assets/images/ce/mo/mo-06-2.jpg", "assets/images/ce/mo/mo-06-3.jpg"],
     city: "Macau", region: "Macau", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 650, unit: "per person", range: "¥650 / person" },
@@ -23483,7 +23483,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-14", subcat: "dining", name: "Guilin Longji Terraces Full-Day Tour with Local Food",
-    images: [],
+    images: ["assets/images/ce/gl/gl-14-1.jpg", "assets/images/ce/gl/gl-14-2.jpg", "assets/images/ce/gl/gl-14-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23831,7 +23831,7 @@ window.PRODUCTS = [
   },
   {
     id: "YS-02", subcat: "show", name: "\"Impression of Liu Sanjie\" Landscape Live Performance",
-    images: [],
+    images: ["assets/images/ce/ys/ys-02-1.jpg", "assets/images/ce/ys/ys-02-2.jpg", "assets/images/ce/ys/ys-02-3.jpg"],
     city: "Yangshuo", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23892,7 +23892,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-77", subcat: "dining", name: "Chengdu Old Town Half-Day Street Food Experience",
-    images: [],
+    images: ["assets/images/ce/cd/cd-77-1.jpg", "assets/images/ce/cd/cd-77-2.jpg", "assets/images/ce/cd/cd-77-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
