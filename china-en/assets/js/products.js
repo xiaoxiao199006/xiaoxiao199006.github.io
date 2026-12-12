@@ -18491,7 +18491,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-41", subcat: "tour", name: "Chengdu Wawushan Full-Day Natural Exploration Tour",
-    images: [],
+    images: ["assets/images/ce/cd/cd-41-1.jpg", "assets/images/ce/cd/cd-41-2.jpg", "assets/images/ce/cd/cd-41-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19331,7 +19331,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-43", subcat: "tour", name: "Guangzhou Yongqing Fang travel photography + Big Buddha Temple half-day private tour",
-    images: [],
+    images: ["assets/images/ce/gz/gz-43-1.jpg", "assets/images/ce/gz/gz-43-2.jpg", "assets/images/ce/gz/gz-43-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19355,7 +19355,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-45", subcat: "ticket", name: "Guangzhou Pearl River & Canton Tower Night Cruise",
-    images: [],
+    images: ["assets/images/ce/gz/gz-45-1.jpg", "assets/images/ce/gz/gz-45-2.jpg", "assets/images/ce/gz/gz-45-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19799,7 +19799,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-34", subcat: "tour", name: "Hunan Zhangjiajie Relaxing 5-Day Tour (Optional VIP Access & Small Group of 6 & Forest Park & Glass Bridge)",
-    images: [],
+    images: ["assets/images/ce/cs/cs-34-1.jpg", "assets/images/ce/cs/cs-34-2.jpg", "assets/images/ce/cs/cs-34-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19943,7 +19943,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-07", subcat: "tour", name: "Renaissance / Pentahotel Shenzhen Sky Panorama Revolving Restaurant Buffet Voucher",
-    images: [],
+    images: ["assets/images/ce/sz/sz-07-1.jpg", "assets/images/ce/sz/sz-07-2.jpg", "assets/images/ce/sz/sz-07-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20027,7 +20027,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-14", subcat: "ticket", name: "Shenzhen Safari Park Admission Ticket",
-    images: [],
+    images: ["assets/images/ce/sz/sz-14-1.jpg", "assets/images/ce/sz/sz-14-2.jpg", "assets/images/ce/sz/sz-14-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 130, unit: "per person", range: "¥130 / person" },
@@ -20831,7 +20831,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-44", subcat: "ticket", name: "Daci'en Temple (Big Wild Goose Pagoda) Ticket",
-    images: [],
+    images: ["assets/images/ce/xa/xa-44-1.jpg", "assets/images/ce/xa/xa-44-2.jpg", "assets/images/ce/xa/xa-44-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20867,7 +20867,7 @@ window.PRODUCTS = [
   },
   {
     id: "LS-04", subcat: "ticket", name: "Sera Monastery Admission Ticket (Lhasa)",
-    images: [],
+    images: ["assets/images/ce/ls/ls-04-1.jpg", "assets/images/ce/ls/ls-04-2.jpg", "assets/images/ce/ls/ls-04-3.jpg"],
     city: "Lhasa", region: "Tibet · Lhasa", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 230, unit: "per person", range: "¥230 / person" },
@@ -24036,7 +24036,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-57", subcat: "dining", name: "Guangzhou Street Food Flavor Omakase Experience · Liwan",
-    images: [],
+    images: ["assets/images/ce/gz/gz-57-1.jpg", "assets/images/ce/gz/gz-57-2.jpg", "assets/images/ce/gz/gz-57-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24060,7 +24060,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-48", subcat: "dining", name: "Xi'an Xiaonanmen Morning Market Local Food Tour",
-    images: [],
+    images: ["assets/images/ce/xa/xa-48-1.jpg", "assets/images/ce/xa/xa-48-2.jpg", "assets/images/ce/xa/xa-48-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24132,7 +24132,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-47", subcat: "dining", name: "Hong Kong: Fusion Hands-On Food & East-Meets-West Culture Experience",
-    images: [],
+    images: ["assets/images/ce/hk/hk-47-1.jpg", "assets/images/ce/hk/hk-47-2.jpg", "assets/images/ce/hk/hk-47-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24180,7 +24180,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-43", subcat: "dining", name: "Light Hiking and Tea Picking in the Tea Country, Exploring Tea Town",
-    images: [],
+    images: ["assets/images/ce/hz/hz-43-1.jpg", "assets/images/ce/hz/hz-43-2.jpg", "assets/images/ce/hz/hz-43-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
