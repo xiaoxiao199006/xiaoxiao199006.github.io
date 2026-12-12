@@ -28267,5 +28267,54 @@ window.PRODUCTS = [
     note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
     related: [], standalone: false
   }
+,
+  {
+    id: "MO-12", subcat: "show", name: "Macau 2049: Zhang Yimou Technology & Art Show (MGM Cotai)",
+    images: [],
+    city: "Macau", region: "Macau", country: "China", cat: "show",
+    tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: 340, unit: "per person", range: "¥340 / person" },
+    desc: "The Macau 2049 show at MGM Cotai, a technology-and-art stage production directed by Zhang Yimou. VIP and Zone A tickets include a complimentary behind-the-scenes tour; show times and seat zones are confirmed on inquiry.",
+    included: ["One show ticket for the chosen zone","Behind-the-scenes tour for VIP / Zone A tickets where available"],
+    excluded: ["Hotel pickup and drop-off","Meals and drinks","Personal expenses"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  },
+  {
+    id: "MO-13", subcat: "dining", name: "Dinner in the Sky Macao: Aerial Chair Lunch, Afternoon Tea or Dinner",
+    images: [],
+    city: "Macau", region: "Macau", country: "China", cat: "dining",
+    tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: 860, unit: "per person", range: "¥860 / person" },
+    desc: "Aerial dining at Dinner in the Sky Macao: guests are seated on a suspended chair and choose lunch, afternoon tea or dinner; some packages include Legend Heroes Park game credits. Booked sessions are confirmed on inquiry.",
+    included: ["Aerial chair dining session","Chosen meal course (lunch / afternoon tea / dinner)","Park game credits where included in the package"],
+    excluded: ["Hotel pickup and drop-off","Extra drinks and add-ons","Personal expenses"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  },
+  {
+    id: "MO-14", subcat: "ticket", name: "Legend Heroes Park Admission Ticket, Studio City Macau",
+    images: [],
+    city: "Macau", region: "Macau", country: "China", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: 320, unit: "per person", range: "¥320 / person" },
+    desc: "Admission to Legend Heroes Park, an indoor VR and technology theme park at Studio City Macau, with virtual-reality and interactive games; ticket packages and session details are confirmed on inquiry.",
+    included: ["Park admission ticket","Access to listed VR and interactive attractions"],
+    excluded: ["Hotel pickup and drop-off","Extra game credits or merchandise","Food and drinks"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  },
+  {
+    id: "MO-15", subcat: "tour", name: "Macau Qipao & Maqua Rental and Photoshoot Experience",
+    images: [],
+    city: "Macau", region: "Macau", country: "China", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: 520, unit: "per person", range: "¥520 / person" },
+    desc: "A Qipao or Maqua rental and photoshoot experience in Macau, available in English, Mandarin and Cantonese, run in small groups; costume selection, shoot locations and session time are confirmed on inquiry.",
+    included: ["Qipao or Maqua rental","Photoshoot session with group guide"],
+    excluded: ["Hotel pickup and drop-off","Private one-on-one photographer","Personal expenses"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  }
 
 ];
