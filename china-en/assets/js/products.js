@@ -18515,7 +18515,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-43", subcat: "tour", name: "Wuhou Temple Half-Day Cultural and Historical Tour",
-    images: [],
+    images: ["assets/images/ce/cd/cd-43-1.jpg", "assets/images/ce/cd/cd-43-2.jpg", "assets/images/ce/cd/cd-43-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19367,7 +19367,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-46", subcat: "tour", name: "Half-Day Tour of Guangzhou Chen Clan Academy and Yongqing Fang",
-    images: [],
+    images: ["assets/images/ce/gz/gz-46-1.jpg", "assets/images/ce/gz/gz-46-2.jpg", "assets/images/ce/gz/gz-46-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19415,7 +19415,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-50", subcat: "ticket", name: "Guangzhou Chimelong Full-Day Private Transfer Service",
-    images: [],
+    images: ["assets/images/ce/gz/gz-50-1.jpg", "assets/images/ce/gz/gz-50-2.jpg", "assets/images/ce/gz/gz-50-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19823,7 +19823,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-36", subcat: "tour", name: "Xiang Embroidery Museum Half-Day Private DIY Experience",
-    images: [],
+    images: ["assets/images/ce/cs/cs-36-1.jpg", "assets/images/ce/cs/cs-36-2.jpg", "assets/images/ce/cs/cs-36-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20003,7 +20003,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-12", subcat: "tour", name: "Gankeng Ancient Town Hanfu Costume Change & Follow-up Photography Experience",
-    images: [],
+    images: ["assets/images/ce/sz/sz-12-1.jpg", "assets/images/ce/sz/sz-12-2.jpg", "assets/images/ce/sz/sz-12-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20051,7 +20051,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-16", subcat: "ticket", name: "Shenzhen Museum of Natural History Admission Ticket",
-    images: [],
+    images: ["assets/images/ce/sz/sz-16-1.jpg", "assets/images/ce/sz/sz-16-2.jpg", "assets/images/ce/sz/sz-16-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 100, unit: "per person", range: "¥100 / person" },
@@ -20963,7 +20963,7 @@ window.PRODUCTS = [
   },
   {
     id: "LS-12", subcat: "ticket", name: "Potala Palace Admission Ticket",
-    images: [],
+    images: ["assets/images/ce/ls/ls-12-1.jpg", "assets/images/ce/ls/ls-12-2.jpg", "assets/images/ce/ls/ls-12-3.jpg"],
     city: "Lhasa", region: "Tibet · Lhasa", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 160, unit: "per person", range: "¥160 / person" },
@@ -21083,7 +21083,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-05", subcat: "ticket", name: "The Peak Tram + Sky Terrace 428 Ticket (Victoria Peak, Hong Kong)",
-    images: [],
+    images: ["assets/images/ce/hk/hk-05-1.jpg", "assets/images/ce/hk/hk-05-2.jpg", "assets/images/ce/hk/hk-05-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 110, unit: "per person", range: "¥110 / person" },
@@ -24096,7 +24096,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-51", subcat: "dining", name: "Xi'an Evening Food Tour with Local Cuisine",
-    images: [],
+    images: ["assets/images/ce/xa/xa-51-1.jpg", "assets/images/ce/xa/xa-51-2.jpg", "assets/images/ce/xa/xa-51-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24156,7 +24156,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-49", subcat: "dining", name: "DIY Tea Blending Workshop",
-    images: [],
+    images: ["assets/images/ce/hk/hk-49-1.jpg", "assets/images/ce/hk/hk-49-2.jpg", "assets/images/ce/hk/hk-49-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24204,7 +24204,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-45", subcat: "dining", name: "Hangzhou Yanyi Teahouse | Xixi Store",
-    images: [],
+    images: ["assets/images/ce/hz/hz-45-1.jpg", "assets/images/ce/hz/hz-45-2.jpg", "assets/images/ce/hz/hz-45-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24240,7 +24240,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-37", subcat: "dining", name: "Explore Authentic Suzhou Flavors with Sissi - Eatwith",
-    images: [],
+    images: ["assets/images/ce/su/su-37-1.jpg", "assets/images/ce/su/su-37-2.jpg", "assets/images/ce/su/su-37-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
