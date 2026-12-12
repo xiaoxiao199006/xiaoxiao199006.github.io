@@ -18371,7 +18371,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-31", subcat: "tour", name: "Chengdu Giant Panda Breeding Research Base Half-Day Guided Tour",
-    images: [],
+    images: ["assets/images/ce/cd/cd-31-1.jpg", "assets/images/ce/cd/cd-31-2.jpg", "assets/images/ce/cd/cd-31-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -18695,7 +18695,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-58", subcat: "ticket", name: "Jiuzhaigou / Huanglong 1-Day Chartered Car (Including High-Speed Railway Station Transfer)",
-    images: [],
+    images: ["assets/images/ce/cd/cd-58-1.jpg", "assets/images/ce/cd/cd-58-2.jpg", "assets/images/ce/cd/cd-58-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "1 day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19055,7 +19055,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-20", subcat: "ticket", name: "Grandview Aquarium (Zhengjia Polar Ocean World) Ticket",
-    images: [],
+    images: ["assets/images/ce/gz/gz-20-1.jpg", "assets/images/ce/gz/gz-20-2.jpg", "assets/images/ce/gz/gz-20-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 200, unit: "per person", range: "¥200 / person" },
@@ -19163,7 +19163,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-29", subcat: "tour", name: "Guangzhou Sightseeing Bus",
-    images: [],
+    images: ["assets/images/ce/gz/gz-29-1.jpg", "assets/images/ce/gz/gz-29-2.jpg", "assets/images/ce/gz/gz-29-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19619,7 +19619,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-19", subcat: "ticket", name: "Hunan Provincial Museum Ticket",
-    images: [],
+    images: ["assets/images/ce/cs/cs-19-1.jpg", "assets/images/ce/cs/cs-19-2.jpg", "assets/images/ce/cs/cs-19-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 240, unit: "per person", range: "¥240 / person" },
@@ -19667,7 +19667,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-23", subcat: "tour", name: "Klook Private Customized Tour in Zhangjiajie, Hunan, China",
-    images: [],
+    images: ["assets/images/ce/cs/cs-23-1.jpg", "assets/images/ce/cs/cs-23-2.jpg", "assets/images/ce/cs/cs-23-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20495,7 +20495,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-16", subcat: "show", name: "Legend of Camel Bells Live-action Show (Xi'an, Rotating Audience Seating)",
-    images: [],
+    images: ["assets/images/ce/xa/xa-16-1.jpg", "assets/images/ce/xa/xa-16-2.jpg", "assets/images/ce/xa/xa-16-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21527,7 +21527,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-42", subcat: "dining", name: "The Peninsula x Star Ferry World Star | Afternoon Tea, Cocktail",
-    images: [],
+    images: ["assets/images/ce/hk/hk-42-1.jpg", "assets/images/ce/hk/hk-42-2.jpg", "assets/images/ce/hk/hk-42-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21839,7 +21839,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-26", subcat: "dining", name: "Hangzhou Xuyan - Immersive Ancient Chinese Imperial Banquet",
-    images: [],
+    images: ["assets/images/ce/hz/hz-26-1.jpg", "assets/images/ce/hz/hz-26-2.jpg", "assets/images/ce/hz/hz-26-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22043,7 +22043,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-03", subcat: "show", name: "Tianmen Fox Fairy Real-Scene Musical Drama Ticket (Zhangjiajie)",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-03-1.jpg", "assets/images/ce/zjj/zjj-03-2.jpg", "assets/images/ce/zjj/zjj-03-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22475,7 +22475,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-03", subcat: "show", name: "Suzhou Silk Feast · Silk Road Song and Dance Dinner Show",
-    images: [],
+    images: ["assets/images/ce/su/su-03-1.jpg", "assets/images/ce/su/su-03-2.jpg", "assets/images/ce/su/su-03-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 170, unit: "per person", range: "¥170 / person" },
@@ -22607,7 +22607,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-14", subcat: "dining", name: "Suzhou Wu Palace Imperial Banquet Experience | Exquisite Dance & Royal Cuisine & Ancient Costumes & Interactive Games",
-    images: [],
+    images: ["assets/images/ce/su/su-14-1.jpg", "assets/images/ce/su/su-14-2.jpg", "assets/images/ce/su/su-14-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
