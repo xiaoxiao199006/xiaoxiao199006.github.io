@@ -58640,6 +58640,18 @@ window.PRODUCTS = [
     note: "Klook 122596；页面双评分 4.7/4.8，未展示评论条数（待核）；时长约 3 小时；英语；拼团；集合点出发，奥克兰 CBD 住宿往返接送；48 小时前免费取消、即时确认；含英语向导、小吃、往返接送；不含餐饮饮料、个人消费、小费；行程 Mission Bay、MJ Savage Memorial Park（Bastion Point）、Achilles Point、One Tree Hill（182m）、Mount Eden Summit，远眺 Rangitoto Island、豪拉基湾与海港大桥；供应商、团规模、年龄与无障碍要求待核。平台 US$92.35（折扣档），仅留台账，产品库走历史参考价。",
     guide: { location: "集合点出发，奥克兰 CBD 住宿往返接送，具体上车点以供应商通知为准。", audience: "城市风光、火山地标与海湾观景体验者；半日步行节奏。", arrival: "时段待核，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "TH-01", name: "曼谷大皇宫 · 玉佛寺 · 卧佛寺 · 郑王庙半日步行导览",
+    city: "曼谷", region: "泰国 · 曼谷", country: "泰国", continent: "亚洲", cat: "attraction",
+    tags: { stars: 5, age: "all", dur: "4小时", slot: "morning" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "泰国曼谷半日步行导览，走访大皇宫与玉佛寺、卧佛寺、郑王庙，由英语向导讲解王室与寺院文化，集合于昭披耶河 Tha Chang 码头，约 4 小时。",
+    included: ["行程对接协助", "英语向导", "瓶装水", "寺庙步行导览"],
+    excluded: ["寺庙门票（THB 1000/人，可选含票档或当天现金付）", "正餐", "个人消费", "小费"],
+    note: "Viator d343-112650P2；4.8 分 / 1,503 条评论（Viator+Tripadvisor 合并）；半日步行团，行程大皇宫与玉佛寺约 1.5 小时、卧佛寺约 1 小时、郑王庙约 1 小时；英语向导；最多 24 人；含英语向导、每人一瓶饮用水；门票可选含票档（THB 1,000/人），不含档当天以现金付门票 THB 1,000/人；集合点为大皇宫对岸昭披耶河 Tha Chang 渡轮柜台前，确认邮件含定位照片；不可轮椅通行、步行多不适合行动不便者；婴儿抱腿上；出发前 24 小时全额退款，不足 24h 或 no-show 不退，天气原因不退；着装须遮盖肩部与脚踝，禁短裤/紧身裤/拖鞋/露肩；供应商 WanderSiam。平台 US$13.32 起，仅留台账，产品库走历史参考价。",
+    guide: { location: "集合于大皇宫对岸昭披耶河 Tha Chang 渡轮柜台前，确认邮件含定位照片。", audience: "泰国王室寺院文化与城市观光体验者；步行较多，需遵守寺庙着装要求。", arrival: "时段待核，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
