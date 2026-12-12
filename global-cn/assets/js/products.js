@@ -59168,6 +59168,18 @@ window.PRODUCTS = [
     note: "Klook 196155；本产品评分与评论数页面未公示（样本偏少，出行前再核口碑，星级兜底 4）；运营商 Happy Holidays (Hong Kong) Limited 的总评价 80、好评率 81% 为运营商总评，不作为本产品评分。约 8 小时；2–11 人精致小团；中文导览；酒店接送；09:00 集合、17:00 回程；24 小时免费取消；订单立即确认；不提供行李寄放；婴儿与儿童须计入乘客人次；不建议孕妇参加；法定饮酒年龄 18 周岁。行程：奔富玛格尔庄园 → Kingford Hotel 午餐（自费）→ 回音壁（夏季气温超 34°C 关闭）→ Chateau Yaldara 雅达若城堡 → 沙普酒庄 Seppeltsfield 棕榈大道与画廊。门票、品酒、含与不含以详询为准，不臆造未公示项目。按留档口径不整理、不对外展示电话邮箱。平台档位价格未坐实，产品库走历史参考价。",
     guide: { location: "阿德莱德酒店往返接送；集合点 85 Franklin St, Adelaide，09:00 集合，具体以下单页确认为准。", audience: "葡萄酒文化爱好者与成年游客，想一日内游览巴罗莎谷代表性酒庄、回音壁与城堡酒庄。", arrival: "全日约 8 小时；品酒自费；孕妇不建议参加；接送、门票等以详询为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "PH-01", name: "长滩岛私人跳岛 premium·Puka 海滩/Crystal Cove/Magic Island 浮潜与海滨午餐",
+    city: "长滩岛", region: "菲律宾 · 长滩岛", country: "菲律宾", continent: "亚洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "半日", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "从长滩岛 Station 1–3 酒店出发，乘私人螃蟹船（Banka）前往周边离岛与海滩，在 Puka Beach、Ilig-Iligan Beach 与 Crystal Cove、Magic Island 一带浮潜，观察热带鱼与珊瑚，行程安排 Tambisaan Beach 海滨 premium 午餐。全程为私人团（仅本组参加），英文导览，约 4 小时；可提前告知素食、纯素、无麸质等饮食需求，适合家庭、情侣与小团体。",
+    included: ["行程对接协助", "私人螃蟹船", "Premium 海滨午餐", "浮潜面罩", "船上饮用水", "导游协助", "Station 1–3 酒店往返接送"],
+    excluded: ["Magic Island 门票（PHP 250/人，现场自费）", "Crystal Cove 门票（PHP 300/人，现场自费）", "Station 1–3 外接送（P500 起现金）", "邮轮港口接送（P1000/P2000 现金）", "个人消费", "照片与视频", "其他自费项目"],
+    note: "Viator d4821-382029P49；4.7/5，16 条评价（14 五星/1 四星/1 一星，94% 推荐，评论样本偏少，出行前再核口碑）；约 4 小时；私人团；语言：英文；Station 1–3 酒店免费接送；不可轮椅通行；婴儿须抱膝；无心脏病等严重疾病；可安排素食/纯素/无麸质；24 小时免费取消。行程：长滩岛酒店接送 → 私人螃蟹船 → Puka/Ilig-Iligan 海滩 → Crystal Cove → Magic Island 浮潜 → Tambisaan Beach 午餐 → 返回。Magic Island/Crystal Cove 门票现场自费；Station 1-3 外及邮轮港口接送另收费。运营商 El Nido Adventure Tours（评价回复署名 Lagum Adventure）；按留档口径不整理、不对外展示电话邮箱。平台档位价格未坐实，产品库走历史参考价。",
+    guide: { location: "长滩岛 Station 1–3 酒店往返接送，超出范围另收费；具体集合与接送以下单页确认为准。", audience: "家庭、情侣与小团体，想私人定制跳岛浮潜与海滨午餐。", arrival: "半日约 4 小时，海上活动注意防晒；门票与接送等以详询为准。" },
+    related: [], standalone: false
   }
 ];
 
