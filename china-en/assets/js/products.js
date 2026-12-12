@@ -27969,5 +27969,54 @@ window.PRODUCTS = [
     note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
     related: [], standalone: false
   }
+,
+  {
+    id: "HZ-59", subcat: "tour", name: "King Qian's Shrine & West Lake Museum Half-Day Guided Tour, Hangzhou",
+    images: [],
+    city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
+    tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
+    price: { fixed: null, unit: "per person", range: "" },
+    desc: "A guided experience based in Hangzhou. The route, inclusions and departure times are arranged for confirmed departures; final itinerary, meals and dates are confirmed on inquiry.",
+    included: ["Route planning","Guide escort on confirmed departures"],
+    excluded: ["Meals not listed in the itinerary","Personal expenses","Optional upgrades"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  },
+  {
+    id: "HZ-60", subcat: "tour", name: "Hu Xueyan's Former Residence Half-Day Guided Tour, Hangzhou",
+    images: [],
+    city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
+    tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
+    price: { fixed: null, unit: "per person", range: "" },
+    desc: "A guided experience based in Hangzhou. The route, inclusions and departure times are arranged for confirmed departures; final itinerary, meals and dates are confirmed on inquiry.",
+    included: ["Route planning","Guide escort on confirmed departures"],
+    excluded: ["Meals not listed in the itinerary","Personal expenses","Optional upgrades"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  },
+  {
+    id: "HZ-61", subcat: "tour", name: "Zhejiang Provincial Museum (Zhijiang Branch) Guided Tour, Hangzhou",
+    images: [],
+    city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
+    tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: null, unit: "per person", range: "" },
+    desc: "A guided experience based in Hangzhou. The route, inclusions and departure times are arranged for confirmed departures; final itinerary, meals and dates are confirmed on inquiry.",
+    included: ["Route planning","Guide escort on confirmed departures"],
+    excluded: ["Meals not listed in the itinerary","Personal expenses","Optional upgrades"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  },
+  {
+    id: "HZ-62", subcat: "tour", name: "Qiandao Lake Central Lake & Tianyu Mountain Family Day Tour, Hangzhou",
+    images: [],
+    city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
+    tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: null, unit: "per person", range: "" },
+    desc: "A guided experience based in Hangzhou. The route, inclusions and departure times are arranged for confirmed departures; final itinerary, meals and dates are confirmed on inquiry.",
+    included: ["Route planning","Guide escort on confirmed departures"],
+    excluded: ["Meals not listed in the itinerary","Personal expenses","Optional upgrades"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  }
 
 ];
