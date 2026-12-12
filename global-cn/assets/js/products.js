@@ -59610,6 +59610,20 @@ window.PRODUCTS = [
     related: ["KH-01"], standalone: false,
     img: "assets/images/kh/kh02.jpg",
     gallery: ["assets/images/kh/kh02-2.jpg", "assets/images/kh/kh02-3.jpg"],
+  },
+  {
+    id: "BW-02", name: "Chobe National Park Safari Reserve",
+    city: "卡萨内", region: "博茨瓦纳 · 卡萨内", country: "博茨瓦纳", continent: "非洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "详询", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "Chobe National Park lies in northwest Botswana, across the northern Kalahari wilderness. It is best known for one of the densest elephant populations on the continent, together with large buffalo herds, lion prides and more than 450 recorded bird species; hippo and Nile crocodile gather along the riverfront, while cheetah, leopard, African wild dog, zebra, giraffe, impala, baboon and kudu range through the park. The most accessible area is the Chobe Riverfront near the gateway town of Kasane, joined by the remote Savuti interior and the Linyanti area to the northwest. During the dry season from May to October, elephant and buffalo concentrate along the Chobe and Linyanti waters; the wet season from November to March disperses game across the interior but brings strong birding. Kasane sits about 80 km from Victoria Falls, near Kasane Chobe Airport. The destination information site does not publish the park entry fee; admission terms are set by the park authority, so confirm the latest details before travel.",
+    included: ["Visit to the Chobe Riverfront and associated park reserves", "Wildlife observation of elephant, lion, buffalo, giraffe, birdlife and riverside species"],
+    excluded: ["Park entry fee (set by the Botswana park authority, confirmed on site)", "Game drives, river cruises, walking safaris and guided activities (booked separately)", "Transfers to and from Kasane or accommodation", "Meals, drinks, souvenirs and separate guides"],
+    note: "Sourced from the Chobe destination information site (home, information and best-time pages). The site is a travel-information and lodge portal rather than the park authority's ticket office; it does not publish the entry fee. Wildlife, zones and seasons are described on the site and may change; confirm the latest admission terms and any seasonal access with the park authority before travel. No third-party platform rating was approved; ratings are not displayed pending source review.",
+    guide: { location: "Chobe National Park near Kasane in northwest Botswana; the Chobe Riverfront is the most accessible and visited area, a short drive from Kasane.", audience: "Safari and wildlife travellers interested in elephant, big cats, riverine scenery and birdlife; suitable for couples, families and seasoned Africa visitors.", arrival: "Dry season May–October concentrates game at the riverfront; wet season November–March disperses animals and improves birding; entry fee and concessions are arranged through the park authority." },
+    related: ["BW-01"], standalone: false,
+    img: "assets/images/bw/bw02.jpg",
+    gallery: ["assets/images/bw/bw02-2.jpg", "assets/images/bw/bw02-3.jpg"],
   }
 ];
 
