@@ -28094,5 +28094,66 @@ window.PRODUCTS = [
     note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
     related: [], standalone: false
   }
+,
+  {
+    id: "SZ-84", subcat: "univ", name: "Harbin Institute of Technology (Shenzhen) Campus Visit & Robot Dog Interactive Tour",
+    images: [],
+    city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "univ",
+    tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: null, unit: "per person", range: "" },
+    desc: "A guided campus visit to Harbin Institute of Technology (Shenzhen) in Nanshan, including a robot dog interactive session. Entry and arrangement depend on confirmed departures; final schedule is confirmed on inquiry.",
+    included: ["Campus guided visit","Robot dog interactive session","Guide escort on confirmed departures"],
+    excluded: ["Meals not listed in the itinerary","Personal expenses","Optional upgrades"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  },
+  {
+    id: "HK-59", subcat: "transfer", name: "Hong Kong Private Alphard Chartered Day Tour, 2-6 Seater Door-to-Door Pickup",
+    images: [],
+    city: "Hong Kong", region: "Hong Kong", country: "China", cat: "transfer",
+    tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: null, unit: "per person", range: "" },
+    desc: "A private Alphard charter for up to 6 guests with door-to-door pickup across Hong Kong; driver-guide and route arranged for confirmed departures. Final itinerary, stops and dates are confirmed on inquiry.",
+    included: ["Private Alphard vehicle charter","Door-to-door pickup","Driver-guide escort on confirmed departures"],
+    excluded: ["Meals and admission tickets not listed in the itinerary","Personal expenses","Optional upgrades"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  },
+  {
+    id: "HZ-63", subcat: "tour", name: "West Lake Private Sculling Boat VIP Charter Route with Onboard Guide",
+    images: [],
+    city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
+    tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: null, unit: "per person", range: "" },
+    desc: "A private West Lake sculling-boat VIP charter along a curated route with an onboard guide; tea tasting and a guzheng performance are optional. Arrangement depends on confirmed departures; final schedule is confirmed on inquiry.",
+    included: ["Private sculling boat charter","Onboard guide","Curated West Lake route"],
+    excluded: ["Meals not listed in the itinerary","Personal expenses","Optional upgrades"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  },
+  {
+    id: "CQ-98", subcat: "tour", name: "Fengjie Baidicheng & Three Gorges Summit Day Tour from Chongqing",
+    images: [],
+    city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
+    tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: null, unit: "per person", range: "" },
+    desc: "A guided experience based in Chongqing. The route, inclusions and departure times are arranged for confirmed departures; final itinerary, meals and dates are confirmed on inquiry.",
+    included: ["Route planning","Guide escort on confirmed departures"],
+    excluded: ["Meals not listed in the itinerary","Personal expenses","Optional upgrades"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  },
+  {
+    id: "CQ-99", subcat: "tour", name: "Baiheliang Underwater Museum, Wulingshan Rift Valley & 816 Project Day Tour",
+    images: [],
+    city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
+    tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
+    price: { fixed: null, unit: "per person", range: "" },
+    desc: "A guided experience based in Chongqing. The route, inclusions and departure times are arranged for confirmed departures; final itinerary, meals and dates are confirmed on inquiry.",
+    included: ["Route planning","Guide escort on confirmed departures"],
+    excluded: ["Meals not listed in the itinerary","Personal expenses","Optional upgrades"],
+    note: "Itinerary details and supplier contact are confirmed on inquiry. Price is a per-person reference; final quote depends on dates and group size.",
+    related: [], standalone: false
+  }
 
 ];
