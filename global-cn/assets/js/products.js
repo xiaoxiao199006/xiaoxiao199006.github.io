@@ -59316,6 +59316,20 @@ window.PRODUCTS = [
     guide: { location: "Bawshar, Muscat, Oman.", audience: "Couples, culture travelers and families; allow around 1–1.5 hours.", arrival: "Reachable by car or taxi from central Muscat; arrive in the morning for the non-Muslim visitor window." },
     related: ["QA-01", "AE-01"], standalone: false,
     img: "assets/images/om/om01.jpg",
+  },
+  {
+    id: "KE-03", name: "Nairobi National Museum Admission",
+    city: "内罗毕", region: "肯尼亚 · 内罗毕", country: "肯尼亚", continent: "非洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "1.5–2 小时", slot: "morning" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "The Nairobi National Museum is Kenya’s premier cultural and natural heritage hub, located on Museum Hill about 20 minutes from the city centre. Its exhibitions are organised around four pillars: culture, history, arts and nature. The Hall of Kenya displays local crafts and household objects, while the Great Hall of Mammals presents mounted elephant, zebra, giraffe and antelope specimens. The Human Origin gallery showcases early human fossils, including the Turkana Boy exhibit, and the Creativity Gallery highlights Kenyan art and craft. The museum is open Monday to Sunday from 8:30 am to 5:30 pm, year-round including public holidays; organised groups of at least 10 can book a guided night tour between 6:00 pm and 10:00 pm in advance. Allow around 1.5–2 hours for the visit.",
+    included: ["Admission to the Nairobi National Museum permanent exhibitions"],
+    excluded: ["Snake Park and combined-ticket sections", "Special guided tour and night tour (booked separately)", "Hotel transfers"],
+    note: "Sourced from the National Museums of Kenya official website. Admission tiers changed on 7 May 2026 for Kenyan/East African citizens, Rest of Africa residents and foreign visitors outside Africa; confirm the latest rates and terms with the official website before travel. Night tours are for organised groups of at least 10, booked in advance. No third-party platform rating was approved; ratings are not displayed pending source review.",
+    guide: { location: "Museum Hill Road, Nairobi, about 20 minutes from the CBD.", audience: "Families, culture travelers and students; allow around 1.5–2 hours.", arrival: "Accessible by public or private transport from Nairobi city center; tickets are sold at the main entrance ticketing desk." },
+    related: ["KE-01", "KE-02"], standalone: false,
+    img: "assets/images/ke/ke03.jpg",
+    gallery: ["assets/images/ke/ke03-2.jpg", "assets/images/ke/ke03-3.jpg", "assets/images/ke/ke03-4.jpg"],
   }
 ];
 
