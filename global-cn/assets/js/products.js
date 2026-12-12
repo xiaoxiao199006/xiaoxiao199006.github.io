@@ -58688,6 +58688,18 @@ window.PRODUCTS = [
     note: "Klook 2215；4.6/5 分，354 条评论，10K+ 已订；Certified Sustainable Partner；地点 Te Puia - Rotorua, NZ；档位含 Te Rā 90 分钟导览（地热谷、奇异鸟保育中心、毛利艺术工艺学院）、+Haka 加 30 分钟文化表演、Tuku Iho Trail 2h15m 含温泉甜玉米品鉴与表演、Te Pō 晚间 hāngī 自助晚餐+表演、组合档、Mārama 夜间灯光步道；免费取消政策、集合/到达方式、语言、团规模、年龄与无障碍要求、供应商名待核；平台档位价格仅留台账，产品库走历史参考价。",
     guide: { location: "Te Puia 园区（罗托鲁瓦），到达方式与集合点以供应商通知为准。", audience: "地热自然奇观、毛利文化与奇异鸟保育主题体验者；档位含晚间与徒步项目，需评估体力。", arrival: "时段随档位，开放时间以供应商通知为准。" },
     related: [], standalone: false
+  },
+  {
+    id: "MY-01", name: "吉隆坡双子塔 · 黑风洞 · 市区景点私人导览（含酒店接送）",
+    city: "吉隆坡", region: "马来西亚 · 吉隆坡", country: "马来西亚", continent: "亚洲", cat: "attraction",
+    tags: { stars: 5, age: "family", dur: "8小时", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "马来西亚吉隆坡市区私人导览，走访双子塔观景台、黑风洞、独立广场、国家清真寺、国家皇宫与天后宫等地标，英语司机/向导陪同，含酒店接送，适合首次到访的家庭与团队。",
+    included: ["行程对接协助", "英语司机/向导", "酒店接送", "双子塔门票", "市区景点导览"],
+    excluded: ["餐饮饮料", "小费", "巴生港/机场接送（另计）", "个人消费"],
+    note: "Viator d335-20961P15；4.9/5 分，1131 条评论，97% 推荐，Badge of Excellence；约 8 小时；英语；私人团（仅本团参加）；手机票；24 小时前免费取消、可先订后付；供应商 Travelvago；含双子塔门票、英语司机/向导、吉隆坡酒店接送；若双子塔票不可用替换 KL Tower Sky Box；行程黑风洞、双子塔、唐人街、独立广场、中央市场、湖滨植物园、国家清真寺、国家纪念碑、国家皇宫、天后宫；婴儿需抱膝上，女士需长裙/裤过膝；巴生港/机场接送另计；平台 From US$110/人（儿童折扣）档位仅留台账，产品库走历史参考价。",
+    guide: { location: "吉隆坡市区酒店接送，含门到门，具体接站点以供应商通知为准。", audience: "首次到访吉隆坡的家庭、团队与自助游客；私人团可按人数安排。", arrival: "全天时段，开放时间以供应商通知为准。" },
+    related: [], standalone: false
   }
 ];
 
