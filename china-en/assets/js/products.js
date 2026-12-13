@@ -26078,7 +26078,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-55", subcat: "tour", name: "4-Day Tour of Suzhou, Hangzhou & Wuzhen Departing from Shanghai",
-    images: [],
+    images: ["assets/images/ce/su/su-55-1.jpg", "assets/images/ce/su/su-55-2.jpg", "assets/images/ce/su/su-55-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26090,7 +26090,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-56", subcat: "tour", name: "Premium Jiangnan Tour 4-Day Trip",
-    images: [],
+    images: ["assets/images/ce/su/su-56-1.jpg", "assets/images/ce/su/su-56-2.jpg", "assets/images/ce/su/su-56-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26282,7 +26282,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-63", subcat: "tour", name: "Chongqing & Zhangjiajie 3-Day Private Tour",
-    images: [],
+    images: ["assets/images/ce/cq/cq-63-1.jpg", "assets/images/ce/cq/cq-63-2.jpg", "assets/images/ce/cq/cq-63-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26294,7 +26294,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-64", subcat: "tour", name: "Chongqing 5-Day Three Natural Bridges and City Highlights Tour",
-    images: [],
+    images: ["assets/images/ce/cq/cq-64-1.jpg", "assets/images/ce/cq/cq-64-2.jpg", "assets/images/ce/cq/cq-64-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26582,7 +26582,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-61", subcat: "tour", name: "Guilin 5-Day Longji and Li River Landscape Tour",
-    images: [],
+    images: ["assets/images/ce/gl/gl-61-1.jpg", "assets/images/ce/gl/gl-61-2.jpg", "assets/images/ce/gl/gl-61-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26618,7 +26618,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-64", subcat: "tour", name: "Guilin Li River and Terraces 3-Day Private Tour",
-    images: [],
+    images: ["assets/images/ce/gl/gl-64-1.jpg", "assets/images/ce/gl/gl-64-2.jpg", "assets/images/ce/gl/gl-64-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27183,7 +27183,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-79", subcat: "tour", name: "Private Day Tour to Daming Palace & Xi'an City Wall Yongning Gate & Xi'an Stele Forest & Muslim Quarter",
-    images: [],
+    images: ["assets/images/ce/xa/xa-79-1.jpg", "assets/images/ce/xa/xa-79-2.jpg", "assets/images/ce/xa/xa-79-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27195,7 +27195,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-80", subcat: "tour", name: "One-day chartered tour to Big Wild Goose Pagoda & Bell and Drum Tower & Shaanxi History Museum",
-    images: [],
+    images: ["assets/images/ce/xa/xa-80-1.jpg", "assets/images/ce/xa/xa-80-2.jpg", "assets/images/ce/xa/xa-80-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27207,7 +27207,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-59", subcat: "tour", name: "Wulingyuan & Tianmen Mountain National Forest Park Private Day Tour (Includes Airport/Train Station Pick-up & Drop-off)",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-59-1.jpg", "assets/images/ce/zjj/zjj-59-2.jpg", "assets/images/ce/zjj/zjj-59-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27231,7 +27231,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-61", subcat: "tour", name: "Wulingyuan & Grand Canyon Glass Bridge Private Day Tour (Includes Airport/Train Station Pick-up & Drop-off)",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-61-1.jpg", "assets/images/ce/zjj/zjj-61-2.jpg", "assets/images/ce/zjj/zjj-61-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -28158,7 +28158,7 @@ window.PRODUCTS = [
 ,
   {
     id: "SZ-85", subcat: "tour", name: "Mission Hills Handicraft Workshop: Pottery, Glass Blowing & Tie-Dye Experience",
-    images: [],
+    images: ["assets/images/ce/sz/sz-85-1.jpg", "assets/images/ce/sz/sz-85-2.jpg", "assets/images/ce/sz/sz-85-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 150, unit: "per person", range: "¥150 / person" },
