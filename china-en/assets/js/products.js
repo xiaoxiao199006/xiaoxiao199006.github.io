@@ -18551,7 +18551,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-46", subcat: "tour", name: "Chengdu Chunxi Road Hanfu Rental Photography Experience",
-    images: [],
+    images: ["assets/images/ce/cd/cd-46-1.jpg", "assets/images/ce/cd/cd-46-2.jpg", "assets/images/ce/cd/cd-46-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19427,7 +19427,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-51", subcat: "tour", name: "Kaiping World Heritage Day Tour | Private Group | Zili Village · Liyuan Garden · Chikan Overseas Chinese Ancient Town",
-    images: [],
+    images: ["assets/images/ce/gz/gz-51-1.jpg", "assets/images/ce/gz/gz-51-2.jpg", "assets/images/ce/gz/gz-51-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19859,7 +19859,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-39", subcat: "tour", name: "3-Day Red History and Nature Tour of Changsha, Hunan",
-    images: [],
+    images: ["assets/images/ce/cs/cs-39-1.jpg", "assets/images/ce/cs/cs-39-2.jpg", "assets/images/ce/cs/cs-39-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20087,7 +20087,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-19", subcat: "tour", name: "Huafa Qianhai Ice and Snow World | Private Ski Lessons",
-    images: [],
+    images: ["assets/images/ce/sz/sz-19-1.jpg", "assets/images/ce/sz/sz-19-2.jpg", "assets/images/ce/sz/sz-19-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20375,7 +20375,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-43", subcat: "ticket", name: "Hong Kong-Zhuhai-Macau Bridge 3-hour Cruise (including hotel pick-up and drop-off)",
-    images: [],
+    images: ["assets/images/ce/sz/sz-43-1.jpg", "assets/images/ce/sz/sz-43-2.jpg", "assets/images/ce/sz/sz-43-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21011,7 +21011,7 @@ window.PRODUCTS = [
   },
   {
     id: "LS-16", subcat: "ticket", name: "12-Day Panorama of Lhasa, Tibet: Snowy Realm & Sky Kingdom (Chinese/English-speaking guide, join-in tour for foreign guests & includes Tibet Entry Permit application)",
-    images: [],
+    images: ["assets/images/ce/ls/ls-16-1.jpg", "assets/images/ce/ls/ls-16-2.jpg", "assets/images/ce/ls/ls-16-3.jpg"],
     city: "Lhasa", region: "Tibet · Lhasa", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "12 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21119,7 +21119,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-08", subcat: "ticket", name: "Ocean Park Hong Kong Admission Ticket",
-    images: [],
+    images: ["assets/images/ce/hk/hk-08-1.jpg", "assets/images/ce/hk/hk-08-2.jpg", "assets/images/ce/hk/hk-08-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 580, unit: "per person", range: "¥580 / person" },
@@ -21635,7 +21635,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-09", subcat: "ticket", name: "West Lake Daytime Cruise Ticket (Hangzhou Leisure Boat)",
-    images: [],
+    images: ["assets/images/ce/hz/hz-09-1.jpg", "assets/images/ce/hz/hz-09-2.jpg", "assets/images/ce/hz/hz-09-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 60, unit: "per person", range: "¥60 / person" },
@@ -24288,7 +24288,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-40", subcat: "dining", name: "Chongqing Night Street Food Tour with Local Delights",
-    images: [],
+    images: ["assets/images/ce/cq/cq-40-1.jpg", "assets/images/ce/cq/cq-40-2.jpg", "assets/images/ce/cq/cq-40-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24589,7 +24589,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-52", subcat: "dining", name: "Shenzhen Pizza Hut 1-Hour Food Culture Children's Pizza Making Experience",
-    images: [],
+    images: ["assets/images/ce/sz/sz-52-1.jpg", "assets/images/ce/sz/sz-52-2.jpg", "assets/images/ce/sz/sz-52-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24757,7 +24757,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-49", subcat: "dining", name: "Hangzhou Boat Tour on West Lake & Lingyin Temple & Tea-whisking and Fan-painting Half-day/One-day Tour",
-    images: [],
+    images: ["assets/images/ce/hz/hz-49-1.jpg", "assets/images/ce/hz/hz-49-2.jpg", "assets/images/ce/hz/hz-49-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25310,7 +25310,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-106", subcat: "dining", name: "6-Day Tour to Daocheng Yading and Mount Siguniang in Sichuan (Stay in Yading Village · Can upgrade to a large 7-seater nanny car)",
-    images: [],
+    images: ["assets/images/ce/cd/cd-106-1.jpg", "assets/images/ce/cd/cd-106-2.jpg", "assets/images/ce/cd/cd-106-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
