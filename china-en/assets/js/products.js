@@ -18719,7 +18719,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-60", subcat: "tour", name: "Mainland China Bus & Metro Card",
-    images: [],
+    images: ["assets/images/ce/cd/cd-60-1.jpg", "assets/images/ce/cd/cd-60-2.jpg", "assets/images/ce/cd/cd-60-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20231,7 +20231,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-31", subcat: "tour", name: "McDonald's Little Experience Activity | Shenzhen Futian·Uniform Role-Playing Parent-Child Half-Day Tour",
-    images: [],
+    images: ["assets/images/ce/sz/sz-31-1.jpg", "assets/images/ce/sz/sz-31-2.jpg", "assets/images/ce/sz/sz-31-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20675,7 +20675,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-31", subcat: "tour", name: "Xi'an Terracotta Warriors Half-Day Bus & Self-Guided Tour",
-    images: [],
+    images: ["assets/images/ce/xa/xa-31-1.jpg", "assets/images/ce/xa/xa-31-2.jpg", "assets/images/ce/xa/xa-31-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21023,7 +21023,7 @@ window.PRODUCTS = [
   },
   {
     id: "LS-17", subcat: "tour", name: "Potala Palace & Nyingchi 8-Day VIP Small Group Tour",
-    images: [],
+    images: ["assets/images/ce/ls/ls-17-1.jpg", "assets/images/ce/ls/ls-17-2.jpg", "assets/images/ce/ls/ls-17-3.jpg"],
     city: "Lhasa", region: "Tibet · Lhasa", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21275,7 +21275,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-21", subcat: "ticket", name: "Victoria Harbour Evening Unlimited Drink Cruise by Wing On Travel",
-    images: [],
+    images: ["assets/images/ce/hk/hk-21-1.jpg", "assets/images/ce/hk/hk-21-2.jpg", "assets/images/ce/hk/hk-21-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21383,7 +21383,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-30", subcat: "tour", name: "Hong Kong Racecourse with F&B Experience",
-    images: [],
+    images: ["assets/images/ce/hk/hk-30-1.jpg", "assets/images/ce/hk/hk-30-2.jpg", "assets/images/ce/hk/hk-30-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21743,7 +21743,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-18", subcat: "tour", name: "Hangzhou Xixi Wetland half-day private tour, including boat tour experience",
-    images: [],
+    images: ["assets/images/ce/hz/hz-18-1.jpg", "assets/images/ce/hz/hz-18-2.jpg", "assets/images/ce/hz/hz-18-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21959,7 +21959,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-36", subcat: "ticket", name: "Hangzhou Night Tour: Impression West Lake (Ticket + Hotel Pick-up)",
-    images: [],
+    images: ["assets/images/ce/hz/hz-36-1.jpg", "assets/images/ce/hz/hz-36-2.jpg", "assets/images/ce/hz/hz-36-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22619,7 +22619,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-15", subcat: "ticket", name: "Suzhou Humble Administrator's Garden & Zhouzhuang Day Tour (Including Cruise)",
-    images: [],
+    images: ["assets/images/ce/su/su-15-1.jpg", "assets/images/ce/su/su-15-2.jpg", "assets/images/ce/su/su-15-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23039,7 +23039,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-14", subcat: "ticket", name: "Chongqing Two Rivers Night Cruise",
-    images: [],
+    images: ["assets/images/ce/cq/cq-14-1.jpg", "assets/images/ce/cq/cq-14-2.jpg", "assets/images/ce/cq/cq-14-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23387,7 +23387,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-06", subcat: "ticket", name: "Guilin Two Rivers and Four Lakes Night/Day Cruise Ticket",
-    images: [],
+    images: ["assets/images/ce/gl/gl-06-1.jpg", "assets/images/ce/gl/gl-06-2.jpg", "assets/images/ce/gl/gl-06-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 120, unit: "per person", range: "¥120 / person" },
@@ -24481,7 +24481,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-61", subcat: "ticket", name: "Guangzhou Pure Tour Pearl River Night Cruise & Standard Cruise Light Meal",
-    images: [],
+    images: ["assets/images/ce/gz/gz-61-1.jpg", "assets/images/ce/gz/gz-61-2.jpg", "assets/images/ce/gz/gz-61-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
