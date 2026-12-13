@@ -21947,7 +21947,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-35", subcat: "tour", name: "Hangzhou West Lake Boat Tour + Lingyin Temple/Song Dynasty City Day Trip (Departing from Shanghai/Hangzhou)",
-    images: [],
+    images: ["assets/images/ce/hz/hz-35-1.jpg", "assets/images/ce/hz/hz-35-2.jpg", "assets/images/ce/hz/hz-35-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22223,7 +22223,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-18", subcat: "tour", name: "Zhangjiajie 1-Day: Furong Town + Avatar, Tianmen OR Glass Bridge",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-18-1.jpg", "assets/images/ce/zjj/zjj-18-2.jpg", "assets/images/ce/zjj/zjj-18-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "1 day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22595,7 +22595,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-13", subcat: "tour", name: "Suzhou Village",
-    images: [],
+    images: ["assets/images/ce/su/su-13-1.jpg", "assets/images/ce/su/su-13-2.jpg", "assets/images/ce/su/su-13-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22931,7 +22931,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-05", subcat: "tour", name: "Chongqing 8D Magical City One-Day Tour (Ropeway · Hongyadong · Liziba)",
-    images: [],
+    images: ["assets/images/ce/cq/cq-05-1.jpg", "assets/images/ce/cq/cq-05-2.jpg", "assets/images/ce/cq/cq-05-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23423,7 +23423,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-09", subcat: "tour", name: "Klook China Guangxi Private Customized Tour (Nanning/Guilin/Beihai)",
-    images: [],
+    images: ["assets/images/ce/gl/gl-09-1.jpg", "assets/images/ce/gl/gl-09-2.jpg", "assets/images/ce/gl/gl-09-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23819,7 +23819,7 @@ window.PRODUCTS = [
   },
   {
     id: "YS-01", subcat: "tour", name: "Ruyi Peak Cableway Scenic Area",
-    images: [],
+    images: ["assets/images/ce/ys/ys-01-1.jpg", "assets/images/ce/ys/ys-01-2.jpg", "assets/images/ce/ys/ys-01-3.jpg"],
     city: "Yangshuo", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 310, unit: "per person", range: "¥310 / person" },
@@ -23880,7 +23880,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-76", subcat: "tour", name: "Chengdu Utopia · Tang Dynasty Feast",
-    images: [],
+    images: ["assets/images/ce/cd/cd-76-1.jpg", "assets/images/ce/cd/cd-76-2.jpg", "assets/images/ce/cd/cd-76-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26462,7 +26462,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-51", subcat: "ticket", name: "Guilin City / Li River 3-Star Cruise / Longji Rice Terraces 2-3 Day Essential Tour (English-speaking Guide)",
-    images: [],
+    images: ["assets/images/ce/gl/gl-51-1.jpg", "assets/images/ce/gl/gl-51-2.jpg", "assets/images/ce/gl/gl-51-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26546,7 +26546,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-58", subcat: "ticket", name: "5-day tour of Guilin + Longji Rice Terraces + Dali River + Yangshuo (6-person boutique small group + three-star cruise + Yulong River bamboo raft + Dongli Ancient Village parent-child handicraft + experience intangible cultural heritage)",
-    images: [],
+    images: ["assets/images/ce/gl/gl-58-1.jpg", "assets/images/ce/gl/gl-58-2.jpg", "assets/images/ce/gl/gl-58-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26558,7 +26558,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-59", subcat: "ticket", name: "Guilin Li River 3-Star Cruise. Reed Flute Cave. Elephant Trunk Hill. Yangshuo Yulong River. Longji Rice Terraces. 4-Day Private Tour",
-    images: [],
+    images: ["assets/images/ce/gl/gl-59-1.jpg", "assets/images/ce/gl/gl-59-2.jpg", "assets/images/ce/gl/gl-59-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27015,7 +27015,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-73", subcat: "ticket", name: "Hong Kong to Guangzhou / Zhuhai / Shenzhen Luxury Sedan Transfer",
-    images: [],
+    images: ["assets/images/ce/sz/sz-73-1.jpg", "assets/images/ce/sz/sz-73-2.jpg", "assets/images/ce/sz/sz-73-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27027,7 +27027,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-74", subcat: "ticket", name: "Shared Transfer | Hong Kong Disneyland - Shenzhen",
-    images: [],
+    images: ["assets/images/ce/sz/sz-74-1.jpg", "assets/images/ce/sz/sz-74-2.jpg", "assets/images/ce/sz/sz-74-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -28245,7 +28245,7 @@ window.PRODUCTS = [
 ,
   {
     id: "GZ-86", subcat: "ticket", name: "Guangzhou Xuelei Fragrance Museum Visit",
-    images: [],
+    images: ["assets/images/ce/gz/gz-86-1.jpg", "assets/images/ce/gz/gz-86-2.jpg", "assets/images/ce/gz/gz-86-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 60, unit: "per person", range: "¥60 / person" },
