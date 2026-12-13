@@ -18851,7 +18851,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-71", subcat: "tour", name: "Private Car Tour: Chengdu Siguniang Mountain/Wolong Shenshuping/Tagong Grassland Xinduqiao/Mugecuo Multi-Day Private Car Tour",
-    images: [],
+    images: ["assets/images/ce/cd/cd-71-1.jpg", "assets/images/ce/cd/cd-71-2.jpg", "assets/images/ce/cd/cd-71-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20399,7 +20399,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-45", subcat: "tour", name: "Shenzhen Baker 1.5-Hour Bagel Bread Culture Parent-Child Children's Baking Experience",
-    images: [],
+    images: ["assets/images/ce/sz/sz-45-1.jpg", "assets/images/ce/sz/sz-45-2.jpg", "assets/images/ce/sz/sz-45-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20819,7 +20819,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-43", subcat: "tour", name: "Grand Tang Never Sleeps City",
-    images: [],
+    images: ["assets/images/ce/xa/xa-43-1.jpg", "assets/images/ce/xa/xa-43-2.jpg", "assets/images/ce/xa/xa-43-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21911,7 +21911,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-32", subcat: "tour", name: "Shanghai & Hangzhou & Suzhou & Wuzhen 5-Day 4-Night Guided Tour (5-Diamond Hotels Throughout)",
-    images: [],
+    images: ["assets/images/ce/hz/hz-32-1.jpg", "assets/images/ce/hz/hz-32-2.jpg", "assets/images/ce/hz/hz-32-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22199,7 +22199,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-16", subcat: "tour", name: "Zhangjiajie National Forest Park Essential 1-Day Tour (Combinable with VIP Fast Track / Bailong Elevator)",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-16-1.jpg", "assets/images/ce/zjj/zjj-16-2.jpg", "assets/images/ce/zjj/zjj-16-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "1 day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22499,7 +22499,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-05", subcat: "tour", name: "Suzhou Hanfu Photography Experience (Rental & Optional Outdoor Shoot)",
-    images: [],
+    images: ["assets/images/ce/su/su-05-1.jpg", "assets/images/ce/su/su-05-2.jpg", "assets/images/ce/su/su-05-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 270, unit: "per person", range: "¥270 / person" },
@@ -23735,7 +23735,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-35", subcat: "ticket", name: "Guilin Departure Li River Four-Star Cruise Day Tour (Optional Attractions)",
-    images: [],
+    images: ["assets/images/ce/gl/gl-35-1.jpg", "assets/images/ce/gl/gl-35-2.jpg", "assets/images/ce/gl/gl-35-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24721,7 +24721,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-57", subcat: "ticket", name: "Citybus+ Traveler 2-Day Pass | 48 hours of unlimited rides on Hong Kong Citybus urban, New Territories, and airport bus routes",
-    images: [],
+    images: ["assets/images/ce/hk/hk-57-1.jpg", "assets/images/ce/hk/hk-57-2.jpg", "assets/images/ce/hk/hk-57-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26763,7 +26763,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-77", subcat: "ticket", name: "Guangzhou to Macau Cross-border Private Transfer",
-    images: [],
+    images: ["assets/images/ce/gz/gz-77-1.jpg", "assets/images/ce/gz/gz-77-2.jpg", "assets/images/ce/gz/gz-77-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26955,7 +26955,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-68", subcat: "ticket", name: "Shenzhen Bay Port to Hong Kong Airport Bus Ticket",
-    images: [],
+    images: ["assets/images/ce/sz/sz-68-1.jpg", "assets/images/ce/sz/sz-68-2.jpg", "assets/images/ce/sz/sz-68-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27567,7 +27567,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-90", subcat: "ticket", name: "Chongqing Zoo Private Transfer",
-    images: [],
+    images: ["assets/images/ce/cq/cq-90-1.jpg", "assets/images/ce/cq/cq-90-2.jpg", "assets/images/ce/cq/cq-90-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -28294,7 +28294,7 @@ window.PRODUCTS = [
   },
   {
     id: "MO-14", subcat: "ticket", name: "Legend Heroes Park Admission Ticket, Studio City Macau",
-    images: [],
+    images: ["assets/images/ce/mo/mo-14-1.jpg", "assets/images/ce/mo/mo-14-2.jpg", "assets/images/ce/mo/mo-14-3.jpg"],
     city: "Macau", region: "Macau", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 320, unit: "per person", range: "¥320 / person" },
