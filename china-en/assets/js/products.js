@@ -18635,7 +18635,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-53", subcat: "tour", name: "Sichuan Jiuzhaigou and Huanglong High-Speed Rail Round-Trip 2-Day Pure Play Tour (Optional English-Speaking Private Guide Group)",
-    images: [],
+    images: ["assets/images/ce/cd/cd-53-1.jpg", "assets/images/ce/cd/cd-53-2.jpg", "assets/images/ce/cd/cd-53-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20159,7 +20159,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-25", subcat: "tour", name: "Shenzhen Dameisha & Diwang Mansion Full-Day Tour",
-    images: [],
+    images: ["assets/images/ce/sz/sz-25-1.jpg", "assets/images/ce/sz/sz-25-2.jpg", "assets/images/ce/sz/sz-25-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20603,7 +20603,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-25", subcat: "tour", name: "Xi'an 1-Day Private Customized Tour: Terracotta Warriors & 2 City Attractions",
-    images: [],
+    images: ["assets/images/ce/xa/xa-25-1.jpg", "assets/images/ce/xa/xa-25-2.jpg", "assets/images/ce/xa/xa-25-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "1 day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20927,7 +20927,7 @@ window.PRODUCTS = [
   },
   {
     id: "LS-09", subcat: "tour", name: "9-Day Tibet Lhasa · Everest Base Camp · Yamdrok Lake Bilingual Group Tour",
-    images: [],
+    images: ["assets/images/ce/ls/ls-09-1.jpg", "assets/images/ce/ls/ls-09-2.jpg", "assets/images/ce/ls/ls-09-3.jpg"],
     city: "Lhasa", region: "Tibet · Lhasa", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21191,7 +21191,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-14", subcat: "ticket", name: "Victoria Harbour Night Cruise: Luxury Dreamer with Unlimited Snacks, Drinks & Photography",
-    images: [],
+    images: ["assets/images/ce/hk/hk-14-1.jpg", "assets/images/ce/hk/hk-14-2.jpg", "assets/images/ce/hk/hk-14-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21215,7 +21215,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-16", subcat: "tour", name: "Hong Kong Open Top Sightseeing Bus Tour | Temple St",
-    images: [],
+    images: ["assets/images/ce/hk/hk-16-1.jpg", "assets/images/ce/hk/hk-16-2.jpg", "assets/images/ce/hk/hk-16-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21611,7 +21611,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-07", subcat: "tour", name: "Hangzhou Xiaoshan International Airport VIP Lounge Access",
-    images: [],
+    images: ["assets/images/ce/hz/hz-07-1.jpg", "assets/images/ce/hz/hz-07-2.jpg", "assets/images/ce/hz/hz-07-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 270, unit: "per person", range: "¥270 / person" },
@@ -21791,7 +21791,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-22", subcat: "ticket", name: "Hangzhou Wildlife World Ticket",
-    images: [],
+    images: ["assets/images/ce/hz/hz-22-1.jpg", "assets/images/ce/hz/hz-22-2.jpg", "assets/images/ce/hz/hz-22-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22151,7 +22151,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-12", subcat: "ticket", name: "Zhangjiajie Glass Bridge Ticket / Grand Canyon & Glass Bridge Combo",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-12-1.jpg", "assets/images/ce/zjj/zjj-12-2.jpg", "assets/images/ce/zjj/zjj-12-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22535,7 +22535,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-08", subcat: "ticket", name: "Lion Forest Garden (Shizilin) Admission Ticket",
-    images: [],
+    images: ["assets/images/ce/su/su-08-1.jpg", "assets/images/ce/su/su-08-2.jpg", "assets/images/ce/su/su-08-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 70, unit: "per person", range: "¥70 / person" },
@@ -22955,7 +22955,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-07", subcat: "ticket", name: "Chongqing Zoo Admission Ticket (Yangjiaping, Jiulongpo)",
-    images: [],
+    images: ["assets/images/ce/cq/cq-07-1.jpg", "assets/images/ce/cq/cq-07-2.jpg", "assets/images/ce/cq/cq-07-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 30, unit: "per person", range: "¥30 / person" },
@@ -23327,7 +23327,7 @@ window.PRODUCTS = [
   },
   {
     id: "MO-05", subcat: "ticket", name: "Golden Reel Ferris Wheel at Studio City Macau Ticket",
-    images: [],
+    images: ["assets/images/ce/mo/mo-05-1.jpg", "assets/images/ce/mo/mo-05-2.jpg", "assets/images/ce/mo/mo-05-3.jpg"],
     city: "Macau", region: "Macau", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 70, unit: "per person", range: "¥70 / person" },
