@@ -59736,6 +59736,20 @@ window.PRODUCTS = [
     related: ["ZM-01", "ZM-02", "ZM-03", "ZM-04", "ZM-05", "ZM-06", "ZM-07"], standalone: false,
     img: "assets/images/zm/zm08.jpg",
     gallery: ["assets/images/zm/zm08-2.jpg", "assets/images/zm/zm08-3.jpg"],
+  },
+  {
+    id: "ZM-09", name: "Nsumbu National Park Reserve",
+    city: "Sumbu", region: "赞比亚 · 北方省", country: "赞比亚", continent: "非洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "详询", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "Nsumbu National Park Reserve lies in Northern Zambia, covering about 2,020 km² at coordinates -8.7500, 30.4167, along the southern shore of Lake Tanganyika with roughly 100 km of undeveloped lakefront. The Lufubu River runs west to east through the park and forms its eastern boundary before draining into Tanganyika. Game populations are recovering: roan antelope, sable antelope, eland, hartebeest, buffalo and zebra are common, with elephant, lion and leopard seen occasionally; spotted hyena, side-striped jackal, serval, impala, waterbuck and reedbuck also occur. The rare blue duiker and the water-adapted sitatunga are park highlights. Grey-headed gulls, lesser black-backed gulls, white-winged black terns and the widespread African fish eagle are common around the lake, and many migratory birds arrive in the rainy season. Land-based game viewing is best in the dry months after June and before December; in the rains the landscape is lush and the vegetation dense, with many migrant birds, while along the lakefront game density is higher in the dry season. The Tanganyika Angling Challenge, the former national angling competition, is held around the lakeshore each year between February and March. Access is via Mansa or Kasama to the Sumbu park gate; the park lies about 1,363 km and 1,188 km from Lusaka by those routes respectively. The tourism portal does not publish the park entry fee; admission terms are set by the park authority, so confirm the latest details before travel.",
+    included: ["Visit to the Nsumbu reserve, Lake Tanganyika shoreline, Lufubu River valley and lakeshore grasslands", "Wildlife and birdwatching observation, including roan, sable, eland, buffalo, zebra, sitatunga and the lakeshore raptor and gull species"],
+    excluded: ["Park entry fee (set by the Zambia park authority, confirmed on site)", "Game drives, guided walks, angling activities and separate camps (booked separately)", "Transfers to and from Mansa, Kasama, Sumbu gate, airstrips or accommodation", "Meals, drinks, souvenirs and separate guides"],
+    note: "Sourced from the Zambia Tourism official destination portal (home and Nsumbu National Park pages). The portal is a travel-information site rather than the park authority's ticket office; it does not publish the entry fee. Wildlife, seasons and access are described on the site and may change; confirm the latest admission terms and any seasonal access with the park authority before travel. No third-party platform rating was approved; ratings are not displayed pending source review.",
+    guide: { location: "Nsumbu National Park in Northern Zambia, on the southern shore of Lake Tanganyika; the Lufubu River valley and the roughly 100 km undeveloped lakefront are the core wildlife areas.", audience: "Lake-edge safari travellers seeking a quiet Tanganyika reserve with recovering game, sitatunga, blue duiker and lakeshore birdlife; suited to seasoned Africa visitors and couples.", arrival: "Reached via Mansa or Kasama to the Sumbu gate; expect long distances and dirt roads, and check seasonal access with the park authority before travel." },
+    related: ["ZM-01", "ZM-02", "ZM-03", "ZM-04", "ZM-05", "ZM-06", "ZM-07", "ZM-08"], standalone: false,
+    img: "assets/images/zm/zm09.jpg",
+    gallery: ["assets/images/zm/zm09-2.jpg", "assets/images/zm/zm09-3.jpg"],
   }
 ];
 
