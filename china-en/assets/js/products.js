@@ -18539,7 +18539,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-45", subcat: "tour", name: "Mount Siguniang Glacier Natural Scenery Day Tour",
-    images: [],
+    images: ["assets/images/ce/cd/cd-45-1.jpg", "assets/images/ce/cd/cd-45-2.jpg", "assets/images/ce/cd/cd-45-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19403,7 +19403,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-49", subcat: "tour", name: "Half-Day Private Exploration Tour of Canton Tower",
-    images: [],
+    images: ["assets/images/ce/gz/gz-49-1.jpg", "assets/images/ce/gz/gz-49-2.jpg", "assets/images/ce/gz/gz-49-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19847,7 +19847,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-38", subcat: "tour", name: "Changsha Hunan Provincial Museum & Pozi Street Day Trip",
-    images: [],
+    images: ["assets/images/ce/cs/cs-38-1.jpg", "assets/images/ce/cs/cs-38-2.jpg", "assets/images/ce/cs/cs-38-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20075,7 +20075,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-18", subcat: "tour", name: "Shenzhen Future Tech and Robotics Half-Day Interactive Tour",
-    images: [],
+    images: ["assets/images/ce/sz/sz-18-1.jpg", "assets/images/ce/sz/sz-18-2.jpg", "assets/images/ce/sz/sz-18-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: 900, unit: "per person", range: "¥900 / person" },
@@ -20207,7 +20207,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-29", subcat: "ticket", name: "Tickets for Shenzhen Mission Hills Ocean World",
-    images: [],
+    images: ["assets/images/ce/sz/sz-29-1.jpg", "assets/images/ce/sz/sz-29-2.jpg", "assets/images/ce/sz/sz-29-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20987,7 +20987,7 @@ window.PRODUCTS = [
   },
   {
     id: "LS-14", subcat: "ticket", name: "Namtso (Lake Nam Co) Scenic Area Ticket",
-    images: [],
+    images: ["assets/images/ce/ls/ls-14-1.jpg", "assets/images/ce/ls/ls-14-2.jpg", "assets/images/ce/ls/ls-14-3.jpg"],
     city: "Lhasa", region: "Tibet · Lhasa", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21107,7 +21107,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-07", subcat: "ticket", name: "Hong Kong Disneyland Resort Park Ticket",
-    images: [],
+    images: ["assets/images/ce/hk/hk-07-1.jpg", "assets/images/ce/hk/hk-07-2.jpg", "assets/images/ce/hk/hk-07-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 260, unit: "per person", range: "¥260 / person" },
@@ -21587,7 +21587,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-05", subcat: "ticket", name: "Hangzhou High-Speed Railway Station Private Transfer (One-way)",
-    images: [],
+    images: ["assets/images/ce/hz/hz-05-1.jpg", "assets/images/ce/hz/hz-05-2.jpg", "assets/images/ce/hz/hz-05-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 270, unit: "per person", range: "¥270 / person" },
@@ -24276,7 +24276,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-39", subcat: "dining", name: "Chongqing Guanyinqiao Half-Day Local Food & Hidden Gems Tour",
-    images: [],
+    images: ["assets/images/ce/cq/cq-39-1.jpg", "assets/images/ce/cq/cq-39-2.jpg", "assets/images/ce/cq/cq-39-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24577,7 +24577,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-51", subcat: "dining", name: "Creator City: A One-Day Tech Tour of Shenzhen",
-    images: [],
+    images: ["assets/images/ce/sz/sz-51-1.jpg", "assets/images/ce/sz/sz-51-2.jpg", "assets/images/ce/sz/sz-51-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24733,7 +24733,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-47", subcat: "dining", name: "Hangzhou Longjing Village Tea Picking, Frying, Tasting, and Xiaolongbao Making Experience Half-Day Tour",
-    images: [],
+    images: ["assets/images/ce/hz/hz-47-1.jpg", "assets/images/ce/hz/hz-47-2.jpg", "assets/images/ce/hz/hz-47-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25286,7 +25286,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-104", subcat: "dining", name: "Sichuan Mt. Siguniang and Yuzixi 3-Day Tour (Upgradeable to Large 7-Seater Luxury Van / Photography Guide)",
-    images: [],
+    images: ["assets/images/ce/cd/cd-104-1.jpg", "assets/images/ce/cd/cd-104-2.jpg", "assets/images/ce/cd/cd-104-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
