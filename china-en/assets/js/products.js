@@ -22379,7 +22379,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-31", subcat: "tour", name: "Full-Day Exploration Tour of Zhangjiajie Grand Canyon and Glass Bridge",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-31-1.jpg", "assets/images/ce/zjj/zjj-31-2.jpg", "assets/images/ce/zjj/zjj-31-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22403,7 +22403,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-33", subcat: "tour", name: "Classic Zhangjiajie Furong Fenghuang One-Day Tour / Pure English & Exclusive Service",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-33-1.jpg", "assets/images/ce/zjj/zjj-33-2.jpg", "assets/images/ce/zjj/zjj-33-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22763,7 +22763,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-27", subcat: "tour", name: "Hangzhou In-depth Two-Day Tour: West Lake + Leifeng Pagoda + Song Dynasty City + Lingyin Temple",
-    images: [],
+    images: ["assets/images/ce/su/su-27-1.jpg", "assets/images/ce/su/su-27-2.jpg", "assets/images/ce/su/su-27-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22775,7 +22775,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-28", subcat: "tour", name: "Roaming Jiangnan: Suzhou & Wuzhen 2-Day Tour",
-    images: [],
+    images: ["assets/images/ce/su/su-28-1.jpg", "assets/images/ce/su/su-28-2.jpg", "assets/images/ce/su/su-28-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23195,7 +23195,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-27", subcat: "tour", name: "Chongqing Tiansheng Three Bridges & Xiannyushan Small Group Tour",
-    images: [],
+    images: ["assets/images/ce/cq/cq-27-1.jpg", "assets/images/ce/cq/cq-27-2.jpg", "assets/images/ce/cq/cq-27-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23207,7 +23207,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-28", subcat: "tour", name: "Klook China Chongqing Private Customized Tour",
-    images: [],
+    images: ["assets/images/ce/cq/cq-28-1.jpg", "assets/images/ce/cq/cq-28-2.jpg", "assets/images/ce/cq/cq-28-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23603,7 +23603,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-24", subcat: "tour", name: "Guilin Longji Rice Terraces Full-Day Small Group Exploration",
-    images: [],
+    images: ["assets/images/ce/gl/gl-24-1.jpg", "assets/images/ce/gl/gl-24-2.jpg", "assets/images/ce/gl/gl-24-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24409,7 +24409,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-89", subcat: "tour", name: "Chengdu + Four Girls + Bipenggou 2 Days",
-    images: [],
+    images: ["assets/images/ce/cd/cd-89-1.jpg", "assets/images/ce/cd/cd-89-2.jpg", "assets/images/ce/cd/cd-89-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24709,7 +24709,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-56", subcat: "tour", name: "Hong Kong Victoria Peak & Stanley Half-Day Tour",
-    images: [],
+    images: ["assets/images/ce/hk/hk-56-1.jpg", "assets/images/ce/hk/hk-56-2.jpg", "assets/images/ce/hk/hk-56-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25406,7 +25406,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-66", subcat: "tour", name: "5-Day Small Group In-Depth Tour of Chaozhou, Shantou, and Nan'ao Island",
-    images: [],
+    images: ["assets/images/ce/gz/gz-66-1.jpg", "assets/images/ce/gz/gz-66-2.jpg", "assets/images/ce/gz/gz-66-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25490,7 +25490,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-56", subcat: "tour", name: "[China Railway Tour] 2-Day Tour from Guangzhou/Shenzhen to Chimelong Resort in Qingyuan + Qingyuan Forest Kingdom + Gulong Gorge",
-    images: [],
+    images: ["assets/images/ce/sz/sz-56-1.jpg", "assets/images/ce/sz/sz-56-2.jpg", "assets/images/ce/sz/sz-56-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25610,7 +25610,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-60", subcat: "tour", name: "Xi'an Terracotta Warriors & Mausoleum of the Yellow Emperor & Hukou Waterfall Essential 5-Day Tour",
-    images: [],
+    images: ["assets/images/ce/xa/xa-60-1.jpg", "assets/images/ce/xa/xa-60-2.jpg", "assets/images/ce/xa/xa-60-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25826,7 +25826,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-57", subcat: "tour", name: "\"Poetic and Picturesque Hangzhou\" Hangzhou 3-day, 2-night tour",
-    images: [],
+    images: ["assets/images/ce/hz/hz-57-1.jpg", "assets/images/ce/hz/hz-57-2.jpg", "assets/images/ce/hz/hz-57-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -28034,7 +28034,7 @@ window.PRODUCTS = [
 ,
   {
     id: "CS-47", subcat: "tour", name: "Changsha Bamboo Slips Museum VIP Private Guided Tour",
-    images: [],
+    images: ["assets/images/ce/cs/cs-47-1.jpg", "assets/images/ce/cs/cs-47-2.jpg", "assets/images/ce/cs/cs-47-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
