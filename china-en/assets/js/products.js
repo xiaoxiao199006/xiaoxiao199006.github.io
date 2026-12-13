@@ -18767,7 +18767,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-64", subcat: "tour", name: "Private Car Tour: Chengdu to Dujiangyan/Mount Qingcheng One-Day Private Car Tour",
-    images: [],
+    images: ["assets/images/ce/cd/cd-64-1.jpg", "assets/images/ce/cd/cd-64-2.jpg", "assets/images/ce/cd/cd-64-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20303,7 +20303,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-37", subcat: "tour", name: "Haagen-Dazs Dessert Lab Small Group Morning Experience",
-    images: [],
+    images: ["assets/images/ce/sz/sz-37-1.jpg", "assets/images/ce/sz/sz-37-2.jpg", "assets/images/ce/sz/sz-37-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20735,7 +20735,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-36", subcat: "tour", name: "Full-Day Historical and Cultural Tour of Shaanxi History Museum",
-    images: [],
+    images: ["assets/images/ce/xa/xa-36-1.jpg", "assets/images/ce/xa/xa-36-2.jpg", "assets/images/ce/xa/xa-36-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21323,7 +21323,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-25", subcat: "ticket", name: "The Peak Tram Fast-Track Combo Tickets: Peak Tram, Sky Terrace 428, Madame Tussauds HK",
-    images: [],
+    images: ["assets/images/ce/hk/hk-25-1.jpg", "assets/images/ce/hk/hk-25-2.jpg", "assets/images/ce/hk/hk-25-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21479,7 +21479,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-38", subcat: "tour", name: "Hong Kong Big Bus Unlimited Hop-On Hop-Off Sightseeing Tours",
-    images: [],
+    images: ["assets/images/ce/hk/hk-38-1.jpg", "assets/images/ce/hk/hk-38-2.jpg", "assets/images/ce/hk/hk-38-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21803,7 +21803,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-23", subcat: "tour", name: "Half-day hiking tour of Hangzhou Lingyin Temple and Fayun Ancient Village",
-    images: [],
+    images: ["assets/images/ce/hz/hz-23-1.jpg", "assets/images/ce/hz/hz-23-2.jpg", "assets/images/ce/hz/hz-23-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22091,7 +22091,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-07", subcat: "tour", name: "Zhangjiajie Tandem Paragliding / Powered Hang-Glider / Hot-Air Balloon Experience",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-07-1.jpg", "assets/images/ce/zjj/zjj-07-2.jpg", "assets/images/ce/zjj/zjj-07-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23543,7 +23543,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-19", subcat: "ticket", name: "Ticket + Pick-up and Drop-off Service for Guilin Eternal Love",
-    images: [],
+    images: ["assets/images/ce/gl/gl-19-1.jpg", "assets/images/ce/gl/gl-19-2.jpg", "assets/images/ce/gl/gl-19-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26234,7 +26234,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-59", subcat: "ticket", name: "Century Cruises | Luxury Yangtze River Three Gorges Cruise 4 Days 3 Nights / 5 Days 4 Nights (Departing from Chongqing/Yichang)",
-    images: [],
+    images: ["assets/images/ce/cq/cq-59-1.jpg", "assets/images/ce/cq/cq-59-2.jpg", "assets/images/ce/cq/cq-59-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26679,7 +26679,7 @@ window.PRODUCTS = [
 ,
   {
     id: "GZ-70", subcat: "ticket", name: "Guangzhou Pazhou to/from Hong Kong International Airport Ferry Ticket",
-    images: [],
+    images: ["assets/images/ce/gz/gz-70-1.jpg", "assets/images/ce/gz/gz-70-2.jpg", "assets/images/ce/gz/gz-70-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26895,7 +26895,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-63", subcat: "ticket", name: "Hong Kong - Shenzhen Bus Ticket (Trans-Island Chino Link)",
-    images: [],
+    images: ["assets/images/ce/sz/sz-63-1.jpg", "assets/images/ce/sz/sz-63-2.jpg", "assets/images/ce/sz/sz-63-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27123,7 +27123,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-74", subcat: "ticket", name: "Xi'an High-Speed Railway Station Private Transfer",
-    images: [],
+    images: ["assets/images/ce/xa/xa-74-1.jpg", "assets/images/ce/xa/xa-74-2.jpg", "assets/images/ce/xa/xa-74-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
