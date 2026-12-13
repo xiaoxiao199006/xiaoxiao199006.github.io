@@ -18587,7 +18587,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-49", subcat: "tour", name: "Chengdu Dujiangyan Red Panda Forest Park",
-    images: [],
+    images: ["assets/images/ce/cd/cd-49-1.jpg", "assets/images/ce/cd/cd-49-2.jpg", "assets/images/ce/cd/cd-49-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19883,7 +19883,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-41", subcat: "tour", name: "Three-day tour of Changsha Hunan's historical and cultural sites",
-    images: [],
+    images: ["assets/images/ce/cs/cs-41-1.jpg", "assets/images/ce/cs/cs-41-2.jpg", "assets/images/ce/cs/cs-41-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20111,7 +20111,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-21", subcat: "tour", name: "Shenzhen Futian District Garden Expo Park Hanfu Photo Experience | Professional Makeup + All Negatives Included | Chinese Style Garden Travel Photography",
-    images: [],
+    images: ["assets/images/ce/sz/sz-21-1.jpg", "assets/images/ce/sz/sz-21-2.jpg", "assets/images/ce/sz/sz-21-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20567,7 +20567,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-22", subcat: "tour", name: "Xi'an Terracotta Warriors & Huaqing Palace Full-Day Tour",
-    images: [],
+    images: ["assets/images/ce/xa/xa-22-1.jpg", "assets/images/ce/xa/xa-22-2.jpg", "assets/images/ce/xa/xa-22-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21143,7 +21143,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-10", subcat: "ticket", name: "Madame Tussauds Hong Kong Ticket",
-    images: [],
+    images: ["assets/images/ce/hk/hk-10-1.jpg", "assets/images/ce/hk/hk-10-2.jpg", "assets/images/ce/hk/hk-10-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 340, unit: "per person", range: "¥340 / person" },
@@ -21659,7 +21659,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-11", subcat: "ticket", name: "West Lake & Lingyin Temple Full-Day Group Tour with Tickets",
-    images: [],
+    images: ["assets/images/ce/hz/hz-11-1.jpg", "assets/images/ce/hz/hz-11-2.jpg", "assets/images/ce/hz/hz-11-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: 400, unit: "per person", range: "¥400 / person" },
@@ -22115,7 +22115,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-09", subcat: "ticket", name: "Zhangjiajie Airport / Railway Station One-Way Private Transfer (City · Wulingyuan)",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-09-1.jpg", "assets/images/ce/zjj/zjj-09-2.jpg", "assets/images/ce/zjj/zjj-09-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22487,7 +22487,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-04", subcat: "ticket", name: "Suzhou City Private Transfer (One-way)",
-    images: [],
+    images: ["assets/images/ce/su/su-04-1.jpg", "assets/images/ce/su/su-04-2.jpg", "assets/images/ce/su/su-04-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 290, unit: "per person", range: "¥290 / person" },
@@ -24312,7 +24312,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-42", subcat: "dining", name: "Chongqing Fulai Tea Affairs",
-    images: [],
+    images: ["assets/images/ce/cq/cq-42-1.jpg", "assets/images/ce/cq/cq-42-2.jpg", "assets/images/ce/cq/cq-42-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25814,7 +25814,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-56", subcat: "dining", name: "Hangzhou Lingyin Temple Feilai Peak + West Lake Cruise + Tea Ceremony Experience 3-Day Tour",
-    images: [],
+    images: ["assets/images/ce/hz/hz-56-1.jpg", "assets/images/ce/hz/hz-56-2.jpg", "assets/images/ce/hz/hz-56-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27615,7 +27615,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-94", subcat: "dining", name: "Private Car Tour: Liziba & E'chang Creative Park & Yikeshu Viewing Platform Day Trip",
-    images: [],
+    images: ["assets/images/ce/cq/cq-94-1.jpg", "assets/images/ce/cq/cq-94-2.jpg", "assets/images/ce/cq/cq-94-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -28084,7 +28084,7 @@ window.PRODUCTS = [
   },
   {
     id: "MO-11", subcat: "dining", name: "Macau Tower 360° Revolving Restaurant Dinner Buffet",
-    images: [],
+    images: ["assets/images/ce/mo/mo-11-1.jpg", "assets/images/ce/mo/mo-11-2.jpg", "assets/images/ce/mo/mo-11-3.jpg"],
     city: "Macau", region: "Macau", country: "China", cat: "other",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
