@@ -59652,6 +59652,20 @@ window.PRODUCTS = [
     related: ["ZM-01"], standalone: false,
     img: "assets/images/zm/zm02.jpg",
     gallery: ["assets/images/zm/zm02-2.jpg", "assets/images/zm/zm02-3.jpg"],
+  },
+  {
+    id: "ZM-03", name: "Lower Zambezi National Park Reserve",
+    city: "Chirundu", region: "赞比亚 · 下赞比西", country: "赞比亚", continent: "非洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "详询", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "Lower Zambezi National Park lies in Lusaka Province, Zambia, covering about 4,092 km² and established in 1983. It sits on the north bank of the Zambezi River, opposite Zimbabwe's Mana Pools National Park, so the whole river valley on both banks forms a large wildlife sanctuary; the Chongwe River marks its western boundary. Most game concentrates along the valley floor: herds of elephant, some up to a hundred strong, buffalo, hippo, waterbuck, kudu, zebra, lion, wild dog and leopard, with fish eagles calling overhead; nocturnal species include hyena, porcupine, civet, genet and honey badger, while hippo and crocodile are found near the water. Giraffe are absent, the hilly terrain not suiting them. Riverside birdlife is rich, including carmine bee-eaters, trumpeter hornbill, Meyer's parrot, Lilian's lovebird, red-winged pratincole, crested guinea fowl, black eagle and quelea flocks. The mid-season from July to October is the best time; lodges and canoeing operators are generally open from about April to November, with fishing at its best in September and October, while April to June keeps the bush dense and grass long. The Royal and Jeki airstrips offer short flights from Lusaka with lodge transfers; self-drive follows the T4 from Lusaka, while a rough 4×4 route reaches Chirundu, and operators can pick up from Lusaka, Chirundu or Kariba. The tourism portal does not publish the park entry fee; admission terms are set by the park authority, so confirm the latest details before travel.",
+    included: ["Visit to the Lower Zambezi valley and associated park reserve", "Wildlife and birdwatching observation along the Zambezi riverfront and channels"],
+    excluded: ["Park entry fee (set by the Zambia park authority, confirmed on site)", "Game drives, canoeing, boat trips, fishing and guided activities (booked separately)", "Transfers to and from airstrips, Chirundu or accommodation", "Meals, drinks, souvenirs and separate guides"],
+    note: "Sourced from the Zambia Tourism official destination portal (home and Lower Zambezi National Park pages). The portal is a travel-information site rather than the park authority's ticket office; it does not publish the entry fee. Wildlife, seasons and access are described on the site and may change; confirm the latest admission terms and any seasonal access with the park authority before travel. Lodge rates listed on the portal are accommodation prices, not park tickets. No third-party platform rating was approved; ratings are not displayed pending source review.",
+    guide: { location: "Lower Zambezi National Park on the north bank of the Zambezi River in Lusaka Province; the valley floor and river channels near Chirundu are the core wildlife areas.", audience: "Safari and wildlife travellers interested in riverine elephant, wild dog, birdlife and canoeing or boat safaris; suitable for couples, families and seasoned Africa visitors.", arrival: "Dry mid-season July–October concentrates game along the river; April–June is greener and denser; entry fee and concessions are arranged through the park authority." },
+    related: ["ZM-01", "ZM-02"], standalone: false,
+    img: "assets/images/zm/zm03.jpg",
+    gallery: ["assets/images/zm/zm03-2.jpg", "assets/images/zm/zm03-3.jpg"],
   }
 ];
 
