@@ -21983,7 +21983,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-38", subcat: "tour", name: "Leifeng Tower",
-    images: [],
+    images: ["assets/images/ce/hz/hz-38-1.jpg", "assets/images/ce/hz/hz-38-2.jpg", "assets/images/ce/hz/hz-38-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22247,7 +22247,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-20", subcat: "tour", name: "Zhangjiajie 5-Hour Furong Ancient Town Night Tour",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-20-1.jpg", "assets/images/ce/zjj/zjj-20-2.jpg", "assets/images/ce/zjj/zjj-20-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22643,7 +22643,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-17", subcat: "tour", name: "One-Day Tour of Suzhou's Humble Administrator's Garden and Hanshan Temple",
-    images: [],
+    images: ["assets/images/ce/su/su-17-1.jpg", "assets/images/ce/su/su-17-2.jpg", "assets/images/ce/su/su-17-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23015,7 +23015,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-12", subcat: "tour", name: "Chongqing Internet-famous Motorcycle Photo & Video Experience",
-    images: [],
+    images: ["assets/images/ce/cq/cq-12-1.jpg", "assets/images/ce/cq/cq-12-2.jpg", "assets/images/ce/cq/cq-12-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23459,7 +23459,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-12", subcat: "tour", name: "Guilin Yangshuo & Yulong River Full-Day Tour",
-    images: [],
+    images: ["assets/images/ce/gl/gl-12-1.jpg", "assets/images/ce/gl/gl-12-2.jpg", "assets/images/ce/gl/gl-12-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23928,7 +23928,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-80", subcat: "tour", name: "Taste Michelin Bib Gourmand recommended authentic Sichuan traditional snacks in Chengdu",
-    images: [],
+    images: ["assets/images/ce/cd/cd-80-1.jpg", "assets/images/ce/cd/cd-80-2.jpg", "assets/images/ce/cd/cd-80-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24445,7 +24445,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-58", subcat: "tour", name: "Guangzhou Dafo Temple & Beijing Road 3-Hour Walking Tour with Ancient History",
-    images: [],
+    images: ["assets/images/ce/gz/gz-58-1.jpg", "assets/images/ce/gz/gz-58-2.jpg", "assets/images/ce/gz/gz-58-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24517,7 +24517,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-46", subcat: "tour", name: "Shenzhen Dinosaur Museum Small Group Half-Day Experience",
-    images: [],
+    images: ["assets/images/ce/sz/sz-46-1.jpg", "assets/images/ce/sz/sz-46-2.jpg", "assets/images/ce/sz/sz-46-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26666,7 +26666,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-68", subcat: "ticket", name: "Guilin, Chongqing, and Zhangjiajie 10-Day Exploration Tour (Including Transfers)",
-    images: [],
+    images: ["assets/images/ce/gl/gl-68-1.jpg", "assets/images/ce/gl/gl-68-2.jpg", "assets/images/ce/gl/gl-68-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27087,7 +27087,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-79", subcat: "ticket", name: "Shekou Port Terminal private car transfer",
-    images: [],
+    images: ["assets/images/ce/sz/sz-79-1.jpg", "assets/images/ce/sz/sz-79-2.jpg", "assets/images/ce/sz/sz-79-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27099,7 +27099,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-80", subcat: "ticket", name: "Private Railway Station Transfer: Shenzhen North Station",
-    images: [],
+    images: ["assets/images/ce/sz/sz-80-1.jpg", "assets/images/ce/sz/sz-80-2.jpg", "assets/images/ce/sz/sz-80-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27663,7 +27663,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-71", subcat: "ticket", name: "Guilin to Yangshuo Private Transfer",
-    images: [],
+    images: ["assets/images/ce/gl/gl-71-1.jpg", "assets/images/ce/gl/gl-71-2.jpg", "assets/images/ce/gl/gl-71-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27823,7 +27823,7 @@ window.PRODUCTS = [
 ,
   {
     id: "GL-78", subcat: "ticket", name: "Gudong Waterfall & Yaoshan Cable Car Day Tour from Guilin",
-    images: [],
+    images: ["assets/images/ce/gl/gl-78-1.jpg", "assets/images/ce/gl/gl-78-2.jpg", "assets/images/ce/gl/gl-78-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -28170,7 +28170,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-86", subcat: "ticket", name: "Karoo Ice and Snow World Admission Ticket",
-    images: [],
+    images: ["assets/images/ce/sz/sz-86-1.jpg", "assets/images/ce/sz/sz-86-2.jpg", "assets/images/ce/sz/sz-86-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 140, unit: "per person", range: "¥140 / person" },
