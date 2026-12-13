@@ -26102,7 +26102,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-57", subcat: "tour", name: "6-Day Panorama Tour of Jiangnan Water Towns, Yangzhou, and Wuzhen",
-    images: [],
+    images: ["assets/images/ce/su/su-57-1.jpg", "assets/images/ce/su/su-57-2.jpg", "assets/images/ce/su/su-57-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26114,7 +26114,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-58", subcat: "tour", name: "3-Day Tour of Shanghai, Suzhou, Wuzhen, and Hangzhou",
-    images: [],
+    images: ["assets/images/ce/su/su-58-1.jpg", "assets/images/ce/su/su-58-2.jpg", "assets/images/ce/su/su-58-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26306,7 +26306,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-65", subcat: "tour", name: "Wulong Karst 2-Day Private Tour with Boat Ride",
-    images: [],
+    images: ["assets/images/ce/cq/cq-65-1.jpg", "assets/images/ce/cq/cq-65-2.jpg", "assets/images/ce/cq/cq-65-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26318,7 +26318,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-66", subcat: "tour", name: "Chongqing Project 816 & Three Bridges 2-Day Tour",
-    images: [],
+    images: ["assets/images/ce/cq/cq-66-1.jpg", "assets/images/ce/cq/cq-66-2.jpg", "assets/images/ce/cq/cq-66-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26654,7 +26654,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-67", subcat: "tour", name: "Guilin Li River & Longji Terraces 2-Day Small Group Tour",
-    images: [],
+    images: ["assets/images/ce/gl/gl-67-1.jpg", "assets/images/ce/gl/gl-67-2.jpg", "assets/images/ce/gl/gl-67-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27639,7 +27639,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-69", subcat: "tour", name: "Guilin City/Yangshuo Round-Trip Private Car Charter Day Tour",
-    images: [],
+    images: ["assets/images/ce/gl/gl-69-1.jpg", "assets/images/ce/gl/gl-69-2.jpg", "assets/images/ce/gl/gl-69-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27909,7 +27909,7 @@ window.PRODUCTS = [
 ,
   {
     id: "ZJJ-64", subcat: "tour", name: "Zhangjiajie Museum · 72 Wonders Tower & Dayong Ancient Town City Tour",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-64-1.jpg", "assets/images/ce/zjj/zjj-64-2.jpg", "assets/images/ce/zjj/zjj-64-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
