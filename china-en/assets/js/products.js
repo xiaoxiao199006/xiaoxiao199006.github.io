@@ -21971,7 +21971,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-37", subcat: "tour", name: "Night Tour of Deshou Palace, Hangzhou",
-    images: [],
+    images: ["assets/images/ce/hz/hz-37-1.jpg", "assets/images/ce/hz/hz-37-2.jpg", "assets/images/ce/hz/hz-37-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22235,7 +22235,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-19", subcat: "tour", name: "Zhangjiajie Glass Bridge & Tianmen Mountain Full-Day Tour",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-19-1.jpg", "assets/images/ce/zjj/zjj-19-2.jpg", "assets/images/ce/zjj/zjj-19-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22631,7 +22631,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-16", subcat: "tour", name: "Suzhou Humble Administrator's Garden & Lion Grove Garden / Night Tour of Zhouzhuang / Suzhou Museum 1-Day Tour",
-    images: [],
+    images: ["assets/images/ce/su/su-16-1.jpg", "assets/images/ce/su/su-16-2.jpg", "assets/images/ce/su/su-16-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "1 day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22943,7 +22943,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-06", subcat: "tour", name: "Wulong Three Natural Bridges + Longshuixia Fissure / Fairy Mountain Small-Group Day Tour",
-    images: [],
+    images: ["assets/images/ce/cq/cq-06-1.jpg", "assets/images/ce/cq/cq-06-2.jpg", "assets/images/ce/cq/cq-06-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23447,7 +23447,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-11", subcat: "tour", name: "Guilin Longji Rice Terraces and Huangluo Yao Village Day Tour",
-    images: [],
+    images: ["assets/images/ce/gl/gl-11-1.jpg", "assets/images/ce/gl/gl-11-2.jpg", "assets/images/ce/gl/gl-11-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23904,7 +23904,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-78", subcat: "tour", name: "Chengdu Jinguan Feast · Jinli Store",
-    images: [],
+    images: ["assets/images/ce/cd/cd-78-1.jpg", "assets/images/ce/cd/cd-78-2.jpg", "assets/images/ce/cd/cd-78-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24168,7 +24168,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-50", subcat: "tour", name: "Hong Kong Star Ferry, Big Bus and Man Mo Temple Tour",
-    images: [],
+    images: ["assets/images/ce/hk/hk-50-1.jpg", "assets/images/ce/hk/hk-50-2.jpg", "assets/images/ce/hk/hk-50-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26594,7 +26594,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-62", subcat: "ticket", name: "Guilin Li River 3-Star Cruise & Yulong River Bamboo Raft & Xingping Ancient Town 2-Day Private Tour",
-    images: [],
+    images: ["assets/images/ce/gl/gl-62-1.jpg", "assets/images/ce/gl/gl-62-2.jpg", "assets/images/ce/gl/gl-62-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26606,7 +26606,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-63", subcat: "ticket", name: "Guilin Li River 3-Star Cruise, Yangshuo Yinyan Cave, Ruyi Peak, Yulong River Bamboo Rafting, Xianggong Mountain, and Xingping 3-Day Private Tour",
-    images: [],
+    images: ["assets/images/ce/gl/gl-63-1.jpg", "assets/images/ce/gl/gl-63-2.jpg", "assets/images/ce/gl/gl-63-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26630,7 +26630,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-65", subcat: "ticket", name: "Guilin Li River Three-Star Cruise. Reed Flute Cave. Elephant Trunk Hill. Yangshuo Yulong River. 3-Day Private Tour",
-    images: [],
+    images: ["assets/images/ce/gl/gl-65-1.jpg", "assets/images/ce/gl/gl-65-2.jpg", "assets/images/ce/gl/gl-65-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26642,7 +26642,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-66", subcat: "ticket", name: "Private multi-day tour of the Li River and Yulong River in Guilin (including tickets)",
-    images: [],
+    images: ["assets/images/ce/gl/gl-66-1.jpg", "assets/images/ce/gl/gl-66-2.jpg", "assets/images/ce/gl/gl-66-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27039,7 +27039,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-75", subcat: "ticket", name: "Private Transfer to Chimelong Ocean Kingdom or Imperial Hot Spring Resort (Departing from Zhuhai/Shenzhen)",
-    images: [],
+    images: ["assets/images/ce/sz/sz-75-1.jpg", "assets/images/ce/sz/sz-75-2.jpg", "assets/images/ce/sz/sz-75-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27051,7 +27051,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-76", subcat: "ticket", name: "Shenzhen to Macau private transfer",
-    images: [],
+    images: ["assets/images/ce/sz/sz-76-1.jpg", "assets/images/ce/sz/sz-76-2.jpg", "assets/images/ce/sz/sz-76-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27075,7 +27075,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-78", subcat: "ticket", name: "Hong Kong Disneyland chartered car transfer service (Shenzhen / Guangzhou / Zhongshan / Foshan / Jiangmen)",
-    images: [],
+    images: ["assets/images/ce/sz/sz-78-1.jpg", "assets/images/ce/sz/sz-78-2.jpg", "assets/images/ce/sz/sz-78-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
