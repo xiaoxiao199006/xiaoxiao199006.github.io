@@ -25274,7 +25274,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-103", subcat: "tour", name: "KLOOK Selection | High-Quality Jiuzhaigou Huanglong High-Speed Rail Pure Play 3-Day Tour (Departing from Chengdu, Chinese-speaking Group)",
-    images: [],
+    images: ["assets/images/ce/cd/cd-103-1.jpg", "assets/images/ce/cd/cd-103-2.jpg", "assets/images/ce/cd/cd-103-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25298,7 +25298,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-105", subcat: "tour", name: "3-Day Tour to Jiuzhaigou, Huanglong, Mount Siguniang, and Dujiangyan (First Class/2-8 People Group Optional)",
-    images: [],
+    images: ["assets/images/ce/cd/cd-105-1.jpg", "assets/images/ce/cd/cd-105-2.jpg", "assets/images/ce/cd/cd-105-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25754,7 +25754,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-72", subcat: "tour", name: "China 11-day: Beijing + Xi'an + Zhangjiajie + Guilin + Shanghai Nature and Culture Private Tour",
-    images: [],
+    images: ["assets/images/ce/xa/xa-72-1.jpg", "assets/images/ce/xa/xa-72-2.jpg", "assets/images/ce/xa/xa-72-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "11 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25886,7 +25886,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-52", subcat: "tour", name: "Hunan Changsha & Zhangjiajie & Furong Town & Fenghuang Ancient Town Luxury Multi-Day Tour (Small Group of 2-10 People)",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-52-1.jpg", "assets/images/ce/zjj/zjj-52-2.jpg", "assets/images/ce/zjj/zjj-52-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25898,7 +25898,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-53", subcat: "tour", name: "Zhangjiajie & Tianmen Mountain VIP 5-Day Tour (Optional stay at mountaintop wild-luxury homestay)",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-53-1.jpg", "assets/images/ce/zjj/zjj-53-2.jpg", "assets/images/ce/zjj/zjj-53-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25982,7 +25982,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-47", subcat: "tour", name: "5-Day China Tour of Nanjing, Suzhou, and Shanghai",
-    images: [],
+    images: ["assets/images/ce/su/su-47-1.jpg", "assets/images/ce/su/su-47-2.jpg", "assets/images/ce/su/su-47-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25994,7 +25994,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-48", subcat: "tour", name: "Jiangnan Impression 3-Day Tour (Round trip from Shanghai & Suzhou & Wuzhen & Hangzhou)",
-    images: [],
+    images: ["assets/images/ce/su/su-48-1.jpg", "assets/images/ce/su/su-48-2.jpg", "assets/images/ce/su/su-48-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26162,7 +26162,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-53", subcat: "tour", name: "Chongqing Wulong Karst 2-Day Guided Tour including Boat Trip",
-    images: [],
+    images: ["assets/images/ce/cq/cq-53-1.jpg", "assets/images/ce/cq/cq-53-2.jpg", "assets/images/ce/cq/cq-53-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26174,7 +26174,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-54", subcat: "tour", name: "Chongqing Wulong & Chiyou Jiulicheng 2-Day Tour",
-    images: [],
+    images: ["assets/images/ce/cq/cq-54-1.jpg", "assets/images/ce/cq/cq-54-2.jpg", "assets/images/ce/cq/cq-54-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26474,7 +26474,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-52", subcat: "tour", name: "4-Day Guilin Landscape Secret Realm Tour (2-8 people small group)",
-    images: [],
+    images: ["assets/images/ce/gl/gl-52-1.jpg", "assets/images/ce/gl/gl-52-2.jpg", "assets/images/ce/gl/gl-52-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26486,7 +26486,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-53", subcat: "tour", name: "Guilin 5-Day Li River, Longji Rice Terraces and Yangshuo Private Tour",
-    images: [],
+    images: ["assets/images/ce/gl/gl-53-1.jpg", "assets/images/ce/gl/gl-53-2.jpg", "assets/images/ce/gl/gl-53-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26835,7 +26835,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-83", subcat: "tour", name: "Guangzhou Modern Sites Private Car Charter",
-    images: [],
+    images: ["assets/images/ce/gz/gz-83-1.jpg", "assets/images/ce/gz/gz-83-2.jpg", "assets/images/ce/gz/gz-83-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27063,7 +27063,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-77", subcat: "tour", name: "Chimelong Guangzhou Private Car Charter Day Tour (From Guangzhou / Shenzhen)",
-    images: [],
+    images: ["assets/images/ce/sz/sz-77-1.jpg", "assets/images/ce/sz/sz-77-2.jpg", "assets/images/ce/sz/sz-77-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27111,7 +27111,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-73", subcat: "tour", name: "Xi'an Attractions Private Car Charter (Chinese/English Service)",
-    images: [],
+    images: ["assets/images/ce/xa/xa-73-1.jpg", "assets/images/ce/xa/xa-73-2.jpg", "assets/images/ce/xa/xa-73-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
