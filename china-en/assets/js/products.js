@@ -18791,7 +18791,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-66", subcat: "tour", name: "Chengdu Dujiangyan & Sanxingdui Private Day Tour",
-    images: [],
+    images: ["assets/images/ce/cd/cd-66-1.jpg", "assets/images/ce/cd/cd-66-2.jpg", "assets/images/ce/cd/cd-66-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20327,7 +20327,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-39", subcat: "tour", name: "Shenzhen Futuristic Tech 3-Hour Interactive Tour",
-    images: [],
+    images: ["assets/images/ce/sz/sz-39-1.jpg", "assets/images/ce/sz/sz-39-2.jpg", "assets/images/ce/sz/sz-39-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20759,7 +20759,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-38", subcat: "tour", name: "Xi'an Emperor Qin Shi Huang's Mausoleum Site Museum & Lishan Garden & Authentic biángbiáng 1-Day Tour (Small Group of 15)",
-    images: [],
+    images: ["assets/images/ce/xa/xa-38-1.jpg", "assets/images/ce/xa/xa-38-2.jpg", "assets/images/ce/xa/xa-38-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "1 day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21371,7 +21371,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-29", subcat: "ticket", name: "RP Victoria Harbour Tour Cruise Hong Kong | Free Drinks & Snacks",
-    images: [],
+    images: ["assets/images/ce/hk/hk-29-1.jpg", "assets/images/ce/hk/hk-29-2.jpg", "assets/images/ce/hk/hk-29-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21503,7 +21503,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-40", subcat: "tour", name: "Deluxe Hong Kong Day Tour: Priority Peak Tram, City Walk & Dim Sum",
-    images: [],
+    images: ["assets/images/ce/hk/hk-40-1.jpg", "assets/images/ce/hk/hk-40-2.jpg", "assets/images/ce/hk/hk-40-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21863,7 +21863,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-28", subcat: "tour", name: "Suzhou Humble Administrator's Garden + Hanshan Temple + Qili Shantang 1-Day Tour (Optional: Fengqiao or Tiger Hill)",
-    images: [],
+    images: ["assets/images/ce/hz/hz-28-1.jpg", "assets/images/ce/hz/hz-28-2.jpg", "assets/images/ce/hz/hz-28-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "1 day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22163,7 +22163,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-13", subcat: "tour", name: "Mengdong River Rafting & Sightseeing · Water Fight Experience (Private Chartered Car)",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-13-1.jpg", "assets/images/ce/zjj/zjj-13-2.jpg", "assets/images/ce/zjj/zjj-13-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 1480, unit: "per person", range: "¥1480 / person" },
@@ -23579,7 +23579,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-22", subcat: "ticket", name: "Guilin & Li River & Yangshuo 3-Day Tour (Panoramic Li River Cruise on 3-Star Boat & Yulong River Double Bamboo Raft & Cycling through Ten-Mile Gallery)",
-    images: [],
+    images: ["assets/images/ce/gl/gl-22-1.jpg", "assets/images/ce/gl/gl-22-2.jpg", "assets/images/ce/gl/gl-22-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26390,7 +26390,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-72", subcat: "ticket", name: "Century Cruises Century Legend | 11-day/12-day Yangtze River Deep Tour (Departures from Chongqing/Shanghai)",
-    images: [],
+    images: ["assets/images/ce/cq/cq-72-1.jpg", "assets/images/ce/cq/cq-72-2.jpg", "assets/images/ce/cq/cq-72-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "11 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26727,7 +26727,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-74", subcat: "ticket", name: "Private MPV Transfer between Hong Kong and Guangzhou/Dongguan/Zhongshan/Foshan",
-    images: [],
+    images: ["assets/images/ce/gz/gz-74-1.jpg", "assets/images/ce/gz/gz-74-2.jpg", "assets/images/ce/gz/gz-74-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26919,7 +26919,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-65", subcat: "ticket", name: "Shenzhen to Hong Kong ferry tickets",
-    images: [],
+    images: ["assets/images/ce/sz/sz-65-1.jpg", "assets/images/ce/sz/sz-65-2.jpg", "assets/images/ce/sz/sz-65-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27243,7 +27243,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-62", subcat: "ticket", name: "Attraction Transfer: Zhangjiajie City to Grand Canyon Glass Bridge",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-62-1.jpg", "assets/images/ce/zjj/zjj-62-2.jpg", "assets/images/ce/zjj/zjj-62-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
