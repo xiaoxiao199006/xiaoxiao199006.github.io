@@ -18599,7 +18599,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-50", subcat: "tour", name: "Chengdu Natural History Museum",
-    images: [],
+    images: ["assets/images/ce/cd/cd-50-1.jpg", "assets/images/ce/cd/cd-50-2.jpg", "assets/images/ce/cd/cd-50-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20123,7 +20123,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-22", subcat: "tour", name: "Half-Day Tour of Shenzhen Qianhai (including autonomous taxi experience)",
-    images: [],
+    images: ["assets/images/ce/sz/sz-22-1.jpg", "assets/images/ce/sz/sz-22-2.jpg", "assets/images/ce/sz/sz-22-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20579,7 +20579,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-23", subcat: "tour", name: "Xi'an Terracotta Army Guided Small Group Tour",
-    images: [],
+    images: ["assets/images/ce/xa/xa-23-1.jpg", "assets/images/ce/xa/xa-23-2.jpg", "assets/images/ce/xa/xa-23-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20903,7 +20903,7 @@ window.PRODUCTS = [
   },
   {
     id: "LS-07", subcat: "tour", name: "Lhasa Shanyin View Cafe · Tibetan Costume Experience and Photography",
-    images: [],
+    images: ["assets/images/ce/ls/ls-07-1.jpg", "assets/images/ce/ls/ls-07-2.jpg", "assets/images/ce/ls/ls-07-3.jpg"],
     city: "Lhasa", region: "Tibet · Lhasa", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21155,7 +21155,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-11", subcat: "ticket", name: "M+ Museum Ticket",
-    images: [],
+    images: ["assets/images/ce/hk/hk-11-1.jpg", "assets/images/ce/hk/hk-11-2.jpg", "assets/images/ce/hk/hk-11-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 170, unit: "per person", range: "¥170 / person" },
@@ -21179,7 +21179,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-13", subcat: "tour", name: "Hong Kong Dark Side Half-Day Guided Walking Tour",
-    images: [],
+    images: ["assets/images/ce/hk/hk-13-1.jpg", "assets/images/ce/hk/hk-13-2.jpg", "assets/images/ce/hk/hk-13-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: 450, unit: "per person", range: "¥450 / person" },
@@ -21671,7 +21671,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-12", subcat: "ticket", name: "Hangzhou Lingyin Temple Feilaifeng Scenic Spot Ticket",
-    images: [],
+    images: ["assets/images/ce/hz/hz-12-1.jpg", "assets/images/ce/hz/hz-12-2.jpg", "assets/images/ce/hz/hz-12-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 40, unit: "per person", range: "¥40 / person" },
@@ -22127,7 +22127,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-10", subcat: "ticket", name: "Zhangjiajie National Forest Park Admission Ticket (Bailong Elevator optional)",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-10-1.jpg", "assets/images/ce/zjj/zjj-10-2.jpg", "assets/images/ce/zjj/zjj-10-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22511,7 +22511,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-06", subcat: "ticket", name: "Humble Administrator's Garden (Zhuozheng Yuan) Admission Ticket",
-    images: [],
+    images: ["assets/images/ce/su/su-06-1.jpg", "assets/images/ce/su/su-06-2.jpg", "assets/images/ce/su/su-06-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: 3, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 60, unit: "per person", range: "¥60 / person" },
@@ -22883,7 +22883,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-01", subcat: "ticket", name: "Chongqing Two-Rivers Night Sightseeing Cruise (Hongyadong / Chaotianmen)",
-    images: [],
+    images: ["assets/images/ce/cq/cq-01-1.jpg", "assets/images/ce/cq/cq-01-2.jpg", "assets/images/ce/cq/cq-01-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27748,7 +27748,7 @@ window.PRODUCTS = [
 ,
   {
     id: "HZ-58", subcat: "dining", name: "Hangzhou Jiuchuanghui Tea Space | Qianjiang Century City Store",
-    images: [],
+    images: ["assets/images/ce/hz/hz-58-1.jpg", "assets/images/ce/hz/hz-58-2.jpg", "assets/images/ce/hz/hz-58-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -28282,7 +28282,7 @@ window.PRODUCTS = [
   },
   {
     id: "MO-13", subcat: "dining", name: "Dinner in the Sky Macao: Aerial Chair Lunch, Afternoon Tea or Dinner",
-    images: [],
+    images: ["assets/images/ce/mo/mo-13-1.jpg", "assets/images/ce/mo/mo-13-2.jpg", "assets/images/ce/mo/mo-13-3.jpg"],
     city: "Macau", region: "Macau", country: "China", cat: "dining",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 860, unit: "per person", range: "¥860 / person" },
