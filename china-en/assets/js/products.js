@@ -22343,7 +22343,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-28", subcat: "tour", name: "Zhangjiajie Avatar Mountains and Glass Bridge Full-Day Private Tour",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-28-1.jpg", "assets/images/ce/zjj/zjj-28-2.jpg", "assets/images/ce/zjj/zjj-28-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22367,7 +22367,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-30", subcat: "tour", name: "Zhangjiajie 9 Top Spots Day Tour with Skip-the-Line",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-30-1.jpg", "assets/images/ce/zjj/zjj-30-2.jpg", "assets/images/ce/zjj/zjj-30-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22739,7 +22739,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-25", subcat: "tour", name: "Private Night Tour of Suzhou Humble Administrator's Garden and Tongli",
-    images: [],
+    images: ["assets/images/ce/su/su-25-1.jpg", "assets/images/ce/su/su-25-2.jpg", "assets/images/ce/su/su-25-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22751,7 +22751,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-26", subcat: "tour", name: "Qushui Lanting Suzhou",
-    images: [],
+    images: ["assets/images/ce/su/su-26-1.jpg", "assets/images/ce/su/su-26-2.jpg", "assets/images/ce/su/su-26-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23159,7 +23159,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-24", subcat: "tour", name: "Hongyadong Hanfu Rental and Photography Experience in Chongqing",
-    images: [],
+    images: ["assets/images/ce/cq/cq-24-1.jpg", "assets/images/ce/cq/cq-24-2.jpg", "assets/images/ce/cq/cq-24-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23171,7 +23171,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-25", subcat: "tour", name: "Chongqing Tiansheng Three Bridges & Fairy Mountain Day Tour",
-    images: [],
+    images: ["assets/images/ce/cq/cq-25-1.jpg", "assets/images/ce/cq/cq-25-2.jpg", "assets/images/ce/cq/cq-25-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23591,7 +23591,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-23", subcat: "tour", name: "Guilin departure: Li River & Xingping Ancient Town & Ten-Mile Gallery One-Day Tour",
-    images: [],
+    images: ["assets/images/ce/gl/gl-23-1.jpg", "assets/images/ce/gl/gl-23-2.jpg", "assets/images/ce/gl/gl-23-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24397,7 +24397,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-88", subcat: "tour", name: "Chengdu · Mount Siguniang · Bipenggou · Dagu Glacier 3 Days 2 Nights",
-    images: [],
+    images: ["assets/images/ce/cd/cd-88-1.jpg", "assets/images/ce/cd/cd-88-2.jpg", "assets/images/ce/cd/cd-88-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24697,7 +24697,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-55", subcat: "tour", name: "Hong Kong Private Day Tour | Family Fun, Parent-Child & Senior-Friendly",
-    images: [],
+    images: ["assets/images/ce/hk/hk-55-1.jpg", "assets/images/ce/hk/hk-55-2.jpg", "assets/images/ce/hk/hk-55-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25394,7 +25394,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-65", subcat: "tour", name: "Guangzhou Chimelong Safari Park & Foshan 4-Day Private Tour",
-    images: [],
+    images: ["assets/images/ce/gz/gz-65-1.jpg", "assets/images/ce/gz/gz-65-2.jpg", "assets/images/ce/gz/gz-65-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25466,7 +25466,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-54", subcat: "tour", name: "Shenzhen Nan'ao Island & Chaoshan 3-Day Historical Exploration",
-    images: [],
+    images: ["assets/images/ce/sz/sz-54-1.jpg", "assets/images/ce/sz/sz-54-2.jpg", "assets/images/ce/sz/sz-54-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25598,7 +25598,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-59", subcat: "tour", name: "Xi'an, Shaanxi Terracotta Warriors+Mount Hua 4-Day Small Group Tour",
-    images: [],
+    images: ["assets/images/ce/xa/xa-59-1.jpg", "assets/images/ce/xa/xa-59-2.jpg", "assets/images/ce/xa/xa-59-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25790,7 +25790,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-54", subcat: "tour", name: "3-Day Jiangnan Tour Departing from Shanghai (West Lake Scenery & Wuzhen Wandering)",
-    images: [],
+    images: ["assets/images/ce/hz/hz-54-1.jpg", "assets/images/ce/hz/hz-54-2.jpg", "assets/images/ce/hz/hz-54-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27785,7 +27785,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-46", subcat: "tour", name: "Changsha Night Out Private Tour · Tianxin Pavilion & Wenheyou Old Town",
-    images: [],
+    images: ["assets/images/ce/cs/cs-46-1.jpg", "assets/images/ce/cs/cs-46-2.jpg", "assets/images/ce/cs/cs-46-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
