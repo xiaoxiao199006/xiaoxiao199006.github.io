@@ -18863,7 +18863,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-72", subcat: "tour", name: "Private Car Tour: Chengdu Kangding/Daocheng Yading/Litang Western Sichuan Multi-Day Private Car Tour",
-    images: [],
+    images: ["assets/images/ce/cd/cd-72-1.jpg", "assets/images/ce/cd/cd-72-2.jpg", "assets/images/ce/cd/cd-72-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21935,7 +21935,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-34", subcat: "tour", name: "Jiaxing Wuzhen Water Town & Xitang / Nanxun Ancient Town 1-Day Tour",
-    images: [],
+    images: ["assets/images/ce/hz/hz-34-1.jpg", "assets/images/ce/hz/hz-34-2.jpg", "assets/images/ce/hz/hz-34-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "1 day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22211,7 +22211,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-17", subcat: "tour", name: "Zhangjiajie Grand Canyon & Yellow Dragon Cave Day Tour",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-17-1.jpg", "assets/images/ce/zjj/zjj-17-2.jpg", "assets/images/ce/zjj/zjj-17-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22583,7 +22583,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-12", subcat: "tour", name: "Shantang Street Baijuyi Wharf",
-    images: [],
+    images: ["assets/images/ce/su/su-12-1.jpg", "assets/images/ce/su/su-12-2.jpg", "assets/images/ce/su/su-12-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22919,7 +22919,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-04", subcat: "tour", name: "Chongqing Essential Full-Day Historical City Exploration Small Group",
-    images: [],
+    images: ["assets/images/ce/cq/cq-04-1.jpg", "assets/images/ce/cq/cq-04-2.jpg", "assets/images/ce/cq/cq-04-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: 200, unit: "per person", range: "¥200 / person" },
@@ -23411,7 +23411,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-08", subcat: "tour", name: "Guilin! Guilin Longji Rice Terraces Day Tour (Round Trip from Guilin City)",
-    images: [],
+    images: ["assets/images/ce/gl/gl-08-1.jpg", "assets/images/ce/gl/gl-08-2.jpg", "assets/images/ce/gl/gl-08-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25093,7 +25093,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-47", subcat: "ticket", name: "Guilin Lijiang River 3-Star Cruise 1-Day Tour (Small group of 8 & optional Yulong River bamboo rafting / Butterfly Spring / Silver Cave / Ruyifeng / Impression Sanjie Liu / Guilin Romance Park)",
-    images: [],
+    images: ["assets/images/ce/gl/gl-47-1.jpg", "assets/images/ce/gl/gl-47-2.jpg", "assets/images/ce/gl/gl-47-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "1 day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25105,7 +25105,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-48", subcat: "ticket", name: "Li River Four-Star Cruise One-Day Tour from Yangshuo (Optional Attractions: Yulong River Bamboo Rafting/Silver Cave/Impression Sanjie Liu/Guilin Eternal Love)",
-    images: [],
+    images: ["assets/images/ce/gl/gl-48-1.jpg", "assets/images/ce/gl/gl-48-2.jpg", "assets/images/ce/gl/gl-48-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26799,7 +26799,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-80", subcat: "ticket", name: "Guangzhou Chimelong Paradise / Safari Park / Chimelong International Circus Private Transfer",
-    images: [],
+    images: ["assets/images/ce/gz/gz-80-1.jpg", "assets/images/ce/gz/gz-80-2.jpg", "assets/images/ce/gz/gz-80-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26991,7 +26991,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-71", subcat: "ticket", name: "Private City Transfers between Shenzhen and Hong Kong Island, Kowloon & New Territories",
-    images: [],
+    images: ["assets/images/ce/sz/sz-71-1.jpg", "assets/images/ce/sz/sz-71-2.jpg", "assets/images/ce/sz/sz-71-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27627,7 +27627,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-95", subcat: "ticket", name: "Private Transfer between Chongqing and Luzhou",
-    images: [],
+    images: ["assets/images/ce/cq/cq-95-1.jpg", "assets/images/ce/cq/cq-95-2.jpg", "assets/images/ce/cq/cq-95-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -28219,7 +28219,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-63", subcat: "ticket", name: "Harbour Cruise Bauhinia: Victoria Harbour Cruise with Symphony of Lights",
-    images: [],
+    images: ["assets/images/ce/hk/hk-63-1.jpg", "assets/images/ce/hk/hk-63-2.jpg", "assets/images/ce/hk/hk-63-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 280, unit: "per person", range: "¥280 / person" },
