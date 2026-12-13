@@ -59624,6 +59624,20 @@ window.PRODUCTS = [
     related: ["BW-01"], standalone: false,
     img: "assets/images/bw/bw02.jpg",
     gallery: ["assets/images/bw/bw02-2.jpg", "assets/images/bw/bw02-3.jpg"],
+  },
+  {
+    id: "ZM-01", name: "South Luangwa National Park Reserve",
+    city: "Mfuwe", region: "赞比亚 · 南卢安瓜", country: "赞比亚", continent: "非洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "详询", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "South Luangwa National Park lies in eastern Zambia, covering about 9,050 km² and established in 1972 across the Northern, Eastern and Central provinces. The Luangwa River, one of the most intact major river systems in Africa, runs through the valley with its oxbow lagoons, supporting one of the densest wildlife concentrations on the continent; the park is known as the Valley of the Leopard. Around 60 mammal species and more than 400 bird species have been recorded, including elephant, hippo, giraffe, zebra, baboon, impala, eland and kudu, while rhino have been poached to extinction in the park. The walking safari originated here. During the dry season from April to October, animals gather around remaining water sources; the wet season from November to March turns the valley green and brings migrant birds, making it good for birding. The gateway town is Mfuwe, served by Mfuwe International Airport, with road access from Chipata. The tourism portal does not publish the park entry fee; admission terms are set by the park authority, so confirm the latest details before travel.",
+    included: ["Visit to the Luangwa valley and associated park reserves", "Wildlife and birdwatching observation along the riverfront and lagoons"],
+    excluded: ["Park entry fee (set by the Zambia park authority, confirmed on site)", "Game drives, walking safaris, river cruises and guided activities (booked separately)", "Transfers to and from Mfuwe or accommodation", "Meals, drinks, souvenirs and separate guides"],
+    note: "Sourced from the Zambia Tourism official destination portal (home and South Luangwa National Park pages). The portal is a travel-information site rather than the park authority's ticket office; it does not publish the entry fee. Wildlife, seasons and access are described on the site and may change; confirm the latest admission terms and any seasonal access with the park authority before travel. Lodge rates listed on the portal are accommodation prices, not park tickets. No third-party platform rating was approved; ratings are not displayed pending source review.",
+    guide: { location: "South Luangwa National Park near Mfuwe in eastern Zambia; the Luangwa River valley and oxbow lagoons are the core wildlife areas, a short drive from Mfuwe.", audience: "Safari and wildlife travellers interested in leopard, riverine scenery, big game and birdlife; suitable for couples, families and seasoned Africa visitors.", arrival: "Dry season April–October concentrates game at the water sources; wet season November–March disperses animals and improves birding; entry fee and concessions are arranged through the park authority." },
+    related: [], standalone: false,
+    img: "assets/images/zm/zm01.jpg",
+    gallery: ["assets/images/zm/zm01-2.jpg", "assets/images/zm/zm01-3.jpg"],
   }
 ];
 
