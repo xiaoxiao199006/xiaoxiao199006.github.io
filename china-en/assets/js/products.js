@@ -23807,7 +23807,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-41", subcat: "tour", name: "Yulong River Bamboo Rafting & Xianggong Mountain Full-Day Experience",
-    images: [],
+    images: ["assets/images/ce/gl/gl-41-1.jpg", "assets/images/ce/gl/gl-41-2.jpg", "assets/images/ce/gl/gl-41-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24865,7 +24865,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-46", subcat: "tour", name: "Zhangjiajie Furong Ancient Town & Fenghuang Day Tour",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-46-1.jpg", "assets/images/ce/zjj/zjj-46-2.jpg", "assets/images/ce/zjj/zjj-46-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24877,7 +24877,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-47", subcat: "tour", name: "Avatar,Sky Terrace & Bailong Lift: Zhangjiajie National Park Day Tour",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-47-1.jpg", "assets/images/ce/zjj/zjj-47-2.jpg", "assets/images/ce/zjj/zjj-47-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24901,7 +24901,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-40", subcat: "tour", name: "Suzhou Humble Administrator's Garden Night Tour (Exclusive Tour Guide Service)",
-    images: [],
+    images: ["assets/images/ce/su/su-40-1.jpg", "assets/images/ce/su/su-40-2.jpg", "assets/images/ce/su/su-40-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24913,7 +24913,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-41", subcat: "tour", name: "Shanghai Lion Grove & Hanshan Temple Day Tour",
-    images: [],
+    images: ["assets/images/ce/su/su-41-1.jpg", "assets/images/ce/su/su-41-2.jpg", "assets/images/ce/su/su-41-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24985,7 +24985,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-47", subcat: "tour", name: "Ciqikou Old Town & Yangtze Cableway Small Group Tour",
-    images: [],
+    images: ["assets/images/ce/cq/cq-47-1.jpg", "assets/images/ce/cq/cq-47-2.jpg", "assets/images/ce/cq/cq-47-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24997,7 +24997,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-48", subcat: "tour", name: "Chongqing 816 Nuclear Plant & Wuling Mountain Grand Canyon Full-Day Small Group Tour",
-    images: [],
+    images: ["assets/images/ce/cq/cq-48-1.jpg", "assets/images/ce/cq/cq-48-2.jpg", "assets/images/ce/cq/cq-48-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25045,7 +25045,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-43", subcat: "tour", name: "Yulong River & Yulong Bridge & Moon Hill Day Tour (Optional departure from Guilin/Yangshuo)",
-    images: [],
+    images: ["assets/images/ce/gl/gl-43-1.jpg", "assets/images/ce/gl/gl-43-2.jpg", "assets/images/ce/gl/gl-43-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25202,7 +25202,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-97", subcat: "tour", name: "Sichuan Siguniang Mountain, Bipenggou, Dagu Glacier 3-Day Tour for 2-8 People",
-    images: [],
+    images: ["assets/images/ce/cd/cd-97-1.jpg", "assets/images/ce/cd/cd-97-2.jpg", "assets/images/ce/cd/cd-97-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25214,7 +25214,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-98", subcat: "tour", name: "Klook Jiuzhaigou, Sichuan, China Customized Trip",
-    images: [],
+    images: ["assets/images/ce/cd/cd-98-1.jpg", "assets/images/ce/cd/cd-98-2.jpg", "assets/images/ce/cd/cd-98-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25682,7 +25682,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-66", subcat: "tour", name: "Xi'an Impression Classic 3-Day Private Tour",
-    images: [],
+    images: ["assets/images/ce/xa/xa-66-1.jpg", "assets/images/ce/xa/xa-66-2.jpg", "assets/images/ce/xa/xa-66-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25694,7 +25694,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-67", subcat: "tour", name: "Xi'an & Zhangjiajie 7-Day Cultural Heritage Tour (4 Top Attractions)",
-    images: [],
+    images: ["assets/images/ce/xa/xa-67-1.jpg", "assets/images/ce/xa/xa-67-2.jpg", "assets/images/ce/xa/xa-67-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26787,7 +26787,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-79", subcat: "tour", name: "Hong Kong to Guangzhou direct bus [provided by CTS Bus]",
-    images: [],
+    images: ["assets/images/ce/gz/gz-79-1.jpg", "assets/images/ce/gz/gz-79-2.jpg", "assets/images/ce/gz/gz-79-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26967,7 +26967,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-69", subcat: "tour", name: "Chartered Tour: Shenzhen City Charter (Full-day/Half-day Optional)",
-    images: [],
+    images: ["assets/images/ce/sz/sz-69-1.jpg", "assets/images/ce/sz/sz-69-2.jpg", "assets/images/ce/sz/sz-69-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
