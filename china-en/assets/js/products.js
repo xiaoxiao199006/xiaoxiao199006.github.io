@@ -18731,7 +18731,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-61", subcat: "tour", name: "Chengdu Outskirts Private Day Tour (Panda Base/Sanxingdui/Dujiangyan/Mount Qingcheng/Nan Bridge/Yangtianwo Giant Panda Observation Deck/Panda Paradise)",
-    images: [],
+    images: ["assets/images/ce/cd/cd-61-1.jpg", "assets/images/ce/cd/cd-61-2.jpg", "assets/images/ce/cd/cd-61-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20255,7 +20255,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-33", subcat: "tour", name: "Shenzhen Gankeng Ancient Town & Dameisha Coastal Full-Day Private Tour",
-    images: [],
+    images: ["assets/images/ce/sz/sz-33-1.jpg", "assets/images/ce/sz/sz-33-2.jpg", "assets/images/ce/sz/sz-33-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20687,7 +20687,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-32", subcat: "tour", name: "Xi'an Hukou Waterfall Full-Day Big Group Tour",
-    images: [],
+    images: ["assets/images/ce/xa/xa-32-1.jpg", "assets/images/ce/xa/xa-32-2.jpg", "assets/images/ce/xa/xa-32-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21035,7 +21035,7 @@ window.PRODUCTS = [
   },
   {
     id: "LS-18", subcat: "tour", name: "8-Day Exploration Tour of Lhasa & Mount Everest Base Camp",
-    images: [],
+    images: ["assets/images/ce/ls/ls-18-1.jpg", "assets/images/ce/ls/ls-18-2.jpg", "assets/images/ce/ls/ls-18-3.jpg"],
     city: "Lhasa", region: "Tibet · Lhasa", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21287,7 +21287,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-22", subcat: "ticket", name: "Klook Pass Hong Kong",
-    images: [],
+    images: ["assets/images/ce/hk/hk-22-1.jpg", "assets/images/ce/hk/hk-22-2.jpg", "assets/images/ce/hk/hk-22-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21407,7 +21407,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-32", subcat: "tour", name: "TramOramic Tour (Hong Kong Tram Tour) | Qipao Experience (Traditional Chinese Costume)",
-    images: [],
+    images: ["assets/images/ce/hk/hk-32-1.jpg", "assets/images/ce/hk/hk-32-2.jpg", "assets/images/ce/hk/hk-32-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21755,7 +21755,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-19", subcat: "tour", name: "Hangzhou Round Trip Hengdian World Studios One-Day Tour",
-    images: [],
+    images: ["assets/images/ce/hz/hz-19-1.jpg", "assets/images/ce/hz/hz-19-2.jpg", "assets/images/ce/hz/hz-19-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22019,7 +22019,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-41", subcat: "ticket", name: "Ticket for Hangzhou Suspended Glass Art Gallery",
-    images: [],
+    images: ["assets/images/ce/hz/hz-41-1.jpg", "assets/images/ce/hz/hz-41-2.jpg", "assets/images/ce/hz/hz-41-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23063,7 +23063,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-16", subcat: "ticket", name: "Chongqing Changjiang Cableway Ticket",
-    images: [],
+    images: ["assets/images/ce/cq/cq-16-1.jpg", "assets/images/ce/cq/cq-16-2.jpg", "assets/images/ce/cq/cq-16-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23399,7 +23399,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-07", subcat: "ticket", name: "Li River Cruise & Yulong River Cycling Day Tour (Yangshuo West Street)",
-    images: [],
+    images: ["assets/images/ce/gl/gl-07-1.jpg", "assets/images/ce/gl/gl-07-2.jpg", "assets/images/ce/gl/gl-07-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 1080, unit: "per person", range: "¥1080 / person" },
@@ -24505,7 +24505,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-63", subcat: "ticket", name: "Guangzhou Private Day Trip (Pearl River Night Cruise Optional)",
-    images: [],
+    images: ["assets/images/ce/gz/gz-63-1.jpg", "assets/images/ce/gz/gz-63-2.jpg", "assets/images/ce/gz/gz-63-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24613,7 +24613,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-54", subcat: "ticket", name: "Xi'an Terracotta Army Half-Day Private Transfer",
-    images: [],
+    images: ["assets/images/ce/xa/xa-54-1.jpg", "assets/images/ce/xa/xa-54-2.jpg", "assets/images/ce/xa/xa-54-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
