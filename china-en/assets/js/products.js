@@ -22031,7 +22031,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-42", subcat: "tour", name: "Lingqi Cave Heaven",
-    images: [],
+    images: ["assets/images/ce/hz/hz-42-1.jpg", "assets/images/ce/hz/hz-42-2.jpg", "assets/images/ce/hz/hz-42-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22271,7 +22271,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-22", subcat: "tour", name: "Qixing Mountain & Via Ferrata Full-Day Private Tour",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-22-1.jpg", "assets/images/ce/zjj/zjj-22-2.jpg", "assets/images/ce/zjj/zjj-22-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22667,7 +22667,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-19", subcat: "tour", name: "Suzhou old town Fengmen Hengjie, Humble Administrator's Garden, Pingjiang Road small group day tour including rickshaw experience",
-    images: [],
+    images: ["assets/images/ce/su/su-19-1.jpg", "assets/images/ce/su/su-19-2.jpg", "assets/images/ce/su/su-19-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23051,7 +23051,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-15", subcat: "tour", name: "Chongqing Wulong Three Natural Bridges & Longshuixia Fissure / Fairy Mountain 2 & 1 VIP Van/Bus Tour (Chinese/English/Thai Speaking Guide)",
-    images: [],
+    images: ["assets/images/ce/cq/cq-15-1.jpg", "assets/images/ce/cq/cq-15-2.jpg", "assets/images/ce/cq/cq-15-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23519,7 +23519,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-17", subcat: "tour", name: "Ten Mile Gallery",
-    images: [],
+    images: ["assets/images/ce/gl/gl-17-1.jpg", "assets/images/ce/gl/gl-17-2.jpg", "assets/images/ce/gl/gl-17-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23976,7 +23976,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-84", subcat: "tour", name: "Experience Chengdu's folk masterpieces & chat around the stove with cultural inheritors",
-    images: [],
+    images: ["assets/images/ce/cd/cd-84-1.jpg", "assets/images/ce/cd/cd-84-2.jpg", "assets/images/ce/cd/cd-84-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24469,7 +24469,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-60", subcat: "tour", name: "Guangzhou Chimelong Safari Park Private Full-Day Tour",
-    images: [],
+    images: ["assets/images/ce/gz/gz-60-1.jpg", "assets/images/ce/gz/gz-60-2.jpg", "assets/images/ce/gz/gz-60-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24553,7 +24553,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-49", subcat: "tour", name: "Shenzhen Kids' Eye Doctor Role-Play Half-Day Tour",
-    images: [],
+    images: ["assets/images/ce/sz/sz-49-1.jpg", "assets/images/ce/sz/sz-49-2.jpg", "assets/images/ce/sz/sz-49-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24625,7 +24625,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-55", subcat: "tour", name: "Xi'an Maoling & Qianling Full-Day Imperial Tombs Tour",
-    images: [],
+    images: ["assets/images/ce/xa/xa-55-1.jpg", "assets/images/ce/xa/xa-55-2.jpg", "assets/images/ce/xa/xa-55-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24661,7 +24661,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-52", subcat: "tour", name: "Hong Kong Half-Day Victoria Peak & Star Ferry Guided Tour",
-    images: [],
+    images: ["assets/images/ce/hk/hk-52-1.jpg", "assets/images/ce/hk/hk-52-2.jpg", "assets/images/ce/hk/hk-52-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24769,7 +24769,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-50", subcat: "tour", name: "Klook China Zhejiang Hangzhou/Wuzhen Private Customized Tour",
-    images: [],
+    images: ["assets/images/ce/hz/hz-50-1.jpg", "assets/images/ce/hz/hz-50-2.jpg", "assets/images/ce/hz/hz-50-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26871,7 +26871,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-43", subcat: "tour", name: "Changsha City Private Car Charter (1 Day)",
-    images: [],
+    images: ["assets/images/ce/cs/cs-43-1.jpg", "assets/images/ce/cs/cs-43-2.jpg", "assets/images/ce/cs/cs-43-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -28059,7 +28059,7 @@ window.PRODUCTS = [
   },
   {
     id: "LS-23", subcat: "tour", name: "Yamdrok Lake · Karola Glacier & Ritog Temple Day Tour, Lhasa",
-    images: [],
+    images: ["assets/images/ce/ls/ls-23-1.jpg", "assets/images/ce/ls/ls-23-2.jpg", "assets/images/ce/ls/ls-23-3.jpg"],
     city: "Lhasa", region: "Tibet · Lhasa", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -28319,7 +28319,7 @@ window.PRODUCTS = [
 ,
   {
     id: "YS-04", subcat: "tour", name: "Yangshuo Hot Air Balloon Flight over Karst Landscape",
-    images: [],
+    images: ["assets/images/ce/ys/ys-04-1.jpg", "assets/images/ce/ys/ys-04-2.jpg", "assets/images/ce/ys/ys-04-3.jpg"],
     city: "Yangshuo", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 3070, unit: "per person", range: "¥3070 / person" },
