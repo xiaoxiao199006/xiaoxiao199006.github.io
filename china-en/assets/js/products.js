@@ -18839,7 +18839,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-70", subcat: "tour", name: "Chengdu Mount Siguniang Private Day Tour (Bipenggou Valley/Mount Siguniang Shuangqiao Valley)",
-    images: [],
+    images: ["assets/images/ce/cd/cd-70-1.jpg", "assets/images/ce/cd/cd-70-2.jpg", "assets/images/ce/cd/cd-70-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20387,7 +20387,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-44", subcat: "tour", name: "Shenzhen Dim Sum Making 2-Hour Experience with Certificate",
-    images: [],
+    images: ["assets/images/ce/sz/sz-44-1.jpg", "assets/images/ce/sz/sz-44-2.jpg", "assets/images/ce/sz/sz-44-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20783,7 +20783,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-40", subcat: "tour", name: "Xi'an City That Never Sleeps Photography Experience (Costume Rental + Optional Photo Shoot)",
-    images: [],
+    images: ["assets/images/ce/xa/xa-40-1.jpg", "assets/images/ce/xa/xa-40-2.jpg", "assets/images/ce/xa/xa-40-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21539,7 +21539,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-43", subcat: "ticket", name: "Luxury Lantau Tour with Crystal Cable Car, Tai O boat, hotel pick up",
-    images: [],
+    images: ["assets/images/ce/hk/hk-43-1.jpg", "assets/images/ce/hk/hk-43-2.jpg", "assets/images/ce/hk/hk-43-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21563,7 +21563,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-45", subcat: "tour", name: "LKF Pub Crawl",
-    images: [],
+    images: ["assets/images/ce/hk/hk-45-1.jpg", "assets/images/ce/hk/hk-45-2.jpg", "assets/images/ce/hk/hk-45-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21899,7 +21899,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-31", subcat: "tour", name: "Wuzhen East Scenic Zone + West Scenic Zone / Nanxun Ancient Town Optional Pure Play Day Tour",
-    images: [],
+    images: ["assets/images/ce/hz/hz-31-1.jpg", "assets/images/ce/hz/hz-31-2.jpg", "assets/images/ce/hz/hz-31-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22187,7 +22187,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-15", subcat: "tour", name: "Zhangjiajie National Forest Park & Tianmen Mountain 2-day Interactive & Small Group Tour",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-15-1.jpg", "assets/images/ce/zjj/zjj-15-2.jpg", "assets/images/ce/zjj/zjj-15-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23639,7 +23639,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-27", subcat: "ticket", name: "Guilin Li River 4-Star Luxury Cruise Tour (Guilin downtown transfer to pier & cruise ticket & buffet)",
-    images: [],
+    images: ["assets/images/ce/gl/gl-27-1.jpg", "assets/images/ce/gl/gl-27-2.jpg", "assets/images/ce/gl/gl-27-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26751,7 +26751,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-76", subcat: "ticket", name: "Ferry tickets between Guangzhou Nansha and Hong Kong China Hong Kong City",
-    images: [],
+    images: ["assets/images/ce/gz/gz-76-1.jpg", "assets/images/ce/gz/gz-76-2.jpg", "assets/images/ce/gz/gz-76-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26943,7 +26943,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-67", subcat: "ticket", name: "Private City Transfers between Shenzhen and Surrounding Areas",
-    images: [],
+    images: ["assets/images/ce/sz/sz-67-1.jpg", "assets/images/ce/sz/sz-67-2.jpg", "assets/images/ce/sz/sz-67-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27447,7 +27447,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-80", subcat: "ticket", name: "Chongqing High-Speed Rail Station Private Transfer",
-    images: [],
+    images: ["assets/images/ce/cq/cq-80-1.jpg", "assets/images/ce/cq/cq-80-2.jpg", "assets/images/ce/cq/cq-80-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27760,7 +27760,7 @@ window.PRODUCTS = [
   },
   {
     id: "MO-09", subcat: "ticket", name: "teamLab SuperNature Macao Immersive Art Exhibition Ticket",
-    images: [],
+    images: ["assets/images/ce/mo/mo-09-1.jpg", "assets/images/ce/mo/mo-09-2.jpg", "assets/images/ce/mo/mo-09-3.jpg"],
     city: "Macau", region: "Macau", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 80, unit: "per person", range: "¥80 / person" },
