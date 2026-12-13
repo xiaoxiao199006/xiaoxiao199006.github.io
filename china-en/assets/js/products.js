@@ -26402,7 +26402,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-73", subcat: "tour", name: "Chongqing Wulong 5-day, 4-night semi-independent tour for a refined group of 8 people",
-    images: [],
+    images: ["assets/images/ce/cq/cq-73-1.jpg", "assets/images/ce/cq/cq-73-2.jpg", "assets/images/ce/cq/cq-73-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26414,7 +26414,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-74", subcat: "tour", name: "Chongqing & Chengdu In-Depth Pure Play 6-Day Tour",
-    images: [],
+    images: ["assets/images/ce/cq/cq-74-1.jpg", "assets/images/ce/cq/cq-74-2.jpg", "assets/images/ce/cq/cq-74-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26426,7 +26426,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-75", subcat: "tour", name: "Chongqing & Zhangjiajie & Tianmen Mountain & Furong Town & Fenghuang 8-Day 7-Night Essential Tour",
-    images: [],
+    images: ["assets/images/ce/cq/cq-75-1.jpg", "assets/images/ce/cq/cq-75-2.jpg", "assets/images/ce/cq/cq-75-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26438,7 +26438,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-76", subcat: "tour", name: "Chongqing Wulong & Chengdu Panda Base 7-Day Exploration",
-    images: [],
+    images: ["assets/images/ce/cq/cq-76-1.jpg", "assets/images/ce/cq/cq-76-2.jpg", "assets/images/ce/cq/cq-76-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26450,7 +26450,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-77", subcat: "tour", name: "Chongqing & Chengdu Twin Cities Essential Attractions 5-Day Tour",
-    images: [],
+    images: ["assets/images/ce/cq/cq-77-1.jpg", "assets/images/ce/cq/cq-77-2.jpg", "assets/images/ce/cq/cq-77-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27315,7 +27315,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-65", subcat: "tour", name: "Hanshan Temple & Tiger Hill & Lingering Garden & Qili Shantang Private Car Day Tour",
-    images: [],
+    images: ["assets/images/ce/su/su-65-1.jpg", "assets/images/ce/su/su-65-2.jpg", "assets/images/ce/su/su-65-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27327,7 +27327,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-66", subcat: "tour", name: "Tongli Ancient Town & Pingjiang Road & Suzhou Museum Private Car Day Tour",
-    images: [],
+    images: ["assets/images/ce/su/su-66-1.jpg", "assets/images/ce/su/su-66-2.jpg", "assets/images/ce/su/su-66-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27339,7 +27339,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-67", subcat: "tour", name: "Humble Administrator's Garden & Master of the Nets Garden & Suzhou Museum Private Car Day Tour",
-    images: [],
+    images: ["assets/images/ce/su/su-67-1.jpg", "assets/images/ce/su/su-67-2.jpg", "assets/images/ce/su/su-67-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27351,7 +27351,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-68", subcat: "tour", name: "Zhouzhuang Water Town, Chongyuan Temple & Couple's Garden Private Car Day Tour",
-    images: [],
+    images: ["assets/images/ce/su/su-68-1.jpg", "assets/images/ce/su/su-68-2.jpg", "assets/images/ce/su/su-68-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27363,7 +27363,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-69", subcat: "tour", name: "Suzhou to Kunshan private car tour (one day)",
-    images: [],
+    images: ["assets/images/ce/su/su-69-1.jpg", "assets/images/ce/su/su-69-2.jpg", "assets/images/ce/su/su-69-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27711,7 +27711,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-75", subcat: "tour", name: "Reed Flute Cave / Seven Star Park & Elephant Trunk Hill & Sun and Moon Twin Towers Private Car Day Tour",
-    images: [],
+    images: ["assets/images/ce/gl/gl-75-1.jpg", "assets/images/ce/gl/gl-75-2.jpg", "assets/images/ce/gl/gl-75-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27723,7 +27723,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-76", subcat: "tour", name: "Diecai Hill & Xiaoyao Tower & Two Rivers and Four Lakes Private Car Day Tour",
-    images: [],
+    images: ["assets/images/ce/gl/gl-76-1.jpg", "assets/images/ce/gl/gl-76-2.jpg", "assets/images/ce/gl/gl-76-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27735,7 +27735,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-77", subcat: "tour", name: "Chaoban Mountain Wharf & Xingping Ancient Town & Impression Liu Sanjie & West Street Private Car Day Tour",
-    images: [],
+    images: ["assets/images/ce/gl/gl-77-1.jpg", "assets/images/ce/gl/gl-77-2.jpg", "assets/images/ce/gl/gl-77-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27835,7 +27835,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-79", subcat: "tour", name: "Mao'er Mountain Li River Source Rafting / SUP Paddle Day Tour from Guilin",
-    images: [],
+    images: ["assets/images/ce/gl/gl-79-1.jpg", "assets/images/ce/gl/gl-79-2.jpg", "assets/images/ce/gl/gl-79-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
