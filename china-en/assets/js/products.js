@@ -18527,7 +18527,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-44", subcat: "tour", name: "Leshan Giant Buddha & Huanglongxi Ancient Town Day Tour from Chengdu",
-    images: [],
+    images: ["assets/images/ce/cd/cd-44-1.jpg", "assets/images/ce/cd/cd-44-2.jpg", "assets/images/ce/cd/cd-44-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19379,7 +19379,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-47", subcat: "tour", name: "One-day tour of Guangzhou Chen Clan Academy and Baiyun Mountain",
-    images: [],
+    images: ["assets/images/ce/gz/gz-47-1.jpg", "assets/images/ce/gz/gz-47-2.jpg", "assets/images/ce/gz/gz-47-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19439,7 +19439,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-52", subcat: "ticket", name: "Gulong Gorge Private Scenic Day Trip with Transfer & Tickets",
-    images: [],
+    images: ["assets/images/ce/gz/gz-52-1.jpg", "assets/images/ce/gz/gz-52-2.jpg", "assets/images/ce/gz/gz-52-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19835,7 +19835,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-37", subcat: "tour", name: "Changsha Hunan Provincial Museum Cultural Tour",
-    images: [],
+    images: ["assets/images/ce/cs/cs-37-1.jpg", "assets/images/ce/cs/cs-37-2.jpg", "assets/images/ce/cs/cs-37-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20063,7 +20063,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-17", subcat: "tour", name: "Shenzhen Ping An Finance Centre Free Sky Observation Deck",
-    images: [],
+    images: ["assets/images/ce/sz/sz-17-1.jpg", "assets/images/ce/sz/sz-17-2.jpg", "assets/images/ce/sz/sz-17-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20171,7 +20171,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-26", subcat: "ticket", name: "Shenzhen \"Poetry and Painting China\" Experience Ticket (Dongmen Buyetian Store)",
-    images: [],
+    images: ["assets/images/ce/sz/sz-26-1.jpg", "assets/images/ce/sz/sz-26-2.jpg", "assets/images/ce/sz/sz-26-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20975,7 +20975,7 @@ window.PRODUCTS = [
   },
   {
     id: "LS-13", subcat: "ticket", name: "Jokhang Temple Admission Ticket",
-    images: [],
+    images: ["assets/images/ce/ls/ls-13-1.jpg", "assets/images/ce/ls/ls-13-2.jpg", "assets/images/ce/ls/ls-13-3.jpg"],
     city: "Lhasa", region: "Tibet · Lhasa", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21095,7 +21095,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-06", subcat: "ticket", name: "Ngong Ping 360 Cable Car Ticket (Lantau Island, Tian Tan Buddha)",
-    images: [],
+    images: ["assets/images/ce/hk/hk-06-1.jpg", "assets/images/ce/hk/hk-06-2.jpg", "assets/images/ce/hk/hk-06-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 220, unit: "per person", range: "¥220 / person" },
@@ -24108,7 +24108,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-52", subcat: "dining", name: "Welcome to My Home as a Guest | Make Traditional Chinese Food",
-    images: [],
+    images: ["assets/images/ce/xa/xa-52-1.jpg", "assets/images/ce/xa/xa-52-2.jpg", "assets/images/ce/xa/xa-52-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24216,7 +24216,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-46", subcat: "dining", name: "Jiuxi Secret Realm Light Hike - Tea Mountain Stream Exploration",
-    images: [],
+    images: ["assets/images/ce/hz/hz-46-1.jpg", "assets/images/ce/hz/hz-46-2.jpg", "assets/images/ce/hz/hz-46-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24264,7 +24264,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-38", subcat: "dining", name: "Chongqing Wharf Teahouse (Hongyadong Branch)",
-    images: [],
+    images: ["assets/images/ce/cq/cq-38-1.jpg", "assets/images/ce/cq/cq-38-2.jpg", "assets/images/ce/cq/cq-38-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24541,7 +24541,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-48", subcat: "dining", name: "Shenzhen University Full-Day Private Itinerary (Including Campus Lunch)",
-    images: [],
+    images: ["assets/images/ce/sz/sz-48-1.jpg", "assets/images/ce/sz/sz-48-2.jpg", "assets/images/ce/sz/sz-48-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
