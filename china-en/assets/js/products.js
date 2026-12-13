@@ -22463,7 +22463,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-38", subcat: "tour", name: "Bailong Elevator",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-38-1.jpg", "assets/images/ce/zjj/zjj-38-2.jpg", "assets/images/ce/zjj/zjj-38-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22835,7 +22835,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-33", subcat: "tour", name: "Suzhou Humble Administrator's Garden, Hanshan Temple Day Tour",
-    images: [],
+    images: ["assets/images/ce/su/su-33-1.jpg", "assets/images/ce/su/su-33-2.jpg", "assets/images/ce/su/su-33-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22847,7 +22847,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-34", subcat: "tour", name: "Suzhou Pingjiang Road / Humble Administrator's Garden Cheongsam and Hanfu Experience (Includes exquisite makeup and styling & choice of Cheongsam or Hanfu)",
-    images: [],
+    images: ["assets/images/ce/su/su-34-1.jpg", "assets/images/ce/su/su-34-2.jpg", "assets/images/ce/su/su-34-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23291,7 +23291,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-35", subcat: "tour", name: "Chongqing Helicopter Two Rivers Tour Flight Experience",
-    images: [],
+    images: ["assets/images/ce/cq/cq-35-1.jpg", "assets/images/ce/cq/cq-35-2.jpg", "assets/images/ce/cq/cq-35-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23303,7 +23303,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-36", subcat: "tour", name: "Yangtze River Ropeway & Hongyadong Full-Day Private Tour",
-    images: [],
+    images: ["assets/images/ce/cq/cq-36-1.jpg", "assets/images/ce/cq/cq-36-2.jpg", "assets/images/ce/cq/cq-36-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23711,7 +23711,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-33", subcat: "tour", name: "A Stroll Through Guilin's Alleys and Streets | Encounter Elephant Trunk Hill, Overlook the Li River, Taste Local Delicacies",
-    images: [],
+    images: ["assets/images/ce/gl/gl-33-1.jpg", "assets/images/ce/gl/gl-33-2.jpg", "assets/images/ce/gl/gl-33-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23747,7 +23747,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-36", subcat: "tour", name: "Guilin Lijiang River & Silver Cave Day Tour",
-    images: [],
+    images: ["assets/images/ce/gl/gl-36-1.jpg", "assets/images/ce/gl/gl-36-2.jpg", "assets/images/ce/gl/gl-36-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24793,7 +24793,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-40", subcat: "tour", name: "Zhangjiajie Grand Canyon Glass Bridge & Tianmen Mountain Tour",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-40-1.jpg", "assets/images/ce/zjj/zjj-40-2.jpg", "assets/images/ce/zjj/zjj-40-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25142,7 +25142,7 @@ window.PRODUCTS = [
 ,
   {
     id: "CD-92", subcat: "tour", name: "Sichuan Bipenggou Mount Siguniang 2-Day Boutique Tour",
-    images: [],
+    images: ["assets/images/ce/cd/cd-92-1.jpg", "assets/images/ce/cd/cd-92-2.jpg", "assets/images/ce/cd/cd-92-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25442,7 +25442,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-69", subcat: "tour", name: "11-Day China Tour | Guangzhou Round Trip & Jiangxi & Hunan Nature and Culture Tour (Private Group)",
-    images: [],
+    images: ["assets/images/ce/gz/gz-69-1.jpg", "assets/images/ce/gz/gz-69-2.jpg", "assets/images/ce/gz/gz-69-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "11 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25538,7 +25538,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-60", subcat: "tour", name: "8-Day Guangdong Private Tour (Guangzhou/Foshan/Zhuhai/Shenzhen)",
-    images: [],
+    images: ["assets/images/ce/sz/sz-60-1.jpg", "assets/images/ce/sz/sz-60-2.jpg", "assets/images/ce/sz/sz-60-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25646,7 +25646,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-63", subcat: "tour", name: "4-day Xian classic scenic spots tour (excluding Huashan)",
-    images: [],
+    images: ["assets/images/ce/xa/xa-63-1.jpg", "assets/images/ce/xa/xa-63-2.jpg", "assets/images/ce/xa/xa-63-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27996,7 +27996,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-61", subcat: "tour", name: "Zhejiang Provincial Museum (Zhijiang Branch) Guided Tour, Hangzhou",
-    images: [],
+    images: ["assets/images/ce/hz/hz-61-1.jpg", "assets/images/ce/hz/hz-61-2.jpg", "assets/images/ce/hz/hz-61-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -28207,7 +28207,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-62", subcat: "tour", name: "Dirty Hand Studio: Copper & Sterling Silver Bangle Workshop, Kwai Chung",
-    images: [],
+    images: ["assets/images/ce/hk/hk-62-1.jpg", "assets/images/ce/hk/hk-62-2.jpg", "assets/images/ce/hk/hk-62-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 670, unit: "per person", range: "¥670 / person" },
