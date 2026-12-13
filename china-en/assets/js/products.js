@@ -22439,7 +22439,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-36", subcat: "tour", name: "Huanglong Cave Scenic Area",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-36-1.jpg", "assets/images/ce/zjj/zjj-36-2.jpg", "assets/images/ce/zjj/zjj-36-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22451,7 +22451,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-37", subcat: "tour", name: "Wulingyuan",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-37-1.jpg", "assets/images/ce/zjj/zjj-37-2.jpg", "assets/images/ce/zjj/zjj-37-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22811,7 +22811,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-31", subcat: "tour", name: "Private 1-Day Tour of Wuzhen and Nanxun 2 Major Historical Water Towns",
-    images: [],
+    images: ["assets/images/ce/su/su-31-1.jpg", "assets/images/ce/su/su-31-2.jpg", "assets/images/ce/su/su-31-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "1 day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22823,7 +22823,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-32", subcat: "tour", name: "Suzhou's Humble Administrator's Garden (the \"Mother of Suzhou Gardens\") + Wuzhen West Scenic Zone Stroll - All-Inclusive Day Tour",
-    images: [],
+    images: ["assets/images/ce/su/su-32-1.jpg", "assets/images/ce/su/su-32-2.jpg", "assets/images/ce/su/su-32-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23255,7 +23255,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-32", subcat: "tour", name: "Chongqing Wulong Karst National Park Day Tour",
-    images: [],
+    images: ["assets/images/ce/cq/cq-32-1.jpg", "assets/images/ce/cq/cq-32-2.jpg", "assets/images/ce/cq/cq-32-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23279,7 +23279,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-34", subcat: "tour", name: "Chongqing Magical 8D City Full-Day Exploration Tour",
-    images: [],
+    images: ["assets/images/ce/cq/cq-34-1.jpg", "assets/images/ce/cq/cq-34-2.jpg", "assets/images/ce/cq/cq-34-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23675,7 +23675,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-30", subcat: "tour", name: "Guilin Reed Flute Cave, Daxu Ancient Town Private Guided Day Tour",
-    images: [],
+    images: ["assets/images/ce/gl/gl-30-1.jpg", "assets/images/ce/gl/gl-30-2.jpg", "assets/images/ce/gl/gl-30-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23687,7 +23687,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-31", subcat: "tour", name: "Guilin Xiangong Mountain Private Sunrise Tour",
-    images: [],
+    images: ["assets/images/ce/gl/gl-31-1.jpg", "assets/images/ce/gl/gl-31-2.jpg", "assets/images/ce/gl/gl-31-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24433,7 +24433,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-91", subcat: "tour", name: "Chengdu to Jiuzhaigou High-Speed ​​Rail Round 1 day trip",
-    images: [],
+    images: ["assets/images/ce/cd/cd-91-1.jpg", "assets/images/ce/cd/cd-91-2.jpg", "assets/images/ce/cd/cd-91-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25430,7 +25430,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-68", subcat: "tour", name: "6-Day Guangdong Private Tour | Guangzhou & Shunde (Foshan)",
-    images: [],
+    images: ["assets/images/ce/gz/gz-68-1.jpg", "assets/images/ce/gz/gz-68-2.jpg", "assets/images/ce/gz/gz-68-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25526,7 +25526,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-59", subcat: "tour", name: "[China Railway Tour] 2-Day Qingyuan, Guangdong Tour (Departure from Shenzhen/Guangzhou + Chimelong Qingyuan Forest Resort + Qingyuan Forest Kingdom + Meilin Lake GEODE Hotel + Water Park)",
-    images: [],
+    images: ["assets/images/ce/sz/sz-59-1.jpg", "assets/images/ce/sz/sz-59-2.jpg", "assets/images/ce/sz/sz-59-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25634,7 +25634,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-62", subcat: "tour", name: "(Exclusive Customized Tour) Xi'an Ancient Charm of Chang'an Essential 2-Day Private Tour (Chinese/English Guide)",
-    images: [],
+    images: ["assets/images/ce/xa/xa-62-1.jpg", "assets/images/ce/xa/xa-62-2.jpg", "assets/images/ce/xa/xa-62-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27984,7 +27984,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-60", subcat: "tour", name: "Hu Xueyan's Former Residence Half-Day Guided Tour, Hangzhou",
-    images: [],
+    images: ["assets/images/ce/hz/hz-60-1.jpg", "assets/images/ce/hz/hz-60-2.jpg", "assets/images/ce/hz/hz-60-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -28183,7 +28183,7 @@ window.PRODUCTS = [
 ,
   {
     id: "HK-60", subcat: "tour", name: "Pineapple Farm: Alpaca & Farm Experience, Kam Sheung Road",
-    images: [],
+    images: ["assets/images/ce/hk/hk-60-1.jpg", "assets/images/ce/hk/hk-60-2.jpg", "assets/images/ce/hk/hk-60-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 200, unit: "per person", range: "¥200 / person" },
