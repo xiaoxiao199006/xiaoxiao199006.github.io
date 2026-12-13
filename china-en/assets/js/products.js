@@ -23783,7 +23783,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-39", subcat: "tour", name: "Yangshuo ATV Off-Road Half-Day Private Experience",
-    images: [],
+    images: ["assets/images/ce/gl/gl-39-1.jpg", "assets/images/ce/gl/gl-39-2.jpg", "assets/images/ce/gl/gl-39-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23795,7 +23795,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-40", subcat: "tour", name: "Guilin Yangshuo Hanfu Photoshoot Experience (Hanfu rental & optional professional photographer for outdoor location photo shoots & bamboo raft experience)",
-    images: [],
+    images: ["assets/images/ce/gl/gl-40-1.jpg", "assets/images/ce/gl/gl-40-2.jpg", "assets/images/ce/gl/gl-40-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24252,7 +24252,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-38", subcat: "tour", name: "Full-Day Private Suzhou Yangcheng Lake Day Tour (Including Crab Feast)",
-    images: [],
+    images: ["assets/images/ce/su/su-38-1.jpg", "assets/images/ce/su/su-38-2.jpg", "assets/images/ce/su/su-38-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24348,7 +24348,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-45", subcat: "tour", name: "Chongqing Half-Day Noodle Making and Museum Experience",
-    images: [],
+    images: ["assets/images/ce/cq/cq-45-1.jpg", "assets/images/ce/cq/cq-45-2.jpg", "assets/images/ce/cq/cq-45-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24829,7 +24829,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-43", subcat: "tour", name: "Zhangjiajie Tianmen Mountain & Tianmen Cave Day Tour",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-43-1.jpg", "assets/images/ce/zjj/zjj-43-2.jpg", "assets/images/ce/zjj/zjj-43-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24841,7 +24841,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-44", subcat: "tour", name: "Zhangjiajie Qixing Mountain & 72 Wonder Tower Private One-Day Tour",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-44-1.jpg", "assets/images/ce/zjj/zjj-44-2.jpg", "assets/images/ce/zjj/zjj-44-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24889,7 +24889,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-39", subcat: "tour", name: "Suzhou Humble Administrator's Garden & Zhouzhuang Water Town Day Tour",
-    images: [],
+    images: ["assets/images/ce/su/su-39-1.jpg", "assets/images/ce/su/su-39-2.jpg", "assets/images/ce/su/su-39-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24973,7 +24973,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-46", subcat: "tour", name: "Full-day tour of the Dazu Rock Carvings cultural heritage in Chongqing",
-    images: [],
+    images: ["assets/images/ce/cq/cq-46-1.jpg", "assets/images/ce/cq/cq-46-2.jpg", "assets/images/ce/cq/cq-46-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25178,7 +25178,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-95", subcat: "tour", name: "2-Day Winter Trip to Bipenggou and Dagu Glacier for Snow Activities (English/Thai optional)",
-    images: [],
+    images: ["assets/images/ce/cd/cd-95-1.jpg", "assets/images/ce/cd/cd-95-2.jpg", "assets/images/ce/cd/cd-95-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25190,7 +25190,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-96", subcat: "tour", name: "2-day Chengdu, Bipenggou, and Dagu Glacier tour, complete with an on-glacier experience",
-    images: [],
+    images: ["assets/images/ce/cd/cd-96-1.jpg", "assets/images/ce/cd/cd-96-2.jpg", "assets/images/ce/cd/cd-96-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25562,7 +25562,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-62", subcat: "tour", name: "6-Day GBA Private Tour | Guangzhou · Zhuhai · Shenzhen Highlights",
-    images: [],
+    images: ["assets/images/ce/sz/sz-62-1.jpg", "assets/images/ce/sz/sz-62-2.jpg", "assets/images/ce/sz/sz-62-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25670,7 +25670,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-65", subcat: "tour", name: "6-day Xi'an group tour from Shaanxi",
-    images: [],
+    images: ["assets/images/ce/xa/xa-65-1.jpg", "assets/images/ce/xa/xa-65-2.jpg", "assets/images/ce/xa/xa-65-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26715,7 +26715,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-73", subcat: "tour", name: "Hong Kong - Huadu Sunac Shuttle Bus by Chinalink Bridge",
-    images: [],
+    images: ["assets/images/ce/gz/gz-73-1.jpg", "assets/images/ce/gz/gz-73-2.jpg", "assets/images/ce/gz/gz-73-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -28121,7 +28121,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-63", subcat: "tour", name: "West Lake Private Sculling Boat VIP Charter Route with Onboard Guide",
-    images: [],
+    images: ["assets/images/ce/hz/hz-63-1.jpg", "assets/images/ce/hz/hz-63-2.jpg", "assets/images/ce/hz/hz-63-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
