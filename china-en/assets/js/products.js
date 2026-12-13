@@ -18827,7 +18827,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-69", subcat: "tour", name: "Private Car Tour: Chengdu Round Trip to Shenshuping Panda Base & Dujiangyan Irrigation System Day Tour",
-    images: [],
+    images: ["assets/images/ce/cd/cd-69-1.jpg", "assets/images/ce/cd/cd-69-2.jpg", "assets/images/ce/cd/cd-69-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20351,7 +20351,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-41", subcat: "tour", name: "Shenzhen Coastal Boardwalk and Window of the World One-Day Tour",
-    images: [],
+    images: ["assets/images/ce/sz/sz-41-1.jpg", "assets/images/ce/sz/sz-41-2.jpg", "assets/images/ce/sz/sz-41-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20771,7 +20771,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-39", subcat: "tour", name: "Xi'an Terracotta Warriors Half-Day Tour (including guide and headphones)",
-    images: [],
+    images: ["assets/images/ce/xa/xa-39-1.jpg", "assets/images/ce/xa/xa-39-2.jpg", "assets/images/ce/xa/xa-39-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21419,7 +21419,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-33", subcat: "ticket", name: "Victoria Harbour 3-Hour Night Cruise and Open-Top Bus Tour",
-    images: [],
+    images: ["assets/images/ce/hk/hk-33-1.jpg", "assets/images/ce/hk/hk-33-2.jpg", "assets/images/ce/hk/hk-33-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21515,7 +21515,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-41", subcat: "tour", name: "Explore Shui Lau Wo and Sha Lo Tung: A Firefly Tour",
-    images: [],
+    images: ["assets/images/ce/hk/hk-41-1.jpg", "assets/images/ce/hk/hk-41-2.jpg", "assets/images/ce/hk/hk-41-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21887,7 +21887,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-30", subcat: "tour", name: "Hangzhou West Lake and Lingyin Temple Full-Day Tour including Boat Ride",
-    images: [],
+    images: ["assets/images/ce/hz/hz-30-1.jpg", "assets/images/ce/hz/hz-30-2.jpg", "assets/images/ce/hz/hz-30-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22175,7 +22175,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-14", subcat: "tour", name: "Zhangjiajie 2-Day National Park & Tianmen Mountain Tour",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-14-1.jpg", "assets/images/ce/zjj/zjj-14-2.jpg", "assets/images/ce/zjj/zjj-14-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23615,7 +23615,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-25", subcat: "ticket", name: "Three-star Li River cruise deep experience",
-    images: [],
+    images: ["assets/images/ce/gl/gl-25-1.jpg", "assets/images/ce/gl/gl-25-2.jpg", "assets/images/ce/gl/gl-25-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26739,7 +26739,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-75", subcat: "ticket", name: "Private City Transfers between Guangzhou and Hong Kong",
-    images: [],
+    images: ["assets/images/ce/gz/gz-75-1.jpg", "assets/images/ce/gz/gz-75-2.jpg", "assets/images/ce/gz/gz-75-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26931,7 +26931,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-66", subcat: "ticket", name: "Shenzhen Shekou - Zhuhai Ferry Ticket",
-    images: [],
+    images: ["assets/images/ce/sz/sz-66-1.jpg", "assets/images/ce/sz/sz-66-2.jpg", "assets/images/ce/sz/sz-66-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27255,7 +27255,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-63", subcat: "ticket", name: "Attraction Transfer: Wulingyuan Area and Grand Canyon Glass Bridge",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-63-1.jpg", "assets/images/ce/zjj/zjj-63-2.jpg", "assets/images/ce/zjj/zjj-63-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27303,7 +27303,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-64", subcat: "ticket", name: "Shanghai To/From Zhouzhuang Scenic Area Private Transfer",
-    images: [],
+    images: ["assets/images/ce/su/su-64-1.jpg", "assets/images/ce/su/su-64-2.jpg", "assets/images/ce/su/su-64-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
