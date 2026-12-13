@@ -18779,7 +18779,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-65", subcat: "tour", name: "Private Car Tour: Multi-Day Private Car Tour of Chengdu, Jiuzhaigou/Huanglong Scenic Area/Zoige Grassland in Western Sichuan",
-    images: [],
+    images: ["assets/images/ce/cd/cd-65-1.jpg", "assets/images/ce/cd/cd-65-2.jpg", "assets/images/ce/cd/cd-65-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20315,7 +20315,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-38", subcat: "tour", name: "Shenzhen Smart Hardware Tech Experience with Drone Logistics",
-    images: [],
+    images: ["assets/images/ce/sz/sz-38-1.jpg", "assets/images/ce/sz/sz-38-2.jpg", "assets/images/ce/sz/sz-38-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20747,7 +20747,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-37", subcat: "tour", name: "Klook Private Customized Tours in Mainland China",
-    images: [],
+    images: ["assets/images/ce/xa/xa-37-1.jpg", "assets/images/ce/xa/xa-37-2.jpg", "assets/images/ce/xa/xa-37-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21359,7 +21359,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-28", subcat: "ticket", name: "Ngong Ping 360 Cable Car Ticket with hotel pick up and fast lane",
-    images: [],
+    images: ["assets/images/ce/hk/hk-28-1.jpg", "assets/images/ce/hk/hk-28-2.jpg", "assets/images/ce/hk/hk-28-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21491,7 +21491,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-39", subcat: "tour", name: "Hong Kong Villains Hitting & Fire Dragon Cultural Heritage Tour",
-    images: [],
+    images: ["assets/images/ce/hk/hk-39-1.jpg", "assets/images/ce/hk/hk-39-2.jpg", "assets/images/ce/hk/hk-39-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21827,7 +21827,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-25", subcat: "tour", name: "Hangzhou West Lake & Lingyin Temple Full-Day Historical Tour",
-    images: [],
+    images: ["assets/images/ce/hz/hz-25-1.jpg", "assets/images/ce/hz/hz-25-2.jpg", "assets/images/ce/hz/hz-25-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22103,7 +22103,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-08", subcat: "tour", name: "Qixing Mountain Via Ferrata Guided Climbing Experience",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-08-1.jpg", "assets/images/ce/zjj/zjj-08-2.jpg", "assets/images/ce/zjj/zjj-08-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 500, unit: "per person", range: "¥500 / person" },
@@ -23555,7 +23555,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-20", subcat: "ticket", name: "Guilin Li River Full-Day Cruise Experience",
-    images: [],
+    images: ["assets/images/ce/gl/gl-20-1.jpg", "assets/images/ce/gl/gl-20-2.jpg", "assets/images/ce/gl/gl-20-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26270,7 +26270,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-62", subcat: "ticket", name: "Chongqing Three Gorges and Lesser Three Gorges 5-Day Tour (including cruise)",
-    images: [],
+    images: ["assets/images/ce/cq/cq-62-1.jpg", "assets/images/ce/cq/cq-62-2.jpg", "assets/images/ce/cq/cq-62-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26691,7 +26691,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-71", subcat: "ticket", name: "City Transfer: Zhuhai Chimelong to/from Guangzhou City",
-    images: [],
+    images: ["assets/images/ce/gz/gz-71-1.jpg", "assets/images/ce/gz/gz-71-2.jpg", "assets/images/ce/gz/gz-71-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26907,7 +26907,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-64", subcat: "ticket", name: "Shenzhen Shekou - Macau Ferry Ticket",
-    images: [],
+    images: ["assets/images/ce/sz/sz-64-1.jpg", "assets/images/ce/sz/sz-64-2.jpg", "assets/images/ce/sz/sz-64-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27219,7 +27219,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-60", subcat: "ticket", name: "Attraction Transfer: Zhangjiajie City to Wulingyuan Hotel/Forest Park East Gate",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-60-1.jpg", "assets/images/ce/zjj/zjj-60-2.jpg", "assets/images/ce/zjj/zjj-60-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
