@@ -18707,7 +18707,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-59", subcat: "tour", name: "Optional Mount Siguniang Shuangqiaogou/Bipenggou Private Day Tour (Round Trip from Chengdu City)",
-    images: [],
+    images: ["assets/images/ce/cd/cd-59-1.jpg", "assets/images/ce/cd/cd-59-2.jpg", "assets/images/ce/cd/cd-59-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20219,7 +20219,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-30", subcat: "tour", name: "Shenzhen Shuiguo+ | Shawei Metro Station",
-    images: [],
+    images: ["assets/images/ce/sz/sz-30-1.jpg", "assets/images/ce/sz/sz-30-2.jpg", "assets/images/ce/sz/sz-30-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20663,7 +20663,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-30", subcat: "tour", name: "Xi'an Giant Wild Goose Pagoda and City Wall One-Day Tour",
-    images: [],
+    images: ["assets/images/ce/xa/xa-30-1.jpg", "assets/images/ce/xa/xa-30-2.jpg", "assets/images/ce/xa/xa-30-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20999,7 +20999,7 @@ window.PRODUCTS = [
   },
   {
     id: "LS-15", subcat: "tour", name: "Tibet Nyingchi Mount Everest Panoramic 8-Day Tour (Basum Tso & Xinzuo & Sosong Village & Yamdrok Lake & Karola Glacier & Shigatse & Mount Everest Base Camp & Namtso & 2-4 Person Off-Road Photography Small Group)",
-    images: [],
+    images: ["assets/images/ce/ls/ls-15-1.jpg", "assets/images/ce/ls/ls-15-2.jpg", "assets/images/ce/ls/ls-15-3.jpg"],
     city: "Lhasa", region: "Tibet · Lhasa", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21263,7 +21263,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-20", subcat: "ticket", name: "Lantau Island: Cable Car Big Buddha,Tai O and beyond (AM/PM option)",
-    images: [],
+    images: ["assets/images/ce/hk/hk-20-1.jpg", "assets/images/ce/hk/hk-20-2.jpg", "assets/images/ce/hk/hk-20-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21347,7 +21347,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-27", subcat: "tour", name: "Fortune Ferry New Year's Eve countdown fireworks",
-    images: [],
+    images: ["assets/images/ce/hk/hk-27-1.jpg", "assets/images/ce/hk/hk-27-2.jpg", "assets/images/ce/hk/hk-27-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21731,7 +21731,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-17", subcat: "tour", name: "Suzhou Humble Administrator's Garden / Lion Grove Garden & Hanshan Temple & Shantang Street / Zhouzhuang One-Day Tour",
-    images: [],
+    images: ["assets/images/ce/hz/hz-17-1.jpg", "assets/images/ce/hz/hz-17-2.jpg", "assets/images/ce/hz/hz-17-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21875,7 +21875,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-29", subcat: "ticket", name: "Hangzhou Qingshan Lake Flooded Forest Matcha Forest Half-Day Tour (including transfer)",
-    images: [],
+    images: ["assets/images/ce/hz/hz-29-1.jpg", "assets/images/ce/hz/hz-29-2.jpg", "assets/images/ce/hz/hz-29-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22391,7 +22391,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-32", subcat: "ticket", name: "Zhangjiajie National Forest Park ticket + Three ropeways and one elevator + Optional round-trip transfer",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-32-1.jpg", "assets/images/ce/zjj/zjj-32-2.jpg", "assets/images/ce/zjj/zjj-32-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22571,7 +22571,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-11", subcat: "ticket", name: "Hanshan Temple Ticket in Suzhou",
-    images: [],
+    images: ["assets/images/ce/su/su-11-1.jpg", "assets/images/ce/su/su-11-2.jpg", "assets/images/ce/su/su-11-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 30, unit: "per person", range: "¥30 / person" },
@@ -23003,7 +23003,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-11", subcat: "ticket", name: "Chongqing World Trade Center Sky Observation Deck 131 Ticket",
-    images: [],
+    images: ["assets/images/ce/cq/cq-11-1.jpg", "assets/images/ce/cq/cq-11-2.jpg", "assets/images/ce/cq/cq-11-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23375,7 +23375,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-05", subcat: "ticket", name: "Li River Four-Star Cruise (Guilin to Yangshuo) Ticket",
-    images: [],
+    images: ["assets/images/ce/gl/gl-05-1.jpg", "assets/images/ce/gl/gl-05-2.jpg", "assets/images/ce/gl/gl-05-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
