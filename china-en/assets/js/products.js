@@ -18575,7 +18575,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-48", subcat: "tour", name: "Wuhou Temple",
-    images: [],
+    images: ["assets/images/ce/cd/cd-48-1.jpg", "assets/images/ce/cd/cd-48-2.jpg", "assets/images/ce/cd/cd-48-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19871,7 +19871,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-40", subcat: "tour", name: "Hunan Changsha & Red Shaoshan Exquisite Small Group 2-Day Tour",
-    images: [],
+    images: ["assets/images/ce/cs/cs-40-1.jpg", "assets/images/ce/cs/cs-40-2.jpg", "assets/images/ce/cs/cs-40-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20099,7 +20099,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-20", subcat: "tour", name: "Shenzhen: Robotaxi, Drone Delivery & Tech Insider Tour",
-    images: [],
+    images: ["assets/images/ce/sz/sz-20-1.jpg", "assets/images/ce/sz/sz-20-2.jpg", "assets/images/ce/sz/sz-20-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20531,7 +20531,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-19", subcat: "tour", name: "Xi'an Popular Attractions Private Charter",
-    images: [],
+    images: ["assets/images/ce/xa/xa-19-1.jpg", "assets/images/ce/xa/xa-19-2.jpg", "assets/images/ce/xa/xa-19-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21047,7 +21047,7 @@ window.PRODUCTS = [
   },
   {
     id: "LS-19", subcat: "ticket", name: "Tibet Sapu Sacred Mountain 4-Day Tour (Nyainqêntanglha Mountains & Northern Tibet Grassland & Nagqu & Sapu Sacred Mountain & Nujiang River Bend & Damu Temple Skull Wall & Nagenla Pass & Namtso Lake Tour & Hardcore Off-Road & 2-4 People Photography Small G",
-    images: [],
+    images: ["assets/images/ce/ls/ls-19-1.jpg", "assets/images/ce/ls/ls-19-2.jpg", "assets/images/ce/ls/ls-19-3.jpg"],
     city: "Lhasa", region: "Tibet · Lhasa", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21131,7 +21131,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-09", subcat: "ticket", name: "Hong Kong Palace Museum Ticket",
-    images: [],
+    images: ["assets/images/ce/hk/hk-09-1.jpg", "assets/images/ce/hk/hk-09-2.jpg", "assets/images/ce/hk/hk-09-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 70, unit: "per person", range: "¥70 / person" },
@@ -21647,7 +21647,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-10", subcat: "ticket", name: "Xixi National Wetland Park Ticket + Sculling Boat Combo",
-    images: [],
+    images: ["assets/images/ce/hz/hz-10-1.jpg", "assets/images/ce/hz/hz-10-2.jpg", "assets/images/ce/hz/hz-10-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 1110, unit: "per person", range: "¥1110 / person" },
@@ -22067,7 +22067,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-05", subcat: "ticket", name: "Zhangjiajie 72 Wonders (Qishi Tower) Scenic Area Admission",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-05-1.jpg", "assets/images/ce/zjj/zjj-05-2.jpg", "assets/images/ce/zjj/zjj-05-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 60, unit: "per person", range: "¥60 / person" },
@@ -24300,7 +24300,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-41", subcat: "dining", name: "Chongqing Hongyadong & Kuixinglou Half-Day Authentic Food Exploration",
-    images: [],
+    images: ["assets/images/ce/cq/cq-41-1.jpg", "assets/images/ce/cq/cq-41-2.jpg", "assets/images/ce/cq/cq-41-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24781,7 +24781,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-51", subcat: "dining", name: "Hangzhou Longjing Tea Picking and Xixi Wetland Day Tour with Boat Cruise",
-    images: [],
+    images: ["assets/images/ce/hz/hz-51-1.jpg", "assets/images/ce/hz/hz-51-2.jpg", "assets/images/ce/hz/hz-51-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25514,7 +25514,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-58", subcat: "dining", name: "Departing from Guangzhou - 5-Day Tour of Six Cities in the Greater Bay Area",
-    images: [],
+    images: ["assets/images/ce/sz/sz-58-1.jpg", "assets/images/ce/sz/sz-58-2.jpg", "assets/images/ce/sz/sz-58-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26775,7 +26775,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-78", subcat: "dining", name: "Private Car Tour: Shunde Food Tour - One Day Charter",
-    images: [],
+    images: ["assets/images/ce/gz/gz-78-1.jpg", "assets/images/ce/gz/gz-78-2.jpg", "assets/images/ce/gz/gz-78-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
