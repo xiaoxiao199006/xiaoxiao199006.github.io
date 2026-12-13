@@ -25322,7 +25322,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-107", subcat: "tour", name: "Sichuan Bipenggou & Dagu Glacier Pure Play 2-Day Tour",
-    images: [],
+    images: ["assets/images/ce/cd/cd-107-1.jpg", "assets/images/ce/cd/cd-107-2.jpg", "assets/images/ce/cd/cd-107-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25334,7 +25334,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-108", subcat: "tour", name: "Sichuan Bipenggou & Mount Siguniang In-depth 2-Day Tour",
-    images: [],
+    images: ["assets/images/ce/cd/cd-108-1.jpg", "assets/images/ce/cd/cd-108-2.jpg", "assets/images/ce/cd/cd-108-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25910,7 +25910,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-54", subcat: "tour", name: "Zhangjiajie 3-Day Tour: Huangshizhai + Tianmen Mountain + Bailong Elevator",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-54-1.jpg", "assets/images/ce/zjj/zjj-54-2.jpg", "assets/images/ce/zjj/zjj-54-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25922,7 +25922,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-55", subcat: "tour", name: "An Avatar Mnt-Furong Town for Six: Two-Five Days Tour English Guide",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-55-1.jpg", "assets/images/ce/zjj/zjj-55-2.jpg", "assets/images/ce/zjj/zjj-55-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26006,7 +26006,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-49", subcat: "tour", name: "Wuzhen & Hangzhou & Suzhou 3-Day Tour",
-    images: [],
+    images: ["assets/images/ce/su/su-49-1.jpg", "assets/images/ce/su/su-49-2.jpg", "assets/images/ce/su/su-49-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26018,7 +26018,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-50", subcat: "tour", name: "2-Day Ancient Town Tour of Shanghai, Suzhou, and Zhouzhuang",
-    images: [],
+    images: ["assets/images/ce/su/su-50-1.jpg", "assets/images/ce/su/su-50-2.jpg", "assets/images/ce/su/su-50-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26186,7 +26186,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-55", subcat: "tour", name: "Chongqing City Highlights & Hotpot 4-Day Private Tour",
-    images: [],
+    images: ["assets/images/ce/cq/cq-55-1.jpg", "assets/images/ce/cq/cq-55-2.jpg", "assets/images/ce/cq/cq-55-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26198,7 +26198,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-56", subcat: "tour", name: "Chongqing Karst 2-Day Tour: Three Natural Bridges & Fairy Mountain & Furong Cave",
-    images: [],
+    images: ["assets/images/ce/cq/cq-56-1.jpg", "assets/images/ce/cq/cq-56-2.jpg", "assets/images/ce/cq/cq-56-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26498,7 +26498,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-54", subcat: "tour", name: "Guilin & Yangshuo & Lijiang River & Longji Rice Terraces Local 5-Day Tour",
-    images: [],
+    images: ["assets/images/ce/gl/gl-54-1.jpg", "assets/images/ce/gl/gl-54-2.jpg", "assets/images/ce/gl/gl-54-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26510,7 +26510,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-55", subcat: "tour", name: "3-Day Classic Tour of Guilin's Li River and Yulong River",
-    images: [],
+    images: ["assets/images/ce/gl/gl-55-1.jpg", "assets/images/ce/gl/gl-55-2.jpg", "assets/images/ce/gl/gl-55-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26847,7 +26847,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-84", subcat: "tour", name: "Private Car Charter Tour to Baomo Garden & Shawan Ancient Town One Day Tour",
-    images: [],
+    images: ["assets/images/ce/gz/gz-84-1.jpg", "assets/images/ce/gz/gz-84-2.jpg", "assets/images/ce/gz/gz-84-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27135,7 +27135,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-75", subcat: "tour", name: "Private Charter to Huaqing Hot Spring & Terracotta Warriors",
-    images: [],
+    images: ["assets/images/ce/xa/xa-75-1.jpg", "assets/images/ce/xa/xa-75-2.jpg", "assets/images/ce/xa/xa-75-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27922,7 +27922,7 @@ window.PRODUCTS = [
 ,
   {
     id: "GZ-85", subcat: "tour", name: "Sun Yat-sen University South Campus Half-Day Guided Family Study Tour, Guangzhou",
-    images: [],
+    images: ["assets/images/ce/gz/gz-85-1.jpg", "assets/images/ce/gz/gz-85-2.jpg", "assets/images/ce/gz/gz-85-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27935,7 +27935,7 @@ window.PRODUCTS = [
 ,
   {
     id: "SZ-81", subcat: "tour", name: "BGI Genomics HQ Life-Science & Gene Study Tour, Shenzhen",
-    images: [],
+    images: ["assets/images/ce/sz/sz-81-1.jpg", "assets/images/ce/sz/sz-81-2.jpg", "assets/images/ce/sz/sz-81-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
