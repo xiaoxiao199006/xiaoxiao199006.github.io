@@ -22007,7 +22007,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-40", subcat: "tour", name: "Archaeological Ruins of Liangzhu City",
-    images: [],
+    images: ["assets/images/ce/hz/hz-40-1.jpg", "assets/images/ce/hz/hz-40-2.jpg", "assets/images/ce/hz/hz-40-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22259,7 +22259,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-21", subcat: "tour", name: "Zhangjiajie National Forest Park Classic 1-Day Tour",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-21-1.jpg", "assets/images/ce/zjj/zjj-21-2.jpg", "assets/images/ce/zjj/zjj-21-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "1 day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22655,7 +22655,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-18", subcat: "tour", name: "One-day tour of Zhouzhuang and the Humble Administrator's Garden (departing from Shanghai)",
-    images: [],
+    images: ["assets/images/ce/su/su-18-1.jpg", "assets/images/ce/su/su-18-2.jpg", "assets/images/ce/su/su-18-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23027,7 +23027,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-13", subcat: "tour", name: "Three Natural Bridges & Longshui Gorge Full-Day Small Group Tour",
-    images: [],
+    images: ["assets/images/ce/cq/cq-13-1.jpg", "assets/images/ce/cq/cq-13-2.jpg", "assets/images/ce/cq/cq-13-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23495,7 +23495,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-15", subcat: "tour", name: "Guilin Yangshuo Ruyi Peak",
-    images: [],
+    images: ["assets/images/ce/gl/gl-15-1.jpg", "assets/images/ce/gl/gl-15-2.jpg", "assets/images/ce/gl/gl-15-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23964,7 +23964,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-83", subcat: "tour", name: "Chengdu players lead the way, savoring the slow life of the old streets.",
-    images: [],
+    images: ["assets/images/ce/cd/cd-83-1.jpg", "assets/images/ce/cd/cd-83-2.jpg", "assets/images/ce/cd/cd-83-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24457,7 +24457,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-59", subcat: "tour", name: "Guangzhou night tour city walk private group",
-    images: [],
+    images: ["assets/images/ce/gz/gz-59-1.jpg", "assets/images/ce/gz/gz-59-2.jpg", "assets/images/ce/gz/gz-59-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24529,7 +24529,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-47", subcat: "tour", name: "Shenzhen Huaqiangbei China Intelligent Manufacturing Technology Half-Day Tour | World's First Robot 6S Store + Robotaxi + Drone Delivery",
-    images: [],
+    images: ["assets/images/ce/sz/sz-47-1.jpg", "assets/images/ce/sz/sz-47-2.jpg", "assets/images/ce/sz/sz-47-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24601,7 +24601,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-53", subcat: "tour", name: "Xi'an Terracotta Warriors, Lishan Garden, and Huaqing Palace Day Tour",
-    images: [],
+    images: ["assets/images/ce/xa/xa-53-1.jpg", "assets/images/ce/xa/xa-53-2.jpg", "assets/images/ce/xa/xa-53-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24649,7 +24649,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-51", subcat: "tour", name: "HK In-depth Tour | Round-trip Peak Tram Ride & Tim Ho Wan DimSum",
-    images: [],
+    images: ["assets/images/ce/hk/hk-51-1.jpg", "assets/images/ce/hk/hk-51-2.jpg", "assets/images/ce/hk/hk-51-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26859,7 +26859,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-42", subcat: "tour", name: "Changsha Private Car Tour One Day Trip",
-    images: [],
+    images: ["assets/images/ce/cs/cs-42-1.jpg", "assets/images/ce/cs/cs-42-2.jpg", "assets/images/ce/cs/cs-42-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27859,7 +27859,7 @@ window.PRODUCTS = [
   },
   {
     id: "YS-03", subcat: "tour", name: "Moon Water Cave Karst Exploration & Underground River Tour, Yangshuo",
-    images: [],
+    images: ["assets/images/ce/ys/ys-03-1.jpg", "assets/images/ce/ys/ys-03-2.jpg", "assets/images/ce/ys/ys-03-3.jpg"],
     city: "Yangshuo", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -28047,7 +28047,7 @@ window.PRODUCTS = [
 ,
   {
     id: "LS-22", subcat: "tour", name: "Qiongmu Gangri Blue Ice Lake Small-Group Day Tour, Lhasa",
-    images: [],
+    images: ["assets/images/ce/ls/ls-22-1.jpg", "assets/images/ce/ls/ls-22-2.jpg", "assets/images/ce/ls/ls-22-3.jpg"],
     city: "Lhasa", region: "Tibet · Lhasa", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -28306,7 +28306,7 @@ window.PRODUCTS = [
   },
   {
     id: "MO-15", subcat: "tour", name: "Macau Qipao & Maqua Rental and Photoshoot Experience",
-    images: [],
+    images: ["assets/images/ce/mo/mo-15-1.jpg", "assets/images/ce/mo/mo-15-2.jpg", "assets/images/ce/mo/mo-15-3.jpg"],
     city: "Macau", region: "Macau", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 520, unit: "per person", range: "¥520 / person" },
