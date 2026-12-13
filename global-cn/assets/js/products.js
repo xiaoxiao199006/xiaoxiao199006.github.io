@@ -59638,6 +59638,20 @@ window.PRODUCTS = [
     related: [], standalone: false,
     img: "assets/images/zm/zm01.jpg",
     gallery: ["assets/images/zm/zm01-2.jpg", "assets/images/zm/zm01-3.jpg"],
+  },
+  {
+    id: "ZM-02", name: "Kafue National Park Reserve",
+    city: "Mumbwa", region: "赞比亚 · 卡富埃", country: "赞比亚", continent: "非洲", cat: "attraction",
+    tags: { stars: 4, age: "all", dur: "详询", slot: "allday" },
+    price: { mode: "reference", currency: "USD", rate: 7.05, usdMin: null, cnyMin: null, hasPrice: false, note: "历史参考价，具体以详询为准" },
+    desc: "Kafue National Park lies across the North-Western, Central and Southern provinces of Zambia, covering about 22,400 km² and established in 1924, at an altitude of roughly 1,100 m. The Kafue River, the largest tributary of the Zambezi and the only river that begins and ends within Zambia, runs north to south through the park, surrounded by miombo semi-deciduous woodland; the Busanga Plains in the far north-west are a seasonally flooded grassland fed by the Lufupa River. The park is valued for its wildlife diversity rather than sheer numbers: cheetah, African wild dog, lion, leopard, elephant, hippo and crocodile share the habitat with roan, sable, hartebeest, puku, impala, sitatunga, lechwe and duiker, along with pangolin, serval, caracal and mongooses. More than 500 bird species have been recorded, including Chaplin's barbet, Zambia's only endemic bird, wattled and grey crowned cranes and Pel's fishing owl. The dry season from June to October gives the best driving and game viewing; the wet green season from November to April keeps camps in the central and northern sections open, while some roads flood seasonally and a 4×4 is required for internal travel. The park is crossed by the M9/Mongu Road and served by airstrips at Ngoma, Chunga and Lufupa, with road access via Mumbwa and gates such as Nalusanga, Hook Bridge, Itezhi-Tezhi and Dundumwezi. The tourism portal does not publish the park entry fee; admission terms are set by the park authority, so confirm the latest details before travel.",
+    included: ["Visit to the Kafue valley and associated park reserves", "Wildlife and birdwatching observation along the riverfront and Busanga Plains"],
+    excluded: ["Park entry fee (set by the Zambia park authority, confirmed on site)", "Game drives, walking safaris, boat cruises and guided activities (booked separately)", "Transfers to and from airstrips, gates or accommodation", "Meals, drinks, souvenirs and separate guides"],
+    note: "Sourced from the Zambia Tourism official destination portal (home and Kafue National Park pages). The portal is a travel-information site rather than the park authority's ticket office; it does not publish the entry fee. Wildlife, seasons and access are described on the site and may change; confirm the latest admission terms and any seasonal access with the park authority before travel. Lodge rates listed on the portal are accommodation prices, not park tickets. No third-party platform rating was approved; ratings are not displayed pending source review.",
+    guide: { location: "Kafue National Park in central-western Zambia; the Kafue River valley, miombo woodland and the Busanga Plains in the north-west are the core wildlife areas.", audience: "Safari and wildlife travellers interested in cheetah, wild dog, diverse antelope and birdlife, as well as landscape and river scenery; suitable for couples, families and seasoned Africa visitors.", arrival: "Dry season June–October concentrates game and keeps roads passable; wet season November–April is greener and better for birding; entry fee and concessions are arranged through the park authority." },
+    related: ["ZM-01"], standalone: false,
+    img: "assets/images/zm/zm02.jpg",
+    gallery: ["assets/images/zm/zm02-2.jpg", "assets/images/zm/zm02-3.jpg"],
   }
 ];
 
