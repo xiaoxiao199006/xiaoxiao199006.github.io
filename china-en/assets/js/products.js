@@ -18623,7 +18623,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-52", subcat: "tour", name: "Klook Chinese Mainland Sichuan Private Custom Tour (Chengdu/Jiuzhaigou/Dujiangyan/Leshan/Mt. Emei/Pandas)",
-    images: [],
+    images: ["assets/images/ce/cd/cd-52-1.jpg", "assets/images/ce/cd/cd-52-2.jpg", "assets/images/ce/cd/cd-52-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20147,7 +20147,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-24", subcat: "tour", name: "YANYUE · Immersive Court Feast | Shenzhen Houhai",
-    images: [],
+    images: ["assets/images/ce/sz/sz-24-1.jpg", "assets/images/ce/sz/sz-24-2.jpg", "assets/images/ce/sz/sz-24-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20591,7 +20591,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-24", subcat: "tour", name: "1-Day Tour of Mount Huashan departing from Xi'an (West Peak up and North Peak down & West Peak round trip & North Peak round trip)",
-    images: [],
+    images: ["assets/images/ce/xa/xa-24-1.jpg", "assets/images/ce/xa/xa-24-2.jpg", "assets/images/ce/xa/xa-24-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "1 day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20915,7 +20915,7 @@ window.PRODUCTS = [
   },
   {
     id: "LS-08", subcat: "tour", name: "Tibet Sunshine Pure Path 5-Day Group Tour (Foreign Visitors, Chinese/English Guide)",
-    images: [],
+    images: ["assets/images/ce/ls/ls-08-1.jpg", "assets/images/ce/ls/ls-08-2.jpg", "assets/images/ce/ls/ls-08-3.jpg"],
     city: "Lhasa", region: "Tibet · Lhasa", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21167,7 +21167,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-12", subcat: "ticket", name: "Hong Kong Observation Wheel Ticket",
-    images: [],
+    images: ["assets/images/ce/hk/hk-12-1.jpg", "assets/images/ce/hk/hk-12-2.jpg", "assets/images/ce/hk/hk-12-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 30, unit: "per person", range: "¥30 / person" },
@@ -21203,7 +21203,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-15", subcat: "tour", name: "Aberdeen Fishing Village Boat Tours & Floating Museum & Boat Noodles",
-    images: [],
+    images: ["assets/images/ce/hk/hk-15-1.jpg", "assets/images/ce/hk/hk-15-2.jpg", "assets/images/ce/hk/hk-15-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21599,7 +21599,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-06", subcat: "tour", name: "Hangzhou West Lake Hanfu Photoshoot Experience (Rental & Optional Photographer)",
-    images: [],
+    images: ["assets/images/ce/hz/hz-06-1.jpg", "assets/images/ce/hz/hz-06-2.jpg", "assets/images/ce/hz/hz-06-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 410, unit: "per person", range: "¥410 / person" },
@@ -21719,7 +21719,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-16", subcat: "ticket", name: "Classic Half-Day Tour of Hangzhou West Lake Cruise & Leifeng Pagoda & Su Causeway & Huagang Guanyu (Fish Viewing at the Flower Pond)",
-    images: [],
+    images: ["assets/images/ce/hz/hz-16-1.jpg", "assets/images/ce/hz/hz-16-2.jpg", "assets/images/ce/hz/hz-16-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22139,7 +22139,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-11", subcat: "ticket", name: "Hunan Zhangjiajie Tianmen Mountain Scenic Area Package Ticket",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-11-1.jpg", "assets/images/ce/zjj/zjj-11-2.jpg", "assets/images/ce/zjj/zjj-11-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22523,7 +22523,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-07", subcat: "ticket", name: "Lingering Garden (Liu Yuan) Admission Ticket",
-    images: [],
+    images: ["assets/images/ce/su/su-07-1.jpg", "assets/images/ce/su/su-07-2.jpg", "assets/images/ce/su/su-07-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22907,7 +22907,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-03", subcat: "ticket", name: "Chongqing Raffles City Exploration Cabin · Cloud Paradise Observation Ticket",
-    images: [],
+    images: ["assets/images/ce/cq/cq-03-1.jpg", "assets/images/ce/cq/cq-03-2.jpg", "assets/images/ce/cq/cq-03-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 210, unit: "per person", range: "¥210 / person" },
@@ -23315,7 +23315,7 @@ window.PRODUCTS = [
   },
   {
     id: "MO-04", subcat: "ticket", name: "Macau Tower Observation Deck Ticket",
-    images: [],
+    images: ["assets/images/ce/mo/mo-04-1.jpg", "assets/images/ce/mo/mo-04-2.jpg", "assets/images/ce/mo/mo-04-3.jpg"],
     city: "Macau", region: "Macau", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 120, unit: "per person", range: "¥120 / person" },
