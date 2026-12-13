@@ -22307,7 +22307,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-25", subcat: "tour", name: "Zhangjiajie National Forest Park Full-Day Tour",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-25-1.jpg", "assets/images/ce/zjj/zjj-25-2.jpg", "assets/images/ce/zjj/zjj-25-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22331,7 +22331,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-27", subcat: "tour", name: "Zhangjiajie National Park, Tianmen Mountain & Glass Bridge 3-Day Tour",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-27-1.jpg", "assets/images/ce/zjj/zjj-27-2.jpg", "assets/images/ce/zjj/zjj-27-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22715,7 +22715,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-23", subcat: "tour", name: "Suzhou Eye",
-    images: [],
+    images: ["assets/images/ce/su/su-23-1.jpg", "assets/images/ce/su/su-23-2.jpg", "assets/images/ce/su/su-23-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22727,7 +22727,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-24", subcat: "tour", name: "Shanghai & Suzhou & Hangzhou & Wuzhen 5 Days",
-    images: [],
+    images: ["assets/images/ce/su/su-24-1.jpg", "assets/images/ce/su/su-24-2.jpg", "assets/images/ce/su/su-24-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23123,7 +23123,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-21", subcat: "tour", name: "Hongyadong & Yangtze River Cableway Full-Day Small Group Tour",
-    images: [],
+    images: ["assets/images/ce/cq/cq-21-1.jpg", "assets/images/ce/cq/cq-21-2.jpg", "assets/images/ce/cq/cq-21-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23147,7 +23147,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-23", subcat: "tour", name: "Chongqing Happy Valley",
-    images: [],
+    images: ["assets/images/ce/cq/cq-23-1.jpg", "assets/images/ce/cq/cq-23-2.jpg", "assets/images/ce/cq/cq-23-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23567,7 +23567,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-21", subcat: "tour", name: "Longji Rice Terraces",
-    images: [],
+    images: ["assets/images/ce/gl/gl-21-1.jpg", "assets/images/ce/gl/gl-21-2.jpg", "assets/images/ce/gl/gl-21-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24385,7 +24385,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-87", subcat: "tour", name: "One-Day Tour to Shuangqiao Valley, Mount Siguniang, Western Sichuan",
-    images: [],
+    images: ["assets/images/ce/cd/cd-87-1.jpg", "assets/images/ce/cd/cd-87-2.jpg", "assets/images/ce/cd/cd-87-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24685,7 +24685,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-54", subcat: "tour", name: "Hong Kong Tai Kwun and Victoria Peak Half-Day Small Group Tour",
-    images: [],
+    images: ["assets/images/ce/hk/hk-54-1.jpg", "assets/images/ce/hk/hk-54-2.jpg", "assets/images/ce/hk/hk-54-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25382,7 +25382,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-64", subcat: "tour", name: "Lianzhou Underground River & Gulong Gorge 2-Day Private Tour",
-    images: [],
+    images: ["assets/images/ce/gz/gz-64-1.jpg", "assets/images/ce/gz/gz-64-2.jpg", "assets/images/ce/gz/gz-64-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25454,7 +25454,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-53", subcat: "tour", name: "Shenzhen Window of the World 3-Hour Private Guided Tour",
-    images: [],
+    images: ["assets/images/ce/sz/sz-53-1.jpg", "assets/images/ce/sz/sz-53-2.jpg", "assets/images/ce/sz/sz-53-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25586,7 +25586,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-58", subcat: "tour", name: "Xi'an 3-day tour: Terracotta Warriors & Huaqing Palace",
-    images: [],
+    images: ["assets/images/ce/xa/xa-58-1.jpg", "assets/images/ce/xa/xa-58-2.jpg", "assets/images/ce/xa/xa-58-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25778,7 +25778,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-53", subcat: "tour", name: "Hangzhou & Wuzhen & Xitang 3-day 2-night guided tour",
-    images: [],
+    images: ["assets/images/ce/hz/hz-53-1.jpg", "assets/images/ce/hz/hz-53-2.jpg", "assets/images/ce/hz/hz-53-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27773,7 +27773,7 @@ window.PRODUCTS = [
 ,
   {
     id: "CS-45", subcat: "tour", name: "Mount Heng (Nanyue) Full-Day Tour from Changsha · Grand Temple & Zhurong Peak",
-    images: [],
+    images: ["assets/images/ce/cs/cs-45-1.jpg", "assets/images/ce/cs/cs-45-2.jpg", "assets/images/ce/cs/cs-45-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
