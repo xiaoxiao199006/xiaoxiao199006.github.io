@@ -18755,7 +18755,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-63", subcat: "tour", name: "Chengdu Mount Emei / Leshan Giant Buddha Chartered Car Day Tour",
-    images: [],
+    images: ["assets/images/ce/cd/cd-63-1.jpg", "assets/images/ce/cd/cd-63-2.jpg", "assets/images/ce/cd/cd-63-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20291,7 +20291,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-36", subcat: "tour", name: "Shenzhen Yangmeikeng and Luzui Villa Private Full-Day Tour",
-    images: [],
+    images: ["assets/images/ce/sz/sz-36-1.jpg", "assets/images/ce/sz/sz-36-2.jpg", "assets/images/ce/sz/sz-36-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20723,7 +20723,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-35", subcat: "tour", name: "Klook Xi'an, Shaanxi Private Custom Tour (Terracotta Army/Giant Wild",
-    images: [],
+    images: ["assets/images/ce/xa/xa-35-1.jpg", "assets/images/ce/xa/xa-35-2.jpg", "assets/images/ce/xa/xa-35-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21071,7 +21071,7 @@ window.PRODUCTS = [
   },
   {
     id: "LS-21", subcat: "tour", name: "Tibet 8-Day Panorama Private Tour (Chinese/English-speaking guide, private tour for foreign guests & Lhasa & Potala Palace & Yamdrok Lake & Mount Everest & Namtso & includes Tibet travel permit processing)",
-    images: [],
+    images: ["assets/images/ce/ls/ls-21-1.jpg", "assets/images/ce/ls/ls-21-2.jpg", "assets/images/ce/ls/ls-21-3.jpg"],
     city: "Lhasa", region: "Tibet · Lhasa", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21311,7 +21311,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-24", subcat: "ticket", name: "Hong Kong FunPass (HONG KONG FunPASS)",
-    images: [],
+    images: ["assets/images/ce/hk/hk-24-1.jpg", "assets/images/ce/hk/hk-24-2.jpg", "assets/images/ce/hk/hk-24-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21455,7 +21455,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-36", subcat: "tour", name: "Ngong Ping & Tai O Adventure",
-    images: [],
+    images: ["assets/images/ce/hk/hk-36-1.jpg", "assets/images/ce/hk/hk-36-2.jpg", "assets/images/ce/hk/hk-36-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21779,7 +21779,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-21", subcat: "tour", name: "Suzhou Zhouzhuang Water Town & Humble Administrator's Garden Day Tour",
-    images: [],
+    images: ["assets/images/ce/hz/hz-21-1.jpg", "assets/images/ce/hz/hz-21-2.jpg", "assets/images/ce/hz/hz-21-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23267,7 +23267,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-33", subcat: "ticket", name: "Chongqing Two Rivers & Hongyadong Night Cruise",
-    images: [],
+    images: ["assets/images/ce/cq/cq-33-1.jpg", "assets/images/ce/cq/cq-33-2.jpg", "assets/images/ce/cq/cq-33-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23507,7 +23507,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-16", subcat: "ticket", name: "Guilin Li River Star-Rated Cruise & Yulong River Bamboo Raft One-Day Tour",
-    images: [],
+    images: ["assets/images/ce/gl/gl-16-1.jpg", "assets/images/ce/gl/gl-16-2.jpg", "assets/images/ce/gl/gl-16-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25478,7 +25478,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-55", subcat: "ticket", name: "Zhuhai: Romantic Coast Check-In Day Tour (Private Car Transfer from Guangzhou / Shenzhen)",
-    images: [],
+    images: ["assets/images/ce/sz/sz-55-1.jpg", "assets/images/ce/sz/sz-55-2.jpg", "assets/images/ce/sz/sz-55-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25802,7 +25802,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-55", subcat: "ticket", name: "West Lake & Songcheng & Lingyin Temple (including cruise) Hangzhou In-depth 2-Day Tour",
-    images: [],
+    images: ["assets/images/ce/hz/hz-55-1.jpg", "assets/images/ce/hz/hz-55-2.jpg", "assets/images/ce/hz/hz-55-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26066,7 +26066,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-54", subcat: "ticket", name: "5-Day Tour of Shanghai, Wuzhen, Hangzhou, and Suzhou (including Huangpu River cruise)",
-    images: [],
+    images: ["assets/images/ce/su/su-54-1.jpg", "assets/images/ce/su/su-54-2.jpg", "assets/images/ce/su/su-54-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
