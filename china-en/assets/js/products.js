@@ -18671,7 +18671,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-56", subcat: "tour", name: "Chengdu Suburbs: Optional Dujiangyan/Giant Panda Base/Mount Qingcheng/Sanxingdui Private Day Tour",
-    images: [],
+    images: ["assets/images/ce/cd/cd-56-1.jpg", "assets/images/ce/cd/cd-56-2.jpg", "assets/images/ce/cd/cd-56-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20183,7 +20183,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-27", subcat: "tour", name: "Shenzhen Science and Tech. Museum 2-Hour Interactive Tour",
-    images: [],
+    images: ["assets/images/ce/sz/sz-27-1.jpg", "assets/images/ce/sz/sz-27-2.jpg", "assets/images/ce/sz/sz-27-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20627,7 +20627,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-27", subcat: "tour", name: "Xi'an Terracotta Warriors Half-Day Tour (Includes Guide)",
-    images: [],
+    images: ["assets/images/ce/xa/xa-27-1.jpg", "assets/images/ce/xa/xa-27-2.jpg", "assets/images/ce/xa/xa-27-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20939,7 +20939,7 @@ window.PRODUCTS = [
   },
   {
     id: "LS-10", subcat: "tour", name: "5-Day Everest Border & Kula Kangri Boutique Photography Small Group Tour",
-    images: [],
+    images: ["assets/images/ce/ls/ls-10-1.jpg", "assets/images/ce/ls/ls-10-2.jpg", "assets/images/ce/ls/ls-10-3.jpg"],
     city: "Lhasa", region: "Tibet · Lhasa", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21227,7 +21227,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-17", subcat: "ticket", name: "Aqua Luna Victoria Harbour Cruise Experience",
-    images: [],
+    images: ["assets/images/ce/hk/hk-17-1.jpg", "assets/images/ce/hk/hk-17-2.jpg", "assets/images/ce/hk/hk-17-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21251,7 +21251,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-19", subcat: "tour", name: "Book a Visit to High Island Geo Trail - Po Pin Chau Section",
-    images: [],
+    images: ["assets/images/ce/hk/hk-19-1.jpg", "assets/images/ce/hk/hk-19-2.jpg", "assets/images/ce/hk/hk-19-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21695,7 +21695,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-14", subcat: "tour", name: "Shuiguo Hangzhou Xintiandi",
-    images: [],
+    images: ["assets/images/ce/hz/hz-14-1.jpg", "assets/images/ce/hz/hz-14-2.jpg", "assets/images/ce/hz/hz-14-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21815,7 +21815,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-24", subcat: "ticket", name: "Hangzhou Xixi National Wetland Park Ticket",
-    images: [],
+    images: ["assets/images/ce/hz/hz-24-1.jpg", "assets/images/ce/hz/hz-24-2.jpg", "assets/images/ce/hz/hz-24-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22319,7 +22319,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-26", subcat: "ticket", name: "Xiangxi Furong Ancient Town Half-Day Tour with Ticket",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-26-1.jpg", "assets/images/ce/zjj/zjj-26-2.jpg", "assets/images/ce/zjj/zjj-26-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22547,7 +22547,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-09", subcat: "ticket", name: "Master of Nets Garden (Wangshi Yuan) Admission Ticket",
-    images: [],
+    images: ["assets/images/ce/su/su-09-1.jpg", "assets/images/ce/su/su-09-2.jpg", "assets/images/ce/su/su-09-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 30, unit: "per person", range: "¥30 / person" },
@@ -22967,7 +22967,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-08", subcat: "ticket", name: "Fairy Mountain (Xiannu) National Forest Park Admission Ticket",
-    images: [],
+    images: ["assets/images/ce/cq/cq-08-1.jpg", "assets/images/ce/cq/cq-08-2.jpg", "assets/images/ce/cq/cq-08-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 90, unit: "per person", range: "¥90 / person" },
@@ -23351,7 +23351,7 @@ window.PRODUCTS = [
   },
   {
     id: "MO-07", subcat: "ticket", name: "Parisian Macao Eiffel Tower Observation Deck Ticket",
-    images: [],
+    images: ["assets/images/ce/mo/mo-07-1.jpg", "assets/images/ce/mo/mo-07-2.jpg", "assets/images/ce/mo/mo-07-3.jpg"],
     city: "Macau", region: "Macau", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 120, unit: "per person", range: "¥120 / person" },
