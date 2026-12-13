@@ -22859,7 +22859,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-35", subcat: "tour", name: "Ancient Panmen Gates Area",
-    images: [],
+    images: ["assets/images/ce/su/su-35-1.jpg", "assets/images/ce/su/su-35-2.jpg", "assets/images/ce/su/su-35-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22871,7 +22871,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-36", subcat: "tour", name: "2-Day In-depth Tour of Hangzhou/Suzhou + Wuzhen, Jiangnan",
-    images: [],
+    images: ["assets/images/ce/su/su-36-1.jpg", "assets/images/ce/su/su-36-2.jpg", "assets/images/ce/su/su-36-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23759,7 +23759,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-37", subcat: "tour", name: "Guilin Departure Longji Terraces Ping'an Zhuang Village, Changfa Village, Jinkeng Terraces 1-Day Tour",
-    images: [],
+    images: ["assets/images/ce/gl/gl-37-1.jpg", "assets/images/ce/gl/gl-37-2.jpg", "assets/images/ce/gl/gl-37-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "1 day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23771,7 +23771,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-38", subcat: "tour", name: "Guilin Longji Terrace & Huangluo Village Small Group Tour",
-    images: [],
+    images: ["assets/images/ce/gl/gl-38-1.jpg", "assets/images/ce/gl/gl-38-2.jpg", "assets/images/ce/gl/gl-38-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24324,7 +24324,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-43", subcat: "tour", name: "Chongqing Ma Dui Zhang Halal Hot Pot",
-    images: [],
+    images: ["assets/images/ce/cq/cq-43-1.jpg", "assets/images/ce/cq/cq-43-2.jpg", "assets/images/ce/cq/cq-43-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24336,7 +24336,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-44", subcat: "tour", name: "Hongyadong Night Small Group Tour with Craft Beer",
-    images: [],
+    images: ["assets/images/ce/cq/cq-44-1.jpg", "assets/images/ce/cq/cq-44-2.jpg", "assets/images/ce/cq/cq-44-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24805,7 +24805,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-41", subcat: "tour", name: "Private Guided Day Tour from Zhangjiajie to Furong Town & Fenghuang Ancient Town / Merong Miao Village",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-41-1.jpg", "assets/images/ce/zjj/zjj-41-2.jpg", "assets/images/ce/zjj/zjj-41-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24817,7 +24817,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-42", subcat: "tour", name: "Zhangjiajie Qixing Mountain & Furong Town Private Day Tour (with pick-up and drop-off)",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-42-1.jpg", "assets/images/ce/zjj/zjj-42-2.jpg", "assets/images/ce/zjj/zjj-42-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25154,7 +25154,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-93", subcat: "tour", name: "2-Day Nature Tour of Chengdu Bipenggou & Dagu Glacier",
-    images: [],
+    images: ["assets/images/ce/cd/cd-93-1.jpg", "assets/images/ce/cd/cd-93-2.jpg", "assets/images/ce/cd/cd-93-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25166,7 +25166,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-94", subcat: "tour", name: "3-Day Nature Exploration in Chengdu: Mount Siguniang, Bipenggou Valley, Dagu Glacier",
-    images: [],
+    images: ["assets/images/ce/cd/cd-94-1.jpg", "assets/images/ce/cd/cd-94-2.jpg", "assets/images/ce/cd/cd-94-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25550,7 +25550,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-61", subcat: "tour", name: "6-Day Essential Tour of Guangzhou, Chaozhou, Zhuhai, and Nan'ao Island",
-    images: [],
+    images: ["assets/images/ce/sz/sz-61-1.jpg", "assets/images/ce/sz/sz-61-2.jpg", "assets/images/ce/sz/sz-61-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25658,7 +25658,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-64", subcat: "tour", name: "Xi'an Huaqing Pool + Terracotta Warriors + Mount Hua + Giant Wild Goose Pagoda Classic 4-Day Tour",
-    images: [],
+    images: ["assets/images/ce/xa/xa-64-1.jpg", "assets/images/ce/xa/xa-64-2.jpg", "assets/images/ce/xa/xa-64-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26703,7 +26703,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-72", subcat: "tour", name: "Hong Kong-Guangzhou Round-Trip Direct Bus (Provided by Trans-Island Chinalink)",
-    images: [],
+    images: ["assets/images/ce/gz/gz-72-1.jpg", "assets/images/ce/gz/gz-72-2.jpg", "assets/images/ce/gz/gz-72-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -28008,7 +28008,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-62", subcat: "tour", name: "Qiandao Lake Central Lake & Tianyu Mountain Family Day Tour, Hangzhou",
-    images: [],
+    images: ["assets/images/ce/hz/hz-62-1.jpg", "assets/images/ce/hz/hz-62-2.jpg", "assets/images/ce/hz/hz-62-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
