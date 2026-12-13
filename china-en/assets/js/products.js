@@ -25370,7 +25370,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-111", subcat: "tour", name: "Western Sichuan Panorama Aba 5-Day Tour: Jiuzhaigou & Mount Siguniang",
-    images: [],
+    images: ["assets/images/ce/cd/cd-111-1.jpg", "assets/images/ce/cd/cd-111-2.jpg", "assets/images/ce/cd/cd-111-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25958,7 +25958,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-58", subcat: "tour", name: "Zhangjiajie 5-Day Tour (Forest Park & Tianmen Mountain & Fenghuang Ancient Town)",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-58-1.jpg", "assets/images/ce/zjj/zjj-58-2.jpg", "assets/images/ce/zjj/zjj-58-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26054,7 +26054,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-53", subcat: "tour", name: "Suzhou Humble Administrator's Garden, Zhouzhuang Ancient Town + Suzhou Lion Grove Garden 2-Day Tour",
-    images: [],
+    images: ["assets/images/ce/su/su-53-1.jpg", "assets/images/ce/su/su-53-2.jpg", "assets/images/ce/su/su-53-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26258,7 +26258,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-61", subcat: "tour", name: "Chongqing Wulong In-depth 3-Day Tour for 2-8 People",
-    images: [],
+    images: ["assets/images/ce/cq/cq-61-1.jpg", "assets/images/ce/cq/cq-61-2.jpg", "assets/images/ce/cq/cq-61-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26570,7 +26570,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-60", subcat: "tour", name: "Private 2-Day Tour of Guilin Li River and Yangshuo Countryside",
-    images: [],
+    images: ["assets/images/ce/gl/gl-60-1.jpg", "assets/images/ce/gl/gl-60-2.jpg", "assets/images/ce/gl/gl-60-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27171,7 +27171,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-78", subcat: "tour", name: "Xi'an City to Lantian Water Land Temple (Black Myth: Wukong Filming Location) Round-Trip Private Car Day Tour",
-    images: [],
+    images: ["assets/images/ce/xa/xa-78-1.jpg", "assets/images/ce/xa/xa-78-2.jpg", "assets/images/ce/xa/xa-78-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27959,7 +27959,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-83", subcat: "tour", name: "Fairy Lake Botanical Garden & OCT East Scenic Day Tour, Shenzhen",
-    images: [],
+    images: ["assets/images/ce/sz/sz-83-1.jpg", "assets/images/ce/sz/sz-83-2.jpg", "assets/images/ce/sz/sz-83-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
