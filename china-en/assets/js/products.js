@@ -24925,7 +24925,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-42", subcat: "tour", name: "Shanghai Humble Administrator's Garden & Zhouzhuang Full-Day Experience",
-    images: [],
+    images: ["assets/images/ce/su/su-42-1.jpg", "assets/images/ce/su/su-42-2.jpg", "assets/images/ce/su/su-42-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24949,7 +24949,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-44", subcat: "tour", name: "Suzhou Humble Administrator's Garden Private Day Tour",
-    images: [],
+    images: ["assets/images/ce/su/su-44-1.jpg", "assets/images/ce/su/su-44-2.jpg", "assets/images/ce/su/su-44-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25009,7 +25009,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-49", subcat: "tour", name: "Chongqing Wulong Three Natural Bridges and Fairy Mountain Day Tour",
-    images: [],
+    images: ["assets/images/ce/cq/cq-49-1.jpg", "assets/images/ce/cq/cq-49-2.jpg", "assets/images/ce/cq/cq-49-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25021,7 +25021,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-50", subcat: "tour", name: "Chongqing 8D Magic City Night View Sightseeing Tour",
-    images: [],
+    images: ["assets/images/ce/cq/cq-50-1.jpg", "assets/images/ce/cq/cq-50-2.jpg", "assets/images/ce/cq/cq-50-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25057,7 +25057,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-44", subcat: "tour", name: "Guilin Impression Liu Sanjie Half-Day Private Experience",
-    images: [],
+    images: ["assets/images/ce/gl/gl-44-1.jpg", "assets/images/ce/gl/gl-44-2.jpg", "assets/images/ce/gl/gl-44-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25069,7 +25069,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-45", subcat: "tour", name: "Guilin Yangshuo Half-Day Electric Bike Village Experience",
-    images: [],
+    images: ["assets/images/ce/gl/gl-45-1.jpg", "assets/images/ce/gl/gl-45-2.jpg", "assets/images/ce/gl/gl-45-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25226,7 +25226,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-99", subcat: "tour", name: "Sichuan Jiuzhaigou Huanglong High-Speed Rail Boutique 3-Day Tour",
-    images: [],
+    images: ["assets/images/ce/cd/cd-99-1.jpg", "assets/images/ce/cd/cd-99-2.jpg", "assets/images/ce/cd/cd-99-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25238,7 +25238,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-100", subcat: "tour", name: "Sichuan Jiuzhaigou, Huanglong, Dujiangyan, and Panda Paradise 3-Day 2-Night Guided Tour (Land First Class)",
-    images: [],
+    images: ["assets/images/ce/cd/cd-100-1.jpg", "assets/images/ce/cd/cd-100-2.jpg", "assets/images/ce/cd/cd-100-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25706,7 +25706,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-68", subcat: "tour", name: "2-Day Private Tour of Xi'an Terracotta Army and City Wall",
-    images: [],
+    images: ["assets/images/ce/xa/xa-68-1.jpg", "assets/images/ce/xa/xa-68-2.jpg", "assets/images/ce/xa/xa-68-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25718,7 +25718,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-69", subcat: "tour", name: "Emperor Qinshihuang's Mausoleum & Mount Hua 2-Day Small Group Heritage Tour",
-    images: [],
+    images: ["assets/images/ce/xa/xa-69-1.jpg", "assets/images/ce/xa/xa-69-2.jpg", "assets/images/ce/xa/xa-69-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25838,7 +25838,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-48", subcat: "tour", name: "Zhangjiajie 2-Day Private Tour: National Forest Park, Avatar Mountains, Tianmen Mountain",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-48-1.jpg", "assets/images/ce/zjj/zjj-48-2.jpg", "assets/images/ce/zjj/zjj-48-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25850,7 +25850,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-49", subcat: "tour", name: "Xingjing Zhangjiajie | Hunan Zhangjiajie Fenghuang Ancient City 5 Days 4 Nights",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-49-1.jpg", "assets/images/ce/zjj/zjj-49-2.jpg", "assets/images/ce/zjj/zjj-49-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26811,7 +26811,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-81", subcat: "tour", name: "Yingde Peak Forest Xiaozhen & Dongtian Fairyland & Little Zhaozhou Bridge Chartered Day Tour",
-    images: [],
+    images: ["assets/images/ce/gz/gz-81-1.jpg", "assets/images/ce/gz/gz-81-2.jpg", "assets/images/ce/gz/gz-81-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26979,7 +26979,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-70", subcat: "tour", name: "Private trasnfer between Shenzhen and Hong Kong",
-    images: [],
+    images: ["assets/images/ce/sz/sz-70-1.jpg", "assets/images/ce/sz/sz-70-2.jpg", "assets/images/ce/sz/sz-70-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
