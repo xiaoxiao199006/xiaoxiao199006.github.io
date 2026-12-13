@@ -25346,7 +25346,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-109", subcat: "tour", name: "Chengdu & Jiuzhaigou & Huanglong & Mount Siguniang & Bipenggou 4 days 3 nights",
-    images: [],
+    images: ["assets/images/ce/cd/cd-109-1.jpg", "assets/images/ce/cd/cd-109-2.jpg", "assets/images/ce/cd/cd-109-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25358,7 +25358,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-110", subcat: "tour", name: "4-Day Tour to Jiuzhaigou, Huanglong, Mount Siguniang & Bipenggou in Sichuan",
-    images: [],
+    images: ["assets/images/ce/cd/cd-110-1.jpg", "assets/images/ce/cd/cd-110-2.jpg", "assets/images/ce/cd/cd-110-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25934,7 +25934,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-56", subcat: "tour", name: "Zhangjiajie Avatar Peaks & Tianmen Mystery Private Multi-Day Tour (Optional English-Speaking Guide)",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-56-1.jpg", "assets/images/ce/zjj/zjj-56-2.jpg", "assets/images/ce/zjj/zjj-56-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25946,7 +25946,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-57", subcat: "tour", name: "Hunan Zhangjiajie Pure Tour 4-Day Trip + Small Group of 6 + VIP Channel",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-57-1.jpg", "assets/images/ce/zjj/zjj-57-2.jpg", "assets/images/ce/zjj/zjj-57-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26030,7 +26030,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-51", subcat: "tour", name: "2-Day Tour to Zhouzhuang/Wuzhen from Shanghai (Private Group)",
-    images: [],
+    images: ["assets/images/ce/su/su-51-1.jpg", "assets/images/ce/su/su-51-2.jpg", "assets/images/ce/su/su-51-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26042,7 +26042,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-52", subcat: "tour", name: "2-Day Tour of Classic Shanghai Attractions + Suzhou's Humble Administrator's Garden & Hanshan Temple",
-    images: [],
+    images: ["assets/images/ce/su/su-52-1.jpg", "assets/images/ce/su/su-52-2.jpg", "assets/images/ce/su/su-52-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26210,7 +26210,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-57", subcat: "tour", name: "Chongqing Wulong Three Natural Bridges + Fairy Mountain + Longshuixia Gorge 2-Day Pure Play Tour",
-    images: [],
+    images: ["assets/images/ce/cq/cq-57-1.jpg", "assets/images/ce/cq/cq-57-2.jpg", "assets/images/ce/cq/cq-57-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26222,7 +26222,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-58", subcat: "tour", name: "Chongqing Wulong Three Natural Bridges & Longshuixia Fissure & Chiyou Jiuli City 2-Day Pure Tour",
-    images: [],
+    images: ["assets/images/ce/cq/cq-58-1.jpg", "assets/images/ce/cq/cq-58-2.jpg", "assets/images/ce/cq/cq-58-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26522,7 +26522,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-56", subcat: "tour", name: "Guilin Li River and Longji Terraces 3-Day Small Group Tour",
-    images: [],
+    images: ["assets/images/ce/gl/gl-56-1.jpg", "assets/images/ce/gl/gl-56-2.jpg", "assets/images/ce/gl/gl-56-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26534,7 +26534,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-57", subcat: "tour", name: "Guilin Longji & Zhaoxing Private 3-Day Tour",
-    images: [],
+    images: ["assets/images/ce/gl/gl-57-1.jpg", "assets/images/ce/gl/gl-57-2.jpg", "assets/images/ce/gl/gl-57-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27147,7 +27147,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-76", subcat: "tour", name: "Xi'an City to Qinling Giant Panda Research Center (Meet Qi Zai, the Brown Panda) Round Trip Private Car Day Tour",
-    images: [],
+    images: ["assets/images/ce/xa/xa-76-1.jpg", "assets/images/ce/xa/xa-76-2.jpg", "assets/images/ce/xa/xa-76-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27159,7 +27159,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-77", subcat: "tour", name: "Private Day Tour to Tang Paradise & Shaanxi History Museum & Giant Wild Goose Pagoda",
-    images: [],
+    images: ["assets/images/ce/xa/xa-77-1.jpg", "assets/images/ce/xa/xa-77-2.jpg", "assets/images/ce/xa/xa-77-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27947,7 +27947,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-82", subcat: "tour", name: "Dongchong–Xichong Coastal Trail Hiking Day Tour, Shenzhen",
-    images: [],
+    images: ["assets/images/ce/sz/sz-82-1.jpg", "assets/images/ce/sz/sz-82-2.jpg", "assets/images/ce/sz/sz-82-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -28257,7 +28257,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-87", subcat: "tour", name: "Yuequ Space: Cantonese Arts Study Center · Heritage Exhibition & Handicraft",
-    images: [],
+    images: ["assets/images/ce/gz/gz-87-1.jpg", "assets/images/ce/gz/gz-87-2.jpg", "assets/images/ce/gz/gz-87-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 170, unit: "per person", range: "¥170 / person" },
