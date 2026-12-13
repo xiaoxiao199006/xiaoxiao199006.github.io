@@ -153,6 +153,75 @@
     return '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="' + m.icon + '"/></svg>';
   }
 
+  /* ---------- 第二层：产品类别分组（前端映射，不改产品数据结构） ---------- */
+  var CAT_GROUP = [
+    { key: 'sight',     label: '景点 · 体验', cats: ['attraction'] },
+    { key: 'transport', label: '交通 · 用车', cats: ['transfer', 'car'] },
+    { key: 'stay',      label: '住宿',         cats: ['hotel'] },
+    { key: 'business',  label: '商旅 · 参访', cats: ['corp', 'univ'] },
+    { key: 'service',   label: '当地服务',    cats: ['other'] },
+    { key: 'cruise',    label: '邮轮',        cats: ['cruise'] }
+  ];
+  function catGroupKey(p) {
+    for (var i = 0; i < CAT_GROUP.length; i++) {
+      if (CAT_GROUP[i].cats.indexOf(p.cat) > -1) return CAT_GROUP[i].key;
+    }
+    return 'service';
+  }
+
+  /* ---------- 第三层：条件筛选（家庭/全天/半日由字段判定；中文/私人按描述与包含项关键词匹配） ---------- */
+  var COND_KW = {
+    chinese: ['中文', '向导', '地陪', '导游', '翻译', '陪同'],
+    private: ['私人', '专车', '专属', '定制', '包车']
+  };
+  var COND_LIST = [
+    { key: 'family',  label: '家庭适用' },
+    { key: 'allday',  label: '全天游' },
+    { key: 'halfday', label: '半日游' },
+    { key: 'chinese', label: '中文服务' },
+    { key: 'private', label: '私人服务' }
+  ];
+  function condMatch(p, key) {
+    var t = p.tags || {};
+    if (key === 'family') return t.age === 'family';
+    if (key === 'allday') return t.slot === 'allday';
+    if (key === 'halfday') return ['morning', 'afternoon', 'evening'].indexOf(t.slot) > -1;
+    if (key === 'chinese' || key === 'private') {
+      var hay = [p.name, p.desc].concat(p.included || []).join(' ');
+      return COND_KW[key].some(function (k) { return hay.indexOf(k) > -1; });
+    }
+    return false;
+  }
+
+  /* ---------- 图集：条目自带图优先，缺图按大洲素材池兜底 ---------- */
+  var IMG_POOL = {
+    '南极': ['assets/images/commons/antarctica/an02.jpg','assets/images/commons/antarctica/an03.jpg','assets/images/commons/antarctica/an04.jpg','assets/images/commons/antarctica/an05.jpg','assets/images/commons/antarctica/an06.jpg','assets/images/commons/antarctica/an07.jpg','assets/images/commons/antarctica/an08.jpg'],
+    '亚洲': ['assets/images/commons/asia/asia01.jpg','assets/images/commons/asia/asia02.jpg','assets/images/commons/asia/asia03.jpg','assets/images/commons/asia/asia04.jpg','assets/images/commons/asia/asia05.jpg','assets/images/commons/asia/asia06.jpg','assets/images/jp/jp06.jpg'],
+    '欧洲': ['assets/images/commons/europe/eu01.jpg','assets/images/commons/europe/eu02.jpg','assets/images/commons/europe/eu03.jpg','assets/images/commons/europe/eu04.jpg','assets/images/commons/europe/eu05.jpg','assets/images/commons/europe/eu06.jpg','assets/images/commons/europe/eu07.jpg'],
+    '北美': ['assets/images/na/us02.jpg','assets/images/na/us03.jpg','assets/images/na/us06.jpg','assets/images/na/us07.jpg','assets/images/na/us08.jpg','assets/images/na/us09.jpg','assets/images/na/us10.jpg'],
+    '南美': ['assets/images/sa/ar03.jpg','assets/images/sa/br01.jpg','assets/images/sa/cl01.jpg','assets/images/sa/co01.jpg','assets/images/manaus/br03.jpg','assets/images/pe/pe01.jpg','assets/images/sa/br16.jpg'],
+    '非洲': ['assets/images/commons/africa/af01.jpg','assets/images/commons/africa/af02.jpg','assets/images/commons/africa/af03.jpg','assets/images/commons/africa/af04.jpg','assets/images/commons/africa/af05.jpg','assets/images/commons/africa/af06.jpg','assets/images/commons/africa/af07.jpg'],
+    '大洋洲': ['assets/images/commons/oceania/oc01.jpg','assets/images/commons/oceania/oc02.jpg','assets/images/commons/oceania/oc03.jpg','assets/images/commons/oceania/oc04.jpg','assets/images/commons/oceania/oc05.jpg','assets/images/commons/oceania/oc06.jpg','assets/images/au/au02.jpg']
+  };
+  function idHash(id) {
+    var h = 0;
+    id = String(id || 'x');
+    for (var i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) >>> 0;
+    return h;
+  }
+  function galleryImages(p) {
+    var imgs = [];
+    if (p.gallery && p.gallery.length) imgs = imgs.concat(p.gallery);
+    if (p.img && imgs.indexOf(p.img) < 0) imgs.unshift(p.img);
+    var pool = IMG_POOL[p.continent] || [];
+    var h = idHash(p.id || p.name);
+    for (var i = 0; imgs.length < 3 && i < pool.length; i++) {
+      var c = pool[(h + i) % pool.length];
+      if (imgs.indexOf(c) < 0) imgs.push(c);
+    }
+    return imgs.slice(0, 6);
+  }
+
   /* ---------- 产品卡片 ---------- */
   function cardHTML(p, opts) {
     opts = opts || {};
@@ -290,12 +359,14 @@
   /* ---------- 对外暴露 ---------- */
   window.JW = {
     CAT: CAT, AGE: AGE, SLOT: SLOT, CONTACT: CONTACT, THEMES: THEMES,
+    CAT_GROUP: CAT_GROUP, catGroupKey: catGroupKey, COND_LIST: COND_LIST, condMatch: condMatch,
     matchTheme: matchTheme,
     byId: byId, esc: esc, getFavs: getFavs, isFav: isFav, toggleFav: toggleFav,
     getPlan: getPlan, savePlan: savePlan, defaultPlan: defaultPlan,
     conflictOnDay: conflictOnDay, planSummary: planSummary,
     cardHTML: cardHTML, renderCards: renderCards, priceHTML: priceHTML,
     starsHTML: starsHTML, metaHTML: metaHTML, catIcon: catIcon, updateFavBadge: updateFavBadge,
+    galleryImages: galleryImages,
     PRICE_APPROVED: PRICE_APPROVED, REVIEWS_APPROVED: REVIEWS_APPROVED
   };
 })();
