@@ -22283,7 +22283,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-23", subcat: "tour", name: "2-Day Classic Zhangjiajie: National Park, Glass Bridge & Tianmen Mountain (Small Group Tour)",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-23-1.jpg", "assets/images/ce/zjj/zjj-23-2.jpg", "assets/images/ce/zjj/zjj-23-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22295,7 +22295,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-24", subcat: "tour", name: "Zhangjiajie Tianmen Mountain National Forest Park One-Day Tour (Optional VIP Channel)",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-24-1.jpg", "assets/images/ce/zjj/zjj-24-2.jpg", "assets/images/ce/zjj/zjj-24-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22679,7 +22679,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-20", subcat: "tour", name: "Shanghai and Suzhou Humble Administrator's Garden & Hanshan Temple Day Tour",
-    images: [],
+    images: ["assets/images/ce/su/su-20-1.jpg", "assets/images/ce/su/su-20-2.jpg", "assets/images/ce/su/su-20-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22703,7 +22703,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-22", subcat: "tour", name: "Suzhou Humble Administrator's Garden & Hanshan Temple One-Day Tour",
-    images: [],
+    images: ["assets/images/ce/su/su-22-1.jpg", "assets/images/ce/su/su-22-2.jpg", "assets/images/ce/su/su-22-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23087,7 +23087,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-18", subcat: "tour", name: "Chongqing Dazu Rock Carvings Day Tour (Coach Tour / 8-Person Small Group Optional)",
-    images: [],
+    images: ["assets/images/ce/cq/cq-18-1.jpg", "assets/images/ce/cq/cq-18-2.jpg", "assets/images/ce/cq/cq-18-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23099,7 +23099,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-19", subcat: "tour", name: "Chongqing Tiansheng Three Bridges & Longshui Gorge Full-Day Tour",
-    images: [],
+    images: ["assets/images/ce/cq/cq-19-1.jpg", "assets/images/ce/cq/cq-19-2.jpg", "assets/images/ce/cq/cq-19-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23531,7 +23531,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-18", subcat: "tour", name: "Guilin Eternal Love",
-    images: [],
+    images: ["assets/images/ce/gl/gl-18-1.jpg", "assets/images/ce/gl/gl-18-2.jpg", "assets/images/ce/gl/gl-18-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24373,7 +24373,7 @@ window.PRODUCTS = [
 ,
   {
     id: "CD-86", subcat: "tour", name: "Chengdu Bi Peng Gou Full-Day Tour",
-    images: [],
+    images: ["assets/images/ce/cd/cd-86-1.jpg", "assets/images/ce/cd/cd-86-2.jpg", "assets/images/ce/cd/cd-86-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24493,7 +24493,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-62", subcat: "tour", name: "Guangzhou Bruce Lee's Wing Chun Kung Fu Class Half-Day Experience",
-    images: [],
+    images: ["assets/images/ce/gz/gz-62-1.jpg", "assets/images/ce/gz/gz-62-2.jpg", "assets/images/ce/gz/gz-62-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24565,7 +24565,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-50", subcat: "tour", name: "Shenzhen Huaqiangbei 1-Day Tour of China's Intelligent Manufacturing | Autonomous Driving + Robot 6S Store",
-    images: [],
+    images: ["assets/images/ce/sz/sz-50-1.jpg", "assets/images/ce/sz/sz-50-2.jpg", "assets/images/ce/sz/sz-50-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "1 day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24673,7 +24673,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-53", subcat: "tour", name: "Hong Kong University Half-Day Small Group Cultural Tour",
-    images: [],
+    images: ["assets/images/ce/hk/hk-53-1.jpg", "assets/images/ce/hk/hk-53-2.jpg", "assets/images/ce/hk/hk-53-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25574,7 +25574,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-57", subcat: "tour", name: "Xi'an Classic Three-Day Tour (2-8 people boutique small group)",
-    images: [],
+    images: ["assets/images/ce/xa/xa-57-1.jpg", "assets/images/ce/xa/xa-57-2.jpg", "assets/images/ce/xa/xa-57-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25766,7 +25766,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-52", subcat: "tour", name: "3-day 2-night tour of Hangzhou + Wuzhen + Xitang",
-    images: [],
+    images: ["assets/images/ce/hz/hz-52-1.jpg", "assets/images/ce/hz/hz-52-2.jpg", "assets/images/ce/hz/hz-52-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -26883,7 +26883,7 @@ window.PRODUCTS = [
   },
   {
     id: "CS-44", subcat: "tour", name: "Mawangdui Han Dynasty Tombs & Changsha Underwater World Private Car Day Tour",
-    images: [],
+    images: ["assets/images/ce/cs/cs-44-1.jpg", "assets/images/ce/cs/cs-44-2.jpg", "assets/images/ce/cs/cs-44-3.jpg"],
     city: "Changsha", region: "Changsha", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
