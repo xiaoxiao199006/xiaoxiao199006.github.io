@@ -22415,7 +22415,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-34", subcat: "tour", name: "Zhangjiajie Grand Canyon Glass Bridge Half-Day Tour Including 5 Experiences",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-34-1.jpg", "assets/images/ce/zjj/zjj-34-2.jpg", "assets/images/ce/zjj/zjj-34-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22427,7 +22427,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-35", subcat: "tour", name: "Zhangjiajie National Forest Park Full-Day Tour (Including Avatar Filming Locations)",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-35-1.jpg", "assets/images/ce/zjj/zjj-35-2.jpg", "assets/images/ce/zjj/zjj-35-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22787,7 +22787,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-29", subcat: "tour", name: "Private 1-Day Exploration of Suzhou Humble Administrator's Garden & Tongli Ancient Town",
-    images: [],
+    images: ["assets/images/ce/su/su-29-1.jpg", "assets/images/ce/su/su-29-2.jpg", "assets/images/ce/su/su-29-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "1 day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22799,7 +22799,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-30", subcat: "tour", name: "3-Day, 2-Night Guided Group Tour of Shanghai, Suzhou, and Hangzhou",
-    images: [],
+    images: ["assets/images/ce/su/su-30-1.jpg", "assets/images/ce/su/su-30-2.jpg", "assets/images/ce/su/su-30-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23231,7 +23231,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-30", subcat: "tour", name: "Chongqing Wulingshan Grand Canyon & 816 Underground Project Day Tour",
-    images: [],
+    images: ["assets/images/ce/cq/cq-30-1.jpg", "assets/images/ce/cq/cq-30-2.jpg", "assets/images/ce/cq/cq-30-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23243,7 +23243,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-31", subcat: "tour", name: "Chongqing Chiyou Jiulicheng & Wujiang Gallery Day Tour",
-    images: [],
+    images: ["assets/images/ce/cq/cq-31-1.jpg", "assets/images/ce/cq/cq-31-2.jpg", "assets/images/ce/cq/cq-31-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23651,7 +23651,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-28", subcat: "tour", name: "Yangshuo Ruyi Peak Cableway Scenic Area",
-    images: [],
+    images: ["assets/images/ce/gl/gl-28-1.jpg", "assets/images/ce/gl/gl-28-2.jpg", "assets/images/ce/gl/gl-28-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -23663,7 +23663,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-29", subcat: "tour", name: "Reed Flute Cave",
-    images: [],
+    images: ["assets/images/ce/gl/gl-29-1.jpg", "assets/images/ce/gl/gl-29-2.jpg", "assets/images/ce/gl/gl-29-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -24421,7 +24421,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-90", subcat: "tour", name: "Chengdu Panda Base & Sanxingdui Museum Discovery",
-    images: [],
+    images: ["assets/images/ce/cd/cd-90-1.jpg", "assets/images/ce/cd/cd-90-2.jpg", "assets/images/ce/cd/cd-90-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25418,7 +25418,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-67", subcat: "tour", name: "8-Day Private Cultural Tour of Guangzhou, Jiangmen, and Chaoshan",
-    images: [],
+    images: ["assets/images/ce/gz/gz-67-1.jpg", "assets/images/ce/gz/gz-67-2.jpg", "assets/images/ce/gz/gz-67-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25502,7 +25502,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-57", subcat: "tour", name: "Guangzhou, Shenzhen, and Zhuhai 4-Day, 3-City Essential Tour",
-    images: [],
+    images: ["assets/images/ce/sz/sz-57-1.jpg", "assets/images/ce/sz/sz-57-2.jpg", "assets/images/ce/sz/sz-57-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -25622,7 +25622,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-61", subcat: "tour", name: "Xi'an Huaqing Pool & Terracotta Warriors & Giant Wild Goose Pagoda All-Bright City 3-Day Tour",
-    images: [],
+    images: ["assets/images/ce/xa/xa-61-1.jpg", "assets/images/ce/xa/xa-61-2.jpg", "assets/images/ce/xa/xa-61-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27972,7 +27972,7 @@ window.PRODUCTS = [
 ,
   {
     id: "HZ-59", subcat: "tour", name: "King Qian's Shrine & West Lake Museum Half-Day Guided Tour, Hangzhou",
-    images: [],
+    images: ["assets/images/ce/hz/hz-59-1.jpg", "assets/images/ce/hz/hz-59-2.jpg", "assets/images/ce/hz/hz-59-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -28021,7 +28021,7 @@ window.PRODUCTS = [
 ,
   {
     id: "HK-58", subcat: "tour", name: "Hong Kong Polytechnic University Campus Study Tour · Guided Visit",
-    images: [],
+    images: ["assets/images/ce/hk/hk-58-1.jpg", "assets/images/ce/hk/hk-58-2.jpg", "assets/images/ce/hk/hk-58-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
