@@ -18683,7 +18683,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-57", subcat: "tour", name: "Chengdu Leshan & Huanglongxi Private Day Tour",
-    images: [],
+    images: ["assets/images/ce/cd/cd-57-1.jpg", "assets/images/ce/cd/cd-57-2.jpg", "assets/images/ce/cd/cd-57-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20195,7 +20195,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-28", subcat: "tour", name: "Window to the World-Alpine Ice and Snow World",
-    images: [],
+    images: ["assets/images/ce/sz/sz-28-1.jpg", "assets/images/ce/sz/sz-28-2.jpg", "assets/images/ce/sz/sz-28-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20651,7 +20651,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-29", subcat: "tour", name: "Mini Group Xian Day Tour to Terracotta Army, City Wall, Pagoda and Muslim Bazaar",
-    images: [],
+    images: ["assets/images/ce/xa/xa-29-1.jpg", "assets/images/ce/xa/xa-29-2.jpg", "assets/images/ce/xa/xa-29-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20951,7 +20951,7 @@ window.PRODUCTS = [
   },
   {
     id: "LS-11", subcat: "tour", name: "Tibet Private Customized Travel (1-on-1 Planner, Driver & Guide)",
-    images: [],
+    images: ["assets/images/ce/ls/ls-11-1.jpg", "assets/images/ce/ls/ls-11-2.jpg", "assets/images/ce/ls/ls-11-3.jpg"],
     city: "Lhasa", region: "Tibet · Lhasa", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21239,7 +21239,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-18", subcat: "ticket", name: "Ocean Park Full-Day Adventure with Transfers & Tickets",
-    images: [],
+    images: ["assets/images/ce/hk/hk-18-1.jpg", "assets/images/ce/hk/hk-18-2.jpg", "assets/images/ce/hk/hk-18-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Full day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21335,7 +21335,7 @@ window.PRODUCTS = [
   },
   {
     id: "HK-26", subcat: "tour", name: "Dining Offers at Hong Kong Disneyland Resort",
-    images: [],
+    images: ["assets/images/ce/hk/hk-26-1.jpg", "assets/images/ce/hk/hk-26-2.jpg", "assets/images/ce/hk/hk-26-3.jpg"],
     city: "Hong Kong", region: "Hong Kong", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21707,7 +21707,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-15", subcat: "tour", name: "Suzhou Humble Administrator's Garden & Zhouzhuang Water Town & Hanshan Temple & Tiger Hill Pure Sightseeing 1-Day Tour",
-    images: [],
+    images: ["assets/images/ce/hz/hz-15-1.jpg", "assets/images/ce/hz/hz-15-2.jpg", "assets/images/ce/hz/hz-15-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "1 day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -21851,7 +21851,7 @@ window.PRODUCTS = [
   },
   {
     id: "HZ-27", subcat: "ticket", name: "Hangzhou West Lake and Lingyin Temple One-Day Tour (Including Cruise)",
-    images: [],
+    images: ["assets/images/ce/hz/hz-27-1.jpg", "assets/images/ce/hz/hz-27-2.jpg", "assets/images/ce/hz/hz-27-3.jpg"],
     city: "Hangzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22355,7 +22355,7 @@ window.PRODUCTS = [
   },
   {
     id: "ZJJ-29", subcat: "ticket", name: "Hunan Zhangjiajie Enjoy VIP 3-Day Tour (VIP Fast Pass, No Waiting in Line)",
-    images: [],
+    images: ["assets/images/ce/zjj/zjj-29-1.jpg", "assets/images/ce/zjj/zjj-29-2.jpg", "assets/images/ce/zjj/zjj-29-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -22559,7 +22559,7 @@ window.PRODUCTS = [
   },
   {
     id: "SU-10", subcat: "ticket", name: "Tiger Hill Ticket in Suzhou",
-    images: [],
+    images: ["assets/images/ce/su/su-10-1.jpg", "assets/images/ce/su/su-10-2.jpg", "assets/images/ce/su/su-10-3.jpg"],
     city: "Suzhou", region: "Suzhou & Hangzhou", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 330, unit: "per person", range: "¥330 / person" },
@@ -22991,7 +22991,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-10", subcat: "ticket", name: "Chongqing Cloud Eye (Yunduan Zhiyan) Observation Deck Ticket",
-    images: [],
+    images: ["assets/images/ce/cq/cq-10-1.jpg", "assets/images/ce/cq/cq-10-2.jpg", "assets/images/ce/cq/cq-10-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 100, unit: "per person", range: "¥100 / person" },
@@ -23363,7 +23363,7 @@ window.PRODUCTS = [
   },
   {
     id: "MO-08", subcat: "ticket", name: "Grand Prix Museum Ticket",
-    images: [],
+    images: ["assets/images/ce/mo/mo-08-1.jpg", "assets/images/ce/mo/mo-08-2.jpg", "assets/images/ce/mo/mo-08-3.jpg"],
     city: "Macau", region: "Macau", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 80, unit: "per person", range: "¥80 / person" },
