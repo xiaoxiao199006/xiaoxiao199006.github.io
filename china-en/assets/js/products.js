@@ -71,7 +71,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-05",
-    images: ["assets/images/ce/bj/bj-05-1.jpg", "assets/images/ce/bj/bj-05-2.jpg", "assets/images/ce/bj/bj-05-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-05-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-05-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-05-3.jpg"],
     subcat: "transfer", name: "Beijing Airport Private Transfer (PEK / PKX)",
     city: "Beijing", region: "Beijing", country: "China", cat: "transfer",
     tags: { stars: 4, age: "all", dur: "Per transfer", slot: "flexible" },
@@ -84,7 +84,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-06",
-    images: ["assets/images/ce/bj/bj-06-1.jpg", "assets/images/ce/bj/bj-06-2.jpg", "assets/images/ce/bj/bj-06-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-06-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-06-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-06-3.jpg"],
     subcat: "car", name: "Private Charter Car with Driver — 8 Hours",
     city: "Beijing", region: "Beijing", country: "China", cat: "car",
     tags: { stars: 5, age: "all", dur: "8 hours", slot: "flexible" },
@@ -97,7 +97,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-07",
-    images: ["assets/images/ce/bj/bj-07-1.jpg", "assets/images/ce/bj/bj-07-2.jpg", "assets/images/ce/bj/bj-07-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-07-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-07-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-07-3.jpg"],
     subcat: "univ", name: "Tsinghua & Peking University Campus Visit",
     city: "Beijing", region: "Beijing", country: "China", cat: "univ",
     tags: { stars: 4, age: "young", dur: "Half day", slot: "morning" },
@@ -110,7 +110,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-08",
-    images: ["assets/images/ce/bj/bj-08-1.jpg", "assets/images/ce/bj/bj-08-2.jpg", "assets/images/ce/bj/bj-08-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-08-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-08-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-08-3.jpg"],
     subcat: "corp", name: "Zhongguancun Tech Park & Innovation Company Visit",
     city: "Beijing", region: "Beijing", country: "China", cat: "corp",
     tags: { stars: 4, age: "business", dur: "Half day", slot: "morning" },
@@ -123,7 +123,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-09",
-    images: ["assets/images/ce/bj/bj-09-1.jpg", "assets/images/ce/bj/bj-09-2.jpg", "assets/images/ce/bj/bj-09-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-09-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-09-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-09-3.jpg"],
     subcat: "hotel", name: "5-Star Business Hotel — Wangfujing / Guomao",
     city: "Beijing", region: "Beijing", country: "China", cat: "hotel",
     tags: { stars: 5, age: "all", dur: "Per night", slot: "night" },
@@ -138,7 +138,7 @@ window.PRODUCTS = [
   /* ---------------- SHANGHAI · East China ---------------- */
   {
     id: "SH-01",
-    images: ["assets/images/ce/sh/sh-01-1.jpg", "assets/images/ce/sh/sh-01-2.jpg", "assets/images/ce/sh/sh-01-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-01-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-01-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-01-3.jpg"],
     subcat: "tour", name: "The Bund & French Concession Walking Tour",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Half day", slot: "morning" },
@@ -164,7 +164,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-03",
-    images: ["assets/images/ce/sh/sh-03-1.jpg", "assets/images/ce/sh/sh-03-2.jpg", "assets/images/ce/sh/sh-03-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-03-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-03-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-03-3.jpg"],
     subcat: "tour", name: "Shanghai Museum Guided Visit",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Half day", slot: "morning" },
@@ -190,7 +190,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-05",
-    images: ["assets/images/ce/sh/sh-05-1.jpg", "assets/images/ce/sh/sh-05-2.jpg", "assets/images/ce/sh/sh-05-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-05-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-05-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-05-3.jpg"],
     subcat: "transfer", name: "Shanghai Airport Private Transfer (PVG / SHA)",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "transfer",
     tags: { stars: 4, age: "all", dur: "Per transfer", slot: "flexible" },
@@ -203,7 +203,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-06",
-    images: ["assets/images/ce/sh/sh-06-1.jpg", "assets/images/ce/sh/sh-06-2.jpg", "assets/images/ce/sh/sh-06-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-06-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-06-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-06-3.jpg"],
     subcat: "car", name: "Private Charter Car with Driver — 8 Hours",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "car",
     tags: { stars: 5, age: "all", dur: "8 hours", slot: "flexible" },
@@ -216,7 +216,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-07",
-    images: ["assets/images/ce/sh/sh-07-1.jpg", "assets/images/ce/sh/sh-07-2.jpg", "assets/images/ce/sh/sh-07-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-07-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-07-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-07-3.jpg"],
     subcat: "univ", name: "Fudan & Shanghai Jiao Tong University Visit",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "univ",
     tags: { stars: 4, age: "young", dur: "Half day", slot: "morning" },
@@ -229,7 +229,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-08",
-    images: ["assets/images/ce/sh/sh-08-1.jpg", "assets/images/ce/sh/sh-08-2.jpg", "assets/images/ce/sh/sh-08-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-08-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-08-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-08-3.jpg"],
     subcat: "corp", name: "Zhangjiang Hi-Tech Park Company Visit",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "corp",
     tags: { stars: 4, age: "business", dur: "Half day", slot: "morning" },
@@ -242,7 +242,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-09",
-    images: ["assets/images/ce/sh/sh-09-1.jpg", "assets/images/ce/sh/sh-09-2.jpg", "assets/images/ce/sh/sh-09-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-09-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-09-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-09-3.jpg"],
     subcat: "hotel", name: "Boutique Hotel — People's Square / the Bund",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "hotel",
     tags: { stars: 5, age: "all", dur: "Per night", slot: "night" },
@@ -895,7 +895,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-10",
-    images: ["assets/images/ce/sh/sh-10-1.jpg", "assets/images/ce/sh/sh-10-2.jpg", "assets/images/ce/sh/sh-10-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-10-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-10-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-10-3.jpg"],
     subcat: "ticket", name: "Shanghai Tower Observation Deck Ticket",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "Flexible", slot: "evening" },
@@ -987,7 +987,7 @@ window.PRODUCTS = [
 ,
   {
     id: "BJ-11",
-    images: ["assets/images/ce/bj/bj-11-1.jpg", "assets/images/ce/bj/bj-11-2.jpg", "assets/images/ce/bj/bj-11-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-11-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-11-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-11-3.jpg"],
     subcat: "tour", name: "Beijing 3-Day Group Tour · Forbidden City & Badaling Great Wall",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -1000,7 +1000,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-12",
-    images: ["assets/images/ce/bj/bj-12-1.jpg", "assets/images/ce/bj/bj-12-2.jpg", "assets/images/ce/bj/bj-12-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-12-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-12-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-12-3.jpg"],
     subcat: "tour", name: "Beijing 3-Day Group Tour · Forbidden City & Badaling Great Wall",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -1013,7 +1013,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-13",
-    images: ["assets/images/ce/bj/bj-13-1.jpg", "assets/images/ce/bj/bj-13-2.jpg", "assets/images/ce/bj/bj-13-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-13-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-13-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-13-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Group Tour",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -1026,7 +1026,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-14",
-    images: ["assets/images/ce/bj/bj-14-1.jpg", "assets/images/ce/bj/bj-14-2.jpg", "assets/images/ce/bj/bj-14-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-14-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-14-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-14-3.jpg"],
     subcat: "tour", name: "Beijing 3-Day Group Tour · Forbidden City & Badaling Great Wall",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -1039,7 +1039,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-15",
-    images: ["assets/images/ce/bj/bj-15-1.jpg", "assets/images/ce/bj/bj-15-2.jpg", "assets/images/ce/bj/bj-15-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-15-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-15-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-15-3.jpg"],
     subcat: "tour", name: "Beijing 4-Day Group Tour · Forbidden City",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -1052,7 +1052,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-16",
-    images: ["assets/images/ce/bj/bj-16-1.jpg", "assets/images/ce/bj/bj-16-2.jpg", "assets/images/ce/bj/bj-16-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-16-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-16-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-16-3.jpg"],
     subcat: "tour", name: "Beijing 4-Day Group Tour",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -1065,7 +1065,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-17",
-    images: ["assets/images/ce/bj/bj-17-1.jpg", "assets/images/ce/bj/bj-17-2.jpg", "assets/images/ce/bj/bj-17-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-17-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-17-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-17-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Group Tour",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -1078,7 +1078,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-18",
-    images: ["assets/images/ce/bj/bj-18-1.jpg", "assets/images/ce/bj/bj-18-2.jpg", "assets/images/ce/bj/bj-18-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-18-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-18-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-18-3.jpg"],
     subcat: "tour", name: "Beijing 4-Day Group Tour",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -1091,7 +1091,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-19",
-    images: ["assets/images/ce/bj/bj-19-1.jpg", "assets/images/ce/bj/bj-19-2.jpg", "assets/images/ce/bj/bj-19-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-19-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-19-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-19-3.jpg"],
     subcat: "tour", name: "Beijing 4-Day Group Tour",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -1104,7 +1104,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-20",
-    images: ["assets/images/ce/bj/bj-20-1.jpg", "assets/images/ce/bj/bj-20-2.jpg", "assets/images/ce/bj/bj-20-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-20-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-20-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-20-3.jpg"],
     subcat: "tour", name: "Beijing 4-Day Group Tour",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -1117,7 +1117,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-21",
-    images: ["assets/images/ce/bj/bj-21-1.jpg", "assets/images/ce/bj/bj-21-2.jpg", "assets/images/ce/bj/bj-21-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-21-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-21-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-21-3.jpg"],
     subcat: "tour", name: "Beijing 4-Day Group Tour · Forbidden City",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -1130,7 +1130,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-22",
-    images: ["assets/images/ce/bj/bj-22-1.jpg", "assets/images/ce/bj/bj-22-2.jpg", "assets/images/ce/bj/bj-22-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-22-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-22-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-22-3.jpg"],
     subcat: "tour", name: "Beijing 4-Day Group Tour",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -1143,7 +1143,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-23",
-    images: ["assets/images/ce/bj/bj-23-1.jpg", "assets/images/ce/bj/bj-23-2.jpg", "assets/images/ce/bj/bj-23-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-23-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-23-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-23-3.jpg"],
     subcat: "tour", name: "Beijing 4-Day Group Tour",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -1156,7 +1156,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-24",
-    images: ["assets/images/ce/bj/bj-24-1.jpg", "assets/images/ce/bj/bj-24-2.jpg", "assets/images/ce/bj/bj-24-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-24-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-24-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-24-3.jpg"],
     subcat: "tour", name: "Beijing 4-Day Group Tour",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -1169,7 +1169,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-25",
-    images: ["assets/images/ce/bj/bj-25-1.jpg", "assets/images/ce/bj/bj-25-2.jpg", "assets/images/ce/bj/bj-25-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-25-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-25-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-25-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Group Tour · Forbidden City",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -1182,7 +1182,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-26",
-    images: ["assets/images/ce/bj/bj-26-1.jpg", "assets/images/ce/bj/bj-26-2.jpg", "assets/images/ce/bj/bj-26-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-26-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-26-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-26-3.jpg"],
     subcat: "tour", name: "Beijing 6-Day Group Tour",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -1195,7 +1195,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-27",
-    images: ["assets/images/ce/bj/bj-27-1.jpg", "assets/images/ce/bj/bj-27-2.jpg", "assets/images/ce/bj/bj-27-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-27-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-27-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-27-3.jpg"],
     subcat: "tour", name: "Beijing 4-Day Group Tour",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -1208,7 +1208,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-28",
-    images: ["assets/images/ce/bj/bj-28-1.jpg", "assets/images/ce/bj/bj-28-2.jpg", "assets/images/ce/bj/bj-28-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-28-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-28-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-28-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Group Tour",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -1221,7 +1221,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-29",
-    images: ["assets/images/ce/bj/bj-29-1.jpg", "assets/images/ce/bj/bj-29-2.jpg", "assets/images/ce/bj/bj-29-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-29-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-29-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-29-3.jpg"],
     subcat: "tour", name: "Beijing 4-Day Group Tour",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -1234,7 +1234,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-30",
-    images: ["assets/images/ce/bj/bj-30-1.jpg", "assets/images/ce/bj/bj-30-2.jpg", "assets/images/ce/bj/bj-30-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-30-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-30-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-30-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Group Tour",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -1247,7 +1247,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-11",
-    images: ["assets/images/ce/sh/sh-11-1.jpg", "assets/images/ce/sh/sh-11-2.jpg", "assets/images/ce/sh/sh-11-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-11-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-11-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-11-3.jpg"],
     subcat: "tour", name: "Shanghai 6-Day Group Tour · Suzhou & Hangzhou & Wuxi",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -1260,7 +1260,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-12",
-    images: ["assets/images/ce/sh/sh-12-1.jpg", "assets/images/ce/sh/sh-12-2.jpg", "assets/images/ce/sh/sh-12-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-12-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-12-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-12-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Group Tour · Suzhou & Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -1273,7 +1273,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-13",
-    images: ["assets/images/ce/sh/sh-13-1.jpg", "assets/images/ce/sh/sh-13-2.jpg", "assets/images/ce/sh/sh-13-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-13-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-13-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-13-3.jpg"],
     subcat: "tour", name: "Shanghai 2-Day Group Tour",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "2 days", slot: "allday" },
@@ -1286,7 +1286,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-14",
-    images: ["assets/images/ce/sh/sh-14-1.jpg", "assets/images/ce/sh/sh-14-2.jpg", "assets/images/ce/sh/sh-14-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-14-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-14-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-14-3.jpg"],
     subcat: "tour", name: "Shanghai 2-Day Group Tour · Suzhou & Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "2 days", slot: "allday" },
@@ -1299,7 +1299,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-15",
-    images: ["assets/images/ce/sh/sh-15-1.jpg", "assets/images/ce/sh/sh-15-2.jpg", "assets/images/ce/sh/sh-15-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-15-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-15-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-15-3.jpg"],
     subcat: "tour", name: "Shanghai 5-Day Group Tour · Suzhou & Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -1312,7 +1312,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-16",
-    images: ["assets/images/ce/sh/sh-16-1.jpg", "assets/images/ce/sh/sh-16-2.jpg", "assets/images/ce/sh/sh-16-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-16-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-16-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-16-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Group Tour · Wuzhen",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -1325,7 +1325,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-17",
-    images: ["assets/images/ce/sh/sh-17-1.jpg", "assets/images/ce/sh/sh-17-2.jpg", "assets/images/ce/sh/sh-17-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-17-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-17-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-17-3.jpg"],
     subcat: "tour", name: "Shanghai 2-Day Group Tour · Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "2 days", slot: "allday" },
@@ -1338,7 +1338,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-18",
-    images: ["assets/images/ce/sh/sh-18-1.jpg", "assets/images/ce/sh/sh-18-2.jpg", "assets/images/ce/sh/sh-18-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-18-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-18-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-18-3.jpg"],
     subcat: "tour", name: "Shanghai 2-Day Group Tour · Suzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "2 days", slot: "allday" },
@@ -1351,7 +1351,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-19",
-    images: ["assets/images/ce/sh/sh-19-1.jpg", "assets/images/ce/sh/sh-19-2.jpg", "assets/images/ce/sh/sh-19-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-19-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-19-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-19-3.jpg"],
     subcat: "tour", name: "Shanghai 2-Day Group Tour",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "2 days", slot: "allday" },
@@ -1364,7 +1364,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-20",
-    images: ["assets/images/ce/sh/sh-20-1.jpg", "assets/images/ce/sh/sh-20-2.jpg", "assets/images/ce/sh/sh-20-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-20-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-20-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-20-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Group Tour · Suzhou & Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -1377,7 +1377,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-21",
-    images: ["assets/images/ce/sh/sh-21-1.jpg", "assets/images/ce/sh/sh-21-2.jpg", "assets/images/ce/sh/sh-21-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-21-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-21-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-21-3.jpg"],
     subcat: "tour", name: "Shanghai 5-Day Group Tour · Suzhou & Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -1390,7 +1390,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-22",
-    images: ["assets/images/ce/sh/sh-22-1.jpg", "assets/images/ce/sh/sh-22-2.jpg", "assets/images/ce/sh/sh-22-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-22-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-22-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-22-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Group Tour · Suzhou & Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -1403,7 +1403,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-23",
-    images: ["assets/images/ce/sh/sh-23-1.jpg", "assets/images/ce/sh/sh-23-2.jpg", "assets/images/ce/sh/sh-23-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-23-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-23-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-23-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Group Tour · Suzhou & Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -1416,7 +1416,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-24",
-    images: ["assets/images/ce/sh/sh-24-1.jpg", "assets/images/ce/sh/sh-24-2.jpg", "assets/images/ce/sh/sh-24-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-24-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-24-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-24-3.jpg"],
     subcat: "tour", name: "Shanghai 3-Day Group Tour",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -1429,7 +1429,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-25",
-    images: ["assets/images/ce/sh/sh-25-1.jpg", "assets/images/ce/sh/sh-25-2.jpg", "assets/images/ce/sh/sh-25-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-25-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-25-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-25-3.jpg"],
     subcat: "tour", name: "Shanghai 3-Day Group Tour · Suzhou & Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -1442,7 +1442,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-26",
-    images: ["assets/images/ce/sh/sh-26-1.jpg", "assets/images/ce/sh/sh-26-2.jpg", "assets/images/ce/sh/sh-26-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-26-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-26-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-26-3.jpg"],
     subcat: "tour", name: "Shanghai 2-Day Group Tour · Oriental Pearl Tower & Huangpu River Cruise",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "2 days", slot: "allday" },
@@ -1455,7 +1455,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-27",
-    images: ["assets/images/ce/sh/sh-27-1.jpg", "assets/images/ce/sh/sh-27-2.jpg", "assets/images/ce/sh/sh-27-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-27-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-27-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-27-3.jpg"],
     subcat: "tour", name: "Shanghai 2-Day Group Tour · Oriental Pearl Tower & Huangpu River Cruise",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "2 days", slot: "allday" },
@@ -1468,7 +1468,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-28",
-    images: ["assets/images/ce/sh/sh-28-1.jpg", "assets/images/ce/sh/sh-28-2.jpg", "assets/images/ce/sh/sh-28-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-28-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-28-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-28-3.jpg"],
     subcat: "tour", name: "Shanghai 2-Day Group Tour · Oriental Pearl Tower & The Bund",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "2 days", slot: "allday" },
@@ -1481,7 +1481,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-29",
-    images: ["assets/images/ce/sh/sh-29-1.jpg", "assets/images/ce/sh/sh-29-2.jpg", "assets/images/ce/sh/sh-29-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-29-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-29-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-29-3.jpg"],
     subcat: "tour", name: "Shanghai 3-Day Group Tour",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -1494,7 +1494,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-30",
-    images: ["assets/images/ce/sh/sh-30-1.jpg", "assets/images/ce/sh/sh-30-2.jpg", "assets/images/ce/sh/sh-30-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-30-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-30-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-30-3.jpg"],
     subcat: "tour", name: "Shanghai 3-Day Group Tour · Suzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -1508,7 +1508,7 @@ window.PRODUCTS = [
 ,
   {
     id: "BJ-31",
-    images: ["assets/images/ce/bj/bj-31-1.jpg", "assets/images/ce/bj/bj-31-2.jpg", "assets/images/ce/bj/bj-31-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-31-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-31-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-31-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -1521,7 +1521,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-32",
-    images: ["assets/images/ce/bj/bj-32-1.jpg", "assets/images/ce/bj/bj-32-2.jpg", "assets/images/ce/bj/bj-32-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-32-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-32-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-32-3.jpg"],
     subcat: "tour", name: "Beijing 4-Day Guided Group Tour",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -1534,7 +1534,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-33",
-    images: ["assets/images/ce/bj/bj-33-1.jpg", "assets/images/ce/bj/bj-33-2.jpg", "assets/images/ce/bj/bj-33-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-33-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-33-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-33-3.jpg"],
     subcat: "tour", name: "Beijing 2-Day Guided Group Tour",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "2 days", slot: "allday" },
@@ -1547,7 +1547,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-34",
-    images: ["assets/images/ce/bj/bj-34-1.jpg", "assets/images/ce/bj/bj-34-2.jpg", "assets/images/ce/bj/bj-34-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-34-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-34-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-34-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Ulan Butong Grassland & Mulan Weichang & Bashang Grassland",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -1560,7 +1560,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-35",
-    images: ["assets/images/ce/bj/bj-35-1.jpg", "assets/images/ce/bj/bj-35-2.jpg", "assets/images/ce/bj/bj-35-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-35-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-35-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-35-3.jpg"],
     subcat: "tour", name: "Beijing 3-Day Guided Group Tour",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -1573,7 +1573,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-36",
-    images: ["assets/images/ce/bj/bj-36-1.jpg", "assets/images/ce/bj/bj-36-2.jpg", "assets/images/ce/bj/bj-36-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-36-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-36-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-36-3.jpg"],
     subcat: "tour", name: "Beijing 7-Day Guided Group Tour",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -1586,7 +1586,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-37",
-    images: ["assets/images/ce/bj/bj-37-1.jpg", "assets/images/ce/bj/bj-37-2.jpg", "assets/images/ce/bj/bj-37-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-37-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-37-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-37-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -1599,7 +1599,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-38",
-    images: ["assets/images/ce/bj/bj-38-1.jpg", "assets/images/ce/bj/bj-38-2.jpg", "assets/images/ce/bj/bj-38-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-38-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-38-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-38-3.jpg"],
     subcat: "tour", name: "Beijing 3-Day Small-Group Tour · Badaling Great Wall & Summer Palace",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -1612,7 +1612,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-39",
-    images: ["assets/images/ce/bj/bj-39-1.jpg", "assets/images/ce/bj/bj-39-2.jpg", "assets/images/ce/bj/bj-39-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-39-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-39-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-39-3.jpg"],
     subcat: "tour", name: "Beijing 3-Day Small-Group Tour · Forbidden City & Summer Palace",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -1625,7 +1625,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-40",
-    images: ["assets/images/ce/bj/bj-40-1.jpg", "assets/images/ce/bj/bj-40-2.jpg", "assets/images/ce/bj/bj-40-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-40-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-40-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-40-3.jpg"],
     subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Tianjin",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -1638,7 +1638,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-41",
-    images: ["assets/images/ce/bj/bj-41-1.jpg", "assets/images/ce/bj/bj-41-2.jpg", "assets/images/ce/bj/bj-41-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-41-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-41-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-41-3.jpg"],
     subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Tianjin",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -1651,7 +1651,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-42",
-    images: ["assets/images/ce/bj/bj-42-1.jpg", "assets/images/ce/bj/bj-42-2.jpg", "assets/images/ce/bj/bj-42-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-42-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-42-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-42-3.jpg"],
     subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Forbidden City",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -1664,7 +1664,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-43",
-    images: ["assets/images/ce/bj/bj-43-1.jpg", "assets/images/ce/bj/bj-43-2.jpg", "assets/images/ce/bj/bj-43-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-43-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-43-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-43-3.jpg"],
     subcat: "tour", name: "Beijing 6-Day Guided Group Tour",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -1677,7 +1677,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-44",
-    images: ["assets/images/ce/bj/bj-44-1.jpg", "assets/images/ce/bj/bj-44-2.jpg", "assets/images/ce/bj/bj-44-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-44-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-44-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-44-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Tianjin",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -1690,7 +1690,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-45",
-    images: ["assets/images/ce/bj/bj-45-1.jpg", "assets/images/ce/bj/bj-45-2.jpg", "assets/images/ce/bj/bj-45-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-45-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-45-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-45-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Universal Beijing Resort",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -1703,7 +1703,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-46",
-    images: ["assets/images/ce/bj/bj-46-1.jpg", "assets/images/ce/bj/bj-46-2.jpg", "assets/images/ce/bj/bj-46-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-46-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-46-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-46-3.jpg"],
     subcat: "tour", name: "Beijing 3-Day Small-Group Tour · Forbidden City & Badaling Great Wall & Prince Gong's Mansion",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -1716,7 +1716,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-47",
-    images: ["assets/images/ce/bj/bj-47-1.jpg", "assets/images/ce/bj/bj-47-2.jpg", "assets/images/ce/bj/bj-47-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-47-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-47-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-47-3.jpg"],
     subcat: "tour", name: "Beijing 4-Day Small-Group Tour · Forbidden City & Badaling Great Wall & Prince Gong's Mansion",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -1729,7 +1729,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-48",
-    images: ["assets/images/ce/bj/bj-48-1.jpg", "assets/images/ce/bj/bj-48-2.jpg", "assets/images/ce/bj/bj-48-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-48-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-48-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-48-3.jpg"],
     subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Forbidden City & Badaling Great Wall & Prince Gong's Mansion",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -1742,7 +1742,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-49",
-    images: ["assets/images/ce/bj/bj-49-1.jpg", "assets/images/ce/bj/bj-49-2.jpg", "assets/images/ce/bj/bj-49-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-49-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-49-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-49-3.jpg"],
     subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Forbidden City & Badaling Great Wall",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -1755,7 +1755,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-50",
-    images: ["assets/images/ce/bj/bj-50-1.jpg", "assets/images/ce/bj/bj-50-2.jpg", "assets/images/ce/bj/bj-50-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-50-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-50-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-50-3.jpg"],
     subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Universal Beijing Resort",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -1768,7 +1768,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-51",
-    images: ["assets/images/ce/bj/bj-51-1.jpg", "assets/images/ce/bj/bj-51-2.jpg", "assets/images/ce/bj/bj-51-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-51-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-51-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-51-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Ulan Butong Grassland & Zhangjiakou & Chongli",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -1781,7 +1781,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-52",
-    images: ["assets/images/ce/bj/bj-52-1.jpg", "assets/images/ce/bj/bj-52-2.jpg", "assets/images/ce/bj/bj-52-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-52-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-52-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-52-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Badaling Great Wall & Summer Palace",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -1794,7 +1794,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-53",
-    images: ["assets/images/ce/bj/bj-53-1.jpg", "assets/images/ce/bj/bj-53-2.jpg", "assets/images/ce/bj/bj-53-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-53-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-53-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-53-3.jpg"],
     subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Forbidden City & Badaling Great Wall",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -1807,7 +1807,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-54",
-    images: ["assets/images/ce/bj/bj-54-1.jpg", "assets/images/ce/bj/bj-54-2.jpg", "assets/images/ce/bj/bj-54-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-54-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-54-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-54-3.jpg"],
     subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Universal Beijing Resort & Tianjin",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -1820,7 +1820,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-55",
-    images: ["assets/images/ce/bj/bj-55-1.jpg", "assets/images/ce/bj/bj-55-2.jpg", "assets/images/ce/bj/bj-55-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-55-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-55-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-55-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Saihanba Forest Park & Ulan Butong Grassland & Mulan Weichang",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -1833,7 +1833,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-56",
-    images: ["assets/images/ce/bj/bj-56-1.jpg", "assets/images/ce/bj/bj-56-2.jpg", "assets/images/ce/bj/bj-56-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-56-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-56-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-56-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Ulan Butong Grassland & Mulan Weichang & Bashang Grassland",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -1846,7 +1846,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-57",
-    images: ["assets/images/ce/bj/bj-57-1.jpg", "assets/images/ce/bj/bj-57-2.jpg", "assets/images/ce/bj/bj-57-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-57-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-57-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-57-3.jpg"],
     subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Universal Beijing Resort",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -1859,7 +1859,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-58",
-    images: ["assets/images/ce/bj/bj-58-1.jpg", "assets/images/ce/bj/bj-58-2.jpg", "assets/images/ce/bj/bj-58-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-58-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-58-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-58-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Shichahai & Forbidden City & Badaling Great Wall",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -1872,7 +1872,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-59",
-    images: ["assets/images/ce/bj/bj-59-1.jpg", "assets/images/ce/bj/bj-59-2.jpg", "assets/images/ce/bj/bj-59-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-59-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-59-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-59-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Beidaihe & Chengde",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -1885,7 +1885,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-60",
-    images: ["assets/images/ce/bj/bj-60-1.jpg", "assets/images/ce/bj/bj-60-2.jpg", "assets/images/ce/bj/bj-60-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-60-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-60-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-60-3.jpg"],
     subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Universal Beijing Resort",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -1898,7 +1898,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-61",
-    images: ["assets/images/ce/bj/bj-61-1.jpg", "assets/images/ce/bj/bj-61-2.jpg", "assets/images/ce/bj/bj-61-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-61-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-61-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-61-3.jpg"],
     subcat: "tour", name: "Beijing 3-Day Small-Group Tour · Forbidden City & Tiananmen Square & Badaling Great Wall",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -1911,7 +1911,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-62",
-    images: ["assets/images/ce/bj/bj-62-1.jpg", "assets/images/ce/bj/bj-62-2.jpg", "assets/images/ce/bj/bj-62-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-62-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-62-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-62-3.jpg"],
     subcat: "tour", name: "Beijing 4-Day Small-Group Tour · Badaling Great Wall & Prince Gong's Mansion & Summer Palace",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -1924,7 +1924,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-63",
-    images: ["assets/images/ce/bj/bj-63-1.jpg", "assets/images/ce/bj/bj-63-2.jpg", "assets/images/ce/bj/bj-63-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-63-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-63-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-63-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Chongli & Bashang Grassland & Chengde",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -1937,7 +1937,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-64",
-    images: ["assets/images/ce/bj/bj-64-1.jpg", "assets/images/ce/bj/bj-64-2.jpg", "assets/images/ce/bj/bj-64-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-64-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-64-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-64-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Small-Group Tour",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -1950,7 +1950,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-65",
-    images: ["assets/images/ce/bj/bj-65-1.jpg", "assets/images/ce/bj/bj-65-2.jpg", "assets/images/ce/bj/bj-65-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-65-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-65-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-65-3.jpg"],
     subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Universal Beijing Resort & Forbidden City",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -1963,7 +1963,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-66",
-    images: ["assets/images/ce/bj/bj-66-1.jpg", "assets/images/ce/bj/bj-66-2.jpg", "assets/images/ce/bj/bj-66-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-66-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-66-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-66-3.jpg"],
     subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Tiananmen Square & Forbidden City & Badaling Great Wall",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -1976,7 +1976,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-67",
-    images: ["assets/images/ce/bj/bj-67-1.jpg", "assets/images/ce/bj/bj-67-2.jpg", "assets/images/ce/bj/bj-67-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-67-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-67-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-67-3.jpg"],
     subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Chengde",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -1989,7 +1989,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-68",
-    images: ["assets/images/ce/bj/bj-68-1.jpg", "assets/images/ce/bj/bj-68-2.jpg", "assets/images/ce/bj/bj-68-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-68-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-68-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-68-3.jpg"],
     subcat: "tour", name: "Beijing 8-Day Small-Group Tour",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "8 days", slot: "allday" },
@@ -2002,7 +2002,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-69",
-    images: ["assets/images/ce/bj/bj-69-1.jpg", "assets/images/ce/bj/bj-69-2.jpg", "assets/images/ce/bj/bj-69-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-69-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-69-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-69-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Zhangjiakou & Chongli & Bashang Grassland",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -2015,7 +2015,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-70",
-    images: ["assets/images/ce/bj/bj-70-1.jpg", "assets/images/ce/bj/bj-70-2.jpg", "assets/images/ce/bj/bj-70-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-70-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-70-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-70-3.jpg"],
     subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Forbidden City",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -2028,7 +2028,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-31",
-    images: ["assets/images/ce/sh/sh-31-1.jpg", "assets/images/ce/sh/sh-31-2.jpg", "assets/images/ce/sh/sh-31-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-31-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-31-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-31-3.jpg"],
     subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -2041,7 +2041,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-32",
-    images: ["assets/images/ce/sh/sh-32-1.jpg", "assets/images/ce/sh/sh-32-2.jpg", "assets/images/ce/sh/sh-32-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-32-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-32-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-32-3.jpg"],
     subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -2054,7 +2054,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-33",
-    images: ["assets/images/ce/sh/sh-33-1.jpg", "assets/images/ce/sh/sh-33-2.jpg", "assets/images/ce/sh/sh-33-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-33-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-33-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-33-3.jpg"],
     subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -2067,7 +2067,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-34",
-    images: ["assets/images/ce/sh/sh-34-1.jpg", "assets/images/ce/sh/sh-34-2.jpg", "assets/images/ce/sh/sh-34-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-34-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-34-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-34-3.jpg"],
     subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -2080,7 +2080,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-35",
-    images: ["assets/images/ce/sh/sh-35-1.jpg", "assets/images/ce/sh/sh-35-2.jpg", "assets/images/ce/sh/sh-35-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-35-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-35-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-35-3.jpg"],
     subcat: "tour", name: "Shanghai 2-Day Guided Group Tour",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "2 days", slot: "allday" },
@@ -2093,7 +2093,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-36",
-    images: ["assets/images/ce/sh/sh-36-1.jpg", "assets/images/ce/sh/sh-36-2.jpg", "assets/images/ce/sh/sh-36-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-36-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-36-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-36-3.jpg"],
     subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Suzhou & Zhouzhuang",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -2106,7 +2106,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-37",
-    images: ["assets/images/ce/sh/sh-37-1.jpg", "assets/images/ce/sh/sh-37-2.jpg", "assets/images/ce/sh/sh-37-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-37-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-37-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-37-3.jpg"],
     subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -2119,7 +2119,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-38",
-    images: ["assets/images/ce/sh/sh-38-1.jpg", "assets/images/ce/sh/sh-38-2.jpg", "assets/images/ce/sh/sh-38-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-38-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-38-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-38-3.jpg"],
     subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Wuzhen",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -2132,7 +2132,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-39",
-    images: ["assets/images/ce/sh/sh-39-1.jpg", "assets/images/ce/sh/sh-39-2.jpg", "assets/images/ce/sh/sh-39-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-39-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-39-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-39-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -2145,7 +2145,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-40",
-    images: ["assets/images/ce/sh/sh-40-1.jpg", "assets/images/ce/sh/sh-40-2.jpg", "assets/images/ce/sh/sh-40-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-40-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-40-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-40-3.jpg"],
     subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -2158,7 +2158,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-41",
-    images: ["assets/images/ce/sh/sh-41-1.jpg", "assets/images/ce/sh/sh-41-2.jpg", "assets/images/ce/sh/sh-41-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-41-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-41-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-41-3.jpg"],
     subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Hangzhou & Wuxi",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -2171,7 +2171,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-42",
-    images: ["assets/images/ce/sh/sh-42-1.jpg", "assets/images/ce/sh/sh-42-2.jpg", "assets/images/ce/sh/sh-42-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-42-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-42-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-42-3.jpg"],
     subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Suzhou & Wuzhen",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -2184,7 +2184,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-43",
-    images: ["assets/images/ce/sh/sh-43-1.jpg", "assets/images/ce/sh/sh-43-2.jpg", "assets/images/ce/sh/sh-43-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-43-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-43-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-43-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -2197,7 +2197,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-44",
-    images: ["assets/images/ce/sh/sh-44-1.jpg", "assets/images/ce/sh/sh-44-2.jpg", "assets/images/ce/sh/sh-44-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-44-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-44-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-44-3.jpg"],
     subcat: "tour", name: "Shanghai 3-Day Guided Group Tour",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -2210,7 +2210,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-45",
-    images: ["assets/images/ce/sh/sh-45-1.jpg", "assets/images/ce/sh/sh-45-2.jpg", "assets/images/ce/sh/sh-45-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-45-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-45-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-45-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -2223,7 +2223,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-46",
-    images: ["assets/images/ce/sh/sh-46-1.jpg", "assets/images/ce/sh/sh-46-2.jpg", "assets/images/ce/sh/sh-46-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-46-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-46-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-46-3.jpg"],
     subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -2236,7 +2236,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-47",
-    images: ["assets/images/ce/sh/sh-47-1.jpg", "assets/images/ce/sh/sh-47-2.jpg", "assets/images/ce/sh/sh-47-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-47-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-47-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-47-3.jpg"],
     subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -2249,7 +2249,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-48",
-    images: ["assets/images/ce/sh/sh-48-1.jpg", "assets/images/ce/sh/sh-48-2.jpg", "assets/images/ce/sh/sh-48-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-48-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-48-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-48-3.jpg"],
     subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Oriental Pearl Tower & Huangpu River Cruise & The Bund",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -2262,7 +2262,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-49",
-    images: ["assets/images/ce/sh/sh-49-1.jpg", "assets/images/ce/sh/sh-49-2.jpg", "assets/images/ce/sh/sh-49-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-49-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-49-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-49-3.jpg"],
     subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -2275,7 +2275,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-50",
-    images: ["assets/images/ce/sh/sh-50-1.jpg", "assets/images/ce/sh/sh-50-2.jpg", "assets/images/ce/sh/sh-50-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-50-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-50-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-50-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -2288,7 +2288,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-51",
-    images: ["assets/images/ce/sh/sh-51-1.jpg", "assets/images/ce/sh/sh-51-2.jpg", "assets/images/ce/sh/sh-51-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-51-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-51-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-51-3.jpg"],
     subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Five East China Cities & Wuzhen",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -2301,7 +2301,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-52",
-    images: ["assets/images/ce/sh/sh-52-1.jpg", "assets/images/ce/sh/sh-52-2.jpg", "assets/images/ce/sh/sh-52-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-52-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-52-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-52-3.jpg"],
     subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Shanghai Wild Animal Park & Disney Resort",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -2314,7 +2314,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-53",
-    images: ["assets/images/ce/sh/sh-53-1.jpg", "assets/images/ce/sh/sh-53-2.jpg", "assets/images/ce/sh/sh-53-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-53-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-53-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-53-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Qiandao Lake & Suzhou & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -2327,7 +2327,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-54",
-    images: ["assets/images/ce/sh/sh-54-1.jpg", "assets/images/ce/sh/sh-54-2.jpg", "assets/images/ce/sh/sh-54-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-54-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-54-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-54-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Nanjing & Zhouzhuang",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -2340,7 +2340,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-55",
-    images: ["assets/images/ce/sh/sh-55-1.jpg", "assets/images/ce/sh/sh-55-2.jpg", "assets/images/ce/sh/sh-55-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-55-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-55-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-55-3.jpg"],
     subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -2353,7 +2353,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-56",
-    images: ["assets/images/ce/sh/sh-56-1.jpg", "assets/images/ce/sh/sh-56-2.jpg", "assets/images/ce/sh/sh-56-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-56-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-56-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-56-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Qiandao Lake & Suzhou & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -2366,7 +2366,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-57",
-    images: ["assets/images/ce/sh/sh-57-1.jpg", "assets/images/ce/sh/sh-57-2.jpg", "assets/images/ce/sh/sh-57-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-57-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-57-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-57-3.jpg"],
     subcat: "tour", name: "Shanghai 2-Day Small-Group Tour · Oriental Pearl Tower & Nanjing & The Bund",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "2 days", slot: "allday" },
@@ -2379,7 +2379,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-58",
-    images: ["assets/images/ce/sh/sh-58-1.jpg", "assets/images/ce/sh/sh-58-2.jpg", "assets/images/ce/sh/sh-58-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-58-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-58-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-58-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Wuzhen & Hangzhou & Zhouzhuang",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -2392,7 +2392,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-59",
-    images: ["assets/images/ce/sh/sh-59-1.jpg", "assets/images/ce/sh/sh-59-2.jpg", "assets/images/ce/sh/sh-59-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-59-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-59-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-59-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Wuzhen & Hangzhou & Wuxi",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -2405,7 +2405,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-60",
-    images: ["assets/images/ce/sh/sh-60-1.jpg", "assets/images/ce/sh/sh-60-2.jpg", "assets/images/ce/sh/sh-60-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-60-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-60-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-60-3.jpg"],
     subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort & Shanghai Wild Animal Park & Oriental Pearl Tower",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -2418,7 +2418,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-61",
-    images: ["assets/images/ce/sh/sh-61-1.jpg", "assets/images/ce/sh/sh-61-2.jpg", "assets/images/ce/sh/sh-61-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-61-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-61-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-61-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Wuzhen & Hangzhou & Wuxi",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -2431,7 +2431,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-62",
-    images: ["assets/images/ce/sh/sh-62-1.jpg", "assets/images/ce/sh/sh-62-2.jpg", "assets/images/ce/sh/sh-62-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-62-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-62-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-62-3.jpg"],
     subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Suzhou & Wuzhen",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -2444,7 +2444,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-63",
-    images: ["assets/images/ce/sh/sh-63-1.jpg", "assets/images/ce/sh/sh-63-2.jpg", "assets/images/ce/sh/sh-63-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-63-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-63-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-63-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Haichang Ocean Park & Oriental Pearl Tower & Huangpu River Cruise",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -2457,7 +2457,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-64",
-    images: ["assets/images/ce/sh/sh-64-1.jpg", "assets/images/ce/sh/sh-64-2.jpg", "assets/images/ce/sh/sh-64-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-64-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-64-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-64-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Guided Group Tour",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -2470,7 +2470,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-65",
-    images: ["assets/images/ce/sh/sh-65-1.jpg", "assets/images/ce/sh/sh-65-2.jpg", "assets/images/ce/sh/sh-65-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-65-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-65-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-65-3.jpg"],
     subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -2483,7 +2483,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-66",
-    images: ["assets/images/ce/sh/sh-66-1.jpg", "assets/images/ce/sh/sh-66-2.jpg", "assets/images/ce/sh/sh-66-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-66-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-66-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-66-3.jpg"],
     subcat: "tour", name: "Shanghai 2-Day Guided Group Tour · Disney Resort",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "2 days", slot: "allday" },
@@ -2496,7 +2496,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-67",
-    images: ["assets/images/ce/sh/sh-67-1.jpg", "assets/images/ce/sh/sh-67-2.jpg", "assets/images/ce/sh/sh-67-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-67-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-67-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-67-3.jpg"],
     subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -2509,7 +2509,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-68",
-    images: ["assets/images/ce/sh/sh-68-1.jpg", "assets/images/ce/sh/sh-68-2.jpg", "assets/images/ce/sh/sh-68-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-68-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-68-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-68-3.jpg"],
     subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Wuzhen",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -2522,7 +2522,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-69",
-    images: ["assets/images/ce/sh/sh-69-1.jpg", "assets/images/ce/sh/sh-69-2.jpg", "assets/images/ce/sh/sh-69-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-69-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-69-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-69-3.jpg"],
     subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -2535,7 +2535,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-70",
-    images: ["assets/images/ce/sh/sh-70-1.jpg", "assets/images/ce/sh/sh-70-2.jpg", "assets/images/ce/sh/sh-70-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-70-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-70-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-70-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Wuxi & Nanjing",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -2549,7 +2549,7 @@ window.PRODUCTS = [
 ,
   {
     id: "BJ-71",
-    images: ["assets/images/ce/bj/bj-71-1.jpg", "assets/images/ce/bj/bj-71-2.jpg", "assets/images/ce/bj/bj-71-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-71-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-71-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-71-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -2562,7 +2562,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-72",
-    images: ["assets/images/ce/bj/bj-72-1.jpg", "assets/images/ce/bj/bj-72-2.jpg", "assets/images/ce/bj/bj-72-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-72-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-72-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-72-3.jpg"],
     subcat: "tour", name: "Beijing 4-Day Guided Group Tour",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -2575,7 +2575,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-73",
-    images: ["assets/images/ce/bj/bj-73-1.jpg", "assets/images/ce/bj/bj-73-2.jpg", "assets/images/ce/bj/bj-73-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-73-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-73-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-73-3.jpg"],
     subcat: "tour", name: "Beijing 3-Day Guided Group Tour",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -2588,7 +2588,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-74",
-    images: ["assets/images/ce/bj/bj-74-1.jpg", "assets/images/ce/bj/bj-74-2.jpg", "assets/images/ce/bj/bj-74-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-74-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-74-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-74-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -2601,7 +2601,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-75",
-    images: ["assets/images/ce/bj/bj-75-1.jpg", "assets/images/ce/bj/bj-75-2.jpg", "assets/images/ce/bj/bj-75-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-75-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-75-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-75-3.jpg"],
     subcat: "tour", name: "Beijing 7-Day Guided Group Tour",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -2614,7 +2614,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-76",
-    images: ["assets/images/ce/bj/bj-76-1.jpg", "assets/images/ce/bj/bj-76-2.jpg", "assets/images/ce/bj/bj-76-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-76-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-76-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-76-3.jpg"],
     subcat: "tour", name: "Beijing 6-Day Guided Group Tour",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -2627,7 +2627,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-77",
-    images: ["assets/images/ce/bj/bj-77-1.jpg", "assets/images/ce/bj/bj-77-2.jpg", "assets/images/ce/bj/bj-77-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-77-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-77-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-77-3.jpg"],
     subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Tianjin",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -2640,7 +2640,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-78",
-    images: ["assets/images/ce/bj/bj-78-1.jpg", "assets/images/ce/bj/bj-78-2.jpg", "assets/images/ce/bj/bj-78-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-78-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-78-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-78-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Universal Beijing Resort",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -2653,7 +2653,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-79",
-    images: ["assets/images/ce/bj/bj-79-1.jpg", "assets/images/ce/bj/bj-79-2.jpg", "assets/images/ce/bj/bj-79-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-79-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-79-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-79-3.jpg"],
     subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Universal Beijing Resort",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -2666,7 +2666,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-80",
-    images: ["assets/images/ce/bj/bj-80-1.jpg", "assets/images/ce/bj/bj-80-2.jpg", "assets/images/ce/bj/bj-80-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-80-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-80-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-80-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Tianjin",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -2679,7 +2679,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-81",
-    images: ["assets/images/ce/bj/bj-81-1.jpg", "assets/images/ce/bj/bj-81-2.jpg", "assets/images/ce/bj/bj-81-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-81-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-81-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-81-3.jpg"],
     subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Forbidden City",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -2692,7 +2692,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-82",
-    images: ["assets/images/ce/bj/bj-82-1.jpg", "assets/images/ce/bj/bj-82-2.jpg", "assets/images/ce/bj/bj-82-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-82-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-82-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-82-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Saihanba Forest Park & Ulan Butong Grassland & Mulan Weichang",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -2705,7 +2705,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-83",
-    images: ["assets/images/ce/bj/bj-83-1.jpg", "assets/images/ce/bj/bj-83-2.jpg", "assets/images/ce/bj/bj-83-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-83-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-83-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-83-3.jpg"],
     subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Universal Beijing Resort",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -2718,7 +2718,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-84",
-    images: ["assets/images/ce/bj/bj-84-1.jpg", "assets/images/ce/bj/bj-84-2.jpg", "assets/images/ce/bj/bj-84-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-84-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-84-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-84-3.jpg"],
     subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Universal Beijing Resort",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -2731,7 +2731,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-85",
-    images: ["assets/images/ce/bj/bj-85-1.jpg", "assets/images/ce/bj/bj-85-2.jpg", "assets/images/ce/bj/bj-85-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-85-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-85-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-85-3.jpg"],
     subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Tianjin",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -2744,7 +2744,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-86",
-    images: ["assets/images/ce/bj/bj-86-1.jpg", "assets/images/ce/bj/bj-86-2.jpg", "assets/images/ce/bj/bj-86-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-86-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-86-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-86-3.jpg"],
     subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Qinhuangdao & Beidaihe",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -2757,7 +2757,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-87",
-    images: ["assets/images/ce/bj/bj-87-1.jpg", "assets/images/ce/bj/bj-87-2.jpg", "assets/images/ce/bj/bj-87-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-87-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-87-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-87-3.jpg"],
     subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Universal Beijing Resort & Tianjin",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -2770,7 +2770,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-88",
-    images: ["assets/images/ce/bj/bj-88-1.jpg", "assets/images/ce/bj/bj-88-2.jpg", "assets/images/ce/bj/bj-88-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-88-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-88-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-88-3.jpg"],
     subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Beidaihe",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -2783,7 +2783,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-89",
-    images: ["assets/images/ce/bj/bj-89-1.jpg", "assets/images/ce/bj/bj-89-2.jpg", "assets/images/ce/bj/bj-89-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-89-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-89-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-89-3.jpg"],
     subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Chengde",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -2796,7 +2796,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-90",
-    images: ["assets/images/ce/bj/bj-90-1.jpg", "assets/images/ce/bj/bj-90-2.jpg", "assets/images/ce/bj/bj-90-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-90-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-90-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-90-3.jpg"],
     subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Chengde & Tianjin",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -2809,7 +2809,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-91",
-    images: ["assets/images/ce/bj/bj-91-1.jpg", "assets/images/ce/bj/bj-91-2.jpg", "assets/images/ce/bj/bj-91-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-91-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-91-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-91-3.jpg"],
     subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Beidaihe & Tianjin",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -2822,7 +2822,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-92",
-    images: ["assets/images/ce/bj/bj-92-1.jpg", "assets/images/ce/bj/bj-92-2.jpg", "assets/images/ce/bj/bj-92-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-92-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-92-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-92-3.jpg"],
     subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Beidaihe",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -2835,7 +2835,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-93",
-    images: ["assets/images/ce/bj/bj-93-1.jpg", "assets/images/ce/bj/bj-93-2.jpg", "assets/images/ce/bj/bj-93-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-93-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-93-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-93-3.jpg"],
     subcat: "tour", name: "Beijing 9-Day Guided Group Tour · Forbidden City & Badaling Great Wall & Summer Palace",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "9 days", slot: "allday" },
@@ -2848,7 +2848,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-94",
-    images: ["assets/images/ce/bj/bj-94-1.jpg", "assets/images/ce/bj/bj-94-2.jpg", "assets/images/ce/bj/bj-94-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-94-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-94-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-94-3.jpg"],
     subcat: "tour", name: "Beijing 8-Day Guided Group Tour · Beidaihe & Chengde",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "8 days", slot: "allday" },
@@ -2861,7 +2861,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-95",
-    images: ["assets/images/ce/bj/bj-95-1.jpg", "assets/images/ce/bj/bj-95-2.jpg", "assets/images/ce/bj/bj-95-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-95-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-95-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-95-3.jpg"],
     subcat: "tour", name: "Beijing 9-Day Guided Group Tour · Beidaihe & Chengde & Tianjin",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "9 days", slot: "allday" },
@@ -2874,7 +2874,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-96",
-    images: ["assets/images/ce/bj/bj-96-1.jpg", "assets/images/ce/bj/bj-96-2.jpg", "assets/images/ce/bj/bj-96-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-96-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-96-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-96-3.jpg"],
     subcat: "tour", name: "Beijing 10-Day Guided Group Tour · Beidaihe & Chengde & Tianjin",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "10 days", slot: "allday" },
@@ -2887,7 +2887,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-97",
-    images: ["assets/images/ce/bj/bj-97-1.jpg", "assets/images/ce/bj/bj-97-2.jpg", "assets/images/ce/bj/bj-97-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-97-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-97-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-97-3.jpg"],
     subcat: "tour", name: "Beijing 9-Day Guided Group Tour · Badaling Great Wall",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "9 days", slot: "allday" },
@@ -2900,7 +2900,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-98",
-    images: ["assets/images/ce/bj/bj-98-1.jpg", "assets/images/ce/bj/bj-98-2.jpg", "assets/images/ce/bj/bj-98-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-98-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-98-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-98-3.jpg"],
     subcat: "tour", name: "Beijing 10-Day Guided Group Tour · West Lake & Five East China Cities & Zhouzhuang",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "10 days", slot: "allday" },
@@ -2913,7 +2913,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-99",
-    images: ["assets/images/ce/bj/bj-99-1.jpg", "assets/images/ce/bj/bj-99-2.jpg", "assets/images/ce/bj/bj-99-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-99-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-99-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-99-3.jpg"],
     subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Forbidden City",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -2926,7 +2926,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-100",
-    images: ["assets/images/ce/bj/bj-100-1.jpg", "assets/images/ce/bj/bj-100-2.jpg", "assets/images/ce/bj/bj-100-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-100-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-100-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-100-3.jpg"],
     subcat: "tour", name: "Beijing 3-Day Small-Group Tour · Forbidden City & Badaling Great Wall",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -2939,7 +2939,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-101",
-    images: ["assets/images/ce/bj/bj-101-1.jpg", "assets/images/ce/bj/bj-101-2.jpg", "assets/images/ce/bj/bj-101-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-101-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-101-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-101-3.jpg"],
     subcat: "tour", name: "Beijing 4-Day Small-Group Tour · Saihanba Forest Park & Ulan Butong Grassland & Mulan Weichang",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -2952,7 +2952,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-102",
-    images: ["assets/images/ce/bj/bj-102-1.jpg", "assets/images/ce/bj/bj-102-2.jpg", "assets/images/ce/bj/bj-102-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-102-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-102-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-102-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Ulan Butong Grassland & Bashang Grassland & Chengde",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -2965,7 +2965,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-103",
-    images: ["assets/images/ce/bj/bj-103-1.jpg", "assets/images/ce/bj/bj-103-2.jpg", "assets/images/ce/bj/bj-103-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-103-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-103-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-103-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Ulan Butong Grassland & Gubei Water Town & Zhangjiakou",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -2978,7 +2978,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-104",
-    images: ["assets/images/ce/bj/bj-104-1.jpg", "assets/images/ce/bj/bj-104-2.jpg", "assets/images/ce/bj/bj-104-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-104-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-104-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-104-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Badaling Great Wall & Tiananmen Square",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -2991,7 +2991,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-105",
-    images: ["assets/images/ce/bj/bj-105-1.jpg", "assets/images/ce/bj/bj-105-2.jpg", "assets/images/ce/bj/bj-105-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-105-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-105-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-105-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Tiananmen Square & Forbidden City & Badaling Great Wall",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -3004,7 +3004,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-106",
-    images: ["assets/images/ce/bj/bj-106-1.jpg", "assets/images/ce/bj/bj-106-2.jpg", "assets/images/ce/bj/bj-106-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-106-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-106-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-106-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Badaling Great Wall & Prince Gong's Mansion",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -3017,7 +3017,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-107",
-    images: ["assets/images/ce/bj/bj-107-1.jpg", "assets/images/ce/bj/bj-107-2.jpg", "assets/images/ce/bj/bj-107-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-107-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-107-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-107-3.jpg"],
     subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Saihanba Forest Park & Ulan Butong Grassland & Mulan Weichang",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -3030,7 +3030,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-108",
-    images: ["assets/images/ce/bj/bj-108-1.jpg", "assets/images/ce/bj/bj-108-2.jpg", "assets/images/ce/bj/bj-108-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-108-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-108-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-108-3.jpg"],
     subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Ulan Butong Grassland & Chengde Mountain Resort & Mulan Weichang",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -3043,7 +3043,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-109",
-    images: ["assets/images/ce/bj/bj-109-1.jpg", "assets/images/ce/bj/bj-109-2.jpg", "assets/images/ce/bj/bj-109-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-109-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-109-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-109-3.jpg"],
     subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Tiananmen Square & Forbidden City & Badaling Great Wall",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -3056,7 +3056,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-110",
-    images: ["assets/images/ce/bj/bj-110-1.jpg", "assets/images/ce/bj/bj-110-2.jpg", "assets/images/ce/bj/bj-110-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-110-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-110-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-110-3.jpg"],
     subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Universal Beijing Resort & Forbidden City & Badaling Great Wall",
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -3069,7 +3069,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-71",
-    images: ["assets/images/ce/sh/sh-71-1.jpg", "assets/images/ce/sh/sh-71-2.jpg", "assets/images/ce/sh/sh-71-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-71-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-71-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-71-3.jpg"],
     subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -3082,7 +3082,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-72",
-    images: ["assets/images/ce/sh/sh-72-1.jpg", "assets/images/ce/sh/sh-72-2.jpg", "assets/images/ce/sh/sh-72-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-72-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-72-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-72-3.jpg"],
     subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -3095,7 +3095,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-73",
-    images: ["assets/images/ce/sh/sh-73-1.jpg", "assets/images/ce/sh/sh-73-2.jpg", "assets/images/ce/sh/sh-73-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-73-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-73-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-73-3.jpg"],
     subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou & Wuxi",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -3108,7 +3108,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-74",
-    images: ["assets/images/ce/sh/sh-74-1.jpg", "assets/images/ce/sh/sh-74-2.jpg", "assets/images/ce/sh/sh-74-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-74-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-74-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-74-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Nanjing & Zhouzhuang",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -3121,7 +3121,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-75",
-    images: ["assets/images/ce/sh/sh-75-1.jpg", "assets/images/ce/sh/sh-75-2.jpg", "assets/images/ce/sh/sh-75-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-75-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-75-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-75-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -3134,7 +3134,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-76",
-    images: ["assets/images/ce/sh/sh-76-1.jpg", "assets/images/ce/sh/sh-76-2.jpg", "assets/images/ce/sh/sh-76-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-76-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-76-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-76-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -3147,7 +3147,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-77",
-    images: ["assets/images/ce/sh/sh-77-1.jpg", "assets/images/ce/sh/sh-77-2.jpg", "assets/images/ce/sh/sh-77-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-77-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-77-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-77-3.jpg"],
     subcat: "tour", name: "Shanghai 3-Day Small-Group Tour",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -3160,7 +3160,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-78",
-    images: ["assets/images/ce/sh/sh-78-1.jpg", "assets/images/ce/sh/sh-78-2.jpg", "assets/images/ce/sh/sh-78-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-78-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-78-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-78-3.jpg"],
     subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Wuzhen",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -3173,7 +3173,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-79",
-    images: ["assets/images/ce/sh/sh-79-1.jpg", "assets/images/ce/sh/sh-79-2.jpg", "assets/images/ce/sh/sh-79-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-79-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-79-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-79-3.jpg"],
     subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -3186,7 +3186,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-80",
-    images: ["assets/images/ce/sh/sh-80-1.jpg", "assets/images/ce/sh/sh-80-2.jpg", "assets/images/ce/sh/sh-80-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-80-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-80-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-80-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Guided Group Tour",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -3199,7 +3199,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-81",
-    images: ["assets/images/ce/sh/sh-81-1.jpg", "assets/images/ce/sh/sh-81-2.jpg", "assets/images/ce/sh/sh-81-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-81-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-81-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-81-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Suzhou & Wuzhen",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -3212,7 +3212,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-82",
-    images: ["assets/images/ce/sh/sh-82-1.jpg", "assets/images/ce/sh/sh-82-2.jpg", "assets/images/ce/sh/sh-82-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-82-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-82-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-82-3.jpg"],
     subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -3225,7 +3225,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-83",
-    images: ["assets/images/ce/sh/sh-83-1.jpg", "assets/images/ce/sh/sh-83-2.jpg", "assets/images/ce/sh/sh-83-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-83-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-83-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-83-3.jpg"],
     subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -3238,7 +3238,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-84",
-    images: ["assets/images/ce/sh/sh-84-1.jpg", "assets/images/ce/sh/sh-84-2.jpg", "assets/images/ce/sh/sh-84-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-84-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-84-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-84-3.jpg"],
     subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
@@ -3251,7 +3251,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-85",
-    images: ["assets/images/ce/sh/sh-85-1.jpg", "assets/images/ce/sh/sh-85-2.jpg", "assets/images/ce/sh/sh-85-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-85-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-85-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-85-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -3264,7 +3264,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-86",
-    images: ["assets/images/ce/sh/sh-86-1.jpg", "assets/images/ce/sh/sh-86-2.jpg", "assets/images/ce/sh/sh-86-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-86-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-86-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-86-3.jpg"],
     subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Suzhou & Wuzhen",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -3277,7 +3277,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-87",
-    images: ["assets/images/ce/sh/sh-87-1.jpg", "assets/images/ce/sh/sh-87-2.jpg", "assets/images/ce/sh/sh-87-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-87-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-87-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-87-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -3290,7 +3290,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-88",
-    images: ["assets/images/ce/sh/sh-88-1.jpg", "assets/images/ce/sh/sh-88-2.jpg", "assets/images/ce/sh/sh-88-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-88-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-88-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-88-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Suzhou & Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -3303,7 +3303,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-89",
-    images: ["assets/images/ce/sh/sh-89-1.jpg", "assets/images/ce/sh/sh-89-2.jpg", "assets/images/ce/sh/sh-89-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-89-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-89-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-89-3.jpg"],
     subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Qiandao Lake & Suzhou & Wuzhen",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -3316,7 +3316,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-90",
-    images: ["assets/images/ce/sh/sh-90-1.jpg", "assets/images/ce/sh/sh-90-2.jpg", "assets/images/ce/sh/sh-90-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-90-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-90-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-90-3.jpg"],
     subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Wuxi & Nanjing",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -3329,7 +3329,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-91",
-    images: ["assets/images/ce/sh/sh-91-1.jpg", "assets/images/ce/sh/sh-91-2.jpg", "assets/images/ce/sh/sh-91-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-91-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-91-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-91-3.jpg"],
     subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -3342,7 +3342,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-92",
-    images: ["assets/images/ce/sh/sh-92-1.jpg", "assets/images/ce/sh/sh-92-2.jpg", "assets/images/ce/sh/sh-92-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-92-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-92-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-92-3.jpg"],
     subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Suzhou & Wuzhen",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -3355,7 +3355,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-93",
-    images: ["assets/images/ce/sh/sh-93-1.jpg", "assets/images/ce/sh/sh-93-2.jpg", "assets/images/ce/sh/sh-93-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-93-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-93-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-93-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Hangzhou & Nanjing",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -3368,7 +3368,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-94",
-    images: ["assets/images/ce/sh/sh-94-1.jpg", "assets/images/ce/sh/sh-94-2.jpg", "assets/images/ce/sh/sh-94-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-94-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-94-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-94-3.jpg"],
     subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Suzhou & Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -3381,7 +3381,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-95",
-    images: ["assets/images/ce/sh/sh-95-1.jpg", "assets/images/ce/sh/sh-95-2.jpg", "assets/images/ce/sh/sh-95-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-95-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-95-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-95-3.jpg"],
     subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Hangzhou & Xitang",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -3394,7 +3394,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-96",
-    images: ["assets/images/ce/sh/sh-96-1.jpg", "assets/images/ce/sh/sh-96-2.jpg", "assets/images/ce/sh/sh-96-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-96-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-96-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-96-3.jpg"],
     subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower & The Bund",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
@@ -3407,7 +3407,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-97",
-    images: ["assets/images/ce/sh/sh-97-1.jpg", "assets/images/ce/sh/sh-97-2.jpg", "assets/images/ce/sh/sh-97-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-97-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-97-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-97-3.jpg"],
     subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Wuzhen West Gate & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -3420,7 +3420,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-98",
-    images: ["assets/images/ce/sh/sh-98-1.jpg", "assets/images/ce/sh/sh-98-2.jpg", "assets/images/ce/sh/sh-98-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-98-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-98-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-98-3.jpg"],
     subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -3433,7 +3433,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-99",
-    images: ["assets/images/ce/sh/sh-99-1.jpg", "assets/images/ce/sh/sh-99-2.jpg", "assets/images/ce/sh/sh-99-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-99-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-99-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-99-3.jpg"],
     subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower & Huangpu River Cruise",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
@@ -3446,7 +3446,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-100",
-    images: ["assets/images/ce/sh/sh-100-1.jpg", "assets/images/ce/sh/sh-100-2.jpg", "assets/images/ce/sh/sh-100-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-100-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-100-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-100-3.jpg"],
     subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Five East China Cities & Wuzhen",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
@@ -3459,7 +3459,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-101",
-    images: ["assets/images/ce/sh/sh-101-1.jpg", "assets/images/ce/sh/sh-101-2.jpg", "assets/images/ce/sh/sh-101-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-101-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-101-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-101-3.jpg"],
     subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Suzhou & Wuzhen & Hangzhou",
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
@@ -3473,7 +3473,7 @@ window.PRODUCTS = [
   {
     id: "SH-102",
     subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Qiandao Lake & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-102-1.jpg", "assets/images/ce/sh/sh-102-2.jpg", "assets/images/ce/sh/sh-102-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-102-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-102-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-102-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2850, unit: "per person", range: "¥2850 / person" },
@@ -3486,7 +3486,7 @@ window.PRODUCTS = [
 ,
   {
     id: "BJ-111", subcat: "tour", name: "Beijing 5-Day Guided Group Tour",
-    images: ["assets/images/ce/bj/bj-111-1.jpg", "assets/images/ce/bj/bj-111-2.jpg", "assets/images/ce/bj/bj-111-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-111-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-111-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-111-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3250, unit: "per person", range: "¥3250 / person" },
@@ -3498,7 +3498,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-112", subcat: "tour", name: "Beijing 3-Day Small-Group Tour",
-    images: ["assets/images/ce/bj/bj-112-1.jpg", "assets/images/ce/bj/bj-112-2.jpg", "assets/images/ce/bj/bj-112-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-112-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-112-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-112-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 3980, unit: "per person", range: "¥3980 / person" },
@@ -3510,7 +3510,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-113", subcat: "tour", name: "Beijing 4-Day Guided Group Tour",
-    images: ["assets/images/ce/bj/bj-113-1.jpg", "assets/images/ce/bj/bj-113-2.jpg", "assets/images/ce/bj/bj-113-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-113-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-113-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-113-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3420, unit: "per person", range: "¥3420 / person" },
@@ -3522,7 +3522,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-114", subcat: "tour", name: "Beijing 7-Day Small-Group Tour",
-    images: ["assets/images/ce/bj/bj-114-1.jpg", "assets/images/ce/bj/bj-114-2.jpg", "assets/images/ce/bj/bj-114-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-114-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-114-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-114-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5260, unit: "per person", range: "¥5260 / person" },
@@ -3534,7 +3534,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-115", subcat: "tour", name: "Beijing 4-Day Small-Group Tour",
-    images: ["assets/images/ce/bj/bj-115-1.jpg", "assets/images/ce/bj/bj-115-2.jpg", "assets/images/ce/bj/bj-115-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-115-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-115-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-115-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3960, unit: "per person", range: "¥3960 / person" },
@@ -3546,7 +3546,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-116", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Route 116",
-    images: ["assets/images/ce/bj/bj-116-1.jpg", "assets/images/ce/bj/bj-116-2.jpg", "assets/images/ce/bj/bj-116-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-116-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-116-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-116-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5010, unit: "per person", range: "¥5010 / person" },
@@ -3558,7 +3558,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-117", subcat: "tour", name: "Beijing 6-Day Small-Group Tour",
-    images: ["assets/images/ce/bj/bj-117-1.jpg", "assets/images/ce/bj/bj-117-2.jpg", "assets/images/ce/bj/bj-117-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-117-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-117-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-117-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5290, unit: "per person", range: "¥5290 / person" },
@@ -3570,7 +3570,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-118", subcat: "tour", name: "Beijing 6-Day Guided Group Tour",
-    images: ["assets/images/ce/bj/bj-118-1.jpg", "assets/images/ce/bj/bj-118-2.jpg", "assets/images/ce/bj/bj-118-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-118-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-118-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-118-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3870, unit: "per person", range: "¥3870 / person" },
@@ -3582,7 +3582,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-119", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Route 119",
-    images: ["assets/images/ce/bj/bj-119-1.jpg", "assets/images/ce/bj/bj-119-2.jpg", "assets/images/ce/bj/bj-119-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-119-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-119-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-119-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4230, unit: "per person", range: "¥4230 / person" },
@@ -3594,7 +3594,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-120", subcat: "tour", name: "Beijing 5-Day Small-Group Tour",
-    images: ["assets/images/ce/bj/bj-120-1.jpg", "assets/images/ce/bj/bj-120-2.jpg", "assets/images/ce/bj/bj-120-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-120-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-120-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-120-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4150, unit: "per person", range: "¥4150 / person" },
@@ -3606,7 +3606,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-121", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Universal Beijing Resort",
-    images: ["assets/images/ce/bj/bj-121-1.jpg", "assets/images/ce/bj/bj-121-2.jpg", "assets/images/ce/bj/bj-121-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-121-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-121-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-121-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 6760, unit: "per person", range: "¥6760 / person" },
@@ -3618,7 +3618,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-122", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Tianjin",
-    images: ["assets/images/ce/bj/bj-122-1.jpg", "assets/images/ce/bj/bj-122-2.jpg", "assets/images/ce/bj/bj-122-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-122-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-122-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-122-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6240, unit: "per person", range: "¥6240 / person" },
@@ -3630,7 +3630,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-123", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Universal Beijing Resort",
-    images: ["assets/images/ce/bj/bj-123-1.jpg", "assets/images/ce/bj/bj-123-2.jpg", "assets/images/ce/bj/bj-123-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-123-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-123-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-123-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4160, unit: "per person", range: "¥4160 / person" },
@@ -3642,7 +3642,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-124", subcat: "tour", name: "Beijing 7-Day Guided Group Tour",
-    images: ["assets/images/ce/bj/bj-124-1.jpg", "assets/images/ce/bj/bj-124-2.jpg", "assets/images/ce/bj/bj-124-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-124-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-124-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-124-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5260, unit: "per person", range: "¥5260 / person" },
@@ -3654,7 +3654,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-125", subcat: "tour", name: "Beijing 3-Day Guided Group Tour",
-    images: ["assets/images/ce/bj/bj-125-1.jpg", "assets/images/ce/bj/bj-125-2.jpg", "assets/images/ce/bj/bj-125-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-125-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-125-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-125-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 3510, unit: "per person", range: "¥3510 / person" },
@@ -3666,7 +3666,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-126", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Tianjin",
-    images: ["assets/images/ce/bj/bj-126-1.jpg", "assets/images/ce/bj/bj-126-2.jpg", "assets/images/ce/bj/bj-126-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-126-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-126-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-126-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3900, unit: "per person", range: "¥3900 / person" },
@@ -3678,7 +3678,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-127", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Universal Beijing Resort",
-    images: ["assets/images/ce/bj/bj-127-1.jpg", "assets/images/ce/bj/bj-127-2.jpg", "assets/images/ce/bj/bj-127-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-127-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-127-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-127-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4060, unit: "per person", range: "¥4060 / person" },
@@ -3690,7 +3690,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-128", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Route 128",
-    images: ["assets/images/ce/bj/bj-128-1.jpg", "assets/images/ce/bj/bj-128-2.jpg", "assets/images/ce/bj/bj-128-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-128-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-128-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-128-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4420, unit: "per person", range: "¥4420 / person" },
@@ -3702,7 +3702,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-129", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Universal Beijing Resort",
-    images: ["assets/images/ce/bj/bj-129-1.jpg", "assets/images/ce/bj/bj-129-2.jpg", "assets/images/ce/bj/bj-129-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-129-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-129-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-129-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6030, unit: "per person", range: "¥6030 / person" },
@@ -3714,7 +3714,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-130", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Badaling Great Wall & Tiananmen Square & Forbidden City",
-    images: ["assets/images/ce/bj/bj-130-1.jpg", "assets/images/ce/bj/bj-130-2.jpg", "assets/images/ce/bj/bj-130-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-130-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-130-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-130-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4840, unit: "per person", range: "¥4840 / person" },
@@ -3726,7 +3726,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-131", subcat: "tour", name: "Beijing 7-Day Small-Group Tour · Universal Beijing Resort",
-    images: ["assets/images/ce/bj/bj-131-1.jpg", "assets/images/ce/bj/bj-131-2.jpg", "assets/images/ce/bj/bj-131-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-131-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-131-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-131-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6450, unit: "per person", range: "¥6450 / person" },
@@ -3738,7 +3738,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-132", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Universal Beijing Resort",
-    images: ["assets/images/ce/bj/bj-132-1.jpg", "assets/images/ce/bj/bj-132-2.jpg", "assets/images/ce/bj/bj-132-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-132-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-132-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-132-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5690, unit: "per person", range: "¥5690 / person" },
@@ -3750,7 +3750,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-133", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Ulan Butong Grassland & Mulan Weichang & Saihanba Forest Park & Bashang Grassland",
-    images: ["assets/images/ce/bj/bj-133-1.jpg", "assets/images/ce/bj/bj-133-2.jpg", "assets/images/ce/bj/bj-133-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-133-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-133-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-133-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5250, unit: "per person", range: "¥5250 / person" },
@@ -3762,7 +3762,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-134", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Route 134",
-    images: ["assets/images/ce/bj/bj-134-1.jpg", "assets/images/ce/bj/bj-134-2.jpg", "assets/images/ce/bj/bj-134-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-134-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-134-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-134-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3680, unit: "per person", range: "¥3680 / person" },
@@ -3774,7 +3774,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-135", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Qinhuangdao & Beidaihe & Ulan Butong Grassland & Mulan Weichang",
-    images: ["assets/images/ce/bj/bj-135-1.jpg", "assets/images/ce/bj/bj-135-2.jpg", "assets/images/ce/bj/bj-135-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-135-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-135-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-135-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5970, unit: "per person", range: "¥5970 / person" },
@@ -3786,7 +3786,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-136", subcat: "tour", name: "Beijing 4-Day Small-Group Tour · Route 136",
-    images: ["assets/images/ce/bj/bj-136-1.jpg", "assets/images/ce/bj/bj-136-2.jpg", "assets/images/ce/bj/bj-136-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-136-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-136-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-136-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 4110, unit: "per person", range: "¥4110 / person" },
@@ -3798,7 +3798,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-137", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Ulan Butong Grassland & Mulan Weichang & Saihanba Forest Park & Bashang Grassland",
-    images: ["assets/images/ce/bj/bj-137-1.jpg", "assets/images/ce/bj/bj-137-2.jpg", "assets/images/ce/bj/bj-137-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-137-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-137-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-137-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4360, unit: "per person", range: "¥4360 / person" },
@@ -3810,7 +3810,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-138", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Tianjin",
-    images: ["assets/images/ce/bj/bj-138-1.jpg", "assets/images/ce/bj/bj-138-2.jpg", "assets/images/ce/bj/bj-138-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-138-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-138-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-138-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4450, unit: "per person", range: "¥4450 / person" },
@@ -3822,7 +3822,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-139", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Chengde & Bashang Grassland & Mulan Weichang & Ulan Butong Grassland",
-    images: ["assets/images/ce/bj/bj-139-1.jpg", "assets/images/ce/bj/bj-139-2.jpg", "assets/images/ce/bj/bj-139-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-139-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-139-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-139-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5500, unit: "per person", range: "¥5500 / person" },
@@ -3834,7 +3834,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-140", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Ulan Butong Grassland & Mulan Weichang & Bashang Grassland & Saihanba Forest Park",
-    images: ["assets/images/ce/bj/bj-140-1.jpg", "assets/images/ce/bj/bj-140-2.jpg", "assets/images/ce/bj/bj-140-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-140-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-140-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-140-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3450, unit: "per person", range: "¥3450 / person" },
@@ -3846,7 +3846,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-141", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Forbidden City & Shichahai & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-141-1.jpg", "assets/images/ce/bj/bj-141-2.jpg", "assets/images/ce/bj/bj-141-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-141-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-141-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-141-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4630, unit: "per person", range: "¥4630 / person" },
@@ -3858,7 +3858,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-142", subcat: "tour", name: "Beijing 4-Day Small-Group Tour · Forbidden City & Prince Gong's Mansion & Badaling Great Wall & Summer Palace",
-    images: ["assets/images/ce/bj/bj-142-1.jpg", "assets/images/ce/bj/bj-142-2.jpg", "assets/images/ce/bj/bj-142-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-142-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-142-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-142-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3990, unit: "per person", range: "¥3990 / person" },
@@ -3870,7 +3870,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-143", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Gubei Water Town",
-    images: ["assets/images/ce/bj/bj-143-1.jpg", "assets/images/ce/bj/bj-143-2.jpg", "assets/images/ce/bj/bj-143-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-143-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-143-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-143-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5610, unit: "per person", range: "¥5610 / person" },
@@ -3882,7 +3882,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-144", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Tiananmen Square & Forbidden City & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-144-1.jpg", "assets/images/ce/bj/bj-144-2.jpg", "assets/images/ce/bj/bj-144-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-144-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-144-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-144-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4630, unit: "per person", range: "¥4630 / person" },
@@ -3894,7 +3894,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-145", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Beidaihe & Chengde Mountain Resort & Ulan Butong Grassland & Mulan Weichang",
-    images: ["assets/images/ce/bj/bj-145-1.jpg", "assets/images/ce/bj/bj-145-2.jpg", "assets/images/ce/bj/bj-145-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-145-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-145-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-145-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6120, unit: "per person", range: "¥6120 / person" },
@@ -3906,7 +3906,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-146", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Qinhuangdao & Beidaihe & Chengde & Ulan Butong Grassland",
-    images: ["assets/images/ce/bj/bj-146-1.jpg", "assets/images/ce/bj/bj-146-2.jpg", "assets/images/ce/bj/bj-146-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-146-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-146-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-146-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5050, unit: "per person", range: "¥5050 / person" },
@@ -3918,7 +3918,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-147", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Zhangjiakou & Chengde & Saihanba Forest Park & Ulan Butong Grassland",
-    images: ["assets/images/ce/bj/bj-147-1.jpg", "assets/images/ce/bj/bj-147-2.jpg", "assets/images/ce/bj/bj-147-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-147-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-147-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-147-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3960, unit: "per person", range: "¥3960 / person" },
@@ -3930,7 +3930,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-148", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Route 148",
-    images: ["assets/images/ce/bj/bj-148-1.jpg", "assets/images/ce/bj/bj-148-2.jpg", "assets/images/ce/bj/bj-148-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-148-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-148-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-148-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6390, unit: "per person", range: "¥6390 / person" },
@@ -3942,7 +3942,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-149", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Beidaihe & Chengde & Bashang Grassland & Ulan Butong Grassland",
-    images: ["assets/images/ce/bj/bj-149-1.jpg", "assets/images/ce/bj/bj-149-2.jpg", "assets/images/ce/bj/bj-149-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-149-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-149-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-149-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 7840, unit: "per person", range: "¥7840 / person" },
@@ -3954,7 +3954,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-150", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Chengde & Bashang Grassland & Ulan Butong Grassland",
-    images: ["assets/images/ce/bj/bj-150-1.jpg", "assets/images/ce/bj/bj-150-2.jpg", "assets/images/ce/bj/bj-150-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-150-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-150-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-150-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4390, unit: "per person", range: "¥4390 / person" },
@@ -3966,7 +3966,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-151", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Beidaihe & Chengde & Bashang Grassland",
-    images: ["assets/images/ce/bj/bj-151-1.jpg", "assets/images/ce/bj/bj-151-2.jpg", "assets/images/ce/bj/bj-151-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-151-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-151-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-151-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 7020, unit: "per person", range: "¥7020 / person" },
@@ -3978,7 +3978,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-152", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Zhangjiakou & Chengde & Saihanba Forest Park & Ulan Butong Grassland",
-    images: ["assets/images/ce/bj/bj-152-1.jpg", "assets/images/ce/bj/bj-152-2.jpg", "assets/images/ce/bj/bj-152-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-152-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-152-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-152-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5300, unit: "per person", range: "¥5300 / person" },
@@ -3990,7 +3990,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-153", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Chengde",
-    images: ["assets/images/ce/bj/bj-153-1.jpg", "assets/images/ce/bj/bj-153-2.jpg", "assets/images/ce/bj/bj-153-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-153-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-153-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-153-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5420, unit: "per person", range: "¥5420 / person" },
@@ -4002,7 +4002,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-154", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Gubei Water Town",
-    images: ["assets/images/ce/bj/bj-154-1.jpg", "assets/images/ce/bj/bj-154-2.jpg", "assets/images/ce/bj/bj-154-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-154-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-154-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-154-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5100, unit: "per person", range: "¥5100 / person" },
@@ -4014,7 +4014,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-155", subcat: "tour", name: "Beijing 7-Day Small-Group Tour · Qinhuangdao & Beidaihe & Chengde",
-    images: ["assets/images/ce/bj/bj-155-1.jpg", "assets/images/ce/bj/bj-155-2.jpg", "assets/images/ce/bj/bj-155-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-155-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-155-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-155-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -4026,7 +4026,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-156", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Beidaihe",
-    images: ["assets/images/ce/bj/bj-156-1.jpg", "assets/images/ce/bj/bj-156-2.jpg", "assets/images/ce/bj/bj-156-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-156-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-156-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-156-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4800, unit: "per person", range: "¥4800 / person" },
@@ -4038,7 +4038,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-157", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Forbidden City",
-    images: ["assets/images/ce/bj/bj-157-1.jpg", "assets/images/ce/bj/bj-157-2.jpg", "assets/images/ce/bj/bj-157-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-157-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-157-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-157-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2540, unit: "per person", range: "¥2540 / person" },
@@ -4050,7 +4050,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-158", subcat: "tour", name: "Beijing 3-Day Guided Group Tour · Forbidden City & Badaling Great Wall & Summer Palace & Old Summer Palace",
-    images: ["assets/images/ce/bj/bj-158-1.jpg", "assets/images/ce/bj/bj-158-2.jpg", "assets/images/ce/bj/bj-158-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-158-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-158-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-158-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2220, unit: "per person", range: "¥2220 / person" },
@@ -4062,7 +4062,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-159", subcat: "tour", name: "Beijing 8-Day Guided Group Tour",
-    images: ["assets/images/ce/bj/bj-159-1.jpg", "assets/images/ce/bj/bj-159-2.jpg", "assets/images/ce/bj/bj-159-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-159-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-159-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-159-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 6770, unit: "per person", range: "¥6770 / person" },
@@ -4074,7 +4074,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-160", subcat: "tour", name: "Beijing 7-Day Small-Group Tour · Route 160",
-    images: ["assets/images/ce/bj/bj-160-1.jpg", "assets/images/ce/bj/bj-160-2.jpg", "assets/images/ce/bj/bj-160-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-160-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-160-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-160-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5880, unit: "per person", range: "¥5880 / person" },
@@ -4086,7 +4086,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-161", subcat: "tour", name: "Beijing 8-Day Guided Group Tour · Route 161",
-    images: ["assets/images/ce/bj/bj-161-1.jpg", "assets/images/ce/bj/bj-161-2.jpg", "assets/images/ce/bj/bj-161-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-161-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-161-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-161-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 5680, unit: "per person", range: "¥5680 / person" },
@@ -4098,7 +4098,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-162", subcat: "tour", name: "Beijing 3-Day Guided Group Tour · Forbidden City",
-    images: ["assets/images/ce/bj/bj-162-1.jpg", "assets/images/ce/bj/bj-162-2.jpg", "assets/images/ce/bj/bj-162-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-162-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-162-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-162-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2520, unit: "per person", range: "¥2520 / person" },
@@ -4110,7 +4110,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-163", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Universal Beijing Resort",
-    images: ["assets/images/ce/bj/bj-163-1.jpg", "assets/images/ce/bj/bj-163-2.jpg", "assets/images/ce/bj/bj-163-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-163-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-163-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-163-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 5610, unit: "per person", range: "¥5610 / person" },
@@ -4122,7 +4122,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-164", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Universal Beijing Resort & Badaling Great Wall & Summer Palace",
-    images: ["assets/images/ce/bj/bj-164-1.jpg", "assets/images/ce/bj/bj-164-2.jpg", "assets/images/ce/bj/bj-164-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-164-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-164-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-164-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 5260, unit: "per person", range: "¥5260 / person" },
@@ -4134,7 +4134,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-165", subcat: "tour", name: "Beijing 3-Day Small-Group Tour · Tiananmen Square & Forbidden City & Summer Palace & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-165-1.jpg", "assets/images/ce/bj/bj-165-2.jpg", "assets/images/ce/bj/bj-165-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-165-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-165-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-165-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 4210, unit: "per person", range: "¥4210 / person" },
@@ -4146,7 +4146,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-166", subcat: "tour", name: "Beijing 3-Day Guided Group Tour · Forbidden City & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-166-1.jpg", "assets/images/ce/bj/bj-166-2.jpg", "assets/images/ce/bj/bj-166-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-166-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-166-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-166-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2590, unit: "per person", range: "¥2590 / person" },
@@ -4158,7 +4158,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-167", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-167-1.jpg", "assets/images/ce/bj/bj-167-2.jpg", "assets/images/ce/bj/bj-167-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-167-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-167-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-167-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4220, unit: "per person", range: "¥4220 / person" },
@@ -4170,7 +4170,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-168", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City",
-    images: ["assets/images/ce/bj/bj-168-1.jpg", "assets/images/ce/bj/bj-168-2.jpg", "assets/images/ce/bj/bj-168-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-168-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-168-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-168-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3840, unit: "per person", range: "¥3840 / person" },
@@ -4182,7 +4182,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-169", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Forbidden City & Prince Gong's Mansion & Badaling Great Wall & Summer Palace",
-    images: ["assets/images/ce/bj/bj-169-1.jpg", "assets/images/ce/bj/bj-169-2.jpg", "assets/images/ce/bj/bj-169-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-169-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-169-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-169-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 5160, unit: "per person", range: "¥5160 / person" },
@@ -4194,7 +4194,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-170", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Universal Beijing Resort & Forbidden City & Badaling Great Wall & Summer Palace",
-    images: ["assets/images/ce/bj/bj-170-1.jpg", "assets/images/ce/bj/bj-170-2.jpg", "assets/images/ce/bj/bj-170-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-170-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-170-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-170-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2520, unit: "per person", range: "¥2520 / person" },
@@ -4206,7 +4206,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-171", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Tianjin & Universal Beijing Resort",
-    images: ["assets/images/ce/bj/bj-171-1.jpg", "assets/images/ce/bj/bj-171-2.jpg", "assets/images/ce/bj/bj-171-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-171-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-171-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-171-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 7450, unit: "per person", range: "¥7450 / person" },
@@ -4218,7 +4218,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-172", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Badaling Great Wall & Summer Palace & Forbidden City",
-    images: ["assets/images/ce/bj/bj-172-1.jpg", "assets/images/ce/bj/bj-172-2.jpg", "assets/images/ce/bj/bj-172-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-172-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-172-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-172-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4460, unit: "per person", range: "¥4460 / person" },
@@ -4230,7 +4230,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-173", subcat: "tour", name: "Beijing 9-Day Guided Group Tour · Forbidden City & Summer Palace & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-173-1.jpg", "assets/images/ce/bj/bj-173-2.jpg", "assets/images/ce/bj/bj-173-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-173-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-173-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-173-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 6590, unit: "per person", range: "¥6590 / person" },
@@ -4242,7 +4242,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-174", subcat: "tour", name: "Beijing 4-Day Small-Group Tour · Universal Beijing Resort",
-    images: ["assets/images/ce/bj/bj-174-1.jpg", "assets/images/ce/bj/bj-174-2.jpg", "assets/images/ce/bj/bj-174-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-174-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-174-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-174-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 4960, unit: "per person", range: "¥4960 / person" },
@@ -4254,7 +4254,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-175", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Forbidden City",
-    images: ["assets/images/ce/bj/bj-175-1.jpg", "assets/images/ce/bj/bj-175-2.jpg", "assets/images/ce/bj/bj-175-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-175-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-175-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-175-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5360, unit: "per person", range: "¥5360 / person" },
@@ -4266,7 +4266,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-176", subcat: "tour", name: "Beijing 3-Day Guided Group Tour · Forbidden City & Badaling Great Wall & Summer Palace & Prince Gong's Mansion",
-    images: ["assets/images/ce/bj/bj-176-1.jpg", "assets/images/ce/bj/bj-176-2.jpg", "assets/images/ce/bj/bj-176-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-176-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-176-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-176-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 3010, unit: "per person", range: "¥3010 / person" },
@@ -4278,7 +4278,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-177", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Badaling Great Wall & Forbidden City & Temple of Heaven & Summer Palace",
-    images: ["assets/images/ce/bj/bj-177-1.jpg", "assets/images/ce/bj/bj-177-2.jpg", "assets/images/ce/bj/bj-177-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-177-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-177-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-177-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -4290,7 +4290,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-178", subcat: "tour", name: "Beijing 4-Day Small-Group Tour · Forbidden City & Prince Gong's Mansion & Badaling Great Wall & Summer Palace · Route 178",
-    images: ["assets/images/ce/bj/bj-178-1.jpg", "assets/images/ce/bj/bj-178-2.jpg", "assets/images/ce/bj/bj-178-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-178-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-178-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-178-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 4530, unit: "per person", range: "¥4530 / person" },
@@ -4302,7 +4302,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-179", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Route 179",
-    images: ["assets/images/ce/bj/bj-179-1.jpg", "assets/images/ce/bj/bj-179-2.jpg", "assets/images/ce/bj/bj-179-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-179-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-179-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-179-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4990, unit: "per person", range: "¥4990 / person" },
@@ -4314,7 +4314,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-180", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Tiananmen Square & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-180-1.jpg", "assets/images/ce/bj/bj-180-2.jpg", "assets/images/ce/bj/bj-180-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-180-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-180-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-180-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3610, unit: "per person", range: "¥3610 / person" },
@@ -4326,7 +4326,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-181", subcat: "tour", name: "Beijing 3-Day Small-Group Tour · Badaling Great Wall & Summer Palace & Temple of Heaven & Old Summer Palace",
-    images: ["assets/images/ce/bj/bj-181-1.jpg", "assets/images/ce/bj/bj-181-2.jpg", "assets/images/ce/bj/bj-181-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-181-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-181-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-181-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 3510, unit: "per person", range: "¥3510 / person" },
@@ -4338,7 +4338,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-182", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Chengde & Bashang Grassland & Ulan Butong Grassland",
-    images: ["assets/images/ce/bj/bj-182-1.jpg", "assets/images/ce/bj/bj-182-2.jpg", "assets/images/ce/bj/bj-182-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-182-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-182-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-182-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3630, unit: "per person", range: "¥3630 / person" },
@@ -4350,7 +4350,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-183", subcat: "tour", name: "Beijing 3-Day Guided Group Tour · Forbidden City & Temple of Heaven",
-    images: ["assets/images/ce/bj/bj-183-1.jpg", "assets/images/ce/bj/bj-183-2.jpg", "assets/images/ce/bj/bj-183-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-183-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-183-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-183-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 3400, unit: "per person", range: "¥3400 / person" },
@@ -4362,7 +4362,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-184", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Tianjin & Qinhuangdao & Beidaihe",
-    images: ["assets/images/ce/bj/bj-184-1.jpg", "assets/images/ce/bj/bj-184-2.jpg", "assets/images/ce/bj/bj-184-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-184-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-184-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-184-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 8190, unit: "per person", range: "¥8190 / person" },
@@ -4374,7 +4374,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-185", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Tianjin & Forbidden City",
-    images: ["assets/images/ce/bj/bj-185-1.jpg", "assets/images/ce/bj/bj-185-2.jpg", "assets/images/ce/bj/bj-185-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-185-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-185-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-185-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5710, unit: "per person", range: "¥5710 / person" },
@@ -4386,7 +4386,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-186", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Badaling Great Wall & Summer Palace & Temple of Heaven",
-    images: ["assets/images/ce/bj/bj-186-1.jpg", "assets/images/ce/bj/bj-186-2.jpg", "assets/images/ce/bj/bj-186-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-186-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-186-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-186-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3930, unit: "per person", range: "¥3930 / person" },
@@ -4398,7 +4398,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-187", subcat: "tour", name: "Beijing 9-Day Guided Group Tour · Tianjin & Chengde & Beidaihe",
-    images: ["assets/images/ce/bj/bj-187-1.jpg", "assets/images/ce/bj/bj-187-2.jpg", "assets/images/ce/bj/bj-187-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-187-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-187-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-187-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -4410,7 +4410,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-188", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Tiananmen Square & Forbidden City & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-188-1.jpg", "assets/images/ce/bj/bj-188-2.jpg", "assets/images/ce/bj/bj-188-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-188-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-188-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-188-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3840, unit: "per person", range: "¥3840 / person" },
@@ -4422,7 +4422,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-189", subcat: "tour", name: "Beijing 3-Day Small-Group Tour · Forbidden City & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-189-1.jpg", "assets/images/ce/bj/bj-189-2.jpg", "assets/images/ce/bj/bj-189-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-189-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-189-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-189-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 3640, unit: "per person", range: "¥3640 / person" },
@@ -4434,7 +4434,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-190", subcat: "tour", name: "Beijing 3-Day Guided Group Tour · Prince Gong's Mansion & Forbidden City & Badaling Great Wall & Summer Palace",
-    images: ["assets/images/ce/bj/bj-190-1.jpg", "assets/images/ce/bj/bj-190-2.jpg", "assets/images/ce/bj/bj-190-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-190-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-190-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-190-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2240, unit: "per person", range: "¥2240 / person" },
@@ -4446,7 +4446,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-191", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Summer Palace",
-    images: ["assets/images/ce/bj/bj-191-1.jpg", "assets/images/ce/bj/bj-191-2.jpg", "assets/images/ce/bj/bj-191-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-191-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-191-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-191-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3920, unit: "per person", range: "¥3920 / person" },
@@ -4458,7 +4458,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-192", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Forbidden City & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-192-1.jpg", "assets/images/ce/bj/bj-192-2.jpg", "assets/images/ce/bj/bj-192-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-192-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-192-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-192-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2470, unit: "per person", range: "¥2470 / person" },
@@ -4470,7 +4470,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-193", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Chengde",
-    images: ["assets/images/ce/bj/bj-193-1.jpg", "assets/images/ce/bj/bj-193-2.jpg", "assets/images/ce/bj/bj-193-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-193-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-193-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-193-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5970, unit: "per person", range: "¥5970 / person" },
@@ -4482,7 +4482,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-194", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Tiananmen Square & Badaling Great Wall & Prince Gong's Mansion",
-    images: ["assets/images/ce/bj/bj-194-1.jpg", "assets/images/ce/bj/bj-194-2.jpg", "assets/images/ce/bj/bj-194-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-194-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-194-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-194-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5160, unit: "per person", range: "¥5160 / person" },
@@ -4494,7 +4494,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-195", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Chengde & Mulan Weichang & Ulan Butong Grassland",
-    images: ["assets/images/ce/bj/bj-195-1.jpg", "assets/images/ce/bj/bj-195-2.jpg", "assets/images/ce/bj/bj-195-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-195-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-195-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-195-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4720, unit: "per person", range: "¥4720 / person" },
@@ -4506,7 +4506,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-196", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Temple of Heaven & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-196-1.jpg", "assets/images/ce/bj/bj-196-2.jpg", "assets/images/ce/bj/bj-196-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-196-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-196-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-196-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5130, unit: "per person", range: "¥5130 / person" },
@@ -4518,7 +4518,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-197", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Chengde & Ulan Butong Grassland & Mulan Weichang & Gubei Water Town",
-    images: ["assets/images/ce/bj/bj-197-1.jpg", "assets/images/ce/bj/bj-197-2.jpg", "assets/images/ce/bj/bj-197-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-197-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-197-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-197-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5450, unit: "per person", range: "¥5450 / person" },
@@ -4530,7 +4530,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-198", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Temple of Heaven & Summer Palace & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-198-1.jpg", "assets/images/ce/bj/bj-198-2.jpg", "assets/images/ce/bj/bj-198-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-198-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-198-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-198-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4200, unit: "per person", range: "¥4200 / person" },
@@ -4542,7 +4542,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-199", subcat: "tour", name: "Beijing 3-Day Small-Group Tour · Forbidden City & Summer Palace & Temple of Heaven",
-    images: ["assets/images/ce/bj/bj-199-1.jpg", "assets/images/ce/bj/bj-199-2.jpg", "assets/images/ce/bj/bj-199-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-199-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-199-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-199-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 3580, unit: "per person", range: "¥3580 / person" },
@@ -4554,7 +4554,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-200", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Forbidden City & Badaling Great Wall & Summer Palace & Temple of Heaven",
-    images: ["assets/images/ce/bj/bj-200-1.jpg", "assets/images/ce/bj/bj-200-2.jpg", "assets/images/ce/bj/bj-200-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-200-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-200-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-200-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 4920, unit: "per person", range: "¥4920 / person" },
@@ -4566,7 +4566,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-201", subcat: "tour", name: "Beijing 3-Day Guided Group Tour · Forbidden City & Badaling Great Wall & Summer Palace",
-    images: ["assets/images/ce/bj/bj-201-1.jpg", "assets/images/ce/bj/bj-201-2.jpg", "assets/images/ce/bj/bj-201-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-201-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-201-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-201-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 3010, unit: "per person", range: "¥3010 / person" },
@@ -4578,7 +4578,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-202", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Tianjin & Chengde & Beidaihe",
-    images: ["assets/images/ce/bj/bj-202-1.jpg", "assets/images/ce/bj/bj-202-2.jpg", "assets/images/ce/bj/bj-202-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-202-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-202-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-202-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -4590,7 +4590,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-203", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Tianjin",
-    images: ["assets/images/ce/bj/bj-203-1.jpg", "assets/images/ce/bj/bj-203-2.jpg", "assets/images/ce/bj/bj-203-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-203-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-203-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-203-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4770, unit: "per person", range: "¥4770 / person" },
@@ -4602,7 +4602,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-204", subcat: "tour", name: "Beijing 10-Day Guided Group Tour · Tianjin & Chengde & Beidaihe",
-    images: ["assets/images/ce/bj/bj-204-1.jpg", "assets/images/ce/bj/bj-204-2.jpg", "assets/images/ce/bj/bj-204-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-204-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-204-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-204-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -4614,7 +4614,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-205", subcat: "tour", name: "Beijing 8-Day Guided Group Tour · Chengde & Beidaihe",
-    images: ["assets/images/ce/bj/bj-205-1.jpg", "assets/images/ce/bj/bj-205-2.jpg", "assets/images/ce/bj/bj-205-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-205-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-205-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-205-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 7900, unit: "per person", range: "¥7900 / person" },
@@ -4626,7 +4626,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-206", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Qinhuangdao & Beidaihe",
-    images: ["assets/images/ce/bj/bj-206-1.jpg", "assets/images/ce/bj/bj-206-2.jpg", "assets/images/ce/bj/bj-206-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-206-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-206-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-206-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6100, unit: "per person", range: "¥6100 / person" },
@@ -4638,7 +4638,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-207", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Forbidden City",
-    images: ["assets/images/ce/bj/bj-207-1.jpg", "assets/images/ce/bj/bj-207-2.jpg", "assets/images/ce/bj/bj-207-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-207-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-207-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-207-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5460, unit: "per person", range: "¥5460 / person" },
@@ -4650,7 +4650,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-208", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Chengde & Bashang Grassland & Ulan Butong Grassland · Route 208",
-    images: ["assets/images/ce/bj/bj-208-1.jpg", "assets/images/ce/bj/bj-208-2.jpg", "assets/images/ce/bj/bj-208-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-208-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-208-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-208-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3600, unit: "per person", range: "¥3600 / person" },
@@ -4662,7 +4662,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-209", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Summer Palace & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-209-1.jpg", "assets/images/ce/bj/bj-209-2.jpg", "assets/images/ce/bj/bj-209-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-209-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-209-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-209-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4040, unit: "per person", range: "¥4040 / person" },
@@ -4674,7 +4674,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-210", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Chengde",
-    images: ["assets/images/ce/bj/bj-210-1.jpg", "assets/images/ce/bj/bj-210-2.jpg", "assets/images/ce/bj/bj-210-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-210-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-210-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-210-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5220, unit: "per person", range: "¥5220 / person" },
@@ -4686,7 +4686,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-211", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Beidaihe",
-    images: ["assets/images/ce/bj/bj-211-1.jpg", "assets/images/ce/bj/bj-211-2.jpg", "assets/images/ce/bj/bj-211-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-211-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-211-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-211-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5580, unit: "per person", range: "¥5580 / person" },
@@ -4698,7 +4698,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-212", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Chengde & Mulan Weichang & Ulan Butong Grassland & Bashang Grassland",
-    images: ["assets/images/ce/bj/bj-212-1.jpg", "assets/images/ce/bj/bj-212-2.jpg", "assets/images/ce/bj/bj-212-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-212-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-212-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-212-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3990, unit: "per person", range: "¥3990 / person" },
@@ -4710,7 +4710,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-213", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Forbidden City & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-213-1.jpg", "assets/images/ce/bj/bj-213-2.jpg", "assets/images/ce/bj/bj-213-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-213-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-213-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-213-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4490, unit: "per person", range: "¥4490 / person" },
@@ -4722,7 +4722,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-214", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Tianjin & Chengde",
-    images: ["assets/images/ce/bj/bj-214-1.jpg", "assets/images/ce/bj/bj-214-2.jpg", "assets/images/ce/bj/bj-214-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-214-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-214-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-214-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6480, unit: "per person", range: "¥6480 / person" },
@@ -4734,7 +4734,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-215", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Chengde & Beidaihe",
-    images: ["assets/images/ce/bj/bj-215-1.jpg", "assets/images/ce/bj/bj-215-2.jpg", "assets/images/ce/bj/bj-215-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-215-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-215-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-215-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4980, unit: "per person", range: "¥4980 / person" },
@@ -4746,7 +4746,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-216", subcat: "tour", name: "Beijing 8-Day Guided Group Tour · Tianjin & Chengde",
-    images: ["assets/images/ce/bj/bj-216-1.jpg", "assets/images/ce/bj/bj-216-2.jpg", "assets/images/ce/bj/bj-216-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-216-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-216-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-216-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 7970, unit: "per person", range: "¥7970 / person" },
@@ -4758,7 +4758,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-217", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Chengde & Beidaihe",
-    images: ["assets/images/ce/bj/bj-217-1.jpg", "assets/images/ce/bj/bj-217-2.jpg", "assets/images/ce/bj/bj-217-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-217-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-217-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-217-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5280, unit: "per person", range: "¥5280 / person" },
@@ -4770,7 +4770,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-218", subcat: "tour", name: "Beijing 4-Day Small-Group Tour · Mulan Weichang & Ulan Butong Grassland & Saihanba Forest Park",
-    images: ["assets/images/ce/bj/bj-218-1.jpg", "assets/images/ce/bj/bj-218-2.jpg", "assets/images/ce/bj/bj-218-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-218-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-218-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-218-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3720, unit: "per person", range: "¥3720 / person" },
@@ -4782,7 +4782,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-219", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Tianjin & Beidaihe",
-    images: ["assets/images/ce/bj/bj-219-1.jpg", "assets/images/ce/bj/bj-219-2.jpg", "assets/images/ce/bj/bj-219-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-219-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-219-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-219-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -4794,7 +4794,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-220", subcat: "tour", name: "Beijing 3-Day Small-Group Tour · Tiananmen Square & Forbidden City & Badaling Great Wall & Summer Palace",
-    images: ["assets/images/ce/bj/bj-220-1.jpg", "assets/images/ce/bj/bj-220-2.jpg", "assets/images/ce/bj/bj-220-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-220-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-220-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-220-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 4480, unit: "per person", range: "¥4480 / person" },
@@ -4806,7 +4806,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-221", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Ulan Butong Grassland & Mulan Weichang & Saihanba Forest Park & Chengde",
-    images: ["assets/images/ce/bj/bj-221-1.jpg", "assets/images/ce/bj/bj-221-2.jpg", "assets/images/ce/bj/bj-221-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-221-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-221-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-221-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5090, unit: "per person", range: "¥5090 / person" },
@@ -4818,7 +4818,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-222", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Temple of Heaven & Summer Palace",
-    images: ["assets/images/ce/bj/bj-222-1.jpg", "assets/images/ce/bj/bj-222-2.jpg", "assets/images/ce/bj/bj-222-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-222-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-222-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-222-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4770, unit: "per person", range: "¥4770 / person" },
@@ -4830,7 +4830,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-223", subcat: "tour", name: "Beijing 3-Day Small-Group Tour · Tiananmen Square & Forbidden City & Summer Palace & Old Summer Palace",
-    images: ["assets/images/ce/bj/bj-223-1.jpg", "assets/images/ce/bj/bj-223-2.jpg", "assets/images/ce/bj/bj-223-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-223-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-223-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-223-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 5370, unit: "per person", range: "¥5370 / person" },
@@ -4842,7 +4842,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-224", subcat: "tour", name: "Beijing 10-Day Guided Group Tour · Nanjing & Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/bj/bj-224-1.jpg", "assets/images/ce/bj/bj-224-2.jpg", "assets/images/ce/bj/bj-224-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-224-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-224-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-224-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 5580, unit: "per person", range: "¥5580 / person" },
@@ -4854,7 +4854,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-225", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Ulan Butong Grassland & Mulan Weichang & Saihanba Forest Park & Chengde",
-    images: ["assets/images/ce/bj/bj-225-1.jpg", "assets/images/ce/bj/bj-225-2.jpg", "assets/images/ce/bj/bj-225-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-225-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-225-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-225-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5840, unit: "per person", range: "¥5840 / person" },
@@ -4866,7 +4866,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-226", subcat: "tour", name: "Beijing 10-Day Guided Group Tour · Hangzhou & Wuzhen & Forbidden City & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-226-1.jpg", "assets/images/ce/bj/bj-226-2.jpg", "assets/images/ce/bj/bj-226-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-226-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-226-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-226-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 6900, unit: "per person", range: "¥6900 / person" },
@@ -4878,7 +4878,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-227", subcat: "tour", name: "Beijing 7-Day Small-Group Tour · Tianjin & Universal Beijing Resort",
-    images: ["assets/images/ce/bj/bj-227-1.jpg", "assets/images/ce/bj/bj-227-2.jpg", "assets/images/ce/bj/bj-227-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-227-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-227-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-227-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6690, unit: "per person", range: "¥6690 / person" },
@@ -4890,7 +4890,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-228", subcat: "tour", name: "Beijing 7-Day Small-Group Tour · Tianjin",
-    images: ["assets/images/ce/bj/bj-228-1.jpg", "assets/images/ce/bj/bj-228-2.jpg", "assets/images/ce/bj/bj-228-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-228-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-228-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-228-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 7730, unit: "per person", range: "¥7730 / person" },
@@ -4902,7 +4902,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-229", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Tianjin",
-    images: ["assets/images/ce/bj/bj-229-1.jpg", "assets/images/ce/bj/bj-229-2.jpg", "assets/images/ce/bj/bj-229-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-229-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-229-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-229-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5260, unit: "per person", range: "¥5260 / person" },
@@ -4914,7 +4914,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-230", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Forbidden City · Route 230",
-    images: ["assets/images/ce/bj/bj-230-1.jpg", "assets/images/ce/bj/bj-230-2.jpg", "assets/images/ce/bj/bj-230-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-230-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-230-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-230-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6610, unit: "per person", range: "¥6610 / person" },
@@ -4926,7 +4926,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-231", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City · Route 231",
-    images: ["assets/images/ce/bj/bj-231-1.jpg", "assets/images/ce/bj/bj-231-2.jpg", "assets/images/ce/bj/bj-231-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-231-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-231-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-231-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5310, unit: "per person", range: "¥5310 / person" },
@@ -4938,7 +4938,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-232", subcat: "tour", name: "Beijing 3-Day Small-Group Tour · Tiananmen Square & Forbidden City & Summer Palace & Old Summer Palace & Temple of Heaven",
-    images: ["assets/images/ce/bj/bj-232-1.jpg", "assets/images/ce/bj/bj-232-2.jpg", "assets/images/ce/bj/bj-232-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-232-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-232-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-232-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 5540, unit: "per person", range: "¥5540 / person" },
@@ -4950,7 +4950,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-233", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Forbidden City",
-    images: ["assets/images/ce/bj/bj-233-1.jpg", "assets/images/ce/bj/bj-233-2.jpg", "assets/images/ce/bj/bj-233-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-233-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-233-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-233-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6870, unit: "per person", range: "¥6870 / person" },
@@ -4962,7 +4962,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-234", subcat: "tour", name: "Beijing 8-Day Guided Group Tour · Suzhou & Hangzhou & Wuzhen & Forbidden City",
-    images: ["assets/images/ce/bj/bj-234-1.jpg", "assets/images/ce/bj/bj-234-2.jpg", "assets/images/ce/bj/bj-234-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-234-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-234-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-234-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 6190, unit: "per person", range: "¥6190 / person" },
@@ -4974,7 +4974,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-235", subcat: "tour", name: "Beijing 3-Day Guided Group Tour · Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-235-1.jpg", "assets/images/ce/bj/bj-235-2.jpg", "assets/images/ce/bj/bj-235-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-235-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-235-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-235-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 3180, unit: "per person", range: "¥3180 / person" },
@@ -4986,7 +4986,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-236", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Forbidden City & Prince Gong's Mansion & Badaling Great Wall & Summer Palace & Old Summer Palace",
-    images: ["assets/images/ce/bj/bj-236-1.jpg", "assets/images/ce/bj/bj-236-2.jpg", "assets/images/ce/bj/bj-236-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-236-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-236-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-236-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3380, unit: "per person", range: "¥3380 / person" },
@@ -4998,7 +4998,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-237", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Tianjin & Chengde & Beidaihe · Route 237",
-    images: ["assets/images/ce/bj/bj-237-1.jpg", "assets/images/ce/bj/bj-237-2.jpg", "assets/images/ce/bj/bj-237-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-237-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-237-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-237-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6130, unit: "per person", range: "¥6130 / person" },
@@ -5010,7 +5010,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-238", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Zhangjiakou & Chongli & Bashang Grassland & Ulan Butong Grassland",
-    images: ["assets/images/ce/bj/bj-238-1.jpg", "assets/images/ce/bj/bj-238-2.jpg", "assets/images/ce/bj/bj-238-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-238-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-238-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-238-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 6070, unit: "per person", range: "¥6070 / person" },
@@ -5022,7 +5022,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-239", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Forbidden City & Tiananmen Square & Prince Gong's Mansion & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-239-1.jpg", "assets/images/ce/bj/bj-239-2.jpg", "assets/images/ce/bj/bj-239-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-239-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-239-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-239-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2970, unit: "per person", range: "¥2970 / person" },
@@ -5034,7 +5034,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-240", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City · Route 240",
-    images: ["assets/images/ce/bj/bj-240-1.jpg", "assets/images/ce/bj/bj-240-2.jpg", "assets/images/ce/bj/bj-240-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-240-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-240-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-240-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4880, unit: "per person", range: "¥4880 / person" },
@@ -5046,7 +5046,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-241", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Tiananmen Square & Prince Gong's Mansion & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-241-1.jpg", "assets/images/ce/bj/bj-241-2.jpg", "assets/images/ce/bj/bj-241-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-241-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-241-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-241-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5220, unit: "per person", range: "¥5220 / person" },
@@ -5058,7 +5058,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-242", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Tiananmen Square & Prince Gong's Mansion & Badaling Great Wall & Temple of Heaven",
-    images: ["assets/images/ce/bj/bj-242-1.jpg", "assets/images/ce/bj/bj-242-2.jpg", "assets/images/ce/bj/bj-242-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-242-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-242-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-242-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3430, unit: "per person", range: "¥3430 / person" },
@@ -5070,7 +5070,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-243", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Beidaihe",
-    images: ["assets/images/ce/bj/bj-243-1.jpg", "assets/images/ce/bj/bj-243-2.jpg", "assets/images/ce/bj/bj-243-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-243-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-243-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-243-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 7200, unit: "per person", range: "¥7200 / person" },
@@ -5082,7 +5082,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-244", subcat: "tour", name: "Beijing 9-Day Guided Group Tour · Forbidden City & Summer Palace & Badaling Great Wall & Old Summer Palace",
-    images: ["assets/images/ce/bj/bj-244-1.jpg", "assets/images/ce/bj/bj-244-2.jpg", "assets/images/ce/bj/bj-244-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-244-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-244-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-244-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 6700, unit: "per person", range: "¥6700 / person" },
@@ -5094,7 +5094,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-245", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Temple of Heaven & Summer Palace",
-    images: ["assets/images/ce/bj/bj-245-1.jpg", "assets/images/ce/bj/bj-245-2.jpg", "assets/images/ce/bj/bj-245-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-245-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-245-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-245-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4310, unit: "per person", range: "¥4310 / person" },
@@ -5106,7 +5106,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-246", subcat: "tour", name: "Beijing 3-Day Guided Group Tour · Prince Gong's Mansion & Badaling Great Wall & Summer Palace & Old Summer Palace",
-    images: ["assets/images/ce/bj/bj-246-1.jpg", "assets/images/ce/bj/bj-246-2.jpg", "assets/images/ce/bj/bj-246-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-246-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-246-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-246-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2870, unit: "per person", range: "¥2870 / person" },
@@ -5118,7 +5118,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-247", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Universal Beijing Resort · Route 247",
-    images: ["assets/images/ce/bj/bj-247-1.jpg", "assets/images/ce/bj/bj-247-2.jpg", "assets/images/ce/bj/bj-247-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-247-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-247-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-247-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 6130, unit: "per person", range: "¥6130 / person" },
@@ -5130,7 +5130,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-248", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Forbidden City · Route 248",
-    images: ["assets/images/ce/bj/bj-248-1.jpg", "assets/images/ce/bj/bj-248-2.jpg", "assets/images/ce/bj/bj-248-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-248-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-248-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-248-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5010, unit: "per person", range: "¥5010 / person" },
@@ -5142,7 +5142,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-249", subcat: "tour", name: "Beijing 7-Day Small-Group Tour · Forbidden City",
-    images: ["assets/images/ce/bj/bj-249-1.jpg", "assets/images/ce/bj/bj-249-2.jpg", "assets/images/ce/bj/bj-249-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-249-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-249-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-249-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 7800, unit: "per person", range: "¥7800 / person" },
@@ -5154,7 +5154,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-250", subcat: "tour", name: "Beijing 8-Day Guided Group Tour · Forbidden City & Summer Palace & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-250-1.jpg", "assets/images/ce/bj/bj-250-2.jpg", "assets/images/ce/bj/bj-250-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-250-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-250-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-250-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 7640, unit: "per person", range: "¥7640 / person" },
@@ -5166,7 +5166,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-251", subcat: "tour", name: "Beijing 8-Day Guided Group Tour · Forbidden City & Temple of Heaven & Summer Palace & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-251-1.jpg", "assets/images/ce/bj/bj-251-2.jpg", "assets/images/ce/bj/bj-251-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-251-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-251-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-251-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 7550, unit: "per person", range: "¥7550 / person" },
@@ -5178,7 +5178,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-252", subcat: "tour", name: "Beijing 9-Day Guided Group Tour · Forbidden City & Summer Palace & Badaling Great Wall · Route 252",
-    images: ["assets/images/ce/bj/bj-252-1.jpg", "assets/images/ce/bj/bj-252-2.jpg", "assets/images/ce/bj/bj-252-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-252-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-252-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-252-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 7180, unit: "per person", range: "¥7180 / person" },
@@ -5190,7 +5190,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-253", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Universal Beijing Resort & Forbidden City",
-    images: ["assets/images/ce/bj/bj-253-1.jpg", "assets/images/ce/bj/bj-253-2.jpg", "assets/images/ce/bj/bj-253-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-253-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-253-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-253-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5850, unit: "per person", range: "¥5850 / person" },
@@ -5202,7 +5202,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-254", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Summer Palace & Badaling Great Wall & Military Museum",
-    images: ["assets/images/ce/bj/bj-254-1.jpg", "assets/images/ce/bj/bj-254-2.jpg", "assets/images/ce/bj/bj-254-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-254-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-254-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-254-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 6450, unit: "per person", range: "¥6450 / person" },
@@ -5214,7 +5214,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-255", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Tianjin & Universal Beijing Resort",
-    images: ["assets/images/ce/bj/bj-255-1.jpg", "assets/images/ce/bj/bj-255-2.jpg", "assets/images/ce/bj/bj-255-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-255-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-255-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-255-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6450, unit: "per person", range: "¥6450 / person" },
@@ -5226,7 +5226,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-256", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Summer Palace & Old Summer Palace",
-    images: ["assets/images/ce/bj/bj-256-1.jpg", "assets/images/ce/bj/bj-256-2.jpg", "assets/images/ce/bj/bj-256-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-256-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-256-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-256-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4450, unit: "per person", range: "¥4450 / person" },
@@ -5238,7 +5238,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-257", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Summer Palace & Badaling Great Wall & Prince Gong's Mansion",
-    images: ["assets/images/ce/bj/bj-257-1.jpg", "assets/images/ce/bj/bj-257-2.jpg", "assets/images/ce/bj/bj-257-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-257-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-257-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-257-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4640, unit: "per person", range: "¥4640 / person" },
@@ -5250,7 +5250,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-258", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Summer Palace & Temple of Heaven & Prince Gong's Mansion",
-    images: ["assets/images/ce/bj/bj-258-1.jpg", "assets/images/ce/bj/bj-258-2.jpg", "assets/images/ce/bj/bj-258-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-258-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-258-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-258-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3920, unit: "per person", range: "¥3920 / person" },
@@ -5262,7 +5262,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-259", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Forbidden City & Summer Palace & Prince Gong's Mansion",
-    images: ["assets/images/ce/bj/bj-259-1.jpg", "assets/images/ce/bj/bj-259-2.jpg", "assets/images/ce/bj/bj-259-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-259-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-259-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-259-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2760, unit: "per person", range: "¥2760 / person" },
@@ -5274,7 +5274,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-260", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Forbidden City & Summer Palace & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-260-1.jpg", "assets/images/ce/bj/bj-260-2.jpg", "assets/images/ce/bj/bj-260-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-260-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-260-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-260-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 4840, unit: "per person", range: "¥4840 / person" },
@@ -5286,7 +5286,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-261", subcat: "tour", name: "Beijing 4-Day Small-Group Tour · Tiananmen Square & Forbidden City & Summer Palace & Old Summer Palace",
-    images: ["assets/images/ce/bj/bj-261-1.jpg", "assets/images/ce/bj/bj-261-2.jpg", "assets/images/ce/bj/bj-261-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-261-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-261-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-261-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 7590, unit: "per person", range: "¥7590 / person" },
@@ -5298,7 +5298,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-262", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Forbidden City & Tianjin",
-    images: ["assets/images/ce/bj/bj-262-1.jpg", "assets/images/ce/bj/bj-262-2.jpg", "assets/images/ce/bj/bj-262-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-262-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-262-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-262-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6360, unit: "per person", range: "¥6360 / person" },
@@ -5310,7 +5310,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-263", subcat: "tour", name: "Beijing 7-Day Small-Group Tour · Forbidden City & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-263-1.jpg", "assets/images/ce/bj/bj-263-2.jpg", "assets/images/ce/bj/bj-263-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-263-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-263-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-263-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 11090, unit: "per person", range: "¥11090 / person" },
@@ -5322,7 +5322,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-264", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Summer Palace & Forbidden City & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-264-1.jpg", "assets/images/ce/bj/bj-264-2.jpg", "assets/images/ce/bj/bj-264-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-264-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-264-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-264-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4770, unit: "per person", range: "¥4770 / person" },
@@ -5334,7 +5334,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-265", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Summer Palace & Forbidden City & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-265-1.jpg", "assets/images/ce/bj/bj-265-2.jpg", "assets/images/ce/bj/bj-265-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-265-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-265-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-265-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 4520, unit: "per person", range: "¥4520 / person" },
@@ -5346,7 +5346,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-266", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Badaling Great Wall & Forbidden City & Temple of Heaven",
-    images: ["assets/images/ce/bj/bj-266-1.jpg", "assets/images/ce/bj/bj-266-2.jpg", "assets/images/ce/bj/bj-266-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-266-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-266-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-266-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 5560, unit: "per person", range: "¥5560 / person" },
@@ -5358,7 +5358,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-267", subcat: "tour", name: "Beijing 7-Day Small-Group Tour · Forbidden City & Badaling Great Wall & Universal Beijing Resort",
-    images: ["assets/images/ce/bj/bj-267-1.jpg", "assets/images/ce/bj/bj-267-2.jpg", "assets/images/ce/bj/bj-267-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-267-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-267-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-267-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 9490, unit: "per person", range: "¥9490 / person" },
@@ -5370,7 +5370,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-268", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Tianjin",
-    images: ["assets/images/ce/bj/bj-268-1.jpg", "assets/images/ce/bj/bj-268-2.jpg", "assets/images/ce/bj/bj-268-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-268-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-268-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-268-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5190, unit: "per person", range: "¥5190 / person" },
@@ -5382,7 +5382,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-269", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Summer Palace & Prince Gong's Mansion & Tiananmen Square",
-    images: ["assets/images/ce/bj/bj-269-1.jpg", "assets/images/ce/bj/bj-269-2.jpg", "assets/images/ce/bj/bj-269-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-269-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-269-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-269-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 8010, unit: "per person", range: "¥8010 / person" },
@@ -5394,7 +5394,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-270", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Forbidden City & Badaling Great Wall & Temple of Heaven & Summer Palace",
-    images: ["assets/images/ce/bj/bj-270-1.jpg", "assets/images/ce/bj/bj-270-2.jpg", "assets/images/ce/bj/bj-270-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-270-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-270-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-270-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5580, unit: "per person", range: "¥5580 / person" },
@@ -5406,7 +5406,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-271", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Forbidden City & Summer Palace",
-    images: ["assets/images/ce/bj/bj-271-1.jpg", "assets/images/ce/bj/bj-271-2.jpg", "assets/images/ce/bj/bj-271-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-271-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-271-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-271-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5180, unit: "per person", range: "¥5180 / person" },
@@ -5418,7 +5418,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-272", subcat: "tour", name: "Beijing 4-Day Small-Group Tour · Forbidden City",
-    images: ["assets/images/ce/bj/bj-272-1.jpg", "assets/images/ce/bj/bj-272-2.jpg", "assets/images/ce/bj/bj-272-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-272-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-272-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-272-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 5250, unit: "per person", range: "¥5250 / person" },
@@ -5430,7 +5430,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-273", subcat: "tour", name: "Beijing 4-Day Small-Group Tour · Tiananmen Square & Forbidden City & Badaling Great Wall & Summer Palace",
-    images: ["assets/images/ce/bj/bj-273-1.jpg", "assets/images/ce/bj/bj-273-2.jpg", "assets/images/ce/bj/bj-273-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-273-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-273-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-273-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 7790, unit: "per person", range: "¥7790 / person" },
@@ -5442,7 +5442,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-274", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Tianjin & Universal Beijing Resort",
-    images: ["assets/images/ce/bj/bj-274-1.jpg", "assets/images/ce/bj/bj-274-2.jpg", "assets/images/ce/bj/bj-274-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-274-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-274-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-274-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3800, unit: "per person", range: "¥3800 / person" },
@@ -5454,7 +5454,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-275", subcat: "tour", name: "Beijing 4-Day Small-Group Tour · Tiananmen Square & Forbidden City & Prince Gong's Mansion & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-275-1.jpg", "assets/images/ce/bj/bj-275-2.jpg", "assets/images/ce/bj/bj-275-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-275-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-275-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-275-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 9470, unit: "per person", range: "¥9470 / person" },
@@ -5466,7 +5466,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-276", subcat: "tour", name: "Beijing 9-Day Guided Group Tour · Forbidden City & Temple of Heaven & Badaling Great Wall & Summer Palace",
-    images: ["assets/images/ce/bj/bj-276-1.jpg", "assets/images/ce/bj/bj-276-2.jpg", "assets/images/ce/bj/bj-276-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-276-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-276-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-276-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 6320, unit: "per person", range: "¥6320 / person" },
@@ -5478,7 +5478,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-277", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Forbidden City & Universal Beijing Resort",
-    images: ["assets/images/ce/bj/bj-277-1.jpg", "assets/images/ce/bj/bj-277-2.jpg", "assets/images/ce/bj/bj-277-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-277-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-277-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-277-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6960, unit: "per person", range: "¥6960 / person" },
@@ -5490,7 +5490,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-278", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Forbidden City",
-    images: ["assets/images/ce/bj/bj-278-1.jpg", "assets/images/ce/bj/bj-278-2.jpg", "assets/images/ce/bj/bj-278-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-278-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-278-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-278-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3410, unit: "per person", range: "¥3410 / person" },
@@ -5502,7 +5502,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-279", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Tianjin & Forbidden City",
-    images: ["assets/images/ce/bj/bj-279-1.jpg", "assets/images/ce/bj/bj-279-2.jpg", "assets/images/ce/bj/bj-279-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-279-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-279-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-279-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3170, unit: "per person", range: "¥3170 / person" },
@@ -5514,7 +5514,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-280", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Forbidden City & Badaling Great Wall & Summer Palace & Tiananmen Square",
-    images: ["assets/images/ce/bj/bj-280-1.jpg", "assets/images/ce/bj/bj-280-2.jpg", "assets/images/ce/bj/bj-280-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-280-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-280-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-280-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 6230, unit: "per person", range: "¥6230 / person" },
@@ -5526,7 +5526,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-281", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Tiananmen Square & Forbidden City & Prince Gong's Mansion & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-281-1.jpg", "assets/images/ce/bj/bj-281-2.jpg", "assets/images/ce/bj/bj-281-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-281-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-281-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-281-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 7360, unit: "per person", range: "¥7360 / person" },
@@ -5538,7 +5538,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-282", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Badaling Great Wall & Forbidden City & Summer Palace & Old Summer Palace",
-    images: ["assets/images/ce/bj/bj-282-1.jpg", "assets/images/ce/bj/bj-282-2.jpg", "assets/images/ce/bj/bj-282-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-282-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-282-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-282-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5420, unit: "per person", range: "¥5420 / person" },
@@ -5550,7 +5550,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-283", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Summer Palace & Temple of Heaven",
-    images: ["assets/images/ce/bj/bj-283-1.jpg", "assets/images/ce/bj/bj-283-2.jpg", "assets/images/ce/bj/bj-283-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-283-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-283-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-283-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3880, unit: "per person", range: "¥3880 / person" },
@@ -5562,7 +5562,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-284", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Forbidden City & Universal Beijing Resort",
-    images: ["assets/images/ce/bj/bj-284-1.jpg", "assets/images/ce/bj/bj-284-2.jpg", "assets/images/ce/bj/bj-284-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-284-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-284-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-284-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5890, unit: "per person", range: "¥5890 / person" },
@@ -5574,7 +5574,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-285", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Forbidden City · Route 285",
-    images: ["assets/images/ce/bj/bj-285-1.jpg", "assets/images/ce/bj/bj-285-2.jpg", "assets/images/ce/bj/bj-285-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-285-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-285-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-285-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5910, unit: "per person", range: "¥5910 / person" },
@@ -5586,7 +5586,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-286", subcat: "tour", name: "Beijing 9-Day Guided Group Tour · Forbidden City & Badaling Great Wall & Summer Palace",
-    images: ["assets/images/ce/bj/bj-286-1.jpg", "assets/images/ce/bj/bj-286-2.jpg", "assets/images/ce/bj/bj-286-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-286-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-286-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-286-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 6200, unit: "per person", range: "¥6200 / person" },
@@ -5598,7 +5598,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-287", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Badaling Great Wall & Temple of Heaven & Summer Palace",
-    images: ["assets/images/ce/bj/bj-287-1.jpg", "assets/images/ce/bj/bj-287-2.jpg", "assets/images/ce/bj/bj-287-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-287-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-287-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-287-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 6010, unit: "per person", range: "¥6010 / person" },
@@ -5610,7 +5610,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-288", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Badaling Great Wall & Summer Palace",
-    images: ["assets/images/ce/bj/bj-288-1.jpg", "assets/images/ce/bj/bj-288-2.jpg", "assets/images/ce/bj/bj-288-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-288-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-288-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-288-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4450, unit: "per person", range: "¥4450 / person" },
@@ -5622,7 +5622,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-289", subcat: "tour", name: "Beijing 3-Day Small-Group Tour · Tiananmen Square & Forbidden City & Summer Palace & Temple of Heaven",
-    images: ["assets/images/ce/bj/bj-289-1.jpg", "assets/images/ce/bj/bj-289-2.jpg", "assets/images/ce/bj/bj-289-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-289-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-289-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-289-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 5890, unit: "per person", range: "¥5890 / person" },
@@ -5634,7 +5634,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-290", subcat: "tour", name: "Beijing 8-Day Guided Group Tour · Route 290",
-    images: ["assets/images/ce/bj/bj-290-1.jpg", "assets/images/ce/bj/bj-290-2.jpg", "assets/images/ce/bj/bj-290-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-290-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-290-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-290-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 8490, unit: "per person", range: "¥8490 / person" },
@@ -5646,7 +5646,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-291", subcat: "tour", name: "Beijing 9-Day Guided Group Tour",
-    images: ["assets/images/ce/bj/bj-291-1.jpg", "assets/images/ce/bj/bj-291-2.jpg", "assets/images/ce/bj/bj-291-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-291-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-291-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-291-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 6910, unit: "per person", range: "¥6910 / person" },
@@ -5658,7 +5658,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-292", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Zhangjiakou & Chongli & Chengde & Bashang Grassland",
-    images: ["assets/images/ce/bj/bj-292-1.jpg", "assets/images/ce/bj/bj-292-2.jpg", "assets/images/ce/bj/bj-292-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-292-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-292-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-292-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 6950, unit: "per person", range: "¥6950 / person" },
@@ -5670,7 +5670,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-293", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Chengde & Ulan Butong Grassland & Great Wall",
-    images: ["assets/images/ce/bj/bj-293-1.jpg", "assets/images/ce/bj/bj-293-2.jpg", "assets/images/ce/bj/bj-293-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-293-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-293-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-293-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4120, unit: "per person", range: "¥4120 / person" },
@@ -5682,7 +5682,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-294", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Chengde & Great Wall & Gubei Water Town & Ulan Butong Grassland",
-    images: ["assets/images/ce/bj/bj-294-1.jpg", "assets/images/ce/bj/bj-294-2.jpg", "assets/images/ce/bj/bj-294-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-294-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-294-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-294-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5040, unit: "per person", range: "¥5040 / person" },
@@ -5694,7 +5694,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-295", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Chengde & Bashang Grassland & Ulan Butong Grassland & Mulan Weichang",
-    images: ["assets/images/ce/bj/bj-295-1.jpg", "assets/images/ce/bj/bj-295-2.jpg", "assets/images/ce/bj/bj-295-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-295-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-295-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-295-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2360, unit: "per person", range: "¥2360 / person" },
@@ -5706,7 +5706,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-296", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Bashang Grassland & Ulan Butong Grassland & Mulan Weichang & Chengde",
-    images: ["assets/images/ce/bj/bj-296-1.jpg", "assets/images/ce/bj/bj-296-2.jpg", "assets/images/ce/bj/bj-296-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-296-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-296-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-296-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3780, unit: "per person", range: "¥3780 / person" },
@@ -5718,7 +5718,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-297", subcat: "tour", name: "Beijing 9-Day Guided Group Tour · Route 297",
-    images: ["assets/images/ce/bj/bj-297-1.jpg", "assets/images/ce/bj/bj-297-2.jpg", "assets/images/ce/bj/bj-297-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-297-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-297-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-297-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -5730,7 +5730,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-298", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Chengde & Ulan Butong Grassland",
-    images: ["assets/images/ce/bj/bj-298-1.jpg", "assets/images/ce/bj/bj-298-2.jpg", "assets/images/ce/bj/bj-298-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-298-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-298-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-298-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6610, unit: "per person", range: "¥6610 / person" },
@@ -5742,7 +5742,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-299", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Zhangjiakou & Bashang Grassland & Ulan Butong Grassland & Chengde",
-    images: ["assets/images/ce/bj/bj-299-1.jpg", "assets/images/ce/bj/bj-299-2.jpg", "assets/images/ce/bj/bj-299-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-299-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-299-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-299-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2650, unit: "per person", range: "¥2650 / person" },
@@ -5754,7 +5754,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-300", subcat: "tour", name: "Beijing 8-Day Small-Group Tour · Tianjin",
-    images: ["assets/images/ce/bj/bj-300-1.jpg", "assets/images/ce/bj/bj-300-2.jpg", "assets/images/ce/bj/bj-300-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-300-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-300-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-300-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 10330, unit: "per person", range: "¥10330 / person" },
@@ -5766,7 +5766,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-301", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Zhangjiakou & Chongli & Bashang Grassland & Ulan Butong Grassland",
-    images: ["assets/images/ce/bj/bj-301-1.jpg", "assets/images/ce/bj/bj-301-2.jpg", "assets/images/ce/bj/bj-301-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-301-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-301-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-301-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3450, unit: "per person", range: "¥3450 / person" },
@@ -5778,7 +5778,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-302", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Chengde & Ulan Butong Grassland & Chongli",
-    images: ["assets/images/ce/bj/bj-302-1.jpg", "assets/images/ce/bj/bj-302-2.jpg", "assets/images/ce/bj/bj-302-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-302-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-302-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-302-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 8010, unit: "per person", range: "¥8010 / person" },
@@ -5790,7 +5790,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-303", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Zhangjiakou & Chengde & Bashang Grassland & Ulan Butong Grassland",
-    images: ["assets/images/ce/bj/bj-303-1.jpg", "assets/images/ce/bj/bj-303-2.jpg", "assets/images/ce/bj/bj-303-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-303-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-303-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-303-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3510, unit: "per person", range: "¥3510 / person" },
@@ -5802,7 +5802,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-304", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Summer Palace & Forbidden City & Badaling Great Wall & Temple of Heaven",
-    images: ["assets/images/ce/bj/bj-304-1.jpg", "assets/images/ce/bj/bj-304-2.jpg", "assets/images/ce/bj/bj-304-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-304-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-304-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-304-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6310, unit: "per person", range: "¥6310 / person" },
@@ -5814,7 +5814,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-305", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Zhangjiakou & Chongli & Bashang Grassland & Ulan Butong Grassland & Gubei Water Town",
-    images: ["assets/images/ce/bj/bj-305-1.jpg", "assets/images/ce/bj/bj-305-2.jpg", "assets/images/ce/bj/bj-305-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-305-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-305-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-305-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3870, unit: "per person", range: "¥3870 / person" },
@@ -5826,7 +5826,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-306", subcat: "tour", name: "Beijing 9-Day Guided Group Tour · Route 306",
-    images: ["assets/images/ce/bj/bj-306-1.jpg", "assets/images/ce/bj/bj-306-2.jpg", "assets/images/ce/bj/bj-306-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-306-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-306-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-306-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -5838,7 +5838,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-307", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Forbidden City & Gubei Water Town",
-    images: ["assets/images/ce/bj/bj-307-1.jpg", "assets/images/ce/bj/bj-307-2.jpg", "assets/images/ce/bj/bj-307-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-307-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-307-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-307-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 6350, unit: "per person", range: "¥6350 / person" },
@@ -5850,7 +5850,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-308", subcat: "tour", name: "Beijing 4-Day Small-Group Tour · Tiananmen Square & Forbidden City & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-308-1.jpg", "assets/images/ce/bj/bj-308-2.jpg", "assets/images/ce/bj/bj-308-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-308-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-308-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-308-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 6390, unit: "per person", range: "¥6390 / person" },
@@ -5862,7 +5862,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-309", subcat: "tour", name: "Beijing 11-Day Guided Group Tour · Nanjing & Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/bj/bj-309-1.jpg", "assets/images/ce/bj/bj-309-2.jpg", "assets/images/ce/bj/bj-309-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-309-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-309-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-309-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "11 days", slot: "allday" },
     price: { fixed: 7450, unit: "per person", range: "¥7450 / person" },
@@ -5874,7 +5874,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-310", subcat: "tour", name: "Beijing 10-Day Guided Group Tour · Forbidden City & Summer Palace & Badaling Great Wall & Hangzhou",
-    images: ["assets/images/ce/bj/bj-310-1.jpg", "assets/images/ce/bj/bj-310-2.jpg", "assets/images/ce/bj/bj-310-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-310-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-310-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-310-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -5886,7 +5886,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-311", subcat: "tour", name: "Beijing 10-Day Guided Group Tour · Five East China Cities & Wuzhen",
-    images: ["assets/images/ce/bj/bj-311-1.jpg", "assets/images/ce/bj/bj-311-2.jpg", "assets/images/ce/bj/bj-311-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-311-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-311-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-311-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 7110, unit: "per person", range: "¥7110 / person" },
@@ -5898,7 +5898,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-312", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Summer Palace · Route 312",
-    images: ["assets/images/ce/bj/bj-312-1.jpg", "assets/images/ce/bj/bj-312-2.jpg", "assets/images/ce/bj/bj-312-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-312-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-312-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-312-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 6030, unit: "per person", range: "¥6030 / person" },
@@ -5910,7 +5910,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-313", subcat: "tour", name: "Beijing 8-Day Guided Group Tour · Forbidden City & Summer Palace & Badaling Great Wall · Route 313",
-    images: ["assets/images/ce/bj/bj-313-1.jpg", "assets/images/ce/bj/bj-313-2.jpg", "assets/images/ce/bj/bj-313-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-313-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-313-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-313-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 6080, unit: "per person", range: "¥6080 / person" },
@@ -5922,7 +5922,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-314", subcat: "tour", name: "Beijing 8-Day Guided Group Tour · Forbidden City & Badaling Great Wall & Temple of Heaven & Summer Palace",
-    images: ["assets/images/ce/bj/bj-314-1.jpg", "assets/images/ce/bj/bj-314-2.jpg", "assets/images/ce/bj/bj-314-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-314-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-314-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-314-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 5790, unit: "per person", range: "¥5790 / person" },
@@ -5934,7 +5934,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-103", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-103-1.jpg", "assets/images/ce/sh/sh-103-2.jpg", "assets/images/ce/sh/sh-103-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-103-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-103-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-103-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3110, unit: "per person", range: "¥3110 / person" },
@@ -5946,7 +5946,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-104", subcat: "tour", name: "Shanghai 2-Day Guided Group Tour",
-    images: ["assets/images/ce/sh/sh-104-1.jpg", "assets/images/ce/sh/sh-104-2.jpg", "assets/images/ce/sh/sh-104-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-104-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-104-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-104-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 1340, unit: "per person", range: "¥1340 / person" },
@@ -5958,7 +5958,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-105", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-105-1.jpg", "assets/images/ce/sh/sh-105-2.jpg", "assets/images/ce/sh/sh-105-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-105-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-105-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-105-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 1650, unit: "per person", range: "¥1650 / person" },
@@ -5970,7 +5970,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-106", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-106-1.jpg", "assets/images/ce/sh/sh-106-2.jpg", "assets/images/ce/sh/sh-106-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-106-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-106-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-106-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2090, unit: "per person", range: "¥2090 / person" },
@@ -5982,7 +5982,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-107", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour",
-    images: ["assets/images/ce/sh/sh-107-1.jpg", "assets/images/ce/sh/sh-107-2.jpg", "assets/images/ce/sh/sh-107-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-107-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-107-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-107-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2250, unit: "per person", range: "¥2250 / person" },
@@ -5994,7 +5994,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-108", subcat: "tour", name: "Shanghai 3-Day Small-Group Tour · Oriental Pearl Tower & Huangpu River Cruise & The Bund",
-    images: ["assets/images/ce/sh/sh-108-1.jpg", "assets/images/ce/sh/sh-108-2.jpg", "assets/images/ce/sh/sh-108-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-108-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-108-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-108-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 3150, unit: "per person", range: "¥3150 / person" },
@@ -6006,7 +6006,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-109", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Suzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-109-1.jpg", "assets/images/ce/sh/sh-109-2.jpg", "assets/images/ce/sh/sh-109-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-109-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-109-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-109-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 2130, unit: "per person", range: "¥2130 / person" },
@@ -6018,7 +6018,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-110", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour",
-    images: ["assets/images/ce/sh/sh-110-1.jpg", "assets/images/ce/sh/sh-110-2.jpg", "assets/images/ce/sh/sh-110-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-110-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-110-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-110-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3470, unit: "per person", range: "¥3470 / person" },
@@ -6030,7 +6030,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-111", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Hangzhou & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-111-1.jpg", "assets/images/ce/sh/sh-111-2.jpg", "assets/images/ce/sh/sh-111-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-111-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-111-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-111-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1050, unit: "per person", range: "¥1050 / person" },
@@ -6042,7 +6042,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-112", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower & Suzhou & Humble Administrator's Garden",
-    images: ["assets/images/ce/sh/sh-112-1.jpg", "assets/images/ce/sh/sh-112-2.jpg", "assets/images/ce/sh/sh-112-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-112-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-112-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-112-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5380, unit: "per person", range: "¥5380 / person" },
@@ -6054,7 +6054,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-113", subcat: "tour", name: "Shanghai 2-Day Guided Group Tour · Suzhou",
-    images: ["assets/images/ce/sh/sh-113-1.jpg", "assets/images/ce/sh/sh-113-2.jpg", "assets/images/ce/sh/sh-113-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-113-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-113-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-113-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 1180, unit: "per person", range: "¥1180 / person" },
@@ -6066,7 +6066,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-114", subcat: "tour", name: "Shanghai 7-Day Small-Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-114-1.jpg", "assets/images/ce/sh/sh-114-2.jpg", "assets/images/ce/sh/sh-114-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-114-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-114-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-114-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5820, unit: "per person", range: "¥5820 / person" },
@@ -6078,7 +6078,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-115", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Wuzhen & Suzhou",
-    images: ["assets/images/ce/sh/sh-115-1.jpg", "assets/images/ce/sh/sh-115-2.jpg", "assets/images/ce/sh/sh-115-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-115-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-115-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-115-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1860, unit: "per person", range: "¥1860 / person" },
@@ -6090,7 +6090,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-116", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-116-1.jpg", "assets/images/ce/sh/sh-116-2.jpg", "assets/images/ce/sh/sh-116-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-116-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-116-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-116-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3390, unit: "per person", range: "¥3390 / person" },
@@ -6102,7 +6102,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-117", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-117-1.jpg", "assets/images/ce/sh/sh-117-2.jpg", "assets/images/ce/sh/sh-117-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-117-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-117-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-117-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3710, unit: "per person", range: "¥3710 / person" },
@@ -6114,7 +6114,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-118", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-118-1.jpg", "assets/images/ce/sh/sh-118-2.jpg", "assets/images/ce/sh/sh-118-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-118-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-118-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-118-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3000, unit: "per person", range: "¥3000 / person" },
@@ -6126,7 +6126,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-119", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort",
-    images: ["assets/images/ce/sh/sh-119-1.jpg", "assets/images/ce/sh/sh-119-2.jpg", "assets/images/ce/sh/sh-119-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-119-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-119-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-119-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2950, unit: "per person", range: "¥2950 / person" },
@@ -6138,7 +6138,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-120", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower & Huangpu River & Haichang Ocean Park",
-    images: ["assets/images/ce/sh/sh-120-1.jpg", "assets/images/ce/sh/sh-120-2.jpg", "assets/images/ce/sh/sh-120-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-120-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-120-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-120-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2450, unit: "per person", range: "¥2450 / person" },
@@ -6150,7 +6150,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-121", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour",
-    images: ["assets/images/ce/sh/sh-121-1.jpg", "assets/images/ce/sh/sh-121-2.jpg", "assets/images/ce/sh/sh-121-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-121-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-121-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-121-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2370, unit: "per person", range: "¥2370 / person" },
@@ -6162,7 +6162,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-122", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-122-1.jpg", "assets/images/ce/sh/sh-122-2.jpg", "assets/images/ce/sh/sh-122-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-122-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-122-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-122-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 880, unit: "per person", range: "¥880 / person" },
@@ -6174,7 +6174,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-123", subcat: "tour", name: "Shanghai 4-Day Small-Group Tour · Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-123-1.jpg", "assets/images/ce/sh/sh-123-2.jpg", "assets/images/ce/sh/sh-123-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-123-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-123-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-123-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2420, unit: "per person", range: "¥2420 / person" },
@@ -6186,7 +6186,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-124", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-124-1.jpg", "assets/images/ce/sh/sh-124-2.jpg", "assets/images/ce/sh/sh-124-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-124-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-124-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-124-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4470, unit: "per person", range: "¥4470 / person" },
@@ -6198,7 +6198,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-125", subcat: "tour", name: "Shanghai 4-Day Small-Group Tour · Disney Resort & Oriental Pearl Tower & Huangpu River Cruise & The Bund",
-    images: ["assets/images/ce/sh/sh-125-1.jpg", "assets/images/ce/sh/sh-125-2.jpg", "assets/images/ce/sh/sh-125-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-125-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-125-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-125-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 4350, unit: "per person", range: "¥4350 / person" },
@@ -6210,7 +6210,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-126", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort",
-    images: ["assets/images/ce/sh/sh-126-1.jpg", "assets/images/ce/sh/sh-126-2.jpg", "assets/images/ce/sh/sh-126-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-126-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-126-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-126-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2420, unit: "per person", range: "¥2420 / person" },
@@ -6222,7 +6222,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-127", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Five East China Cities & Wuzhen",
-    images: ["assets/images/ce/sh/sh-127-1.jpg", "assets/images/ce/sh/sh-127-2.jpg", "assets/images/ce/sh/sh-127-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-127-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-127-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-127-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3000, unit: "per person", range: "¥3000 / person" },
@@ -6234,7 +6234,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-128", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Maglev Train & Oriental Pearl Tower & Huangpu River & Shanghai Wild Animal Park",
-    images: ["assets/images/ce/sh/sh-128-1.jpg", "assets/images/ce/sh/sh-128-2.jpg", "assets/images/ce/sh/sh-128-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-128-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-128-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-128-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1800, unit: "per person", range: "¥1800 / person" },
@@ -6246,7 +6246,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-129", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Hangzhou & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-129-1.jpg", "assets/images/ce/sh/sh-129-2.jpg", "assets/images/ce/sh/sh-129-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-129-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-129-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-129-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3690, unit: "per person", range: "¥3690 / person" },
@@ -6258,7 +6258,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-130", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-130-1.jpg", "assets/images/ce/sh/sh-130-2.jpg", "assets/images/ce/sh/sh-130-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-130-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-130-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-130-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2390, unit: "per person", range: "¥2390 / person" },
@@ -6270,7 +6270,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-131", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-131-1.jpg", "assets/images/ce/sh/sh-131-2.jpg", "assets/images/ce/sh/sh-131-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-131-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-131-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-131-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 2660, unit: "per person", range: "¥2660 / person" },
@@ -6282,7 +6282,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-132", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Five East China Cities & Wuzhen",
-    images: ["assets/images/ce/sh/sh-132-1.jpg", "assets/images/ce/sh/sh-132-2.jpg", "assets/images/ce/sh/sh-132-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-132-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-132-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-132-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3280, unit: "per person", range: "¥3280 / person" },
@@ -6294,7 +6294,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-133", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-133-1.jpg", "assets/images/ce/sh/sh-133-2.jpg", "assets/images/ce/sh/sh-133-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-133-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-133-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-133-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2270, unit: "per person", range: "¥2270 / person" },
@@ -6306,7 +6306,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-134", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-134-1.jpg", "assets/images/ce/sh/sh-134-2.jpg", "assets/images/ce/sh/sh-134-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-134-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-134-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-134-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 2850, unit: "per person", range: "¥2850 / person" },
@@ -6318,7 +6318,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-135", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-135-1.jpg", "assets/images/ce/sh/sh-135-2.jpg", "assets/images/ce/sh/sh-135-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-135-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-135-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-135-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3340, unit: "per person", range: "¥3340 / person" },
@@ -6330,7 +6330,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-136", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Suzhou & Shaoxing & Wuzhen",
-    images: ["assets/images/ce/sh/sh-136-1.jpg", "assets/images/ce/sh/sh-136-2.jpg", "assets/images/ce/sh/sh-136-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-136-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-136-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-136-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 1400, unit: "per person", range: "¥1400 / person" },
@@ -6342,7 +6342,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-137", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Disney Resort & Hangzhou & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-137-1.jpg", "assets/images/ce/sh/sh-137-2.jpg", "assets/images/ce/sh/sh-137-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-137-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-137-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-137-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4470, unit: "per person", range: "¥4470 / person" },
@@ -6354,7 +6354,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-138", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-138-1.jpg", "assets/images/ce/sh/sh-138-2.jpg", "assets/images/ce/sh/sh-138-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-138-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-138-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-138-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2340, unit: "per person", range: "¥2340 / person" },
@@ -6366,7 +6366,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-139", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Oriental Pearl Tower & Huangpu River Cruise",
-    images: ["assets/images/ce/sh/sh-139-1.jpg", "assets/images/ce/sh/sh-139-2.jpg", "assets/images/ce/sh/sh-139-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-139-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-139-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-139-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1650, unit: "per person", range: "¥1650 / person" },
@@ -6378,7 +6378,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-140", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Yangzhou & Wuxi & Suzhou",
-    images: ["assets/images/ce/sh/sh-140-1.jpg", "assets/images/ce/sh/sh-140-2.jpg", "assets/images/ce/sh/sh-140-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-140-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-140-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-140-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 1480, unit: "per person", range: "¥1480 / person" },
@@ -6390,7 +6390,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-141", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Suzhou & Wuzhen & Shaoxing",
-    images: ["assets/images/ce/sh/sh-141-1.jpg", "assets/images/ce/sh/sh-141-2.jpg", "assets/images/ce/sh/sh-141-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-141-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-141-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-141-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1050, unit: "per person", range: "¥1050 / person" },
@@ -6402,7 +6402,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-142", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-142-1.jpg", "assets/images/ce/sh/sh-142-2.jpg", "assets/images/ce/sh/sh-142-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-142-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-142-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-142-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2360, unit: "per person", range: "¥2360 / person" },
@@ -6414,7 +6414,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-143", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing & Wuzhen",
-    images: ["assets/images/ce/sh/sh-143-1.jpg", "assets/images/ce/sh/sh-143-2.jpg", "assets/images/ce/sh/sh-143-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-143-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-143-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-143-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3380, unit: "per person", range: "¥3380 / person" },
@@ -6426,7 +6426,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-144", subcat: "tour", name: "Shanghai 4-Day Small-Group Tour · Wuzhen",
-    images: ["assets/images/ce/sh/sh-144-1.jpg", "assets/images/ce/sh/sh-144-2.jpg", "assets/images/ce/sh/sh-144-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-144-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-144-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-144-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3900, unit: "per person", range: "¥3900 / person" },
@@ -6438,7 +6438,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-145", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower & Huangpu River Cruise & The Bund",
-    images: ["assets/images/ce/sh/sh-145-1.jpg", "assets/images/ce/sh/sh-145-2.jpg", "assets/images/ce/sh/sh-145-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-145-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-145-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-145-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3000, unit: "per person", range: "¥3000 / person" },
@@ -6450,7 +6450,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-146", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Disney Resort & Wuzhen",
-    images: ["assets/images/ce/sh/sh-146-1.jpg", "assets/images/ce/sh/sh-146-2.jpg", "assets/images/ce/sh/sh-146-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-146-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-146-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-146-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4320, unit: "per person", range: "¥4320 / person" },
@@ -6462,7 +6462,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-147", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-147-1.jpg", "assets/images/ce/sh/sh-147-2.jpg", "assets/images/ce/sh/sh-147-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-147-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-147-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-147-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3120, unit: "per person", range: "¥3120 / person" },
@@ -6474,7 +6474,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-148", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Disney Resort & Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-148-1.jpg", "assets/images/ce/sh/sh-148-2.jpg", "assets/images/ce/sh/sh-148-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-148-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-148-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-148-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3030, unit: "per person", range: "¥3030 / person" },
@@ -6486,7 +6486,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-149", subcat: "tour", name: "Shanghai 7-Day Small-Group Tour · Five East China Cities & Wuzhen",
-    images: ["assets/images/ce/sh/sh-149-1.jpg", "assets/images/ce/sh/sh-149-2.jpg", "assets/images/ce/sh/sh-149-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-149-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-149-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-149-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5270, unit: "per person", range: "¥5270 / person" },
@@ -6498,7 +6498,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-150", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing & Wuzhen",
-    images: ["assets/images/ce/sh/sh-150-1.jpg", "assets/images/ce/sh/sh-150-2.jpg", "assets/images/ce/sh/sh-150-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-150-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-150-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-150-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4760, unit: "per person", range: "¥4760 / person" },
@@ -6510,7 +6510,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-151", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Suzhou & Hangzhou & Wuzhen · Route 151",
-    images: ["assets/images/ce/sh/sh-151-1.jpg", "assets/images/ce/sh/sh-151-2.jpg", "assets/images/ce/sh/sh-151-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-151-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-151-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-151-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4090, unit: "per person", range: "¥4090 / person" },
@@ -6522,7 +6522,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-152", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Five East China Cities & Wuzhen",
-    images: ["assets/images/ce/sh/sh-152-1.jpg", "assets/images/ce/sh/sh-152-2.jpg", "assets/images/ce/sh/sh-152-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-152-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-152-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-152-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -6534,7 +6534,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-153", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Hangzhou & Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-153-1.jpg", "assets/images/ce/sh/sh-153-2.jpg", "assets/images/ce/sh/sh-153-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-153-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-153-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-153-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3750, unit: "per person", range: "¥3750 / person" },
@@ -6546,7 +6546,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-154", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-154-1.jpg", "assets/images/ce/sh/sh-154-2.jpg", "assets/images/ce/sh/sh-154-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-154-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-154-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-154-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3600, unit: "per person", range: "¥3600 / person" },
@@ -6558,7 +6558,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-155", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Nanjing & Wuxi & Hangzhou",
-    images: ["assets/images/ce/sh/sh-155-1.jpg", "assets/images/ce/sh/sh-155-2.jpg", "assets/images/ce/sh/sh-155-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-155-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-155-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-155-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2700, unit: "per person", range: "¥2700 / person" },
@@ -6570,7 +6570,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-156", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower & Huangpu River & Shanghai Wild Animal Park",
-    images: ["assets/images/ce/sh/sh-156-1.jpg", "assets/images/ce/sh/sh-156-2.jpg", "assets/images/ce/sh/sh-156-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-156-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-156-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-156-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 3, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2340, unit: "per person", range: "¥2340 / person" },
@@ -6582,7 +6582,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-157", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Hangzhou & Suzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-157-1.jpg", "assets/images/ce/sh/sh-157-2.jpg", "assets/images/ce/sh/sh-157-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-157-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-157-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-157-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4380, unit: "per person", range: "¥4380 / person" },
@@ -6594,7 +6594,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-158", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Nanjing & Wuxi & Suzhou & Hangzhou",
-    images: ["assets/images/ce/sh/sh-158-1.jpg", "assets/images/ce/sh/sh-158-2.jpg", "assets/images/ce/sh/sh-158-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-158-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-158-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-158-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4720, unit: "per person", range: "¥4720 / person" },
@@ -6606,7 +6606,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-159", subcat: "tour", name: "Shanghai 8-Day Small-Group Tour · Five East China Cities & Wuzhen",
-    images: ["assets/images/ce/sh/sh-159-1.jpg", "assets/images/ce/sh/sh-159-2.jpg", "assets/images/ce/sh/sh-159-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-159-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-159-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-159-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 5880, unit: "per person", range: "¥5880 / person" },
@@ -6618,7 +6618,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-160", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-160-1.jpg", "assets/images/ce/sh/sh-160-2.jpg", "assets/images/ce/sh/sh-160-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-160-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-160-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-160-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2020, unit: "per person", range: "¥2020 / person" },
@@ -6630,7 +6630,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-161", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Hangzhou & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-161-1.jpg", "assets/images/ce/sh/sh-161-2.jpg", "assets/images/ce/sh/sh-161-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-161-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-161-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-161-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2520, unit: "per person", range: "¥2520 / person" },
@@ -6642,7 +6642,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-162", subcat: "tour", name: "Shanghai 7-Day Small-Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing & Wuzhen",
-    images: ["assets/images/ce/sh/sh-162-1.jpg", "assets/images/ce/sh/sh-162-2.jpg", "assets/images/ce/sh/sh-162-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-162-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-162-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-162-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5400, unit: "per person", range: "¥5400 / person" },
@@ -6654,7 +6654,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-163", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Five East China Cities & Wuzhen",
-    images: ["assets/images/ce/sh/sh-163-1.jpg", "assets/images/ce/sh/sh-163-2.jpg", "assets/images/ce/sh/sh-163-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-163-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-163-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-163-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5940, unit: "per person", range: "¥5940 / person" },
@@ -6666,7 +6666,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-164", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Wuzhen",
-    images: ["assets/images/ce/sh/sh-164-1.jpg", "assets/images/ce/sh/sh-164-2.jpg", "assets/images/ce/sh/sh-164-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-164-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-164-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-164-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2370, unit: "per person", range: "¥2370 / person" },
@@ -6678,7 +6678,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-165", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Five East China Cities & Wuzhen",
-    images: ["assets/images/ce/sh/sh-165-1.jpg", "assets/images/ce/sh/sh-165-2.jpg", "assets/images/ce/sh/sh-165-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-165-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-165-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-165-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4050, unit: "per person", range: "¥4050 / person" },
@@ -6690,7 +6690,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-166", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Disney Resort & Nanjing & Wuxi & Suzhou",
-    images: ["assets/images/ce/sh/sh-166-1.jpg", "assets/images/ce/sh/sh-166-2.jpg", "assets/images/ce/sh/sh-166-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-166-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-166-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-166-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 3600, unit: "per person", range: "¥3600 / person" },
@@ -6702,7 +6702,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-167", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Disney Resort & Oriental Pearl Tower & Huangpu River Cruise & Suzhou",
-    images: ["assets/images/ce/sh/sh-167-1.jpg", "assets/images/ce/sh/sh-167-2.jpg", "assets/images/ce/sh/sh-167-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-167-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-167-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-167-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 6150, unit: "per person", range: "¥6150 / person" },
@@ -6714,7 +6714,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-168", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi & Wuzhen",
-    images: ["assets/images/ce/sh/sh-168-1.jpg", "assets/images/ce/sh/sh-168-2.jpg", "assets/images/ce/sh/sh-168-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-168-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-168-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-168-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4800, unit: "per person", range: "¥4800 / person" },
@@ -6726,7 +6726,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-169", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou · Route 169",
-    images: ["assets/images/ce/sh/sh-169-1.jpg", "assets/images/ce/sh/sh-169-2.jpg", "assets/images/ce/sh/sh-169-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-169-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-169-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-169-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1650, unit: "per person", range: "¥1650 / person" },
@@ -6738,7 +6738,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-170", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Hangzhou & Suzhou & Wuzhen · Route 170",
-    images: ["assets/images/ce/sh/sh-170-1.jpg", "assets/images/ce/sh/sh-170-2.jpg", "assets/images/ce/sh/sh-170-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-170-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-170-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-170-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 1360, unit: "per person", range: "¥1360 / person" },
@@ -6750,7 +6750,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-171", subcat: "tour", name: "Shanghai 7-Day Small-Group Tour · Five East China Cities & Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-171-1.jpg", "assets/images/ce/sh/sh-171-2.jpg", "assets/images/ce/sh/sh-171-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-171-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-171-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-171-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6150, unit: "per person", range: "¥6150 / person" },
@@ -6762,7 +6762,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-172", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-172-1.jpg", "assets/images/ce/sh/sh-172-2.jpg", "assets/images/ce/sh/sh-172-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-172-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-172-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-172-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2870, unit: "per person", range: "¥2870 / person" },
@@ -6774,7 +6774,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-173", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-173-1.jpg", "assets/images/ce/sh/sh-173-2.jpg", "assets/images/ce/sh/sh-173-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-173-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-173-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-173-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4210, unit: "per person", range: "¥4210 / person" },
@@ -6786,7 +6786,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-174", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-174-1.jpg", "assets/images/ce/sh/sh-174-2.jpg", "assets/images/ce/sh/sh-174-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-174-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-174-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-174-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2850, unit: "per person", range: "¥2850 / person" },
@@ -6798,7 +6798,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-175", subcat: "tour", name: "Shanghai 7-Day Small-Group Tour · Suzhou & Hangzhou & Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-175-1.jpg", "assets/images/ce/sh/sh-175-2.jpg", "assets/images/ce/sh/sh-175-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-175-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-175-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-175-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5370, unit: "per person", range: "¥5370 / person" },
@@ -6810,7 +6810,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-176", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Five East China Cities & Disney Resort",
-    images: ["assets/images/ce/sh/sh-176-1.jpg", "assets/images/ce/sh/sh-176-2.jpg", "assets/images/ce/sh/sh-176-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-176-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-176-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-176-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4760, unit: "per person", range: "¥4760 / person" },
@@ -6822,7 +6822,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-177", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-177-1.jpg", "assets/images/ce/sh/sh-177-2.jpg", "assets/images/ce/sh/sh-177-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-177-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-177-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-177-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3220, unit: "per person", range: "¥3220 / person" },
@@ -6834,7 +6834,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-178", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Suzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-178-1.jpg", "assets/images/ce/sh/sh-178-2.jpg", "assets/images/ce/sh/sh-178-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-178-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-178-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-178-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3510, unit: "per person", range: "¥3510 / person" },
@@ -6846,7 +6846,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-179", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Hangzhou & Zhouzhuang & Suzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-179-1.jpg", "assets/images/ce/sh/sh-179-2.jpg", "assets/images/ce/sh/sh-179-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-179-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-179-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-179-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 6870, unit: "per person", range: "¥6870 / person" },
@@ -6858,7 +6858,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-180", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Five East China Cities & Disney Resort & Wuzhen",
-    images: ["assets/images/ce/sh/sh-180-1.jpg", "assets/images/ce/sh/sh-180-2.jpg", "assets/images/ce/sh/sh-180-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-180-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-180-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-180-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4010, unit: "per person", range: "¥4010 / person" },
@@ -6870,7 +6870,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-181", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing & Wuzhen",
-    images: ["assets/images/ce/sh/sh-181-1.jpg", "assets/images/ce/sh/sh-181-2.jpg", "assets/images/ce/sh/sh-181-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-181-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-181-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-181-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3540, unit: "per person", range: "¥3540 / person" },
@@ -6882,7 +6882,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-182", subcat: "tour", name: "Shanghai 3-Day Small-Group Tour · Oriental Pearl Tower",
-    images: ["assets/images/ce/sh/sh-182-1.jpg", "assets/images/ce/sh/sh-182-2.jpg", "assets/images/ce/sh/sh-182-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-182-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-182-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-182-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2190, unit: "per person", range: "¥2190 / person" },
@@ -6894,7 +6894,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-183", subcat: "tour", name: "Shanghai 8-Day Small-Group Tour · Disney Resort & Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-183-1.jpg", "assets/images/ce/sh/sh-183-2.jpg", "assets/images/ce/sh/sh-183-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-183-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-183-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-183-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 5990, unit: "per person", range: "¥5990 / person" },
@@ -6906,7 +6906,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-184", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Five East China Cities & Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-184-1.jpg", "assets/images/ce/sh/sh-184-2.jpg", "assets/images/ce/sh/sh-184-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-184-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-184-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-184-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3390, unit: "per person", range: "¥3390 / person" },
@@ -6918,7 +6918,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-185", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Wuzhen",
-    images: ["assets/images/ce/sh/sh-185-1.jpg", "assets/images/ce/sh/sh-185-2.jpg", "assets/images/ce/sh/sh-185-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-185-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-185-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-185-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 1200, unit: "per person", range: "¥1200 / person" },
@@ -6930,7 +6930,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-186", subcat: "tour", name: "Shanghai 7-Day Small-Group Tour · Nanjing & Wuxi & Suzhou & Hangzhou",
-    images: ["assets/images/ce/sh/sh-186-1.jpg", "assets/images/ce/sh/sh-186-2.jpg", "assets/images/ce/sh/sh-186-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-186-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-186-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-186-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 8090, unit: "per person", range: "¥8090 / person" },
@@ -6942,7 +6942,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-187", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Wuzhen",
-    images: ["assets/images/ce/sh/sh-187-1.jpg", "assets/images/ce/sh/sh-187-2.jpg", "assets/images/ce/sh/sh-187-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-187-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-187-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-187-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3450, unit: "per person", range: "¥3450 / person" },
@@ -6954,7 +6954,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-188", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Legoland Resort & Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-188-1.jpg", "assets/images/ce/sh/sh-188-2.jpg", "assets/images/ce/sh/sh-188-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-188-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-188-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-188-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2270, unit: "per person", range: "¥2270 / person" },
@@ -6966,7 +6966,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-189", subcat: "tour", name: "Shanghai 9-Day Small-Group Tour · Five East China Cities & Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-189-1.jpg", "assets/images/ce/sh/sh-189-2.jpg", "assets/images/ce/sh/sh-189-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-189-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-189-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-189-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 7470, unit: "per person", range: "¥7470 / person" },
@@ -6978,7 +6978,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-190", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Suzhou & Wuzhen & Nanjing",
-    images: ["assets/images/ce/sh/sh-190-1.jpg", "assets/images/ce/sh/sh-190-2.jpg", "assets/images/ce/sh/sh-190-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-190-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-190-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-190-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2190, unit: "per person", range: "¥2190 / person" },
@@ -6990,7 +6990,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-191", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Nanjing & Wuxi & Suzhou",
-    images: ["assets/images/ce/sh/sh-191-1.jpg", "assets/images/ce/sh/sh-191-2.jpg", "assets/images/ce/sh/sh-191-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-191-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-191-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-191-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4420, unit: "per person", range: "¥4420 / person" },
@@ -7002,7 +7002,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-192", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Suzhou & Hangzhou & Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-192-1.jpg", "assets/images/ce/sh/sh-192-2.jpg", "assets/images/ce/sh/sh-192-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-192-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-192-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-192-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4050, unit: "per person", range: "¥4050 / person" },
@@ -7014,7 +7014,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-193", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Five East China Cities & Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-193-1.jpg", "assets/images/ce/sh/sh-193-2.jpg", "assets/images/ce/sh/sh-193-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-193-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-193-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-193-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3330, unit: "per person", range: "¥3330 / person" },
@@ -7026,7 +7026,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-194", subcat: "tour", name: "Shanghai 7-Day Small-Group Tour · Yangzhou & Nanjing & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-194-1.jpg", "assets/images/ce/sh/sh-194-2.jpg", "assets/images/ce/sh/sh-194-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-194-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-194-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-194-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5440, unit: "per person", range: "¥5440 / person" },
@@ -7038,7 +7038,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-195", subcat: "tour", name: "Shanghai 7-Day Small-Group Tour · Nanjing & Wuxi & Suzhou",
-    images: ["assets/images/ce/sh/sh-195-1.jpg", "assets/images/ce/sh/sh-195-2.jpg", "assets/images/ce/sh/sh-195-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-195-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-195-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-195-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6120, unit: "per person", range: "¥6120 / person" },
@@ -7050,7 +7050,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-196", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Hangzhou & Suzhou & Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-196-1.jpg", "assets/images/ce/sh/sh-196-2.jpg", "assets/images/ce/sh/sh-196-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-196-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-196-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-196-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4490, unit: "per person", range: "¥4490 / person" },
@@ -7062,7 +7062,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-197", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Legoland Resort & Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-197-1.jpg", "assets/images/ce/sh/sh-197-2.jpg", "assets/images/ce/sh/sh-197-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-197-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-197-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-197-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2580, unit: "per person", range: "¥2580 / person" },
@@ -7074,7 +7074,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-198", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Five East China Cities & Wuzhen",
-    images: ["assets/images/ce/sh/sh-198-1.jpg", "assets/images/ce/sh/sh-198-2.jpg", "assets/images/ce/sh/sh-198-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-198-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-198-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-198-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 1680, unit: "per person", range: "¥1680 / person" },
@@ -7086,7 +7086,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-199", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort & Maglev Train & Oriental Pearl Tower & Huangpu River",
-    images: ["assets/images/ce/sh/sh-199-1.jpg", "assets/images/ce/sh/sh-199-2.jpg", "assets/images/ce/sh/sh-199-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-199-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-199-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-199-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2160, unit: "per person", range: "¥2160 / person" },
@@ -7098,7 +7098,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-200", subcat: "tour", name: "Shanghai 8-Day Small-Group Tour · Five East China Cities & Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-200-1.jpg", "assets/images/ce/sh/sh-200-2.jpg", "assets/images/ce/sh/sh-200-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-200-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-200-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-200-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 7030, unit: "per person", range: "¥7030 / person" },
@@ -7110,7 +7110,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-201", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Five East China Cities & Disney Resort & Wuzhen",
-    images: ["assets/images/ce/sh/sh-201-1.jpg", "assets/images/ce/sh/sh-201-2.jpg", "assets/images/ce/sh/sh-201-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-201-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-201-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-201-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4280, unit: "per person", range: "¥4280 / person" },
@@ -7122,7 +7122,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-202", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Legoland Resort & Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-202-1.jpg", "assets/images/ce/sh/sh-202-2.jpg", "assets/images/ce/sh/sh-202-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-202-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-202-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-202-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3620, unit: "per person", range: "¥3620 / person" },
@@ -7134,7 +7134,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-203", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Suzhou & Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-203-1.jpg", "assets/images/ce/sh/sh-203-2.jpg", "assets/images/ce/sh/sh-203-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-203-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-203-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-203-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 2850, unit: "per person", range: "¥2850 / person" },
@@ -7146,7 +7146,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-204", subcat: "tour", name: "Shanghai 8-Day Small-Group Tour · Five East China Cities & Wuzhen West Gate & Disney Resort",
-    images: ["assets/images/ce/sh/sh-204-1.jpg", "assets/images/ce/sh/sh-204-2.jpg", "assets/images/ce/sh/sh-204-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-204-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-204-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-204-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 7130, unit: "per person", range: "¥7130 / person" },
@@ -7158,7 +7158,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-205", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Suzhou & Wuzhen & Disney Resort · Route 205",
-    images: ["assets/images/ce/sh/sh-205-1.jpg", "assets/images/ce/sh/sh-205-2.jpg", "assets/images/ce/sh/sh-205-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-205-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-205-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-205-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3150, unit: "per person", range: "¥3150 / person" },
@@ -7170,7 +7170,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-206", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Suzhou & Hangzhou & Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-206-1.jpg", "assets/images/ce/sh/sh-206-2.jpg", "assets/images/ce/sh/sh-206-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-206-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-206-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-206-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4140, unit: "per person", range: "¥4140 / person" },
@@ -7182,7 +7182,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-207", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Wuzhen",
-    images: ["assets/images/ce/sh/sh-207-1.jpg", "assets/images/ce/sh/sh-207-2.jpg", "assets/images/ce/sh/sh-207-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-207-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-207-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-207-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 1200, unit: "per person", range: "¥1200 / person" },
@@ -7194,7 +7194,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-208", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Suzhou & Hangzhou & Qiandao Lake",
-    images: ["assets/images/ce/sh/sh-208-1.jpg", "assets/images/ce/sh/sh-208-2.jpg", "assets/images/ce/sh/sh-208-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-208-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-208-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-208-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5330, unit: "per person", range: "¥5330 / person" },
@@ -7206,7 +7206,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-209", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Five East China Cities & Wuzhen & Disney Resort · Route 209",
-    images: ["assets/images/ce/sh/sh-209-1.jpg", "assets/images/ce/sh/sh-209-2.jpg", "assets/images/ce/sh/sh-209-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-209-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-209-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-209-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3260, unit: "per person", range: "¥3260 / person" },
@@ -7218,7 +7218,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-210", subcat: "tour", name: "Shanghai 7-Day Small-Group Tour · Five East China Cities & Wuzhen & Disney Resort · Route 210",
-    images: ["assets/images/ce/sh/sh-210-1.jpg", "assets/images/ce/sh/sh-210-2.jpg", "assets/images/ce/sh/sh-210-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-210-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-210-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-210-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5660, unit: "per person", range: "¥5660 / person" },
@@ -7230,7 +7230,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-211", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Disney Resort & Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-211-1.jpg", "assets/images/ce/sh/sh-211-2.jpg", "assets/images/ce/sh/sh-211-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-211-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-211-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-211-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5550, unit: "per person", range: "¥5550 / person" },
@@ -7242,7 +7242,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-212", subcat: "tour", name: "Shanghai 7-Day Small-Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing & Wuzhen · Route 212",
-    images: ["assets/images/ce/sh/sh-212-1.jpg", "assets/images/ce/sh/sh-212-2.jpg", "assets/images/ce/sh/sh-212-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-212-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-212-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-212-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6370, unit: "per person", range: "¥6370 / person" },
@@ -7254,7 +7254,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-213", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Disney Resort & Nanjing & Wuxi & Suzhou",
-    images: ["assets/images/ce/sh/sh-213-1.jpg", "assets/images/ce/sh/sh-213-2.jpg", "assets/images/ce/sh/sh-213-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-213-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-213-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-213-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4470, unit: "per person", range: "¥4470 / person" },
@@ -7266,7 +7266,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-214", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Five East China Cities & Disney Resort & Wuzhen",
-    images: ["assets/images/ce/sh/sh-214-1.jpg", "assets/images/ce/sh/sh-214-2.jpg", "assets/images/ce/sh/sh-214-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-214-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-214-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-214-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -7278,7 +7278,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-215", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Hangzhou",
-    images: ["assets/images/ce/sh/sh-215-1.jpg", "assets/images/ce/sh/sh-215-2.jpg", "assets/images/ce/sh/sh-215-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-215-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-215-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-215-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3880, unit: "per person", range: "¥3880 / person" },
@@ -7290,7 +7290,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-216", subcat: "tour", name: "Shanghai 4-Day Small-Group Tour · Hongcun Village",
-    images: ["assets/images/ce/sh/sh-216-1.jpg", "assets/images/ce/sh/sh-216-2.jpg", "assets/images/ce/sh/sh-216-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-216-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-216-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-216-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3800, unit: "per person", range: "¥3800 / person" },
@@ -7302,7 +7302,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-217", subcat: "tour", name: "Shanghai 2-Day Small-Group Tour · The Bund & Oriental Pearl Tower",
-    images: ["assets/images/ce/sh/sh-217-1.jpg", "assets/images/ce/sh/sh-217-2.jpg", "assets/images/ce/sh/sh-217-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-217-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-217-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-217-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 2100, unit: "per person", range: "¥2100 / person" },
@@ -7314,7 +7314,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-218", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Yangzhou & Wuxi & Suzhou & Hangzhou",
-    images: ["assets/images/ce/sh/sh-218-1.jpg", "assets/images/ce/sh/sh-218-2.jpg", "assets/images/ce/sh/sh-218-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-218-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-218-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-218-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 1050, unit: "per person", range: "¥1050 / person" },
@@ -7326,7 +7326,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-219", subcat: "tour", name: "Shanghai 2-Day Guided Group Tour · Disney Resort",
-    images: ["assets/images/ce/sh/sh-219-1.jpg", "assets/images/ce/sh/sh-219-2.jpg", "assets/images/ce/sh/sh-219-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-219-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-219-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-219-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 2050, unit: "per person", range: "¥2050 / person" },
@@ -7338,7 +7338,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-220", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Wuzhen & Hangzhou & Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-220-1.jpg", "assets/images/ce/sh/sh-220-2.jpg", "assets/images/ce/sh/sh-220-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-220-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-220-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-220-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 7170, unit: "per person", range: "¥7170 / person" },
@@ -7350,7 +7350,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-221", subcat: "tour", name: "Shanghai 3-Day Small-Group Tour · Disney Resort & Oriental Pearl Tower & Huangpu River Cruise & The Bund",
-    images: ["assets/images/ce/sh/sh-221-1.jpg", "assets/images/ce/sh/sh-221-2.jpg", "assets/images/ce/sh/sh-221-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-221-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-221-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-221-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 3370, unit: "per person", range: "¥3370 / person" },
@@ -7362,7 +7362,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-222", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower & Huangpu River Cruise & The Bund",
-    images: ["assets/images/ce/sh/sh-222-1.jpg", "assets/images/ce/sh/sh-222-2.jpg", "assets/images/ce/sh/sh-222-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-222-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-222-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-222-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3830, unit: "per person", range: "¥3830 / person" },
@@ -7374,7 +7374,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-223", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Nanjing",
-    images: ["assets/images/ce/sh/sh-223-1.jpg", "assets/images/ce/sh/sh-223-2.jpg", "assets/images/ce/sh/sh-223-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-223-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-223-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-223-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3740, unit: "per person", range: "¥3740 / person" },
@@ -7386,7 +7386,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-224", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-224-1.jpg", "assets/images/ce/sh/sh-224-2.jpg", "assets/images/ce/sh/sh-224-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-224-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-224-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-224-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1380, unit: "per person", range: "¥1380 / person" },
@@ -7398,7 +7398,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-225", subcat: "tour", name: "Shanghai 2-Day Small-Group Tour · Disney Resort",
-    images: ["assets/images/ce/sh/sh-225-1.jpg", "assets/images/ce/sh/sh-225-2.jpg", "assets/images/ce/sh/sh-225-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-225-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-225-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-225-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 1690, unit: "per person", range: "¥1690 / person" },
@@ -7410,7 +7410,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-226", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-226-1.jpg", "assets/images/ce/sh/sh-226-2.jpg", "assets/images/ce/sh/sh-226-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-226-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-226-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-226-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 4170, unit: "per person", range: "¥4170 / person" },
@@ -7422,7 +7422,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-227", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Oriental Pearl Tower & Huangpu River Cruise & The Bund",
-    images: ["assets/images/ce/sh/sh-227-1.jpg", "assets/images/ce/sh/sh-227-2.jpg", "assets/images/ce/sh/sh-227-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-227-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-227-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-227-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2920, unit: "per person", range: "¥2920 / person" },
@@ -7434,7 +7434,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-228", subcat: "tour", name: "Shanghai 2-Day Guided Group Tour · The Bund & Oriental Pearl Tower",
-    images: ["assets/images/ce/sh/sh-228-1.jpg", "assets/images/ce/sh/sh-228-2.jpg", "assets/images/ce/sh/sh-228-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-228-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-228-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-228-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 1360, unit: "per person", range: "¥1360 / person" },
@@ -7446,7 +7446,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-229", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort · Route 229",
-    images: ["assets/images/ce/sh/sh-229-1.jpg", "assets/images/ce/sh/sh-229-2.jpg", "assets/images/ce/sh/sh-229-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-229-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-229-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-229-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1770, unit: "per person", range: "¥1770 / person" },
@@ -7458,7 +7458,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-230", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Hangzhou",
-    images: ["assets/images/ce/sh/sh-230-1.jpg", "assets/images/ce/sh/sh-230-2.jpg", "assets/images/ce/sh/sh-230-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-230-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-230-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-230-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 760, unit: "per person", range: "¥760 / person" },
@@ -7470,7 +7470,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-231", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Hangzhou & Nanjing & Wuxi",
-    images: ["assets/images/ce/sh/sh-231-1.jpg", "assets/images/ce/sh/sh-231-2.jpg", "assets/images/ce/sh/sh-231-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-231-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-231-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-231-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4440, unit: "per person", range: "¥4440 / person" },
@@ -7482,7 +7482,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-232", subcat: "tour", name: "Shanghai 7-Day Small-Group Tour · Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-232-1.jpg", "assets/images/ce/sh/sh-232-2.jpg", "assets/images/ce/sh/sh-232-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-232-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-232-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-232-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4950, unit: "per person", range: "¥4950 / person" },
@@ -7494,7 +7494,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-233", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-233-1.jpg", "assets/images/ce/sh/sh-233-2.jpg", "assets/images/ce/sh/sh-233-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-233-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-233-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-233-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5520, unit: "per person", range: "¥5520 / person" },
@@ -7506,7 +7506,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-234", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Hangzhou",
-    images: ["assets/images/ce/sh/sh-234-1.jpg", "assets/images/ce/sh/sh-234-2.jpg", "assets/images/ce/sh/sh-234-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-234-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-234-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-234-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4700, unit: "per person", range: "¥4700 / person" },
@@ -7518,7 +7518,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-235", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Oriental Pearl Tower & Huangpu River",
-    images: ["assets/images/ce/sh/sh-235-1.jpg", "assets/images/ce/sh/sh-235-2.jpg", "assets/images/ce/sh/sh-235-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-235-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-235-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-235-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 3390, unit: "per person", range: "¥3390 / person" },
@@ -7530,7 +7530,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-236", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort & The Bund",
-    images: ["assets/images/ce/sh/sh-236-1.jpg", "assets/images/ce/sh/sh-236-2.jpg", "assets/images/ce/sh/sh-236-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-236-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-236-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-236-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2250, unit: "per person", range: "¥2250 / person" },
@@ -7542,7 +7542,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-237", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Suzhou & Humble Administrator's Garden & Wuzhen West Gate & Hangzhou",
-    images: ["assets/images/ce/sh/sh-237-1.jpg", "assets/images/ce/sh/sh-237-2.jpg", "assets/images/ce/sh/sh-237-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-237-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-237-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-237-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1340, unit: "per person", range: "¥1340 / person" },
@@ -7554,7 +7554,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-238", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Suzhou",
-    images: ["assets/images/ce/sh/sh-238-1.jpg", "assets/images/ce/sh/sh-238-2.jpg", "assets/images/ce/sh/sh-238-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-238-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-238-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-238-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4790, unit: "per person", range: "¥4790 / person" },
@@ -7566,7 +7566,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-239", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Suzhou & Wuxi & Nanjing & Wuzhen",
-    images: ["assets/images/ce/sh/sh-239-1.jpg", "assets/images/ce/sh/sh-239-2.jpg", "assets/images/ce/sh/sh-239-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-239-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-239-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-239-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3000, unit: "per person", range: "¥3000 / person" },
@@ -7578,7 +7578,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-240", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort · Route 240",
-    images: ["assets/images/ce/sh/sh-240-1.jpg", "assets/images/ce/sh/sh-240-2.jpg", "assets/images/ce/sh/sh-240-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-240-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-240-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-240-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1580, unit: "per person", range: "¥1580 / person" },
@@ -7590,7 +7590,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-241", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Wuzhen & Hangzhou & Suzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-241-1.jpg", "assets/images/ce/sh/sh-241-2.jpg", "assets/images/ce/sh/sh-241-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-241-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-241-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-241-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5440, unit: "per person", range: "¥5440 / person" },
@@ -7602,7 +7602,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-242", subcat: "tour", name: "Shanghai 2-Day Guided Group Tour · Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-242-1.jpg", "assets/images/ce/sh/sh-242-2.jpg", "assets/images/ce/sh/sh-242-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-242-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-242-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-242-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 1370, unit: "per person", range: "¥1370 / person" },
@@ -7614,7 +7614,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-243", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Nanjing",
-    images: ["assets/images/ce/sh/sh-243-1.jpg", "assets/images/ce/sh/sh-243-2.jpg", "assets/images/ce/sh/sh-243-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-243-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-243-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-243-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3140, unit: "per person", range: "¥3140 / person" },
@@ -7626,7 +7626,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-244", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower & Shanghai Wild Animal Park",
-    images: ["assets/images/ce/sh/sh-244-1.jpg", "assets/images/ce/sh/sh-244-2.jpg", "assets/images/ce/sh/sh-244-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-244-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-244-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-244-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 3, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4050, unit: "per person", range: "¥4050 / person" },
@@ -7638,7 +7638,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-245", subcat: "tour", name: "Shanghai 4-Day Small-Group Tour",
-    images: ["assets/images/ce/sh/sh-245-1.jpg", "assets/images/ce/sh/sh-245-2.jpg", "assets/images/ce/sh/sh-245-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-245-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-245-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-245-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2530, unit: "per person", range: "¥2530 / person" },
@@ -7650,7 +7650,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-246", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower",
-    images: ["assets/images/ce/sh/sh-246-1.jpg", "assets/images/ce/sh/sh-246-2.jpg", "assets/images/ce/sh/sh-246-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-246-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-246-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-246-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3750, unit: "per person", range: "¥3750 / person" },
@@ -7662,7 +7662,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-247", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · The Bund & Oriental Pearl Tower",
-    images: ["assets/images/ce/sh/sh-247-1.jpg", "assets/images/ce/sh/sh-247-2.jpg", "assets/images/ce/sh/sh-247-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-247-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-247-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-247-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1650, unit: "per person", range: "¥1650 / person" },
@@ -7674,7 +7674,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-248", subcat: "tour", name: "Shanghai 2-Day Guided Group Tour · Oriental Pearl Tower & The Bund",
-    images: ["assets/images/ce/sh/sh-248-1.jpg", "assets/images/ce/sh/sh-248-2.jpg", "assets/images/ce/sh/sh-248-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-248-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-248-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-248-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 2, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 1510, unit: "per person", range: "¥1510 / person" },
@@ -7686,7 +7686,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-249", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour",
-    images: ["assets/images/ce/sh/sh-249-1.jpg", "assets/images/ce/sh/sh-249-2.jpg", "assets/images/ce/sh/sh-249-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-249-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-249-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-249-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3840, unit: "per person", range: "¥3840 / person" },
@@ -7698,7 +7698,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-250", subcat: "tour", name: "Shanghai 3-Day Small-Group Tour",
-    images: ["assets/images/ce/sh/sh-250-1.jpg", "assets/images/ce/sh/sh-250-2.jpg", "assets/images/ce/sh/sh-250-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-250-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-250-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-250-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1860, unit: "per person", range: "¥1860 / person" },
@@ -7710,7 +7710,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-251", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Shanghai Wild Animal Park & Nanjing & The Bund",
-    images: ["assets/images/ce/sh/sh-251-1.jpg", "assets/images/ce/sh/sh-251-2.jpg", "assets/images/ce/sh/sh-251-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-251-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-251-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-251-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 3, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2550, unit: "per person", range: "¥2550 / person" },
@@ -7722,7 +7722,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-252", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-252-1.jpg", "assets/images/ce/sh/sh-252-2.jpg", "assets/images/ce/sh/sh-252-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-252-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-252-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-252-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4820, unit: "per person", range: "¥4820 / person" },
@@ -7734,7 +7734,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-253", subcat: "tour", name: "Shanghai 3-Day Small-Group Tour · Disney Resort",
-    images: ["assets/images/ce/sh/sh-253-1.jpg", "assets/images/ce/sh/sh-253-2.jpg", "assets/images/ce/sh/sh-253-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-253-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-253-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-253-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2750, unit: "per person", range: "¥2750 / person" },
@@ -7746,7 +7746,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-254", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Haichang Ocean Park & The Bund & Nanjing",
-    images: ["assets/images/ce/sh/sh-254-1.jpg", "assets/images/ce/sh/sh-254-2.jpg", "assets/images/ce/sh/sh-254-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-254-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-254-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-254-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 1, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2880, unit: "per person", range: "¥2880 / person" },
@@ -7758,7 +7758,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-255", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Disney Resort",
-    images: ["assets/images/ce/sh/sh-255-1.jpg", "assets/images/ce/sh/sh-255-2.jpg", "assets/images/ce/sh/sh-255-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-255-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-255-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-255-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3060, unit: "per person", range: "¥3060 / person" },
@@ -7770,7 +7770,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-256", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Wuzhen & Hangzhou & Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-256-1.jpg", "assets/images/ce/sh/sh-256-2.jpg", "assets/images/ce/sh/sh-256-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-256-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-256-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-256-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4030, unit: "per person", range: "¥4030 / person" },
@@ -7782,7 +7782,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-257", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Nanjing",
-    images: ["assets/images/ce/sh/sh-257-1.jpg", "assets/images/ce/sh/sh-257-2.jpg", "assets/images/ce/sh/sh-257-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-257-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-257-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-257-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4340, unit: "per person", range: "¥4340 / person" },
@@ -7794,7 +7794,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-258", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Wuzhen West Gate & Hangzhou",
-    images: ["assets/images/ce/sh/sh-258-1.jpg", "assets/images/ce/sh/sh-258-2.jpg", "assets/images/ce/sh/sh-258-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-258-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-258-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-258-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1580, unit: "per person", range: "¥1580 / person" },
@@ -7806,7 +7806,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-259", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-259-1.jpg", "assets/images/ce/sh/sh-259-2.jpg", "assets/images/ce/sh/sh-259-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-259-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-259-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-259-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1500, unit: "per person", range: "¥1500 / person" },
@@ -7818,7 +7818,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-260", subcat: "tour", name: "Shanghai 2-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-260-1.jpg", "assets/images/ce/sh/sh-260-2.jpg", "assets/images/ce/sh/sh-260-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-260-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-260-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-260-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 2400, unit: "per person", range: "¥2400 / person" },
@@ -7830,7 +7830,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-261", subcat: "tour", name: "Shanghai 10-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-261-1.jpg", "assets/images/ce/sh/sh-261-2.jpg", "assets/images/ce/sh/sh-261-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-261-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-261-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-261-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 6200, unit: "per person", range: "¥6200 / person" },
@@ -7842,7 +7842,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-262", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-262-1.jpg", "assets/images/ce/sh/sh-262-2.jpg", "assets/images/ce/sh/sh-262-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-262-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-262-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-262-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3450, unit: "per person", range: "¥3450 / person" },
@@ -7854,7 +7854,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-263", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Oriental Pearl Tower & Disney Resort",
-    images: ["assets/images/ce/sh/sh-263-1.jpg", "assets/images/ce/sh/sh-263-2.jpg", "assets/images/ce/sh/sh-263-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-263-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-263-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-263-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2250, unit: "per person", range: "¥2250 / person" },
@@ -7866,7 +7866,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-264", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-264-1.jpg", "assets/images/ce/sh/sh-264-2.jpg", "assets/images/ce/sh/sh-264-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-264-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-264-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-264-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3160, unit: "per person", range: "¥3160 / person" },
@@ -7878,7 +7878,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-265", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-265-1.jpg", "assets/images/ce/sh/sh-265-2.jpg", "assets/images/ce/sh/sh-265-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-265-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-265-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-265-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2680, unit: "per person", range: "¥2680 / person" },
@@ -7890,7 +7890,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-266", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-266-1.jpg", "assets/images/ce/sh/sh-266-2.jpg", "assets/images/ce/sh/sh-266-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-266-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-266-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-266-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2630, unit: "per person", range: "¥2630 / person" },
@@ -7902,7 +7902,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-267", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Oriental Pearl Tower & Huangpu River Cruise · Route 267",
-    images: ["assets/images/ce/sh/sh-267-1.jpg", "assets/images/ce/sh/sh-267-2.jpg", "assets/images/ce/sh/sh-267-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-267-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-267-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-267-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1390, unit: "per person", range: "¥1390 / person" },
@@ -7914,7 +7914,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-268", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou & Shaoxing",
-    images: ["assets/images/ce/sh/sh-268-1.jpg", "assets/images/ce/sh/sh-268-2.jpg", "assets/images/ce/sh/sh-268-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-268-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-268-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-268-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2290, unit: "per person", range: "¥2290 / person" },
@@ -7926,7 +7926,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-269", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Haichang Ocean Park & Shanghai Wild Animal Park",
-    images: ["assets/images/ce/sh/sh-269-1.jpg", "assets/images/ce/sh/sh-269-2.jpg", "assets/images/ce/sh/sh-269-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-269-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-269-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-269-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2390, unit: "per person", range: "¥2390 / person" },
@@ -7938,7 +7938,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-270", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-270-1.jpg", "assets/images/ce/sh/sh-270-2.jpg", "assets/images/ce/sh/sh-270-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-270-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-270-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-270-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2000, unit: "per person", range: "¥2000 / person" },
@@ -7950,7 +7950,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-271", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort · Route 271",
-    images: ["assets/images/ce/sh/sh-271-1.jpg", "assets/images/ce/sh/sh-271-2.jpg", "assets/images/ce/sh/sh-271-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-271-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-271-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-271-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 3, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2660, unit: "per person", range: "¥2660 / person" },
@@ -7962,7 +7962,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-272", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou · Route 272",
-    images: ["assets/images/ce/sh/sh-272-1.jpg", "assets/images/ce/sh/sh-272-2.jpg", "assets/images/ce/sh/sh-272-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-272-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-272-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-272-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1800, unit: "per person", range: "¥1800 / person" },
@@ -7974,7 +7974,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-273", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Zhouzhuang & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-273-1.jpg", "assets/images/ce/sh/sh-273-2.jpg", "assets/images/ce/sh/sh-273-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-273-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-273-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-273-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2550, unit: "per person", range: "¥2550 / person" },
@@ -7986,7 +7986,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-274", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Huangpu River Cruise & Disney Resort",
-    images: ["assets/images/ce/sh/sh-274-1.jpg", "assets/images/ce/sh/sh-274-2.jpg", "assets/images/ce/sh/sh-274-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-274-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-274-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-274-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2610, unit: "per person", range: "¥2610 / person" },
@@ -7998,7 +7998,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-275", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-275-1.jpg", "assets/images/ce/sh/sh-275-2.jpg", "assets/images/ce/sh/sh-275-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-275-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-275-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-275-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3180, unit: "per person", range: "¥3180 / person" },
@@ -8010,7 +8010,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-276", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Huangpu River Cruise & Haichang Ocean Park",
-    images: ["assets/images/ce/sh/sh-276-1.jpg", "assets/images/ce/sh/sh-276-2.jpg", "assets/images/ce/sh/sh-276-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-276-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-276-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-276-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2070, unit: "per person", range: "¥2070 / person" },
@@ -8022,7 +8022,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-277", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower",
-    images: ["assets/images/ce/sh/sh-277-1.jpg", "assets/images/ce/sh/sh-277-2.jpg", "assets/images/ce/sh/sh-277-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-277-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-277-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-277-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2280, unit: "per person", range: "¥2280 / person" },
@@ -8034,7 +8034,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-278", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour",
-    images: ["assets/images/ce/sh/sh-278-1.jpg", "assets/images/ce/sh/sh-278-2.jpg", "assets/images/ce/sh/sh-278-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-278-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-278-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-278-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4050, unit: "per person", range: "¥4050 / person" },
@@ -8046,7 +8046,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-279", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-279-1.jpg", "assets/images/ce/sh/sh-279-2.jpg", "assets/images/ce/sh/sh-279-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-279-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-279-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-279-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2350, unit: "per person", range: "¥2350 / person" },
@@ -8058,7 +8058,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-280", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou",
-    images: ["assets/images/ce/sh/sh-280-1.jpg", "assets/images/ce/sh/sh-280-2.jpg", "assets/images/ce/sh/sh-280-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-280-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-280-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-280-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2960, unit: "per person", range: "¥2960 / person" },
@@ -8070,7 +8070,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-281", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Suzhou & Wuxi & Yangzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-281-1.jpg", "assets/images/ce/sh/sh-281-2.jpg", "assets/images/ce/sh/sh-281-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-281-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-281-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-281-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4090, unit: "per person", range: "¥4090 / person" },
@@ -8082,7 +8082,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-282", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Nanjing & Wuxi & Suzhou",
-    images: ["assets/images/ce/sh/sh-282-1.jpg", "assets/images/ce/sh/sh-282-2.jpg", "assets/images/ce/sh/sh-282-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-282-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-282-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-282-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3600, unit: "per person", range: "¥3600 / person" },
@@ -8094,7 +8094,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-283", subcat: "tour", name: "Shanghai 2-Day Guided Group Tour · Oriental Pearl Tower & Huangpu River Cruise",
-    images: ["assets/images/ce/sh/sh-283-1.jpg", "assets/images/ce/sh/sh-283-2.jpg", "assets/images/ce/sh/sh-283-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-283-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-283-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-283-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 1060, unit: "per person", range: "¥1060 / person" },
@@ -8106,7 +8106,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-284", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Suzhou & Hangzhou",
-    images: ["assets/images/ce/sh/sh-284-1.jpg", "assets/images/ce/sh/sh-284-2.jpg", "assets/images/ce/sh/sh-284-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-284-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-284-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-284-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4290, unit: "per person", range: "¥4290 / person" },
@@ -8118,7 +8118,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-285", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-285-1.jpg", "assets/images/ce/sh/sh-285-2.jpg", "assets/images/ce/sh/sh-285-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-285-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-285-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-285-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 1850, unit: "per person", range: "¥1850 / person" },
@@ -8130,7 +8130,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-286", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-286-1.jpg", "assets/images/ce/sh/sh-286-2.jpg", "assets/images/ce/sh/sh-286-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-286-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-286-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-286-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5220, unit: "per person", range: "¥5220 / person" },
@@ -8142,7 +8142,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-287", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Wuzhen & Hangzhou & Wuxi & Suzhou",
-    images: ["assets/images/ce/sh/sh-287-1.jpg", "assets/images/ce/sh/sh-287-2.jpg", "assets/images/ce/sh/sh-287-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-287-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-287-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-287-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4330, unit: "per person", range: "¥4330 / person" },
@@ -8154,7 +8154,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-288", subcat: "tour", name: "Shanghai 4-Day Small-Group Tour · Disney Resort & Oriental Pearl Tower & The Bund",
-    images: ["assets/images/ce/sh/sh-288-1.jpg", "assets/images/ce/sh/sh-288-2.jpg", "assets/images/ce/sh/sh-288-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-288-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-288-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-288-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3830, unit: "per person", range: "¥3830 / person" },
@@ -8166,7 +8166,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-289", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Hangzhou & Putuo Mountain & Wuzhen",
-    images: ["assets/images/ce/sh/sh-289-1.jpg", "assets/images/ce/sh/sh-289-2.jpg", "assets/images/ce/sh/sh-289-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-289-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-289-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-289-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3900, unit: "per person", range: "¥3900 / person" },
@@ -8178,7 +8178,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-290", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-290-1.jpg", "assets/images/ce/sh/sh-290-2.jpg", "assets/images/ce/sh/sh-290-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-290-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-290-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-290-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3360, unit: "per person", range: "¥3360 / person" },
@@ -8190,7 +8190,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-291", subcat: "tour", name: "Shanghai 10-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-291-1.jpg", "assets/images/ce/sh/sh-291-2.jpg", "assets/images/ce/sh/sh-291-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-291-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-291-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-291-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 5730, unit: "per person", range: "¥5730 / person" },
@@ -8202,7 +8202,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-292", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort · Route 292",
-    images: ["assets/images/ce/sh/sh-292-1.jpg", "assets/images/ce/sh/sh-292-2.jpg", "assets/images/ce/sh/sh-292-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-292-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-292-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-292-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2060, unit: "per person", range: "¥2060 / person" },
@@ -8214,7 +8214,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-293", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Wuzhen & Xitang",
-    images: ["assets/images/ce/sh/sh-293-1.jpg", "assets/images/ce/sh/sh-293-2.jpg", "assets/images/ce/sh/sh-293-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-293-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-293-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-293-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 1280, unit: "per person", range: "¥1280 / person" },
@@ -8226,7 +8226,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-294", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Wuzhen & Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-294-1.jpg", "assets/images/ce/sh/sh-294-2.jpg", "assets/images/ce/sh/sh-294-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-294-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-294-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-294-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2230, unit: "per person", range: "¥2230 / person" },
@@ -8238,7 +8238,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-295", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Five East China Cities & Wuzhen & Suzhou & The Bund",
-    images: ["assets/images/ce/sh/sh-295-1.jpg", "assets/images/ce/sh/sh-295-2.jpg", "assets/images/ce/sh/sh-295-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-295-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-295-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-295-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3270, unit: "per person", range: "¥3270 / person" },
@@ -8250,7 +8250,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-296", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Five East China Cities & Disney Resort",
-    images: ["assets/images/ce/sh/sh-296-1.jpg", "assets/images/ce/sh/sh-296-2.jpg", "assets/images/ce/sh/sh-296-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-296-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-296-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-296-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 3530, unit: "per person", range: "¥3530 / person" },
@@ -8262,7 +8262,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-297", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Suzhou & Hangzhou & Wuzhen · Route 297",
-    images: ["assets/images/ce/sh/sh-297-1.jpg", "assets/images/ce/sh/sh-297-2.jpg", "assets/images/ce/sh/sh-297-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-297-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-297-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-297-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3450, unit: "per person", range: "¥3450 / person" },
@@ -8274,7 +8274,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-298", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower · Route 298",
-    images: ["assets/images/ce/sh/sh-298-1.jpg", "assets/images/ce/sh/sh-298-2.jpg", "assets/images/ce/sh/sh-298-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-298-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-298-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-298-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4910, unit: "per person", range: "¥4910 / person" },
@@ -8286,7 +8286,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-299", subcat: "tour", name: "Shanghai 4-Day Small-Group Tour · Suzhou",
-    images: ["assets/images/ce/sh/sh-299-1.jpg", "assets/images/ce/sh/sh-299-2.jpg", "assets/images/ce/sh/sh-299-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-299-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-299-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-299-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 5170, unit: "per person", range: "¥5170 / person" },
@@ -8298,7 +8298,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-300", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Hangzhou",
-    images: ["assets/images/ce/sh/sh-300-1.jpg", "assets/images/ce/sh/sh-300-2.jpg", "assets/images/ce/sh/sh-300-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-300-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-300-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-300-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 3120, unit: "per person", range: "¥3120 / person" },
@@ -8310,7 +8310,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-301", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Hangzhou & Wuzhen · Route 301",
-    images: ["assets/images/ce/sh/sh-301-1.jpg", "assets/images/ce/sh/sh-301-2.jpg", "assets/images/ce/sh/sh-301-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-301-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-301-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-301-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3360, unit: "per person", range: "¥3360 / person" },
@@ -8322,7 +8322,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-302", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-302-1.jpg", "assets/images/ce/sh/sh-302-2.jpg", "assets/images/ce/sh/sh-302-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-302-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-302-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-302-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4880, unit: "per person", range: "¥4880 / person" },
@@ -8334,7 +8334,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-303", subcat: "tour", name: "Shanghai 4-Day Small-Group Tour · Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-303-1.jpg", "assets/images/ce/sh/sh-303-2.jpg", "assets/images/ce/sh/sh-303-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-303-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-303-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-303-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3100, unit: "per person", range: "¥3100 / person" },
@@ -8346,7 +8346,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-304", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-304-1.jpg", "assets/images/ce/sh/sh-304-2.jpg", "assets/images/ce/sh/sh-304-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-304-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-304-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-304-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 2100, unit: "per person", range: "¥2100 / person" },
@@ -8358,7 +8358,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-305", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Wuzhen · Route 305",
-    images: ["assets/images/ce/sh/sh-305-1.jpg", "assets/images/ce/sh/sh-305-2.jpg", "assets/images/ce/sh/sh-305-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-305-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-305-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-305-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4180, unit: "per person", range: "¥4180 / person" },
@@ -8370,7 +8370,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-306", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Hangzhou & Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-306-1.jpg", "assets/images/ce/sh/sh-306-2.jpg", "assets/images/ce/sh/sh-306-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-306-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-306-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-306-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3320, unit: "per person", range: "¥3320 / person" },
@@ -8382,7 +8382,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-307", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · The Bund & Oriental Pearl Tower",
-    images: ["assets/images/ce/sh/sh-307-1.jpg", "assets/images/ce/sh/sh-307-2.jpg", "assets/images/ce/sh/sh-307-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-307-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-307-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-307-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2250, unit: "per person", range: "¥2250 / person" },
@@ -8394,7 +8394,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-308", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-308-1.jpg", "assets/images/ce/sh/sh-308-2.jpg", "assets/images/ce/sh/sh-308-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-308-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-308-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-308-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 1950, unit: "per person", range: "¥1950 / person" },
@@ -8406,7 +8406,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-309", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-309-1.jpg", "assets/images/ce/sh/sh-309-2.jpg", "assets/images/ce/sh/sh-309-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-309-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-309-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-309-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 2580, unit: "per person", range: "¥2580 / person" },
@@ -8418,7 +8418,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-310", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-310-1.jpg", "assets/images/ce/sh/sh-310-2.jpg", "assets/images/ce/sh/sh-310-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-310-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-310-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-310-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2680, unit: "per person", range: "¥2680 / person" },
@@ -8430,7 +8430,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-311", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-311-1.jpg", "assets/images/ce/sh/sh-311-2.jpg", "assets/images/ce/sh/sh-311-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-311-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-311-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-311-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4900, unit: "per person", range: "¥4900 / person" },
@@ -8442,7 +8442,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-312", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Hangzhou & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-312-1.jpg", "assets/images/ce/sh/sh-312-2.jpg", "assets/images/ce/sh/sh-312-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-312-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-312-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-312-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2360, unit: "per person", range: "¥2360 / person" },
@@ -8454,7 +8454,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-313", subcat: "tour", name: "Shanghai 3-Day Small-Group Tour · Disney Resort · Route 313",
-    images: ["assets/images/ce/sh/sh-313-1.jpg", "assets/images/ce/sh/sh-313-2.jpg", "assets/images/ce/sh/sh-313-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-313-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-313-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-313-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2210, unit: "per person", range: "¥2210 / person" },
@@ -8466,7 +8466,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-314", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower",
-    images: ["assets/images/ce/sh/sh-314-1.jpg", "assets/images/ce/sh/sh-314-2.jpg", "assets/images/ce/sh/sh-314-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-314-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-314-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-314-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3030, unit: "per person", range: "¥3030 / person" },
@@ -8478,7 +8478,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-315", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Suzhou & Hangzhou & Wuzhen & Xitang",
-    images: ["assets/images/ce/sh/sh-315-1.jpg", "assets/images/ce/sh/sh-315-2.jpg", "assets/images/ce/sh/sh-315-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-315-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-315-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-315-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3260, unit: "per person", range: "¥3260 / person" },
@@ -8490,7 +8490,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-316", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Huangpu River Cruise & The Bund & Suzhou",
-    images: ["assets/images/ce/sh/sh-316-1.jpg", "assets/images/ce/sh/sh-316-2.jpg", "assets/images/ce/sh/sh-316-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-316-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-316-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-316-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2990, unit: "per person", range: "¥2990 / person" },
@@ -8502,7 +8502,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-317", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-317-1.jpg", "assets/images/ce/sh/sh-317-2.jpg", "assets/images/ce/sh/sh-317-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-317-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-317-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-317-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 2810, unit: "per person", range: "¥2810 / person" },
@@ -8514,7 +8514,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-318", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Nanjing",
-    images: ["assets/images/ce/sh/sh-318-1.jpg", "assets/images/ce/sh/sh-318-2.jpg", "assets/images/ce/sh/sh-318-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-318-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-318-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-318-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3850, unit: "per person", range: "¥3850 / person" },
@@ -8526,7 +8526,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-319", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-319-1.jpg", "assets/images/ce/sh/sh-319-2.jpg", "assets/images/ce/sh/sh-319-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-319-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-319-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-319-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4200, unit: "per person", range: "¥4200 / person" },
@@ -8538,7 +8538,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-320", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-320-1.jpg", "assets/images/ce/sh/sh-320-2.jpg", "assets/images/ce/sh/sh-320-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-320-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-320-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-320-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4110, unit: "per person", range: "¥4110 / person" },
@@ -8550,7 +8550,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-321", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Hangzhou & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-321-1.jpg", "assets/images/ce/sh/sh-321-2.jpg", "assets/images/ce/sh/sh-321-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-321-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-321-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-321-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2450, unit: "per person", range: "¥2450 / person" },
@@ -8562,7 +8562,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-322", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Hangzhou & Wuzhen & Xitang",
-    images: ["assets/images/ce/sh/sh-322-1.jpg", "assets/images/ce/sh/sh-322-2.jpg", "assets/images/ce/sh/sh-322-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-322-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-322-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-322-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3630, unit: "per person", range: "¥3630 / person" },
@@ -8574,7 +8574,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-323", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Disney Resort & Nanjing",
-    images: ["assets/images/ce/sh/sh-323-1.jpg", "assets/images/ce/sh/sh-323-2.jpg", "assets/images/ce/sh/sh-323-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-323-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-323-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-323-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 7790, unit: "per person", range: "¥7790 / person" },
@@ -8586,7 +8586,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-324", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower & Huangpu River & Haichang Ocean Park",
-    images: ["assets/images/ce/sh/sh-324-1.jpg", "assets/images/ce/sh/sh-324-2.jpg", "assets/images/ce/sh/sh-324-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-324-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-324-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-324-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2600, unit: "per person", range: "¥2600 / person" },
@@ -8598,7 +8598,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-325", subcat: "tour", name: "Shanghai 2-Day Small-Group Tour · Disney Resort & Oriental Pearl Tower & Huangpu River Cruise",
-    images: ["assets/images/ce/sh/sh-325-1.jpg", "assets/images/ce/sh/sh-325-2.jpg", "assets/images/ce/sh/sh-325-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-325-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-325-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-325-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 2890, unit: "per person", range: "¥2890 / person" },
@@ -8610,7 +8610,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-326", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-326-1.jpg", "assets/images/ce/sh/sh-326-2.jpg", "assets/images/ce/sh/sh-326-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-326-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-326-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-326-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4790, unit: "per person", range: "¥4790 / person" },
@@ -8622,7 +8622,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-327", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Humble Administrator's Garden",
-    images: ["assets/images/ce/sh/sh-327-1.jpg", "assets/images/ce/sh/sh-327-2.jpg", "assets/images/ce/sh/sh-327-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-327-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-327-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-327-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2380, unit: "per person", range: "¥2380 / person" },
@@ -8634,7 +8634,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-328", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Hangzhou & Wuzhen · Route 328",
-    images: ["assets/images/ce/sh/sh-328-1.jpg", "assets/images/ce/sh/sh-328-2.jpg", "assets/images/ce/sh/sh-328-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-328-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-328-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-328-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 1450, unit: "per person", range: "¥1450 / person" },
@@ -8646,7 +8646,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-329", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Yangzhou & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-329-1.jpg", "assets/images/ce/sh/sh-329-2.jpg", "assets/images/ce/sh/sh-329-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-329-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-329-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-329-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4950, unit: "per person", range: "¥4950 / person" },
@@ -8658,7 +8658,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-330", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Hangzhou & Disney Resort",
-    images: ["assets/images/ce/sh/sh-330-1.jpg", "assets/images/ce/sh/sh-330-2.jpg", "assets/images/ce/sh/sh-330-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-330-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-330-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-330-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5750, unit: "per person", range: "¥5750 / person" },
@@ -8670,7 +8670,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-331", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Wuzhen & Xitang & Hangzhou",
-    images: ["assets/images/ce/sh/sh-331-1.jpg", "assets/images/ce/sh/sh-331-2.jpg", "assets/images/ce/sh/sh-331-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-331-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-331-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-331-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3340, unit: "per person", range: "¥3340 / person" },
@@ -8682,7 +8682,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-332", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Suzhou & Wuxi & Nanjing · Route 332",
-    images: ["assets/images/ce/sh/sh-332-1.jpg", "assets/images/ce/sh/sh-332-2.jpg", "assets/images/ce/sh/sh-332-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-332-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-332-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-332-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3960, unit: "per person", range: "¥3960 / person" },
@@ -8694,7 +8694,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-333", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Hangzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-333-1.jpg", "assets/images/ce/sh/sh-333-2.jpg", "assets/images/ce/sh/sh-333-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-333-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-333-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-333-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2990, unit: "per person", range: "¥2990 / person" },
@@ -8706,7 +8706,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-334", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Hangzhou & Wuzhen & Xitang",
-    images: ["assets/images/ce/sh/sh-334-1.jpg", "assets/images/ce/sh/sh-334-2.jpg", "assets/images/ce/sh/sh-334-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-334-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-334-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-334-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2670, unit: "per person", range: "¥2670 / person" },
@@ -8718,7 +8718,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-335", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Disney Resort & Nanjing & Wuxi & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-335-1.jpg", "assets/images/ce/sh/sh-335-2.jpg", "assets/images/ce/sh/sh-335-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-335-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-335-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-335-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4490, unit: "per person", range: "¥4490 / person" },
@@ -8730,7 +8730,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-336", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Qiandao Lake & Nanjing & Yangzhou",
-    images: ["assets/images/ce/sh/sh-336-1.jpg", "assets/images/ce/sh/sh-336-2.jpg", "assets/images/ce/sh/sh-336-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-336-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-336-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-336-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4780, unit: "per person", range: "¥4780 / person" },
@@ -8742,7 +8742,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-337", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-337-1.jpg", "assets/images/ce/sh/sh-337-2.jpg", "assets/images/ce/sh/sh-337-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-337-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-337-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-337-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3000, unit: "per person", range: "¥3000 / person" },
@@ -8754,7 +8754,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-338", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Hangzhou & Wuzhen · Route 338",
-    images: ["assets/images/ce/sh/sh-338-1.jpg", "assets/images/ce/sh/sh-338-2.jpg", "assets/images/ce/sh/sh-338-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-338-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-338-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-338-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3210, unit: "per person", range: "¥3210 / person" },
@@ -8766,7 +8766,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-339", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-339-1.jpg", "assets/images/ce/sh/sh-339-2.jpg", "assets/images/ce/sh/sh-339-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-339-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-339-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-339-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3450, unit: "per person", range: "¥3450 / person" },
@@ -8778,7 +8778,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-340", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Suzhou & Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-340-1.jpg", "assets/images/ce/sh/sh-340-2.jpg", "assets/images/ce/sh/sh-340-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-340-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-340-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-340-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3750, unit: "per person", range: "¥3750 / person" },
@@ -8790,7 +8790,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-341", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Disney Resort & Nanjing",
-    images: ["assets/images/ce/sh/sh-341-1.jpg", "assets/images/ce/sh/sh-341-2.jpg", "assets/images/ce/sh/sh-341-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-341-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-341-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-341-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5240, unit: "per person", range: "¥5240 / person" },
@@ -8802,7 +8802,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-342", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Hangzhou & Suzhou",
-    images: ["assets/images/ce/sh/sh-342-1.jpg", "assets/images/ce/sh/sh-342-2.jpg", "assets/images/ce/sh/sh-342-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-342-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-342-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-342-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1530, unit: "per person", range: "¥1530 / person" },
@@ -8814,7 +8814,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-343", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Wuzhen & Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-343-1.jpg", "assets/images/ce/sh/sh-343-2.jpg", "assets/images/ce/sh/sh-343-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-343-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-343-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-343-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2630, unit: "per person", range: "¥2630 / person" },
@@ -8826,7 +8826,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-344", subcat: "tour", name: "Shanghai 4-Day Small-Group Tour · Suzhou & Wuzhen & Shaoxing",
-    images: ["assets/images/ce/sh/sh-344-1.jpg", "assets/images/ce/sh/sh-344-2.jpg", "assets/images/ce/sh/sh-344-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-344-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-344-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-344-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 5080, unit: "per person", range: "¥5080 / person" },
@@ -8838,7 +8838,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-345", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-345-1.jpg", "assets/images/ce/sh/sh-345-2.jpg", "assets/images/ce/sh/sh-345-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-345-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-345-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-345-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 2970, unit: "per person", range: "¥2970 / person" },
@@ -8850,7 +8850,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-346", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Wuzhen & Suzhou & Wuxi & Yangzhou",
-    images: ["assets/images/ce/sh/sh-346-1.jpg", "assets/images/ce/sh/sh-346-2.jpg", "assets/images/ce/sh/sh-346-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-346-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-346-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-346-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 5620, unit: "per person", range: "¥5620 / person" },
@@ -8862,7 +8862,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-347", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Disney Resort & Five East China Cities & Wuzhen",
-    images: ["assets/images/ce/sh/sh-347-1.jpg", "assets/images/ce/sh/sh-347-2.jpg", "assets/images/ce/sh/sh-347-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-347-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-347-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-347-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3750, unit: "per person", range: "¥3750 / person" },
@@ -8874,7 +8874,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-348", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Disney Resort & Nanjing & Wuxi & Suzhou & Hangzhou",
-    images: ["assets/images/ce/sh/sh-348-1.jpg", "assets/images/ce/sh/sh-348-2.jpg", "assets/images/ce/sh/sh-348-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-348-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-348-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-348-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4350, unit: "per person", range: "¥4350 / person" },
@@ -8886,7 +8886,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-349", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou & Disney Resort",
-    images: ["assets/images/ce/sh/sh-349-1.jpg", "assets/images/ce/sh/sh-349-2.jpg", "assets/images/ce/sh/sh-349-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-349-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-349-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-349-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4880, unit: "per person", range: "¥4880 / person" },
@@ -8898,7 +8898,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-350", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-350-1.jpg", "assets/images/ce/sh/sh-350-2.jpg", "assets/images/ce/sh/sh-350-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-350-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-350-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-350-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2890, unit: "per person", range: "¥2890 / person" },
@@ -8910,7 +8910,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-351", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou · Route 351",
-    images: ["assets/images/ce/sh/sh-351-1.jpg", "assets/images/ce/sh/sh-351-2.jpg", "assets/images/ce/sh/sh-351-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-351-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-351-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-351-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2800, unit: "per person", range: "¥2800 / person" },
@@ -8922,7 +8922,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-352", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-352-1.jpg", "assets/images/ce/sh/sh-352-2.jpg", "assets/images/ce/sh/sh-352-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-352-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-352-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-352-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2840, unit: "per person", range: "¥2840 / person" },
@@ -8934,7 +8934,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-353", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Hangzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-353-1.jpg", "assets/images/ce/sh/sh-353-2.jpg", "assets/images/ce/sh/sh-353-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-353-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-353-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-353-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1160, unit: "per person", range: "¥1160 / person" },
@@ -8946,7 +8946,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-354", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou & Qiandao Lake",
-    images: ["assets/images/ce/sh/sh-354-1.jpg", "assets/images/ce/sh/sh-354-2.jpg", "assets/images/ce/sh/sh-354-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-354-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-354-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-354-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4320, unit: "per person", range: "¥4320 / person" },
@@ -8958,7 +8958,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-355", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Five East China Cities & Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-355-1.jpg", "assets/images/ce/sh/sh-355-2.jpg", "assets/images/ce/sh/sh-355-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-355-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-355-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-355-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3150, unit: "per person", range: "¥3150 / person" },
@@ -8970,7 +8970,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-356", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Wuzhen & Xitang & Hangzhou",
-    images: ["assets/images/ce/sh/sh-356-1.jpg", "assets/images/ce/sh/sh-356-2.jpg", "assets/images/ce/sh/sh-356-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-356-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-356-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-356-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2570, unit: "per person", range: "¥2570 / person" },
@@ -8982,7 +8982,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-357", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou & Disney Resort",
-    images: ["assets/images/ce/sh/sh-357-1.jpg", "assets/images/ce/sh/sh-357-2.jpg", "assets/images/ce/sh/sh-357-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-357-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-357-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-357-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5250, unit: "per person", range: "¥5250 / person" },
@@ -8994,7 +8994,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-358", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou",
-    images: ["assets/images/ce/sh/sh-358-1.jpg", "assets/images/ce/sh/sh-358-2.jpg", "assets/images/ce/sh/sh-358-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-358-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-358-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-358-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4680, unit: "per person", range: "¥4680 / person" },
@@ -9006,7 +9006,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-359", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Maglev Train & Oriental Pearl Tower",
-    images: ["assets/images/ce/sh/sh-359-1.jpg", "assets/images/ce/sh/sh-359-2.jpg", "assets/images/ce/sh/sh-359-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-359-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-359-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-359-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2630, unit: "per person", range: "¥2630 / person" },
@@ -9018,7 +9018,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-360", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Wuzhen & Suzhou & Hangzhou & Qiandao Lake",
-    images: ["assets/images/ce/sh/sh-360-1.jpg", "assets/images/ce/sh/sh-360-2.jpg", "assets/images/ce/sh/sh-360-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-360-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-360-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-360-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5660, unit: "per person", range: "¥5660 / person" },
@@ -9030,7 +9030,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-361", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Five East China Cities & The Bund & Hangzhou & Songcheng",
-    images: ["assets/images/ce/sh/sh-361-1.jpg", "assets/images/ce/sh/sh-361-2.jpg", "assets/images/ce/sh/sh-361-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-361-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-361-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-361-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3950, unit: "per person", range: "¥3950 / person" },
@@ -9042,7 +9042,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-362", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Wuzhen & Shaoxing",
-    images: ["assets/images/ce/sh/sh-362-1.jpg", "assets/images/ce/sh/sh-362-2.jpg", "assets/images/ce/sh/sh-362-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-362-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-362-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-362-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 1680, unit: "per person", range: "¥1680 / person" },
@@ -9054,7 +9054,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-363", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort · Route 363",
-    images: ["assets/images/ce/sh/sh-363-1.jpg", "assets/images/ce/sh/sh-363-2.jpg", "assets/images/ce/sh/sh-363-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-363-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-363-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-363-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2580, unit: "per person", range: "¥2580 / person" },
@@ -9066,7 +9066,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-364", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-364-1.jpg", "assets/images/ce/sh/sh-364-2.jpg", "assets/images/ce/sh/sh-364-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-364-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-364-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-364-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3810, unit: "per person", range: "¥3810 / person" },
@@ -9078,7 +9078,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-365", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Wuzhen & Hangzhou & Qiandao Lake",
-    images: ["assets/images/ce/sh/sh-365-1.jpg", "assets/images/ce/sh/sh-365-2.jpg", "assets/images/ce/sh/sh-365-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-365-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-365-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-365-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3580, unit: "per person", range: "¥3580 / person" },
@@ -9090,7 +9090,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-366", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Hangzhou & Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-366-1.jpg", "assets/images/ce/sh/sh-366-2.jpg", "assets/images/ce/sh/sh-366-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-366-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-366-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-366-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2400, unit: "per person", range: "¥2400 / person" },
@@ -9102,7 +9102,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-367", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Hangzhou & Wuzhen · Route 367",
-    images: ["assets/images/ce/sh/sh-367-1.jpg", "assets/images/ce/sh/sh-367-2.jpg", "assets/images/ce/sh/sh-367-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-367-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-367-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-367-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5690, unit: "per person", range: "¥5690 / person" },
@@ -9114,7 +9114,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-368", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Disney Resort & Five East China Cities & Wuzhen · Route 368",
-    images: ["assets/images/ce/sh/sh-368-1.jpg", "assets/images/ce/sh/sh-368-2.jpg", "assets/images/ce/sh/sh-368-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-368-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-368-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-368-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 3, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4950, unit: "per person", range: "¥4950 / person" },
@@ -9126,7 +9126,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-369", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou & Putuo Mountain",
-    images: ["assets/images/ce/sh/sh-369-1.jpg", "assets/images/ce/sh/sh-369-2.jpg", "assets/images/ce/sh/sh-369-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-369-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-369-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-369-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3860, unit: "per person", range: "¥3860 / person" },
@@ -9138,7 +9138,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-370", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Hangzhou & Qiandao Lake & Wuzhen & Suzhou",
-    images: ["assets/images/ce/sh/sh-370-1.jpg", "assets/images/ce/sh/sh-370-2.jpg", "assets/images/ce/sh/sh-370-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-370-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-370-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-370-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5520, unit: "per person", range: "¥5520 / person" },
@@ -9150,7 +9150,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-371", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Hangzhou & West Lake",
-    images: ["assets/images/ce/sh/sh-371-1.jpg", "assets/images/ce/sh/sh-371-2.jpg", "assets/images/ce/sh/sh-371-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-371-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-371-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-371-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3060, unit: "per person", range: "¥3060 / person" },
@@ -9162,7 +9162,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-372", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuxi & Suzhou & Yangzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-372-1.jpg", "assets/images/ce/sh/sh-372-2.jpg", "assets/images/ce/sh/sh-372-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-372-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-372-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-372-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3950, unit: "per person", range: "¥3950 / person" },
@@ -9174,7 +9174,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-373", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou & Wuxi & Yangzhou",
-    images: ["assets/images/ce/sh/sh-373-1.jpg", "assets/images/ce/sh/sh-373-2.jpg", "assets/images/ce/sh/sh-373-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-373-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-373-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-373-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 5460, unit: "per person", range: "¥5460 / person" },
@@ -9186,7 +9186,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-374", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Suzhou & Wuxi & Nanjing · Route 374",
-    images: ["assets/images/ce/sh/sh-374-1.jpg", "assets/images/ce/sh/sh-374-2.jpg", "assets/images/ce/sh/sh-374-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-374-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-374-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-374-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3400, unit: "per person", range: "¥3400 / person" },
@@ -9198,7 +9198,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-375", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Wuzhen · Route 375",
-    images: ["assets/images/ce/sh/sh-375-1.jpg", "assets/images/ce/sh/sh-375-2.jpg", "assets/images/ce/sh/sh-375-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-375-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-375-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-375-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 2790, unit: "per person", range: "¥2790 / person" },
@@ -9210,7 +9210,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-376", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-376-1.jpg", "assets/images/ce/sh/sh-376-2.jpg", "assets/images/ce/sh/sh-376-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-376-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-376-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-376-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3230, unit: "per person", range: "¥3230 / person" },
@@ -9222,7 +9222,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-377", subcat: "tour", name: "Shanghai 10-Day Guided Group Tour · Hangzhou & Qiandao Lake & Yellow Mountain & Hongcun Village",
-    images: ["assets/images/ce/sh/sh-377-1.jpg", "assets/images/ce/sh/sh-377-2.jpg", "assets/images/ce/sh/sh-377-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-377-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-377-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-377-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 6580, unit: "per person", range: "¥6580 / person" },
@@ -9234,7 +9234,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-378", subcat: "tour", name: "Shanghai 3-Day Small-Group Tour · Nanjing & Oriental Pearl Tower & The Bund",
-    images: ["assets/images/ce/sh/sh-378-1.jpg", "assets/images/ce/sh/sh-378-2.jpg", "assets/images/ce/sh/sh-378-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-378-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-378-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-378-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2220, unit: "per person", range: "¥2220 / person" },
@@ -9246,7 +9246,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-379", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Disney Resort & Wuzhen & Hangzhou & Suzhou",
-    images: ["assets/images/ce/sh/sh-379-1.jpg", "assets/images/ce/sh/sh-379-2.jpg", "assets/images/ce/sh/sh-379-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-379-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-379-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-379-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 5710, unit: "per person", range: "¥5710 / person" },
@@ -9258,7 +9258,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-380", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou & Qiandao Lake",
-    images: ["assets/images/ce/sh/sh-380-1.jpg", "assets/images/ce/sh/sh-380-2.jpg", "assets/images/ce/sh/sh-380-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-380-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-380-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-380-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2250, unit: "per person", range: "¥2250 / person" },
@@ -9270,7 +9270,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-381", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower & Huangpu River Cruise & Suzhou",
-    images: ["assets/images/ce/sh/sh-381-1.jpg", "assets/images/ce/sh/sh-381-2.jpg", "assets/images/ce/sh/sh-381-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-381-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-381-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-381-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3970, unit: "per person", range: "¥3970 / person" },
@@ -9282,7 +9282,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-382", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Oriental Pearl Tower & Wuzhen & Hangzhou & Qiandao Lake",
-    images: ["assets/images/ce/sh/sh-382-1.jpg", "assets/images/ce/sh/sh-382-2.jpg", "assets/images/ce/sh/sh-382-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-382-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-382-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-382-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4640, unit: "per person", range: "¥4640 / person" },
@@ -9294,7 +9294,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-383", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-383-1.jpg", "assets/images/ce/sh/sh-383-2.jpg", "assets/images/ce/sh/sh-383-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-383-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-383-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-383-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3290, unit: "per person", range: "¥3290 / person" },
@@ -9306,7 +9306,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-384", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Suzhou",
-    images: ["assets/images/ce/sh/sh-384-1.jpg", "assets/images/ce/sh/sh-384-2.jpg", "assets/images/ce/sh/sh-384-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-384-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-384-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-384-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 1410, unit: "per person", range: "¥1410 / person" },
@@ -9318,7 +9318,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-385", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Humble Administrator's Garden & Hangzhou",
-    images: ["assets/images/ce/sh/sh-385-1.jpg", "assets/images/ce/sh/sh-385-2.jpg", "assets/images/ce/sh/sh-385-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-385-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-385-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-385-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3360, unit: "per person", range: "¥3360 / person" },
@@ -9330,7 +9330,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-386", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Hangzhou & Hengdian & Wuzhen West Gate",
-    images: ["assets/images/ce/sh/sh-386-1.jpg", "assets/images/ce/sh/sh-386-2.jpg", "assets/images/ce/sh/sh-386-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-386-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-386-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-386-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3900, unit: "per person", range: "¥3900 / person" },
@@ -9342,7 +9342,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-387", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Wuxi & Suzhou & Wuzhen & Shaoxing",
-    images: ["assets/images/ce/sh/sh-387-1.jpg", "assets/images/ce/sh/sh-387-2.jpg", "assets/images/ce/sh/sh-387-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-387-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-387-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-387-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3450, unit: "per person", range: "¥3450 / person" },
@@ -9354,7 +9354,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-388", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou",
-    images: ["assets/images/ce/sh/sh-388-1.jpg", "assets/images/ce/sh/sh-388-2.jpg", "assets/images/ce/sh/sh-388-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-388-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-388-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-388-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4000, unit: "per person", range: "¥4000 / person" },
@@ -9366,7 +9366,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-389", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Wuzhen & Xitang",
-    images: ["assets/images/ce/sh/sh-389-1.jpg", "assets/images/ce/sh/sh-389-2.jpg", "assets/images/ce/sh/sh-389-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-389-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-389-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-389-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 1430, unit: "per person", range: "¥1430 / person" },
@@ -9378,7 +9378,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-390", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Hangzhou & Qiandao Lake & Wuzhen",
-    images: ["assets/images/ce/sh/sh-390-1.jpg", "assets/images/ce/sh/sh-390-2.jpg", "assets/images/ce/sh/sh-390-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-390-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-390-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-390-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2400, unit: "per person", range: "¥2400 / person" },
@@ -9390,7 +9390,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-391", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou",
-    images: ["assets/images/ce/sh/sh-391-1.jpg", "assets/images/ce/sh/sh-391-2.jpg", "assets/images/ce/sh/sh-391-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-391-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-391-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-391-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 4040, unit: "per person", range: "¥4040 / person" },
@@ -9402,7 +9402,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-392", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Hangzhou & Shaoxing & Wuzhen & Suzhou",
-    images: ["assets/images/ce/sh/sh-392-1.jpg", "assets/images/ce/sh/sh-392-2.jpg", "assets/images/ce/sh/sh-392-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-392-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-392-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-392-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4850, unit: "per person", range: "¥4850 / person" },
@@ -9414,7 +9414,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-393", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Disney Resort & Nanjing & Wuxi & Suzhou",
-    images: ["assets/images/ce/sh/sh-393-1.jpg", "assets/images/ce/sh/sh-393-2.jpg", "assets/images/ce/sh/sh-393-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-393-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-393-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-393-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5100, unit: "per person", range: "¥5100 / person" },
@@ -9426,7 +9426,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-394", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Wuxi & Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-394-1.jpg", "assets/images/ce/sh/sh-394-2.jpg", "assets/images/ce/sh/sh-394-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-394-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-394-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-394-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3210, unit: "per person", range: "¥3210 / person" },
@@ -9438,7 +9438,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-395", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-395-1.jpg", "assets/images/ce/sh/sh-395-2.jpg", "assets/images/ce/sh/sh-395-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-395-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-395-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-395-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 1910, unit: "per person", range: "¥1910 / person" },
@@ -9450,7 +9450,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-396", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Qiandao Lake & Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-396-1.jpg", "assets/images/ce/sh/sh-396-2.jpg", "assets/images/ce/sh/sh-396-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-396-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-396-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-396-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4610, unit: "per person", range: "¥4610 / person" },
@@ -9462,7 +9462,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-397", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Hangzhou & Putuo Mountain & Wuzhen & Xitang",
-    images: ["assets/images/ce/sh/sh-397-1.jpg", "assets/images/ce/sh/sh-397-2.jpg", "assets/images/ce/sh/sh-397-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-397-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-397-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-397-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3150, unit: "per person", range: "¥3150 / person" },
@@ -9474,7 +9474,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-398", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou & Disney Resort",
-    images: ["assets/images/ce/sh/sh-398-1.jpg", "assets/images/ce/sh/sh-398-2.jpg", "assets/images/ce/sh/sh-398-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-398-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-398-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-398-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3750, unit: "per person", range: "¥3750 / person" },
@@ -9486,7 +9486,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-399", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Wuzhen & Xitang & Nanxun Old Town & Hangzhou",
-    images: ["assets/images/ce/sh/sh-399-1.jpg", "assets/images/ce/sh/sh-399-2.jpg", "assets/images/ce/sh/sh-399-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-399-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-399-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-399-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 3, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 1310, unit: "per person", range: "¥1310 / person" },
@@ -9498,7 +9498,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-400", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Yangzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-400-1.jpg", "assets/images/ce/sh/sh-400-2.jpg", "assets/images/ce/sh/sh-400-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-400-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-400-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-400-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3150, unit: "per person", range: "¥3150 / person" },
@@ -9510,7 +9510,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-401", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Five East China Cities & Wuzhen & Suzhou & The Bund",
-    images: ["assets/images/ce/sh/sh-401-1.jpg", "assets/images/ce/sh/sh-401-2.jpg", "assets/images/ce/sh/sh-401-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-401-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-401-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-401-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4040, unit: "per person", range: "¥4040 / person" },
@@ -9522,7 +9522,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-402", subcat: "tour", name: "Shanghai 4-Day Small-Group Tour · Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-402-1.jpg", "assets/images/ce/sh/sh-402-2.jpg", "assets/images/ce/sh/sh-402-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-402-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-402-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-402-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2940, unit: "per person", range: "¥2940 / person" },
@@ -9534,7 +9534,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-403", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Zhouzhuang & Nanjing",
-    images: ["assets/images/ce/sh/sh-403-1.jpg", "assets/images/ce/sh/sh-403-2.jpg", "assets/images/ce/sh/sh-403-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-403-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-403-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-403-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2690, unit: "per person", range: "¥2690 / person" },
@@ -9546,7 +9546,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-404", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi & Wuzhen",
-    images: ["assets/images/ce/sh/sh-404-1.jpg", "assets/images/ce/sh/sh-404-2.jpg", "assets/images/ce/sh/sh-404-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-404-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-404-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-404-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4350, unit: "per person", range: "¥4350 / person" },
@@ -9558,7 +9558,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-405", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Wuzhen & Suzhou & Qiandao Lake & Hangzhou",
-    images: ["assets/images/ce/sh/sh-405-1.jpg", "assets/images/ce/sh/sh-405-2.jpg", "assets/images/ce/sh/sh-405-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-405-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-405-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-405-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 6980, unit: "per person", range: "¥6980 / person" },
@@ -9570,7 +9570,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-406", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Disney Resort & Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-406-1.jpg", "assets/images/ce/sh/sh-406-2.jpg", "assets/images/ce/sh/sh-406-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-406-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-406-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-406-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 3, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3830, unit: "per person", range: "¥3830 / person" },
@@ -9582,7 +9582,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-407", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Wuzhen & Hangzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-407-1.jpg", "assets/images/ce/sh/sh-407-2.jpg", "assets/images/ce/sh/sh-407-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-407-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-407-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-407-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3760, unit: "per person", range: "¥3760 / person" },
@@ -9594,7 +9594,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-408", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Hangzhou & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-408-1.jpg", "assets/images/ce/sh/sh-408-2.jpg", "assets/images/ce/sh/sh-408-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-408-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-408-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-408-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 2550, unit: "per person", range: "¥2550 / person" },
@@ -9606,7 +9606,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-409", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Wuzhen · Route 409",
-    images: ["assets/images/ce/sh/sh-409-1.jpg", "assets/images/ce/sh/sh-409-2.jpg", "assets/images/ce/sh/sh-409-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-409-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-409-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-409-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4740, unit: "per person", range: "¥4740 / person" },
@@ -9618,7 +9618,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-410", subcat: "tour", name: "Shanghai 11-Day Guided Group Tour · Disney Resort & Wuzhen & Hangzhou & Qiandao Lake",
-    images: ["assets/images/ce/sh/sh-410-1.jpg", "assets/images/ce/sh/sh-410-2.jpg", "assets/images/ce/sh/sh-410-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-410-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-410-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-410-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "11 days", slot: "allday" },
     price: { fixed: 9810, unit: "per person", range: "¥9810 / person" },
@@ -9630,7 +9630,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-411", subcat: "tour", name: "Shanghai 2-Day Guided Group Tour · Oriental Pearl Tower",
-    images: ["assets/images/ce/sh/sh-411-1.jpg", "assets/images/ce/sh/sh-411-2.jpg", "assets/images/ce/sh/sh-411-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-411-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-411-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-411-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 2430, unit: "per person", range: "¥2430 / person" },
@@ -9642,7 +9642,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-412", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Suzhou & Hangzhou & Wuzhen & Disney Resort · Route 412",
-    images: ["assets/images/ce/sh/sh-412-1.jpg", "assets/images/ce/sh/sh-412-2.jpg", "assets/images/ce/sh/sh-412-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-412-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-412-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-412-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4350, unit: "per person", range: "¥4350 / person" },
@@ -9654,7 +9654,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-413", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-413-1.jpg", "assets/images/ce/sh/sh-413-2.jpg", "assets/images/ce/sh/sh-413-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-413-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-413-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-413-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2720, unit: "per person", range: "¥2720 / person" },
@@ -9666,7 +9666,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-414", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuxi & Suzhou & Zhouzhuang & Nanjing",
-    images: ["assets/images/ce/sh/sh-414-1.jpg", "assets/images/ce/sh/sh-414-2.jpg", "assets/images/ce/sh/sh-414-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-414-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-414-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-414-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4630, unit: "per person", range: "¥4630 / person" },
@@ -9678,7 +9678,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-415", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Yangzhou & Wuxi & Suzhou",
-    images: ["assets/images/ce/sh/sh-415-1.jpg", "assets/images/ce/sh/sh-415-2.jpg", "assets/images/ce/sh/sh-415-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-415-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-415-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-415-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 2520, unit: "per person", range: "¥2520 / person" },
@@ -9690,7 +9690,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-416", subcat: "tour", name: "Shanghai 11-Day Guided Group Tour · Disney Resort & Wuzhen & Hangzhou & Qiandao Lake & Wuxi",
-    images: ["assets/images/ce/sh/sh-416-1.jpg", "assets/images/ce/sh/sh-416-2.jpg", "assets/images/ce/sh/sh-416-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-416-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-416-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-416-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "11 days", slot: "allday" },
     price: { fixed: 9760, unit: "per person", range: "¥9760 / person" },
@@ -9702,7 +9702,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-417", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Zhouzhuang & Nanjing",
-    images: ["assets/images/ce/sh/sh-417-1.jpg", "assets/images/ce/sh/sh-417-2.jpg", "assets/images/ce/sh/sh-417-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-417-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-417-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-417-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3970, unit: "per person", range: "¥3970 / person" },
@@ -9714,7 +9714,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-418", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-418-1.jpg", "assets/images/ce/sh/sh-418-2.jpg", "assets/images/ce/sh/sh-418-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-418-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-418-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-418-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2540, unit: "per person", range: "¥2540 / person" },
@@ -9726,7 +9726,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-419", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Hangzhou",
-    images: ["assets/images/ce/sh/sh-419-1.jpg", "assets/images/ce/sh/sh-419-2.jpg", "assets/images/ce/sh/sh-419-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-419-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-419-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-419-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2690, unit: "per person", range: "¥2690 / person" },
@@ -9738,7 +9738,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-420", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Hangzhou · Route 420",
-    images: ["assets/images/ce/sh/sh-420-1.jpg", "assets/images/ce/sh/sh-420-2.jpg", "assets/images/ce/sh/sh-420-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-420-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-420-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-420-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3140, unit: "per person", range: "¥3140 / person" },
@@ -9750,7 +9750,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-421", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-421-1.jpg", "assets/images/ce/sh/sh-421-2.jpg", "assets/images/ce/sh/sh-421-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-421-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-421-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-421-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4150, unit: "per person", range: "¥4150 / person" },
@@ -9762,7 +9762,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-422", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower · Route 422",
-    images: ["assets/images/ce/sh/sh-422-1.jpg", "assets/images/ce/sh/sh-422-2.jpg", "assets/images/ce/sh/sh-422-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-422-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-422-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-422-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3060, unit: "per person", range: "¥3060 / person" },
@@ -9774,7 +9774,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-423", subcat: "tour", name: "Shanghai 2-Day Guided Group Tour · Oriental Pearl Tower & Wuzhen West Gate",
-    images: ["assets/images/ce/sh/sh-423-1.jpg", "assets/images/ce/sh/sh-423-2.jpg", "assets/images/ce/sh/sh-423-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-423-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-423-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-423-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 1090, unit: "per person", range: "¥1090 / person" },
@@ -9786,7 +9786,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-424", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Suzhou & Yangzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-424-1.jpg", "assets/images/ce/sh/sh-424-2.jpg", "assets/images/ce/sh/sh-424-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-424-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-424-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-424-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3970, unit: "per person", range: "¥3970 / person" },
@@ -9798,7 +9798,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-425", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Wuzhen · Route 425",
-    images: ["assets/images/ce/sh/sh-425-1.jpg", "assets/images/ce/sh/sh-425-2.jpg", "assets/images/ce/sh/sh-425-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-425-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-425-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-425-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 2490, unit: "per person", range: "¥2490 / person" },
@@ -9810,7 +9810,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-426", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Wuzhen & Suzhou",
-    images: ["assets/images/ce/sh/sh-426-1.jpg", "assets/images/ce/sh/sh-426-2.jpg", "assets/images/ce/sh/sh-426-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-426-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-426-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-426-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3400, unit: "per person", range: "¥3400 / person" },
@@ -9822,7 +9822,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-427", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Suzhou & Wuzhen & Hengdian",
-    images: ["assets/images/ce/sh/sh-427-1.jpg", "assets/images/ce/sh/sh-427-2.jpg", "assets/images/ce/sh/sh-427-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-427-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-427-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-427-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2730, unit: "per person", range: "¥2730 / person" },
@@ -9834,7 +9834,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-428", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Disney Resort & Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-428-1.jpg", "assets/images/ce/sh/sh-428-2.jpg", "assets/images/ce/sh/sh-428-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-428-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-428-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-428-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4290, unit: "per person", range: "¥4290 / person" },
@@ -9846,7 +9846,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-429", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Suzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-429-1.jpg", "assets/images/ce/sh/sh-429-2.jpg", "assets/images/ce/sh/sh-429-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-429-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-429-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-429-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4340, unit: "per person", range: "¥4340 / person" },
@@ -9858,7 +9858,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-430", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Five East China Cities & Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-430-1.jpg", "assets/images/ce/sh/sh-430-2.jpg", "assets/images/ce/sh/sh-430-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-430-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-430-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-430-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 2890, unit: "per person", range: "¥2890 / person" },
@@ -9870,7 +9870,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-431", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-431-1.jpg", "assets/images/ce/sh/sh-431-2.jpg", "assets/images/ce/sh/sh-431-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-431-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-431-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-431-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2500, unit: "per person", range: "¥2500 / person" },
@@ -9882,7 +9882,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-432", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower & The Bund & Huangpu River Cruise",
-    images: ["assets/images/ce/sh/sh-432-1.jpg", "assets/images/ce/sh/sh-432-2.jpg", "assets/images/ce/sh/sh-432-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-432-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-432-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-432-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3060, unit: "per person", range: "¥3060 / person" },
@@ -9894,7 +9894,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-433", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Hangzhou",
-    images: ["assets/images/ce/sh/sh-433-1.jpg", "assets/images/ce/sh/sh-433-2.jpg", "assets/images/ce/sh/sh-433-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-433-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-433-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-433-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3330, unit: "per person", range: "¥3330 / person" },
@@ -9906,7 +9906,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-434", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou & Qiandao Lake",
-    images: ["assets/images/ce/sh/sh-434-1.jpg", "assets/images/ce/sh/sh-434-2.jpg", "assets/images/ce/sh/sh-434-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-434-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-434-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-434-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5080, unit: "per person", range: "¥5080 / person" },
@@ -9918,7 +9918,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-435", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Oriental Pearl Tower & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-435-1.jpg", "assets/images/ce/sh/sh-435-2.jpg", "assets/images/ce/sh/sh-435-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-435-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-435-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-435-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2650, unit: "per person", range: "¥2650 / person" },
@@ -9930,7 +9930,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-436", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Zhouzhuang & Disney Resort",
-    images: ["assets/images/ce/sh/sh-436-1.jpg", "assets/images/ce/sh/sh-436-2.jpg", "assets/images/ce/sh/sh-436-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-436-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-436-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-436-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3380, unit: "per person", range: "¥3380 / person" },
@@ -9942,7 +9942,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-437", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Suzhou & Wuxi & Nanjing & Shaoxing",
-    images: ["assets/images/ce/sh/sh-437-1.jpg", "assets/images/ce/sh/sh-437-2.jpg", "assets/images/ce/sh/sh-437-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-437-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-437-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-437-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 2400, unit: "per person", range: "¥2400 / person" },
@@ -9954,7 +9954,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-438", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-438-1.jpg", "assets/images/ce/sh/sh-438-2.jpg", "assets/images/ce/sh/sh-438-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-438-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-438-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-438-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3700, unit: "per person", range: "¥3700 / person" },
@@ -9966,7 +9966,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-439", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou & Wuxi · Route 439",
-    images: ["assets/images/ce/sh/sh-439-1.jpg", "assets/images/ce/sh/sh-439-2.jpg", "assets/images/ce/sh/sh-439-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-439-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-439-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-439-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3480, unit: "per person", range: "¥3480 / person" },
@@ -9978,7 +9978,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-440", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Suzhou & Hangzhou & Wuzhen & Xitang",
-    images: ["assets/images/ce/sh/sh-440-1.jpg", "assets/images/ce/sh/sh-440-2.jpg", "assets/images/ce/sh/sh-440-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-440-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-440-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-440-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4350, unit: "per person", range: "¥4350 / person" },
@@ -9990,7 +9990,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-441", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Wuzhen & Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-441-1.jpg", "assets/images/ce/sh/sh-441-2.jpg", "assets/images/ce/sh/sh-441-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-441-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-441-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-441-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2510, unit: "per person", range: "¥2510 / person" },
@@ -10002,7 +10002,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-442", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Hangzhou & Qiandao Lake & Nanjing",
-    images: ["assets/images/ce/sh/sh-442-1.jpg", "assets/images/ce/sh/sh-442-2.jpg", "assets/images/ce/sh/sh-442-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-442-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-442-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-442-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4550, unit: "per person", range: "¥4550 / person" },
@@ -10014,7 +10014,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-443", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Disney Resort & Nanjing & Wuxi & Suzhou & Hangzhou",
-    images: ["assets/images/ce/sh/sh-443-1.jpg", "assets/images/ce/sh/sh-443-2.jpg", "assets/images/ce/sh/sh-443-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-443-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-443-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-443-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4470, unit: "per person", range: "¥4470 / person" },
@@ -10026,7 +10026,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-444", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Wuzhen & Hangzhou & Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-444-1.jpg", "assets/images/ce/sh/sh-444-2.jpg", "assets/images/ce/sh/sh-444-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-444-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-444-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-444-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4330, unit: "per person", range: "¥4330 / person" },
@@ -10038,7 +10038,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-445", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Suzhou & Zhouzhuang & Hangzhou",
-    images: ["assets/images/ce/sh/sh-445-1.jpg", "assets/images/ce/sh/sh-445-2.jpg", "assets/images/ce/sh/sh-445-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-445-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-445-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-445-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5070, unit: "per person", range: "¥5070 / person" },
@@ -10050,7 +10050,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-446", subcat: "tour", name: "Shanghai 10-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou & Zhouzhuang & Wuxi",
-    images: ["assets/images/ce/sh/sh-446-1.jpg", "assets/images/ce/sh/sh-446-2.jpg", "assets/images/ce/sh/sh-446-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-446-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-446-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-446-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 6110, unit: "per person", range: "¥6110 / person" },
@@ -10062,7 +10062,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-447", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Five East China Cities & Yangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-447-1.jpg", "assets/images/ce/sh/sh-447-2.jpg", "assets/images/ce/sh/sh-447-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-447-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-447-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-447-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6900, unit: "per person", range: "¥6900 / person" },
@@ -10074,7 +10074,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-448", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Five East China Cities & Wuzhen",
-    images: ["assets/images/ce/sh/sh-448-1.jpg", "assets/images/ce/sh/sh-448-2.jpg", "assets/images/ce/sh/sh-448-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-448-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-448-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-448-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5940, unit: "per person", range: "¥5940 / person" },
@@ -10086,7 +10086,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-449", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Hangzhou & Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-449-1.jpg", "assets/images/ce/sh/sh-449-2.jpg", "assets/images/ce/sh/sh-449-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-449-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-449-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-449-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2970, unit: "per person", range: "¥2970 / person" },
@@ -10098,7 +10098,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-450", subcat: "tour", name: "Shanghai 10-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou & Zhouzhuang & Wuxi · Route 450",
-    images: ["assets/images/ce/sh/sh-450-1.jpg", "assets/images/ce/sh/sh-450-2.jpg", "assets/images/ce/sh/sh-450-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-450-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-450-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-450-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 6300, unit: "per person", range: "¥6300 / person" },
@@ -10110,7 +10110,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-451", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Yangzhou & Wuxi & Suzhou & Hangzhou · Route 451",
-    images: ["assets/images/ce/sh/sh-451-1.jpg", "assets/images/ce/sh/sh-451-2.jpg", "assets/images/ce/sh/sh-451-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-451-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-451-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-451-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 2380, unit: "per person", range: "¥2380 / person" },
@@ -10122,7 +10122,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-452", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Hangzhou",
-    images: ["assets/images/ce/sh/sh-452-1.jpg", "assets/images/ce/sh/sh-452-2.jpg", "assets/images/ce/sh/sh-452-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-452-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-452-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-452-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2050, unit: "per person", range: "¥2050 / person" },
@@ -10134,7 +10134,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-453", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Hangzhou",
-    images: ["assets/images/ce/sh/sh-453-1.jpg", "assets/images/ce/sh/sh-453-2.jpg", "assets/images/ce/sh/sh-453-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-453-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-453-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-453-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 1840, unit: "per person", range: "¥1840 / person" },
@@ -10146,7 +10146,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-454", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Five East China Cities & Yangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-454-1.jpg", "assets/images/ce/sh/sh-454-2.jpg", "assets/images/ce/sh/sh-454-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-454-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-454-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-454-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3930, unit: "per person", range: "¥3930 / person" },
@@ -10158,7 +10158,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-455", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Hangzhou & Suzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-455-1.jpg", "assets/images/ce/sh/sh-455-2.jpg", "assets/images/ce/sh/sh-455-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-455-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-455-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-455-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4950, unit: "per person", range: "¥4950 / person" },
@@ -10170,7 +10170,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-456", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Zhouzhuang & Hangzhou",
-    images: ["assets/images/ce/sh/sh-456-1.jpg", "assets/images/ce/sh/sh-456-2.jpg", "assets/images/ce/sh/sh-456-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-456-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-456-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-456-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 2950, unit: "per person", range: "¥2950 / person" },
@@ -10182,7 +10182,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-457", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Hangzhou",
-    images: ["assets/images/ce/sh/sh-457-1.jpg", "assets/images/ce/sh/sh-457-2.jpg", "assets/images/ce/sh/sh-457-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-457-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-457-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-457-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2030, unit: "per person", range: "¥2030 / person" },
@@ -10194,7 +10194,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-458", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Yangzhou & Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-458-1.jpg", "assets/images/ce/sh/sh-458-2.jpg", "assets/images/ce/sh/sh-458-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-458-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-458-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-458-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 7230, unit: "per person", range: "¥7230 / person" },
@@ -10206,7 +10206,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-459", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Wuxi & Hangzhou & Qiandao Lake",
-    images: ["assets/images/ce/sh/sh-459-1.jpg", "assets/images/ce/sh/sh-459-2.jpg", "assets/images/ce/sh/sh-459-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-459-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-459-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-459-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3580, unit: "per person", range: "¥3580 / person" },
@@ -10218,7 +10218,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-460", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou & Yellow Mountain",
-    images: ["assets/images/ce/sh/sh-460-1.jpg", "assets/images/ce/sh/sh-460-2.jpg", "assets/images/ce/sh/sh-460-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-460-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-460-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-460-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 5740, unit: "per person", range: "¥5740 / person" },
@@ -10230,7 +10230,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-461", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-461-1.jpg", "assets/images/ce/sh/sh-461-2.jpg", "assets/images/ce/sh/sh-461-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-461-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-461-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-461-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3470, unit: "per person", range: "¥3470 / person" },
@@ -10242,7 +10242,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-462", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Oriental Pearl Tower & Disney Resort & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-462-1.jpg", "assets/images/ce/sh/sh-462-2.jpg", "assets/images/ce/sh/sh-462-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-462-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-462-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-462-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5000, unit: "per person", range: "¥5000 / person" },
@@ -10254,7 +10254,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-463", subcat: "tour", name: "Shanghai 10-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou & Wuxi & Yangzhou",
-    images: ["assets/images/ce/sh/sh-463-1.jpg", "assets/images/ce/sh/sh-463-2.jpg", "assets/images/ce/sh/sh-463-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-463-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-463-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-463-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 7410, unit: "per person", range: "¥7410 / person" },
@@ -10266,7 +10266,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-464", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Wuzhen & Suzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-464-1.jpg", "assets/images/ce/sh/sh-464-2.jpg", "assets/images/ce/sh/sh-464-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-464-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-464-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-464-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3520, unit: "per person", range: "¥3520 / person" },
@@ -10278,7 +10278,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-465", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Five East China Cities & Yangzhou & Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-465-1.jpg", "assets/images/ce/sh/sh-465-2.jpg", "assets/images/ce/sh/sh-465-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-465-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-465-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-465-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6110, unit: "per person", range: "¥6110 / person" },
@@ -10290,7 +10290,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-466", subcat: "tour", name: "Shanghai 10-Day Guided Group Tour · Hangzhou & Qiandao Lake & Wuzhen & Suzhou",
-    images: ["assets/images/ce/sh/sh-466-1.jpg", "assets/images/ce/sh/sh-466-2.jpg", "assets/images/ce/sh/sh-466-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-466-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-466-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-466-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 5840, unit: "per person", range: "¥5840 / person" },
@@ -10302,7 +10302,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-467", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Suzhou & Yangzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-467-1.jpg", "assets/images/ce/sh/sh-467-2.jpg", "assets/images/ce/sh/sh-467-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-467-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-467-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-467-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4200, unit: "per person", range: "¥4200 / person" },
@@ -10314,7 +10314,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-468", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Nanjing & Wuxi & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-468-1.jpg", "assets/images/ce/sh/sh-468-2.jpg", "assets/images/ce/sh/sh-468-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-468-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-468-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-468-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4320, unit: "per person", range: "¥4320 / person" },
@@ -10326,7 +10326,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-469", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Qiandao Lake & Wuzhen & Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-469-1.jpg", "assets/images/ce/sh/sh-469-2.jpg", "assets/images/ce/sh/sh-469-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-469-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-469-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-469-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5720, unit: "per person", range: "¥5720 / person" },
@@ -10338,7 +10338,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-470", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Oriental Pearl Tower & Disney Resort & Hangzhou",
-    images: ["assets/images/ce/sh/sh-470-1.jpg", "assets/images/ce/sh/sh-470-2.jpg", "assets/images/ce/sh/sh-470-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-470-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-470-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-470-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3750, unit: "per person", range: "¥3750 / person" },
@@ -10350,7 +10350,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-471", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Yangzhou",
-    images: ["assets/images/ce/sh/sh-471-1.jpg", "assets/images/ce/sh/sh-471-2.jpg", "assets/images/ce/sh/sh-471-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-471-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-471-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-471-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2550, unit: "per person", range: "¥2550 / person" },
@@ -10362,7 +10362,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-472", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Hangzhou & Suzhou & Zhouzhuang & Wuxi",
-    images: ["assets/images/ce/sh/sh-472-1.jpg", "assets/images/ce/sh/sh-472-2.jpg", "assets/images/ce/sh/sh-472-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-472-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-472-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-472-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5510, unit: "per person", range: "¥5510 / person" },
@@ -10374,7 +10374,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-473", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Oriental Pearl Tower & Hangzhou & Qiandao Lake",
-    images: ["assets/images/ce/sh/sh-473-1.jpg", "assets/images/ce/sh/sh-473-2.jpg", "assets/images/ce/sh/sh-473-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-473-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-473-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-473-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2690, unit: "per person", range: "¥2690 / person" },
@@ -10386,7 +10386,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-474", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou · Route 474",
-    images: ["assets/images/ce/sh/sh-474-1.jpg", "assets/images/ce/sh/sh-474-2.jpg", "assets/images/ce/sh/sh-474-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-474-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-474-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-474-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 1420, unit: "per person", range: "¥1420 / person" },
@@ -10398,7 +10398,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-475", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Yangzhou & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-475-1.jpg", "assets/images/ce/sh/sh-475-2.jpg", "assets/images/ce/sh/sh-475-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-475-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-475-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-475-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6210, unit: "per person", range: "¥6210 / person" },
@@ -10410,7 +10410,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-476", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Hangzhou & Suzhou & Zhouzhuang & Wuxi & Yangzhou",
-    images: ["assets/images/ce/sh/sh-476-1.jpg", "assets/images/ce/sh/sh-476-2.jpg", "assets/images/ce/sh/sh-476-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-476-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-476-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-476-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5370, unit: "per person", range: "¥5370 / person" },
@@ -10422,7 +10422,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-477", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-477-1.jpg", "assets/images/ce/sh/sh-477-2.jpg", "assets/images/ce/sh/sh-477-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-477-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-477-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-477-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5140, unit: "per person", range: "¥5140 / person" },
@@ -10434,7 +10434,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-478", subcat: "tour", name: "Shanghai 10-Day Guided Group Tour · Hangzhou & Putuo Mountain & Wuzhen & Suzhou",
-    images: ["assets/images/ce/sh/sh-478-1.jpg", "assets/images/ce/sh/sh-478-2.jpg", "assets/images/ce/sh/sh-478-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-478-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-478-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-478-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 6190, unit: "per person", range: "¥6190 / person" },
@@ -10446,7 +10446,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-479", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Hangzhou & Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-479-1.jpg", "assets/images/ce/sh/sh-479-2.jpg", "assets/images/ce/sh/sh-479-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-479-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-479-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-479-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3160, unit: "per person", range: "¥3160 / person" },
@@ -10458,7 +10458,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-480", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Disney Resort & Wuzhen",
-    images: ["assets/images/ce/sh/sh-480-1.jpg", "assets/images/ce/sh/sh-480-2.jpg", "assets/images/ce/sh/sh-480-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-480-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-480-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-480-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5190, unit: "per person", range: "¥5190 / person" },
@@ -10470,7 +10470,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-481", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Wuzhen & Suzhou & Wuxi & Yangzhou",
-    images: ["assets/images/ce/sh/sh-481-1.jpg", "assets/images/ce/sh/sh-481-2.jpg", "assets/images/ce/sh/sh-481-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-481-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-481-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-481-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4620, unit: "per person", range: "¥4620 / person" },
@@ -10482,7 +10482,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-482", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Qiandao Lake & Wuzhen & Suzhou",
-    images: ["assets/images/ce/sh/sh-482-1.jpg", "assets/images/ce/sh/sh-482-2.jpg", "assets/images/ce/sh/sh-482-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-482-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-482-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-482-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4080, unit: "per person", range: "¥4080 / person" },
@@ -10494,7 +10494,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-483", subcat: "tour", name: "Shanghai 10-Day Guided Group Tour · Oriental Pearl Tower & Disney Resort & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-483-1.jpg", "assets/images/ce/sh/sh-483-2.jpg", "assets/images/ce/sh/sh-483-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-483-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-483-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-483-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 6870, unit: "per person", range: "¥6870 / person" },
@@ -10506,7 +10506,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-484", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Wuzhen & Suzhou & Zhouzhuang & Wuxi",
-    images: ["assets/images/ce/sh/sh-484-1.jpg", "assets/images/ce/sh/sh-484-2.jpg", "assets/images/ce/sh/sh-484-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-484-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-484-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-484-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5460, unit: "per person", range: "¥5460 / person" },
@@ -10518,7 +10518,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-485", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-485-1.jpg", "assets/images/ce/sh/sh-485-2.jpg", "assets/images/ce/sh/sh-485-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-485-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-485-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-485-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3420, unit: "per person", range: "¥3420 / person" },
@@ -10530,7 +10530,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-486", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Oriental Pearl Tower & Wuzhen & Hangzhou & Qiandao Lake",
-    images: ["assets/images/ce/sh/sh-486-1.jpg", "assets/images/ce/sh/sh-486-2.jpg", "assets/images/ce/sh/sh-486-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-486-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-486-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-486-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3280, unit: "per person", range: "¥3280 / person" },
@@ -10542,7 +10542,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-487", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-487-1.jpg", "assets/images/ce/sh/sh-487-2.jpg", "assets/images/ce/sh/sh-487-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-487-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-487-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-487-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3180, unit: "per person", range: "¥3180 / person" },
@@ -10554,7 +10554,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-488", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Suzhou & Zhouzhuang & Nanjing",
-    images: ["assets/images/ce/sh/sh-488-1.jpg", "assets/images/ce/sh/sh-488-2.jpg", "assets/images/ce/sh/sh-488-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-488-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-488-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-488-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3250, unit: "per person", range: "¥3250 / person" },
@@ -10566,7 +10566,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-489", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower & Suzhou & Humble Administrator's Garden & Hangzhou",
-    images: ["assets/images/ce/sh/sh-489-1.jpg", "assets/images/ce/sh/sh-489-2.jpg", "assets/images/ce/sh/sh-489-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-489-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-489-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-489-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5520, unit: "per person", range: "¥5520 / person" },
@@ -10578,7 +10578,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-490", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Hangzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-490-1.jpg", "assets/images/ce/sh/sh-490-2.jpg", "assets/images/ce/sh/sh-490-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-490-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-490-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-490-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5340, unit: "per person", range: "¥5340 / person" },
@@ -10590,7 +10590,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-491", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Oriental Pearl Tower & Disney Resort & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-491-1.jpg", "assets/images/ce/sh/sh-491-2.jpg", "assets/images/ce/sh/sh-491-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-491-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-491-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-491-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 6300, unit: "per person", range: "¥6300 / person" },
@@ -10602,7 +10602,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-492", subcat: "tour", name: "Shanghai 10-Day Guided Group Tour · Hangzhou & Suzhou & Zhouzhuang & Wuxi",
-    images: ["assets/images/ce/sh/sh-492-1.jpg", "assets/images/ce/sh/sh-492-2.jpg", "assets/images/ce/sh/sh-492-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-492-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-492-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-492-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 5440, unit: "per person", range: "¥5440 / person" },
@@ -10614,7 +10614,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-493", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Suzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-493-1.jpg", "assets/images/ce/sh/sh-493-2.jpg", "assets/images/ce/sh/sh-493-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-493-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-493-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-493-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4030, unit: "per person", range: "¥4030 / person" },
@@ -10626,7 +10626,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-494", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou & Wuxi & Yangzhou",
-    images: ["assets/images/ce/sh/sh-494-1.jpg", "assets/images/ce/sh/sh-494-2.jpg", "assets/images/ce/sh/sh-494-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-494-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-494-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-494-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4700, unit: "per person", range: "¥4700 / person" },
@@ -10638,7 +10638,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-495", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Suzhou & Zhouzhuang & Wuxi & Yangzhou",
-    images: ["assets/images/ce/sh/sh-495-1.jpg", "assets/images/ce/sh/sh-495-2.jpg", "assets/images/ce/sh/sh-495-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-495-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-495-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-495-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5500, unit: "per person", range: "¥5500 / person" },
@@ -10650,7 +10650,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-496", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Shaoxing",
-    images: ["assets/images/ce/sh/sh-496-1.jpg", "assets/images/ce/sh/sh-496-2.jpg", "assets/images/ce/sh/sh-496-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-496-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-496-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-496-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4720, unit: "per person", range: "¥4720 / person" },
@@ -10662,7 +10662,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-497", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Wuzhen & Suzhou & Yangzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-497-1.jpg", "assets/images/ce/sh/sh-497-2.jpg", "assets/images/ce/sh/sh-497-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-497-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-497-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-497-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3500, unit: "per person", range: "¥3500 / person" },
@@ -10674,7 +10674,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-498", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Disney Resort",
-    images: ["assets/images/ce/sh/sh-498-1.jpg", "assets/images/ce/sh/sh-498-2.jpg", "assets/images/ce/sh/sh-498-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-498-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-498-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-498-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 7290, unit: "per person", range: "¥7290 / person" },
@@ -10686,7 +10686,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-499", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Oriental Pearl Tower & Hangzhou & Songcheng & Nanjing",
-    images: ["assets/images/ce/sh/sh-499-1.jpg", "assets/images/ce/sh/sh-499-2.jpg", "assets/images/ce/sh/sh-499-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-499-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-499-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-499-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2200, unit: "per person", range: "¥2200 / person" },
@@ -10698,7 +10698,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-500", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Five East China Cities & Yangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-500-1.jpg", "assets/images/ce/sh/sh-500-2.jpg", "assets/images/ce/sh/sh-500-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-500-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-500-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-500-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -10710,7 +10710,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-501", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Suzhou & Zhouzhuang & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-501-1.jpg", "assets/images/ce/sh/sh-501-2.jpg", "assets/images/ce/sh/sh-501-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-501-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-501-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-501-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4790, unit: "per person", range: "¥4790 / person" },
@@ -10722,7 +10722,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-502", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Wuzhen & Hangzhou & Suzhou & Yangzhou",
-    images: ["assets/images/ce/sh/sh-502-1.jpg", "assets/images/ce/sh/sh-502-2.jpg", "assets/images/ce/sh/sh-502-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-502-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-502-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-502-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 5000, unit: "per person", range: "¥5000 / person" },
@@ -10734,7 +10734,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-503", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Qiandao Lake & Suzhou & Nanjing · Route 503",
-    images: ["assets/images/ce/sh/sh-503-1.jpg", "assets/images/ce/sh/sh-503-2.jpg", "assets/images/ce/sh/sh-503-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-503-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-503-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-503-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4230, unit: "per person", range: "¥4230 / person" },
@@ -10746,7 +10746,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-504", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-504-1.jpg", "assets/images/ce/sh/sh-504-2.jpg", "assets/images/ce/sh/sh-504-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-504-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-504-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-504-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4590, unit: "per person", range: "¥4590 / person" },
@@ -10758,7 +10758,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-505", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Hangzhou & Qiandao Lake & Wuzhen & Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-505-1.jpg", "assets/images/ce/sh/sh-505-2.jpg", "assets/images/ce/sh/sh-505-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-505-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-505-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-505-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5300, unit: "per person", range: "¥5300 / person" },
@@ -10770,7 +10770,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-506", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Suzhou & Yangzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-506-1.jpg", "assets/images/ce/sh/sh-506-2.jpg", "assets/images/ce/sh/sh-506-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-506-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-506-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-506-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3390, unit: "per person", range: "¥3390 / person" },
@@ -10782,7 +10782,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-507", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Suzhou & Wuxi & Yangzhou",
-    images: ["assets/images/ce/sh/sh-507-1.jpg", "assets/images/ce/sh/sh-507-2.jpg", "assets/images/ce/sh/sh-507-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-507-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-507-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-507-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4220, unit: "per person", range: "¥4220 / person" },
@@ -10794,7 +10794,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-508", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Hangzhou & Qiandao Lake & Wuzhen & Suzhou",
-    images: ["assets/images/ce/sh/sh-508-1.jpg", "assets/images/ce/sh/sh-508-2.jpg", "assets/images/ce/sh/sh-508-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-508-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-508-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-508-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 5530, unit: "per person", range: "¥5530 / person" },
@@ -10806,7 +10806,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-509", subcat: "tour", name: "Shanghai 10-Day Guided Group Tour · Hangzhou & Qiandao Lake & Wuzhen & Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-509-1.jpg", "assets/images/ce/sh/sh-509-2.jpg", "assets/images/ce/sh/sh-509-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-509-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-509-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-509-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 5960, unit: "per person", range: "¥5960 / person" },
@@ -10818,7 +10818,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-510", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Hangzhou & Shaoxing & Wuzhen & Suzhou",
-    images: ["assets/images/ce/sh/sh-510-1.jpg", "assets/images/ce/sh/sh-510-2.jpg", "assets/images/ce/sh/sh-510-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-510-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-510-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-510-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5030, unit: "per person", range: "¥5030 / person" },
@@ -10830,7 +10830,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-511", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Hangzhou & Qiandao Lake & Suzhou & Yangzhou",
-    images: ["assets/images/ce/sh/sh-511-1.jpg", "assets/images/ce/sh/sh-511-2.jpg", "assets/images/ce/sh/sh-511-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-511-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-511-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-511-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4750, unit: "per person", range: "¥4750 / person" },
@@ -10842,7 +10842,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-512", subcat: "tour", name: "Shanghai 10-Day Guided Group Tour · Hangzhou & Qiandao Lake & Yellow Mountain & Hongcun Village & Wuzhen",
-    images: ["assets/images/ce/sh/sh-512-1.jpg", "assets/images/ce/sh/sh-512-2.jpg", "assets/images/ce/sh/sh-512-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-512-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-512-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-512-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 6660, unit: "per person", range: "¥6660 / person" },
@@ -10854,7 +10854,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-513", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Suzhou & Yangzhou",
-    images: ["assets/images/ce/sh/sh-513-1.jpg", "assets/images/ce/sh/sh-513-2.jpg", "assets/images/ce/sh/sh-513-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-513-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-513-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-513-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3210, unit: "per person", range: "¥3210 / person" },
@@ -10866,7 +10866,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-514", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Suzhou & Wuxi & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-514-1.jpg", "assets/images/ce/sh/sh-514-2.jpg", "assets/images/ce/sh/sh-514-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-514-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-514-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-514-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 7430, unit: "per person", range: "¥7430 / person" },
@@ -10878,7 +10878,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-515", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Hangzhou & Putuo Mountain & Wuzhen & Suzhou",
-    images: ["assets/images/ce/sh/sh-515-1.jpg", "assets/images/ce/sh/sh-515-2.jpg", "assets/images/ce/sh/sh-515-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-515-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-515-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-515-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5530, unit: "per person", range: "¥5530 / person" },
@@ -10890,7 +10890,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-516", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Oriental Pearl Tower & Disney Resort & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-516-1.jpg", "assets/images/ce/sh/sh-516-2.jpg", "assets/images/ce/sh/sh-516-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-516-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-516-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-516-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 5700, unit: "per person", range: "¥5700 / person" },
@@ -10902,7 +10902,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-517", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Suzhou & Wuxi & Yangzhou",
-    images: ["assets/images/ce/sh/sh-517-1.jpg", "assets/images/ce/sh/sh-517-2.jpg", "assets/images/ce/sh/sh-517-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-517-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-517-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-517-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4170, unit: "per person", range: "¥4170 / person" },
@@ -10914,7 +10914,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-518", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Hangzhou & Putuo Mountain & Qiandao Lake & Suzhou",
-    images: ["assets/images/ce/sh/sh-518-1.jpg", "assets/images/ce/sh/sh-518-2.jpg", "assets/images/ce/sh/sh-518-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-518-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-518-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-518-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5370, unit: "per person", range: "¥5370 / person" },
@@ -10926,7 +10926,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-519", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Hangzhou & Qiandao Lake & Suzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-519-1.jpg", "assets/images/ce/sh/sh-519-2.jpg", "assets/images/ce/sh/sh-519-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-519-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-519-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-519-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5490, unit: "per person", range: "¥5490 / person" },
@@ -10938,7 +10938,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-520", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Yangzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-520-1.jpg", "assets/images/ce/sh/sh-520-2.jpg", "assets/images/ce/sh/sh-520-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-520-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-520-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-520-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2620, unit: "per person", range: "¥2620 / person" },
@@ -10950,7 +10950,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-521", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Hangzhou & Qiandao Lake",
-    images: ["assets/images/ce/sh/sh-521-1.jpg", "assets/images/ce/sh/sh-521-2.jpg", "assets/images/ce/sh/sh-521-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-521-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-521-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-521-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3290, unit: "per person", range: "¥3290 / person" },
@@ -10962,7 +10962,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-522", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Disney Resort & Suzhou & Hangzhou & Wuzhen & Xitang",
-    images: ["assets/images/ce/sh/sh-522-1.jpg", "assets/images/ce/sh/sh-522-2.jpg", "assets/images/ce/sh/sh-522-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-522-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-522-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-522-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6200, unit: "per person", range: "¥6200 / person" },
@@ -10974,7 +10974,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-523", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Hangzhou & Putuo Mountain & Wuzhen & Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-523-1.jpg", "assets/images/ce/sh/sh-523-2.jpg", "assets/images/ce/sh/sh-523-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-523-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-523-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-523-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5460, unit: "per person", range: "¥5460 / person" },
@@ -10986,7 +10986,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-524", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Hangzhou & Qiandao Lake & Suzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-524-1.jpg", "assets/images/ce/sh/sh-524-2.jpg", "assets/images/ce/sh/sh-524-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-524-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-524-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-524-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5600, unit: "per person", range: "¥5600 / person" },
@@ -10998,7 +10998,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-525", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Hangzhou & Qiandao Lake & Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-525-1.jpg", "assets/images/ce/sh/sh-525-2.jpg", "assets/images/ce/sh/sh-525-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-525-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-525-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-525-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4610, unit: "per person", range: "¥4610 / person" },
@@ -11010,7 +11010,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-526", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Hangzhou & Suzhou & Zhouzhuang & Wuxi",
-    images: ["assets/images/ce/sh/sh-526-1.jpg", "assets/images/ce/sh/sh-526-2.jpg", "assets/images/ce/sh/sh-526-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-526-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-526-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-526-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4730, unit: "per person", range: "¥4730 / person" },
@@ -11022,7 +11022,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-527", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Suzhou & Yangzhou",
-    images: ["assets/images/ce/sh/sh-527-1.jpg", "assets/images/ce/sh/sh-527-2.jpg", "assets/images/ce/sh/sh-527-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-527-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-527-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-527-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3330, unit: "per person", range: "¥3330 / person" },
@@ -11034,7 +11034,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-528", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Hangzhou & Putuo Mountain & Wuzhen & Suzhou",
-    images: ["assets/images/ce/sh/sh-528-1.jpg", "assets/images/ce/sh/sh-528-2.jpg", "assets/images/ce/sh/sh-528-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-528-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-528-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-528-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4630, unit: "per person", range: "¥4630 / person" },
@@ -11046,7 +11046,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-529", subcat: "tour", name: "Shanghai 10-Day Guided Group Tour · Hangzhou & Putuo Mountain & Qiandao Lake & Wuzhen",
-    images: ["assets/images/ce/sh/sh-529-1.jpg", "assets/images/ce/sh/sh-529-2.jpg", "assets/images/ce/sh/sh-529-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-529-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-529-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-529-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 6150, unit: "per person", range: "¥6150 / person" },
@@ -11058,7 +11058,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-530", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Wuzhen & Suzhou & Zhouzhuang & Wuxi",
-    images: ["assets/images/ce/sh/sh-530-1.jpg", "assets/images/ce/sh/sh-530-2.jpg", "assets/images/ce/sh/sh-530-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-530-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-530-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-530-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4810, unit: "per person", range: "¥4810 / person" },
@@ -11070,7 +11070,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-531", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Hangzhou & Qiandao Lake",
-    images: ["assets/images/ce/sh/sh-531-1.jpg", "assets/images/ce/sh/sh-531-2.jpg", "assets/images/ce/sh/sh-531-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-531-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-531-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-531-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4540, unit: "per person", range: "¥4540 / person" },
@@ -11082,7 +11082,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-532", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Oriental Pearl Tower & Disney Resort & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-532-1.jpg", "assets/images/ce/sh/sh-532-2.jpg", "assets/images/ce/sh/sh-532-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-532-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-532-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-532-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 6250, unit: "per person", range: "¥6250 / person" },
@@ -11094,7 +11094,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-533", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Zhouzhuang & Nanjing",
-    images: ["assets/images/ce/sh/sh-533-1.jpg", "assets/images/ce/sh/sh-533-2.jpg", "assets/images/ce/sh/sh-533-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-533-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-533-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-533-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3060, unit: "per person", range: "¥3060 / person" },
@@ -11106,7 +11106,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-534", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-534-1.jpg", "assets/images/ce/sh/sh-534-2.jpg", "assets/images/ce/sh/sh-534-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-534-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-534-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-534-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5360, unit: "per person", range: "¥5360 / person" },
@@ -11118,7 +11118,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-535", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Hangzhou & Qiandao Lake & Wuzhen & Suzhou & Yangzhou",
-    images: ["assets/images/ce/sh/sh-535-1.jpg", "assets/images/ce/sh/sh-535-2.jpg", "assets/images/ce/sh/sh-535-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-535-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-535-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-535-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5460, unit: "per person", range: "¥5460 / person" },
@@ -11130,7 +11130,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-536", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Wuzhen & Suzhou & Zhouzhuang & Yangzhou",
-    images: ["assets/images/ce/sh/sh-536-1.jpg", "assets/images/ce/sh/sh-536-2.jpg", "assets/images/ce/sh/sh-536-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-536-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-536-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-536-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4720, unit: "per person", range: "¥4720 / person" },
@@ -11142,7 +11142,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-537", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Wuzhen & Hangzhou & Suzhou & Yangzhou",
-    images: ["assets/images/ce/sh/sh-537-1.jpg", "assets/images/ce/sh/sh-537-2.jpg", "assets/images/ce/sh/sh-537-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-537-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-537-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-537-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4410, unit: "per person", range: "¥4410 / person" },
@@ -11154,7 +11154,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-538", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Suzhou & Zhouzhuang & Wuxi & Yangzhou",
-    images: ["assets/images/ce/sh/sh-538-1.jpg", "assets/images/ce/sh/sh-538-2.jpg", "assets/images/ce/sh/sh-538-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-538-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-538-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-538-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4760, unit: "per person", range: "¥4760 / person" },
@@ -11166,7 +11166,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-539", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Oriental Pearl Tower & Disney Resort & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-539-1.jpg", "assets/images/ce/sh/sh-539-2.jpg", "assets/images/ce/sh/sh-539-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-539-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-539-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-539-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 5130, unit: "per person", range: "¥5130 / person" },
@@ -11178,7 +11178,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-540", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Wuzhen & Hangzhou & Qiandao Lake & Suzhou",
-    images: ["assets/images/ce/sh/sh-540-1.jpg", "assets/images/ce/sh/sh-540-2.jpg", "assets/images/ce/sh/sh-540-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-540-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-540-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-540-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4610, unit: "per person", range: "¥4610 / person" },
@@ -11190,7 +11190,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-541", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Suzhou & Zhouzhuang & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-541-1.jpg", "assets/images/ce/sh/sh-541-2.jpg", "assets/images/ce/sh/sh-541-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-541-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-541-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-541-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3640, unit: "per person", range: "¥3640 / person" },
@@ -11202,7 +11202,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-542", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Putuo Mountain & Hangzhou",
-    images: ["assets/images/ce/sh/sh-542-1.jpg", "assets/images/ce/sh/sh-542-2.jpg", "assets/images/ce/sh/sh-542-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-542-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-542-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-542-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2440, unit: "per person", range: "¥2440 / person" },
@@ -11214,7 +11214,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-543", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Hangzhou & Suzhou & Wuxi & Yangzhou",
-    images: ["assets/images/ce/sh/sh-543-1.jpg", "assets/images/ce/sh/sh-543-2.jpg", "assets/images/ce/sh/sh-543-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-543-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-543-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-543-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4820, unit: "per person", range: "¥4820 / person" },
@@ -11226,7 +11226,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-544", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Hangzhou & Suzhou & Yangzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-544-1.jpg", "assets/images/ce/sh/sh-544-2.jpg", "assets/images/ce/sh/sh-544-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-544-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-544-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-544-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4090, unit: "per person", range: "¥4090 / person" },
@@ -11238,7 +11238,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-545", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Wuzhen & Suzhou & Yangzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-545-1.jpg", "assets/images/ce/sh/sh-545-2.jpg", "assets/images/ce/sh/sh-545-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-545-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-545-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-545-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3860, unit: "per person", range: "¥3860 / person" },
@@ -11250,7 +11250,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-546", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Hangzhou & Putuo Mountain & Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-546-1.jpg", "assets/images/ce/sh/sh-546-2.jpg", "assets/images/ce/sh/sh-546-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-546-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-546-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-546-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4780, unit: "per person", range: "¥4780 / person" },
@@ -11262,7 +11262,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-547", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Putuo Mountain",
-    images: ["assets/images/ce/sh/sh-547-1.jpg", "assets/images/ce/sh/sh-547-2.jpg", "assets/images/ce/sh/sh-547-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-547-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-547-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-547-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3160, unit: "per person", range: "¥3160 / person" },
@@ -11274,7 +11274,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-548", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Wuzhen & Suzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-548-1.jpg", "assets/images/ce/sh/sh-548-2.jpg", "assets/images/ce/sh/sh-548-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-548-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-548-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-548-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4220, unit: "per person", range: "¥4220 / person" },
@@ -11286,7 +11286,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-549", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Oriental Pearl Tower & Disney Resort & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-549-1.jpg", "assets/images/ce/sh/sh-549-2.jpg", "assets/images/ce/sh/sh-549-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-549-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-549-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-549-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4250, unit: "per person", range: "¥4250 / person" },
@@ -11298,7 +11298,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-550", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Zhouzhuang & Suzhou & Yangzhou",
-    images: ["assets/images/ce/sh/sh-550-1.jpg", "assets/images/ce/sh/sh-550-2.jpg", "assets/images/ce/sh/sh-550-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-550-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-550-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-550-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3970, unit: "per person", range: "¥3970 / person" },
@@ -11310,7 +11310,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-551", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Oriental Pearl Tower & Wuzhen & Hangzhou & Putuo Mountain",
-    images: ["assets/images/ce/sh/sh-551-1.jpg", "assets/images/ce/sh/sh-551-2.jpg", "assets/images/ce/sh/sh-551-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-551-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-551-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-551-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4030, unit: "per person", range: "¥4030 / person" },
@@ -11322,7 +11322,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-552", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Oriental Pearl Tower & Hangzhou & Putuo Mountain",
-    images: ["assets/images/ce/sh/sh-552-1.jpg", "assets/images/ce/sh/sh-552-2.jpg", "assets/images/ce/sh/sh-552-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-552-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-552-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-552-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3330, unit: "per person", range: "¥3330 / person" },
@@ -11334,7 +11334,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-553", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Hangzhou & Putuo Mountain",
-    images: ["assets/images/ce/sh/sh-553-1.jpg", "assets/images/ce/sh/sh-553-2.jpg", "assets/images/ce/sh/sh-553-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-553-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-553-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-553-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4000, unit: "per person", range: "¥4000 / person" },
@@ -11346,7 +11346,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-554", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Wuzhen & Suzhou & Zhouzhuang & Nanjing",
-    images: ["assets/images/ce/sh/sh-554-1.jpg", "assets/images/ce/sh/sh-554-2.jpg", "assets/images/ce/sh/sh-554-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-554-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-554-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-554-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4030, unit: "per person", range: "¥4030 / person" },
@@ -11358,7 +11358,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-555", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Hangzhou & Qiandao Lake & Wuzhen & Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-555-1.jpg", "assets/images/ce/sh/sh-555-2.jpg", "assets/images/ce/sh/sh-555-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-555-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-555-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-555-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4280, unit: "per person", range: "¥4280 / person" },
@@ -11370,7 +11370,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-556", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Oriental Pearl Tower & Disney Resort & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-556-1.jpg", "assets/images/ce/sh/sh-556-2.jpg", "assets/images/ce/sh/sh-556-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-556-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-556-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-556-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5050, unit: "per person", range: "¥5050 / person" },
@@ -11382,7 +11382,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-557", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Hangzhou & Suzhou & Qiandao Lake",
-    images: ["assets/images/ce/sh/sh-557-1.jpg", "assets/images/ce/sh/sh-557-2.jpg", "assets/images/ce/sh/sh-557-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-557-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-557-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-557-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2450, unit: "per person", range: "¥2450 / person" },
@@ -11394,7 +11394,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-558", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Hangzhou & Suzhou & Zhouzhuang & Yangzhou",
-    images: ["assets/images/ce/sh/sh-558-1.jpg", "assets/images/ce/sh/sh-558-2.jpg", "assets/images/ce/sh/sh-558-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-558-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-558-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-558-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4040, unit: "per person", range: "¥4040 / person" },
@@ -11406,7 +11406,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-559", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Suzhou & Zhouzhuang & Yangzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-559-1.jpg", "assets/images/ce/sh/sh-559-2.jpg", "assets/images/ce/sh/sh-559-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-559-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-559-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-559-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4000, unit: "per person", range: "¥4000 / person" },
@@ -11418,7 +11418,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-560", subcat: "tour", name: "Shanghai 10-Day Small-Group Tour · Suzhou & Wuzhen & Hangzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-560-1.jpg", "assets/images/ce/sh/sh-560-2.jpg", "assets/images/ce/sh/sh-560-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-560-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-560-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-560-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 11540, unit: "per person", range: "¥11540 / person" },
@@ -11430,7 +11430,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-561", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Suzhou & Hangzhou & Wuzhen & Disney Resort · Route 561",
-    images: ["assets/images/ce/sh/sh-561-1.jpg", "assets/images/ce/sh/sh-561-2.jpg", "assets/images/ce/sh/sh-561-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-561-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-561-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-561-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5660, unit: "per person", range: "¥5660 / person" },
@@ -11442,7 +11442,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-562", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Wuzhen & Hangzhou & Suzhou",
-    images: ["assets/images/ce/sh/sh-562-1.jpg", "assets/images/ce/sh/sh-562-2.jpg", "assets/images/ce/sh/sh-562-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-562-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-562-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-562-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4200, unit: "per person", range: "¥4200 / person" },
@@ -11454,7 +11454,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-563", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-563-1.jpg", "assets/images/ce/sh/sh-563-2.jpg", "assets/images/ce/sh/sh-563-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-563-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-563-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-563-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4320, unit: "per person", range: "¥4320 / person" },
@@ -11466,7 +11466,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-564", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Yellow Mountain & Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-564-1.jpg", "assets/images/ce/sh/sh-564-2.jpg", "assets/images/ce/sh/sh-564-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-564-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-564-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-564-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5670, unit: "per person", range: "¥5670 / person" },
@@ -11478,7 +11478,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-565", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Hangzhou & Disney Resort",
-    images: ["assets/images/ce/sh/sh-565-1.jpg", "assets/images/ce/sh/sh-565-2.jpg", "assets/images/ce/sh/sh-565-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-565-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-565-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-565-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 7380, unit: "per person", range: "¥7380 / person" },
@@ -11490,7 +11490,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-566", subcat: "tour", name: "Shanghai 4-Day Small-Group Tour · Xitang & Wuzhen",
-    images: ["assets/images/ce/sh/sh-566-1.jpg", "assets/images/ce/sh/sh-566-2.jpg", "assets/images/ce/sh/sh-566-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-566-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-566-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-566-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 4460, unit: "per person", range: "¥4460 / person" },
@@ -11502,7 +11502,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-567", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Suzhou & Disney Resort",
-    images: ["assets/images/ce/sh/sh-567-1.jpg", "assets/images/ce/sh/sh-567-2.jpg", "assets/images/ce/sh/sh-567-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-567-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-567-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-567-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6970, unit: "per person", range: "¥6970 / person" },
@@ -11514,7 +11514,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-568", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Suzhou",
-    images: ["assets/images/ce/sh/sh-568-1.jpg", "assets/images/ce/sh/sh-568-2.jpg", "assets/images/ce/sh/sh-568-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-568-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-568-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-568-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 7080, unit: "per person", range: "¥7080 / person" },
@@ -11526,7 +11526,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-569", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Suzhou & Hangzhou & Qiandao Lake & Yellow Mountain",
-    images: ["assets/images/ce/sh/sh-569-1.jpg", "assets/images/ce/sh/sh-569-2.jpg", "assets/images/ce/sh/sh-569-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-569-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-569-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-569-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4880, unit: "per person", range: "¥4880 / person" },
@@ -11538,7 +11538,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-570", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower & Suzhou & Humble Administrator's Garden",
-    images: ["assets/images/ce/sh/sh-570-1.jpg", "assets/images/ce/sh/sh-570-2.jpg", "assets/images/ce/sh/sh-570-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-570-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-570-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-570-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6490, unit: "per person", range: "¥6490 / person" },
@@ -11550,7 +11550,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-571", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Humble Administrator's Garden & Wuzhen",
-    images: ["assets/images/ce/sh/sh-571-1.jpg", "assets/images/ce/sh/sh-571-2.jpg", "assets/images/ce/sh/sh-571-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-571-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-571-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-571-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4500, unit: "per person", range: "¥4500 / person" },
@@ -11562,7 +11562,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-572", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Hangzhou & West Lake & Qiandao Lake",
-    images: ["assets/images/ce/sh/sh-572-1.jpg", "assets/images/ce/sh/sh-572-2.jpg", "assets/images/ce/sh/sh-572-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-572-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-572-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-572-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3480, unit: "per person", range: "¥3480 / person" },
@@ -11574,7 +11574,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-573", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Oriental Pearl Tower & Hangzhou & West Lake & Songcheng",
-    images: ["assets/images/ce/sh/sh-573-1.jpg", "assets/images/ce/sh/sh-573-2.jpg", "assets/images/ce/sh/sh-573-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-573-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-573-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-573-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4850, unit: "per person", range: "¥4850 / person" },
@@ -11586,7 +11586,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-574", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Hangzhou · Route 574",
-    images: ["assets/images/ce/sh/sh-574-1.jpg", "assets/images/ce/sh/sh-574-2.jpg", "assets/images/ce/sh/sh-574-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-574-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-574-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-574-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 880, unit: "per person", range: "¥880 / person" },
@@ -11598,7 +11598,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-575", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower & The Bund & Nanjing",
-    images: ["assets/images/ce/sh/sh-575-1.jpg", "assets/images/ce/sh/sh-575-2.jpg", "assets/images/ce/sh/sh-575-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-575-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-575-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-575-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3110, unit: "per person", range: "¥3110 / person" },
@@ -11610,7 +11610,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-576", subcat: "tour", name: "Shanghai 3-Day Small-Group Tour · Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-576-1.jpg", "assets/images/ce/sh/sh-576-2.jpg", "assets/images/ce/sh/sh-576-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-576-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-576-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-576-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2950, unit: "per person", range: "¥2950 / person" },
@@ -11622,7 +11622,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-577", subcat: "tour", name: "Shanghai 4-Day Small-Group Tour · Suzhou & Hangzhou",
-    images: ["assets/images/ce/sh/sh-577-1.jpg", "assets/images/ce/sh/sh-577-2.jpg", "assets/images/ce/sh/sh-577-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-577-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-577-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-577-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3630, unit: "per person", range: "¥3630 / person" },
@@ -11634,7 +11634,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-578", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Wuzhen & Wuzhen West Gate Night View & Hangzhou & West Lake",
-    images: ["assets/images/ce/sh/sh-578-1.jpg", "assets/images/ce/sh/sh-578-2.jpg", "assets/images/ce/sh/sh-578-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-578-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-578-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-578-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2490, unit: "per person", range: "¥2490 / person" },
@@ -11646,7 +11646,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-579", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Humble Administrator's Garden & Wuzhen",
-    images: ["assets/images/ce/sh/sh-579-1.jpg", "assets/images/ce/sh/sh-579-2.jpg", "assets/images/ce/sh/sh-579-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-579-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-579-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-579-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3280, unit: "per person", range: "¥3280 / person" },
@@ -11658,7 +11658,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-580", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Wuzhen West Gate & Hangzhou & West Lake",
-    images: ["assets/images/ce/sh/sh-580-1.jpg", "assets/images/ce/sh/sh-580-2.jpg", "assets/images/ce/sh/sh-580-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-580-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-580-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-580-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2100, unit: "per person", range: "¥2100 / person" },
@@ -11670,7 +11670,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-581", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Wuzhen West Gate Night View & Hangzhou & West Lake",
-    images: ["assets/images/ce/sh/sh-581-1.jpg", "assets/images/ce/sh/sh-581-2.jpg", "assets/images/ce/sh/sh-581-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-581-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-581-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-581-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4370, unit: "per person", range: "¥4370 / person" },
@@ -11682,7 +11682,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-582", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Wuzhen & Wuzhen West Gate Night View & Hangzhou & West Lake",
-    images: ["assets/images/ce/sh/sh-582-1.jpg", "assets/images/ce/sh/sh-582-2.jpg", "assets/images/ce/sh/sh-582-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-582-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-582-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-582-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3530, unit: "per person", range: "¥3530 / person" },
@@ -11694,7 +11694,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-583", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Humble Administrator's Garden & Wuxi",
-    images: ["assets/images/ce/sh/sh-583-1.jpg", "assets/images/ce/sh/sh-583-2.jpg", "assets/images/ce/sh/sh-583-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-583-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-583-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-583-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4500, unit: "per person", range: "¥4500 / person" },
@@ -11706,7 +11706,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-584", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Wuzhen & Suzhou & Shaoxing",
-    images: ["assets/images/ce/sh/sh-584-1.jpg", "assets/images/ce/sh/sh-584-2.jpg", "assets/images/ce/sh/sh-584-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-584-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-584-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-584-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2370, unit: "per person", range: "¥2370 / person" },
@@ -11718,7 +11718,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-585", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Humble Administrator's Garden & Wuzhen & Wuzhen West Gate Night View",
-    images: ["assets/images/ce/sh/sh-585-1.jpg", "assets/images/ce/sh/sh-585-2.jpg", "assets/images/ce/sh/sh-585-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-585-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-585-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-585-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3910, unit: "per person", range: "¥3910 / person" },
@@ -11730,7 +11730,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-586", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort · Route 586",
-    images: ["assets/images/ce/sh/sh-586-1.jpg", "assets/images/ce/sh/sh-586-2.jpg", "assets/images/ce/sh/sh-586-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-586-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-586-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-586-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2130, unit: "per person", range: "¥2130 / person" },
@@ -11742,7 +11742,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-587", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Hangzhou & Suzhou & Wuxi & Yangzhou",
-    images: ["assets/images/ce/sh/sh-587-1.jpg", "assets/images/ce/sh/sh-587-2.jpg", "assets/images/ce/sh/sh-587-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-587-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-587-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-587-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5680, unit: "per person", range: "¥5680 / person" },
@@ -11754,7 +11754,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-588", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Humble Administrator's Garden & Wuxi",
-    images: ["assets/images/ce/sh/sh-588-1.jpg", "assets/images/ce/sh/sh-588-2.jpg", "assets/images/ce/sh/sh-588-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-588-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-588-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-588-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5210, unit: "per person", range: "¥5210 / person" },
@@ -11766,7 +11766,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-589", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-589-1.jpg", "assets/images/ce/sh/sh-589-2.jpg", "assets/images/ce/sh/sh-589-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-589-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-589-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-589-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3870, unit: "per person", range: "¥3870 / person" },
@@ -11778,7 +11778,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-590", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Wuxi & Yangzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-590-1.jpg", "assets/images/ce/sh/sh-590-2.jpg", "assets/images/ce/sh/sh-590-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-590-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-590-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-590-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4620, unit: "per person", range: "¥4620 / person" },
@@ -11790,7 +11790,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-591", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Humble Administrator's Garden & Nanjing",
-    images: ["assets/images/ce/sh/sh-591-1.jpg", "assets/images/ce/sh/sh-591-2.jpg", "assets/images/ce/sh/sh-591-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-591-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-591-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-591-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3320, unit: "per person", range: "¥3320 / person" },
@@ -11802,7 +11802,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-592", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Suzhou & Zhouzhuang & Hangzhou",
-    images: ["assets/images/ce/sh/sh-592-1.jpg", "assets/images/ce/sh/sh-592-2.jpg", "assets/images/ce/sh/sh-592-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-592-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-592-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-592-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3490, unit: "per person", range: "¥3490 / person" },
@@ -11814,7 +11814,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-593", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Hangzhou & Shaoxing",
-    images: ["assets/images/ce/sh/sh-593-1.jpg", "assets/images/ce/sh/sh-593-2.jpg", "assets/images/ce/sh/sh-593-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-593-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-593-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-593-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1590, unit: "per person", range: "¥1590 / person" },
@@ -11826,7 +11826,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-594", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Suzhou & Zhouzhuang · Route 594",
-    images: ["assets/images/ce/sh/sh-594-1.jpg", "assets/images/ce/sh/sh-594-2.jpg", "assets/images/ce/sh/sh-594-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-594-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-594-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-594-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1490, unit: "per person", range: "¥1490 / person" },
@@ -11838,7 +11838,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-595", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Humble Administrator's Garden & Nanjing",
-    images: ["assets/images/ce/sh/sh-595-1.jpg", "assets/images/ce/sh/sh-595-2.jpg", "assets/images/ce/sh/sh-595-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-595-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-595-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-595-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4340, unit: "per person", range: "¥4340 / person" },
@@ -11850,7 +11850,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-596", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou & Shaoxing",
-    images: ["assets/images/ce/sh/sh-596-1.jpg", "assets/images/ce/sh/sh-596-2.jpg", "assets/images/ce/sh/sh-596-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-596-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-596-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-596-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3880, unit: "per person", range: "¥3880 / person" },
@@ -11862,7 +11862,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-597", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou & Qiandao Lake · Route 597",
-    images: ["assets/images/ce/sh/sh-597-1.jpg", "assets/images/ce/sh/sh-597-2.jpg", "assets/images/ce/sh/sh-597-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-597-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-597-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-597-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3910, unit: "per person", range: "¥3910 / person" },
@@ -11874,7 +11874,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-598", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Hangzhou",
-    images: ["assets/images/ce/sh/sh-598-1.jpg", "assets/images/ce/sh/sh-598-2.jpg", "assets/images/ce/sh/sh-598-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-598-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-598-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-598-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2690, unit: "per person", range: "¥2690 / person" },
@@ -11886,7 +11886,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-599", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Suzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-599-1.jpg", "assets/images/ce/sh/sh-599-2.jpg", "assets/images/ce/sh/sh-599-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-599-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-599-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-599-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2020, unit: "per person", range: "¥2020 / person" },
@@ -11898,7 +11898,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-600", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Hangzhou & Suzhou & Shaoxing",
-    images: ["assets/images/ce/sh/sh-600-1.jpg", "assets/images/ce/sh/sh-600-2.jpg", "assets/images/ce/sh/sh-600-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-600-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-600-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-600-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3300, unit: "per person", range: "¥3300 / person" },
@@ -11910,7 +11910,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-601", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Wuzhen & Nanxun Old Town & Hangzhou & Suzhou",
-    images: ["assets/images/ce/sh/sh-601-1.jpg", "assets/images/ce/sh/sh-601-2.jpg", "assets/images/ce/sh/sh-601-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-601-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-601-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-601-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3750, unit: "per person", range: "¥3750 / person" },
@@ -11922,7 +11922,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-602", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Wuzhen & Nanxun Old Town & Hangzhou & Suzhou & Shaoxing",
-    images: ["assets/images/ce/sh/sh-602-1.jpg", "assets/images/ce/sh/sh-602-2.jpg", "assets/images/ce/sh/sh-602-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-602-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-602-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-602-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3830, unit: "per person", range: "¥3830 / person" },
@@ -11934,7 +11934,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-603", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Wuzhen & Nanxun Old Town & Hangzhou & Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-603-1.jpg", "assets/images/ce/sh/sh-603-2.jpg", "assets/images/ce/sh/sh-603-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-603-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-603-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-603-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4140, unit: "per person", range: "¥4140 / person" },
@@ -11946,7 +11946,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-604", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Zhouzhuang & Hangzhou",
-    images: ["assets/images/ce/sh/sh-604-1.jpg", "assets/images/ce/sh/sh-604-2.jpg", "assets/images/ce/sh/sh-604-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-604-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-604-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-604-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2130, unit: "per person", range: "¥2130 / person" },
@@ -11958,7 +11958,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-605", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Disney Resort & Suzhou & Hangzhou",
-    images: ["assets/images/ce/sh/sh-605-1.jpg", "assets/images/ce/sh/sh-605-2.jpg", "assets/images/ce/sh/sh-605-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-605-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-605-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-605-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5180, unit: "per person", range: "¥5180 / person" },
@@ -11970,7 +11970,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-606", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Humble Administrator's Garden & Wuzhen",
-    images: ["assets/images/ce/sh/sh-606-1.jpg", "assets/images/ce/sh/sh-606-2.jpg", "assets/images/ce/sh/sh-606-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-606-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-606-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-606-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5780, unit: "per person", range: "¥5780 / person" },
@@ -11982,7 +11982,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-607", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Oriental Pearl Tower & Wuzhen & Wuzhen West Gate Night View & Hangzhou",
-    images: ["assets/images/ce/sh/sh-607-1.jpg", "assets/images/ce/sh/sh-607-2.jpg", "assets/images/ce/sh/sh-607-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-607-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-607-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-607-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5690, unit: "per person", range: "¥5690 / person" },
@@ -11994,7 +11994,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-608", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Humble Administrator's Garden & Nanjing & Sun Yat-sen Mausoleum",
-    images: ["assets/images/ce/sh/sh-608-1.jpg", "assets/images/ce/sh/sh-608-2.jpg", "assets/images/ce/sh/sh-608-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-608-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-608-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-608-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4500, unit: "per person", range: "¥4500 / person" },
@@ -12006,7 +12006,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-609", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Humble Administrator's Garden & Wuzhen & Wuzhen West Gate Night View",
-    images: ["assets/images/ce/sh/sh-609-1.jpg", "assets/images/ce/sh/sh-609-2.jpg", "assets/images/ce/sh/sh-609-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-609-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-609-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-609-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3130, unit: "per person", range: "¥3130 / person" },
@@ -12018,7 +12018,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-610", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Suzhou & Wuxi & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-610-1.jpg", "assets/images/ce/sh/sh-610-2.jpg", "assets/images/ce/sh/sh-610-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-610-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-610-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-610-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5780, unit: "per person", range: "¥5780 / person" },
@@ -12030,7 +12030,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-611", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Hangzhou",
-    images: ["assets/images/ce/sh/sh-611-1.jpg", "assets/images/ce/sh/sh-611-2.jpg", "assets/images/ce/sh/sh-611-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-611-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-611-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-611-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5130, unit: "per person", range: "¥5130 / person" },
@@ -12042,7 +12042,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-612", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Hangzhou & Disney Resort",
-    images: ["assets/images/ce/sh/sh-612-1.jpg", "assets/images/ce/sh/sh-612-2.jpg", "assets/images/ce/sh/sh-612-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-612-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-612-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-612-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5480, unit: "per person", range: "¥5480 / person" },
@@ -12054,7 +12054,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-613", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Hangzhou & Suzhou & Disney Resort",
-    images: ["assets/images/ce/sh/sh-613-1.jpg", "assets/images/ce/sh/sh-613-2.jpg", "assets/images/ce/sh/sh-613-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-613-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-613-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-613-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6230, unit: "per person", range: "¥6230 / person" },
@@ -12066,7 +12066,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-614", subcat: "tour", name: "Shanghai 7-Day Small-Group Tour · Suzhou & Hangzhou & Wuzhen & Disney Resort · Route 614",
-    images: ["assets/images/ce/sh/sh-614-1.jpg", "assets/images/ce/sh/sh-614-2.jpg", "assets/images/ce/sh/sh-614-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-614-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-614-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-614-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 9240, unit: "per person", range: "¥9240 / person" },
@@ -12078,7 +12078,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-615", subcat: "tour", name: "Shanghai 7-Day Small-Group Tour · Nanjing & Wuxi & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-615-1.jpg", "assets/images/ce/sh/sh-615-2.jpg", "assets/images/ce/sh/sh-615-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-615-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-615-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-615-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 9910, unit: "per person", range: "¥9910 / person" },
@@ -12090,7 +12090,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-616", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower & Wuzhen West Gate Night View & Hangzhou",
-    images: ["assets/images/ce/sh/sh-616-1.jpg", "assets/images/ce/sh/sh-616-2.jpg", "assets/images/ce/sh/sh-616-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-616-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-616-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-616-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5720, unit: "per person", range: "¥5720 / person" },
@@ -12102,7 +12102,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-617", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Humble Administrator's Garden & Wuzhen & Wuzhen West Gate Night View · Route 617",
-    images: ["assets/images/ce/sh/sh-617-1.jpg", "assets/images/ce/sh/sh-617-2.jpg", "assets/images/ce/sh/sh-617-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-617-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-617-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-617-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3400, unit: "per person", range: "¥3400 / person" },
@@ -12114,7 +12114,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-618", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Wuzhen & Wuzhen West Gate Night View & Hangzhou",
-    images: ["assets/images/ce/sh/sh-618-1.jpg", "assets/images/ce/sh/sh-618-2.jpg", "assets/images/ce/sh/sh-618-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-618-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-618-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-618-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3320, unit: "per person", range: "¥3320 / person" },
@@ -12126,7 +12126,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-619", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Oriental Pearl Tower & Hangzhou & West Lake & Songcheng",
-    images: ["assets/images/ce/sh/sh-619-1.jpg", "assets/images/ce/sh/sh-619-2.jpg", "assets/images/ce/sh/sh-619-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-619-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-619-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-619-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2470, unit: "per person", range: "¥2470 / person" },
@@ -12138,7 +12138,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-620", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Humble Administrator's Garden & Wuzhen West Gate Night View",
-    images: ["assets/images/ce/sh/sh-620-1.jpg", "assets/images/ce/sh/sh-620-2.jpg", "assets/images/ce/sh/sh-620-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-620-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-620-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-620-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4590, unit: "per person", range: "¥4590 / person" },
@@ -12150,7 +12150,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-621", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Humble Administrator's Garden & Wuzhen & Wuzhen West Gate Night View",
-    images: ["assets/images/ce/sh/sh-621-1.jpg", "assets/images/ce/sh/sh-621-2.jpg", "assets/images/ce/sh/sh-621-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-621-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-621-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-621-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3960, unit: "per person", range: "¥3960 / person" },
@@ -12162,7 +12162,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-622", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower & Hangzhou & West Lake",
-    images: ["assets/images/ce/sh/sh-622-1.jpg", "assets/images/ce/sh/sh-622-2.jpg", "assets/images/ce/sh/sh-622-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-622-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-622-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-622-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5610, unit: "per person", range: "¥5610 / person" },
@@ -12174,7 +12174,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-623", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Humble Administrator's Garden & Wuzhen & Wuzhen West Gate Night View · Route 623",
-    images: ["assets/images/ce/sh/sh-623-1.jpg", "assets/images/ce/sh/sh-623-2.jpg", "assets/images/ce/sh/sh-623-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-623-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-623-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-623-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4120, unit: "per person", range: "¥4120 / person" },
@@ -12186,7 +12186,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-624", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Wuzhen West Gate Night View & Hangzhou & West Lake & Putuo Mountain",
-    images: ["assets/images/ce/sh/sh-624-1.jpg", "assets/images/ce/sh/sh-624-2.jpg", "assets/images/ce/sh/sh-624-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-624-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-624-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-624-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3830, unit: "per person", range: "¥3830 / person" },
@@ -12198,7 +12198,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-625", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Oriental Pearl Tower & Wuzhen & Wuzhen West Gate Night View & Suzhou",
-    images: ["assets/images/ce/sh/sh-625-1.jpg", "assets/images/ce/sh/sh-625-2.jpg", "assets/images/ce/sh/sh-625-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-625-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-625-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-625-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5510, unit: "per person", range: "¥5510 / person" },
@@ -12210,7 +12210,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-626", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Humble Administrator's Garden & Hangzhou",
-    images: ["assets/images/ce/sh/sh-626-1.jpg", "assets/images/ce/sh/sh-626-2.jpg", "assets/images/ce/sh/sh-626-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-626-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-626-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-626-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4290, unit: "per person", range: "¥4290 / person" },
@@ -12222,7 +12222,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-627", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Nanjing & Sun Yat-sen Mausoleum & Hangzhou",
-    images: ["assets/images/ce/sh/sh-627-1.jpg", "assets/images/ce/sh/sh-627-2.jpg", "assets/images/ce/sh/sh-627-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-627-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-627-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-627-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3570, unit: "per person", range: "¥3570 / person" },
@@ -12234,7 +12234,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-628", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Wuzhen & Wuzhen West Gate Night View & Hangzhou & West Lake & Suzhou",
-    images: ["assets/images/ce/sh/sh-628-1.jpg", "assets/images/ce/sh/sh-628-2.jpg", "assets/images/ce/sh/sh-628-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-628-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-628-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-628-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3670, unit: "per person", range: "¥3670 / person" },
@@ -12246,7 +12246,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-629", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort · Route 629",
-    images: ["assets/images/ce/sh/sh-629-1.jpg", "assets/images/ce/sh/sh-629-2.jpg", "assets/images/ce/sh/sh-629-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-629-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-629-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-629-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2890, unit: "per person", range: "¥2890 / person" },
@@ -12258,7 +12258,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-630", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Wuzhen West Gate Night View & Hangzhou & West Lake & Suzhou",
-    images: ["assets/images/ce/sh/sh-630-1.jpg", "assets/images/ce/sh/sh-630-2.jpg", "assets/images/ce/sh/sh-630-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-630-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-630-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-630-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4200, unit: "per person", range: "¥4200 / person" },
@@ -12270,7 +12270,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-631", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Wuzhen & Wuzhen West Gate Night View & Hangzhou & West Lake & Suzhou · Route 631",
-    images: ["assets/images/ce/sh/sh-631-1.jpg", "assets/images/ce/sh/sh-631-2.jpg", "assets/images/ce/sh/sh-631-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-631-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-631-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-631-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3190, unit: "per person", range: "¥3190 / person" },
@@ -12282,7 +12282,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-632", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Suzhou & Zhouzhuang & Wuxi",
-    images: ["assets/images/ce/sh/sh-632-1.jpg", "assets/images/ce/sh/sh-632-2.jpg", "assets/images/ce/sh/sh-632-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-632-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-632-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-632-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3750, unit: "per person", range: "¥3750 / person" },
@@ -12294,7 +12294,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-633", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Suzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-633-1.jpg", "assets/images/ce/sh/sh-633-2.jpg", "assets/images/ce/sh/sh-633-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-633-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-633-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-633-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3470, unit: "per person", range: "¥3470 / person" },
@@ -12306,7 +12306,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-634", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Wuzhen & Suzhou",
-    images: ["assets/images/ce/sh/sh-634-1.jpg", "assets/images/ce/sh/sh-634-2.jpg", "assets/images/ce/sh/sh-634-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-634-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-634-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-634-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2210, unit: "per person", range: "¥2210 / person" },
@@ -12318,7 +12318,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-635", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Wuzhen & Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-635-1.jpg", "assets/images/ce/sh/sh-635-2.jpg", "assets/images/ce/sh/sh-635-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-635-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-635-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-635-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3200, unit: "per person", range: "¥3200 / person" },
@@ -12330,7 +12330,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-636", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Wuzhen & Suzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-636-1.jpg", "assets/images/ce/sh/sh-636-2.jpg", "assets/images/ce/sh/sh-636-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-636-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-636-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-636-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3270, unit: "per person", range: "¥3270 / person" },
@@ -12342,7 +12342,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-637", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Zhouzhuang & Shaoxing",
-    images: ["assets/images/ce/sh/sh-637-1.jpg", "assets/images/ce/sh/sh-637-2.jpg", "assets/images/ce/sh/sh-637-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-637-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-637-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-637-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2210, unit: "per person", range: "¥2210 / person" },
@@ -12354,7 +12354,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-638", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Nanxun Old Town & Suzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-638-1.jpg", "assets/images/ce/sh/sh-638-2.jpg", "assets/images/ce/sh/sh-638-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-638-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-638-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-638-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3120, unit: "per person", range: "¥3120 / person" },
@@ -12366,7 +12366,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-639", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Suzhou & Zhouzhuang & Hangzhou & Shaoxing",
-    images: ["assets/images/ce/sh/sh-639-1.jpg", "assets/images/ce/sh/sh-639-2.jpg", "assets/images/ce/sh/sh-639-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-639-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-639-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-639-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3570, unit: "per person", range: "¥3570 / person" },
@@ -12378,7 +12378,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-640", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Wuzhen & Suzhou & Wuxi & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-640-1.jpg", "assets/images/ce/sh/sh-640-2.jpg", "assets/images/ce/sh/sh-640-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-640-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-640-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-640-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 6930, unit: "per person", range: "¥6930 / person" },
@@ -12390,7 +12390,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-641", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Nanxun Old Town & Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-641-1.jpg", "assets/images/ce/sh/sh-641-2.jpg", "assets/images/ce/sh/sh-641-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-641-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-641-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-641-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3300, unit: "per person", range: "¥3300 / person" },
@@ -12402,7 +12402,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-642", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Wuzhen & Nanxun Old Town & Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-642-1.jpg", "assets/images/ce/sh/sh-642-2.jpg", "assets/images/ce/sh/sh-642-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-642-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-642-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-642-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4050, unit: "per person", range: "¥4050 / person" },
@@ -12414,7 +12414,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-643", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Oriental Pearl Tower & Wuzhen & Hangzhou & West Lake",
-    images: ["assets/images/ce/sh/sh-643-1.jpg", "assets/images/ce/sh/sh-643-2.jpg", "assets/images/ce/sh/sh-643-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-643-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-643-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-643-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2520, unit: "per person", range: "¥2520 / person" },
@@ -12426,7 +12426,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-644", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour",
-    images: ["assets/images/ce/sh/sh-644-1.jpg", "assets/images/ce/sh/sh-644-2.jpg", "assets/images/ce/sh/sh-644-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-644-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-644-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-644-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3670, unit: "per person", range: "¥3670 / person" },
@@ -12438,7 +12438,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-645", subcat: "tour", name: "Shanghai 10-Day Guided Group Tour · Wuzhen & Hangzhou & Shaoxing & Suzhou",
-    images: ["assets/images/ce/sh/sh-645-1.jpg", "assets/images/ce/sh/sh-645-2.jpg", "assets/images/ce/sh/sh-645-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-645-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-645-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-645-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 6250, unit: "per person", range: "¥6250 / person" },
@@ -12450,7 +12450,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-646", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Wuzhen & Suzhou & Shaoxing & Hangzhou",
-    images: ["assets/images/ce/sh/sh-646-1.jpg", "assets/images/ce/sh/sh-646-2.jpg", "assets/images/ce/sh/sh-646-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-646-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-646-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-646-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2860, unit: "per person", range: "¥2860 / person" },
@@ -12462,7 +12462,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-647", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Wuzhen & Suzhou & Zhouzhuang · Route 647",
-    images: ["assets/images/ce/sh/sh-647-1.jpg", "assets/images/ce/sh/sh-647-2.jpg", "assets/images/ce/sh/sh-647-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-647-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-647-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-647-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 1780, unit: "per person", range: "¥1780 / person" },
@@ -12474,7 +12474,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-648", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Hangzhou & Suzhou",
-    images: ["assets/images/ce/sh/sh-648-1.jpg", "assets/images/ce/sh/sh-648-2.jpg", "assets/images/ce/sh/sh-648-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-648-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-648-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-648-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3000, unit: "per person", range: "¥3000 / person" },
@@ -12486,7 +12486,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-649", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Wuzhen & Suzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-649-1.jpg", "assets/images/ce/sh/sh-649-2.jpg", "assets/images/ce/sh/sh-649-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-649-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-649-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-649-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2470, unit: "per person", range: "¥2470 / person" },
@@ -12498,7 +12498,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-650", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Shaoxing",
-    images: ["assets/images/ce/sh/sh-650-1.jpg", "assets/images/ce/sh/sh-650-2.jpg", "assets/images/ce/sh/sh-650-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-650-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-650-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-650-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2640, unit: "per person", range: "¥2640 / person" },
@@ -12510,7 +12510,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-651", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Wuzhen & Shaoxing",
-    images: ["assets/images/ce/sh/sh-651-1.jpg", "assets/images/ce/sh/sh-651-2.jpg", "assets/images/ce/sh/sh-651-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-651-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-651-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-651-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2590, unit: "per person", range: "¥2590 / person" },
@@ -12522,7 +12522,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-652", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Suzhou & Wuzhen & Nanxun Old Town & Hangzhou",
-    images: ["assets/images/ce/sh/sh-652-1.jpg", "assets/images/ce/sh/sh-652-2.jpg", "assets/images/ce/sh/sh-652-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-652-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-652-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-652-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3910, unit: "per person", range: "¥3910 / person" },
@@ -12534,7 +12534,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-653", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort & Hangzhou & West Lake",
-    images: ["assets/images/ce/sh/sh-653-1.jpg", "assets/images/ce/sh/sh-653-2.jpg", "assets/images/ce/sh/sh-653-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-653-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-653-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-653-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2980, unit: "per person", range: "¥2980 / person" },
@@ -12546,7 +12546,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-654", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Wuzhen & Qiandao Lake & Yellow Mountain",
-    images: ["assets/images/ce/sh/sh-654-1.jpg", "assets/images/ce/sh/sh-654-2.jpg", "assets/images/ce/sh/sh-654-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-654-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-654-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-654-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3780, unit: "per person", range: "¥3780 / person" },
@@ -12558,7 +12558,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-655", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-655-1.jpg", "assets/images/ce/sh/sh-655-2.jpg", "assets/images/ce/sh/sh-655-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-655-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-655-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-655-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 1910, unit: "per person", range: "¥1910 / person" },
@@ -12570,7 +12570,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-656", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Suzhou · Route 656",
-    images: ["assets/images/ce/sh/sh-656-1.jpg", "assets/images/ce/sh/sh-656-2.jpg", "assets/images/ce/sh/sh-656-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-656-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-656-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-656-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2980, unit: "per person", range: "¥2980 / person" },
@@ -12582,7 +12582,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-657", subcat: "tour", name: "Shanghai 9-Day Small-Group Tour · Hangzhou & Suzhou & Nanjing & Yangzhou",
-    images: ["assets/images/ce/sh/sh-657-1.jpg", "assets/images/ce/sh/sh-657-2.jpg", "assets/images/ce/sh/sh-657-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-657-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-657-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-657-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 13610, unit: "per person", range: "¥13610 / person" },
@@ -12594,7 +12594,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-658", subcat: "tour", name: "Shanghai 4-Day Small-Group Tour · Disney Resort & Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-658-1.jpg", "assets/images/ce/sh/sh-658-2.jpg", "assets/images/ce/sh/sh-658-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-658-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-658-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-658-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 4710, unit: "per person", range: "¥4710 / person" },
@@ -12606,7 +12606,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-659", subcat: "tour", name: "Shanghai 4-Day Small-Group Tour · Oriental Pearl Tower & Huangpu River Cruise",
-    images: ["assets/images/ce/sh/sh-659-1.jpg", "assets/images/ce/sh/sh-659-2.jpg", "assets/images/ce/sh/sh-659-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-659-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-659-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-659-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3140, unit: "per person", range: "¥3140 / person" },
@@ -12618,7 +12618,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-660", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Legoland Resort & Disney Resort & The Bund",
-    images: ["assets/images/ce/sh/sh-660-1.jpg", "assets/images/ce/sh/sh-660-2.jpg", "assets/images/ce/sh/sh-660-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-660-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-660-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-660-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5250, unit: "per person", range: "¥5250 / person" },
@@ -12630,7 +12630,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-661", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Hangzhou & Qiandao Lake",
-    images: ["assets/images/ce/sh/sh-661-1.jpg", "assets/images/ce/sh/sh-661-2.jpg", "assets/images/ce/sh/sh-661-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-661-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-661-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-661-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2050, unit: "per person", range: "¥2050 / person" },
@@ -12642,7 +12642,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-662", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Suzhou",
-    images: ["assets/images/ce/sh/sh-662-1.jpg", "assets/images/ce/sh/sh-662-2.jpg", "assets/images/ce/sh/sh-662-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-662-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-662-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-662-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3030, unit: "per person", range: "¥3030 / person" },
@@ -12654,7 +12654,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-663", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort & Suzhou",
-    images: ["assets/images/ce/sh/sh-663-1.jpg", "assets/images/ce/sh/sh-663-2.jpg", "assets/images/ce/sh/sh-663-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-663-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-663-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-663-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2980, unit: "per person", range: "¥2980 / person" },
@@ -12666,7 +12666,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-664", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Zhouzhuang & Wuxi",
-    images: ["assets/images/ce/sh/sh-664-1.jpg", "assets/images/ce/sh/sh-664-2.jpg", "assets/images/ce/sh/sh-664-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-664-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-664-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-664-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2520, unit: "per person", range: "¥2520 / person" },
@@ -12678,7 +12678,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-665", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Wuzhen & Hangzhou & Suzhou",
-    images: ["assets/images/ce/sh/sh-665-1.jpg", "assets/images/ce/sh/sh-665-2.jpg", "assets/images/ce/sh/sh-665-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-665-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-665-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-665-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2840, unit: "per person", range: "¥2840 / person" },
@@ -12690,7 +12690,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-666", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Putuo Mountain & Hangzhou & Suzhou",
-    images: ["assets/images/ce/sh/sh-666-1.jpg", "assets/images/ce/sh/sh-666-2.jpg", "assets/images/ce/sh/sh-666-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-666-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-666-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-666-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3330, unit: "per person", range: "¥3330 / person" },
@@ -12702,7 +12702,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-667", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Hangzhou & Suzhou",
-    images: ["assets/images/ce/sh/sh-667-1.jpg", "assets/images/ce/sh/sh-667-2.jpg", "assets/images/ce/sh/sh-667-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-667-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-667-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-667-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3350, unit: "per person", range: "¥3350 / person" },
@@ -12714,7 +12714,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-668", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Hangzhou & Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-668-1.jpg", "assets/images/ce/sh/sh-668-2.jpg", "assets/images/ce/sh/sh-668-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-668-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-668-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-668-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2420, unit: "per person", range: "¥2420 / person" },
@@ -12726,7 +12726,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-669", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-669-1.jpg", "assets/images/ce/sh/sh-669-2.jpg", "assets/images/ce/sh/sh-669-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-669-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-669-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-669-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3980, unit: "per person", range: "¥3980 / person" },
@@ -12738,7 +12738,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-670", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-670-1.jpg", "assets/images/ce/sh/sh-670-2.jpg", "assets/images/ce/sh/sh-670-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-670-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-670-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-670-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3560, unit: "per person", range: "¥3560 / person" },
@@ -12750,7 +12750,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-671", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Wuzhen & Suzhou",
-    images: ["assets/images/ce/sh/sh-671-1.jpg", "assets/images/ce/sh/sh-671-2.jpg", "assets/images/ce/sh/sh-671-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-671-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-671-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-671-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3530, unit: "per person", range: "¥3530 / person" },
@@ -12762,7 +12762,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-672", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Suzhou",
-    images: ["assets/images/ce/sh/sh-672-1.jpg", "assets/images/ce/sh/sh-672-2.jpg", "assets/images/ce/sh/sh-672-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-672-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-672-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-672-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3610, unit: "per person", range: "¥3610 / person" },
@@ -12774,7 +12774,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-673", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Suzhou & Zhouzhuang & Wuxi",
-    images: ["assets/images/ce/sh/sh-673-1.jpg", "assets/images/ce/sh/sh-673-2.jpg", "assets/images/ce/sh/sh-673-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-673-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-673-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-673-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3110, unit: "per person", range: "¥3110 / person" },
@@ -12786,7 +12786,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-674", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-674-1.jpg", "assets/images/ce/sh/sh-674-2.jpg", "assets/images/ce/sh/sh-674-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-674-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-674-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-674-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3720, unit: "per person", range: "¥3720 / person" },
@@ -12798,7 +12798,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-675", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Wuzhen & Hangzhou & Suzhou",
-    images: ["assets/images/ce/sh/sh-675-1.jpg", "assets/images/ce/sh/sh-675-2.jpg", "assets/images/ce/sh/sh-675-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-675-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-675-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-675-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4460, unit: "per person", range: "¥4460 / person" },
@@ -12810,7 +12810,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-676", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Hangzhou & Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-676-1.jpg", "assets/images/ce/sh/sh-676-2.jpg", "assets/images/ce/sh/sh-676-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-676-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-676-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-676-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4320, unit: "per person", range: "¥4320 / person" },
@@ -12822,7 +12822,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-677", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Disney Resort & Putuo Mountain & Hangzhou & Suzhou",
-    images: ["assets/images/ce/sh/sh-677-1.jpg", "assets/images/ce/sh/sh-677-2.jpg", "assets/images/ce/sh/sh-677-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-677-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-677-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-677-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5060, unit: "per person", range: "¥5060 / person" },
@@ -12834,7 +12834,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-678", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Hangzhou & Qiandao Lake & Yellow Mountain",
-    images: ["assets/images/ce/sh/sh-678-1.jpg", "assets/images/ce/sh/sh-678-2.jpg", "assets/images/ce/sh/sh-678-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-678-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-678-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-678-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4050, unit: "per person", range: "¥4050 / person" },
@@ -12846,7 +12846,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-679", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Wuzhen & Hangzhou & Suzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-679-1.jpg", "assets/images/ce/sh/sh-679-2.jpg", "assets/images/ce/sh/sh-679-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-679-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-679-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-679-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3530, unit: "per person", range: "¥3530 / person" },
@@ -12858,7 +12858,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-680", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Wuzhen & Hangzhou & Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-680-1.jpg", "assets/images/ce/sh/sh-680-2.jpg", "assets/images/ce/sh/sh-680-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-680-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-680-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-680-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3650, unit: "per person", range: "¥3650 / person" },
@@ -12870,7 +12870,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-681", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Hangzhou & Suzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-681-1.jpg", "assets/images/ce/sh/sh-681-2.jpg", "assets/images/ce/sh/sh-681-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-681-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-681-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-681-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2610, unit: "per person", range: "¥2610 / person" },
@@ -12882,7 +12882,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-682", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Hangzhou & Suzhou & Zhouzhuang & Wuxi",
-    images: ["assets/images/ce/sh/sh-682-1.jpg", "assets/images/ce/sh/sh-682-2.jpg", "assets/images/ce/sh/sh-682-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-682-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-682-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-682-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4080, unit: "per person", range: "¥4080 / person" },
@@ -12894,7 +12894,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-683", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou & Zhouzhuang & Wuxi",
-    images: ["assets/images/ce/sh/sh-683-1.jpg", "assets/images/ce/sh/sh-683-2.jpg", "assets/images/ce/sh/sh-683-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-683-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-683-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-683-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4200, unit: "per person", range: "¥4200 / person" },
@@ -12906,7 +12906,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-684", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Qiandao Lake & Yellow Mountain & Wuyuan Huangling",
-    images: ["assets/images/ce/sh/sh-684-1.jpg", "assets/images/ce/sh/sh-684-2.jpg", "assets/images/ce/sh/sh-684-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-684-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-684-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-684-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4240, unit: "per person", range: "¥4240 / person" },
@@ -12918,7 +12918,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-685", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Putuo Mountain & Wuzhen & Hangzhou & Qiandao Lake",
-    images: ["assets/images/ce/sh/sh-685-1.jpg", "assets/images/ce/sh/sh-685-2.jpg", "assets/images/ce/sh/sh-685-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-685-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-685-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-685-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4220, unit: "per person", range: "¥4220 / person" },
@@ -12930,7 +12930,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-686", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Putuo Mountain & Wuzhen & Hangzhou & Suzhou",
-    images: ["assets/images/ce/sh/sh-686-1.jpg", "assets/images/ce/sh/sh-686-2.jpg", "assets/images/ce/sh/sh-686-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-686-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-686-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-686-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4100, unit: "per person", range: "¥4100 / person" },
@@ -12942,7 +12942,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-687", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Putuo Mountain & Wuzhen & Hangzhou & Suzhou",
-    images: ["assets/images/ce/sh/sh-687-1.jpg", "assets/images/ce/sh/sh-687-2.jpg", "assets/images/ce/sh/sh-687-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-687-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-687-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-687-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4520, unit: "per person", range: "¥4520 / person" },
@@ -12954,7 +12954,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-688", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Wuzhen & Hangzhou & Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-688-1.jpg", "assets/images/ce/sh/sh-688-2.jpg", "assets/images/ce/sh/sh-688-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-688-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-688-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-688-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5040, unit: "per person", range: "¥5040 / person" },
@@ -12966,7 +12966,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-689", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Hangzhou & Wuzhen & Qiandao Lake & Yellow Mountain",
-    images: ["assets/images/ce/sh/sh-689-1.jpg", "assets/images/ce/sh/sh-689-2.jpg", "assets/images/ce/sh/sh-689-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-689-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-689-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-689-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5040, unit: "per person", range: "¥5040 / person" },
@@ -12978,7 +12978,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-690", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Wuzhen & Suzhou & Hangzhou",
-    images: ["assets/images/ce/sh/sh-690-1.jpg", "assets/images/ce/sh/sh-690-2.jpg", "assets/images/ce/sh/sh-690-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-690-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-690-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-690-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5880, unit: "per person", range: "¥5880 / person" },
@@ -12990,7 +12990,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-691", subcat: "tour", name: "Shanghai 4-Day Small-Group Tour · Disney Resort",
-    images: ["assets/images/ce/sh/sh-691-1.jpg", "assets/images/ce/sh/sh-691-2.jpg", "assets/images/ce/sh/sh-691-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-691-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-691-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-691-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2840, unit: "per person", range: "¥2840 / person" },
@@ -13002,7 +13002,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-692", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Wuzhen West Gate & Suzhou & Humble Administrator's Garden",
-    images: ["assets/images/ce/sh/sh-692-1.jpg", "assets/images/ce/sh/sh-692-2.jpg", "assets/images/ce/sh/sh-692-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-692-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-692-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-692-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3090, unit: "per person", range: "¥3090 / person" },
@@ -13014,7 +13014,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-693", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Wuzhen West Gate & Suzhou & Humble Administrator's Garden",
-    images: ["assets/images/ce/sh/sh-693-1.jpg", "assets/images/ce/sh/sh-693-2.jpg", "assets/images/ce/sh/sh-693-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-693-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-693-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-693-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3690, unit: "per person", range: "¥3690 / person" },
@@ -13026,7 +13026,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-694", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Disney Resort & Wuzhen West Gate & Hangzhou & West Lake",
-    images: ["assets/images/ce/sh/sh-694-1.jpg", "assets/images/ce/sh/sh-694-2.jpg", "assets/images/ce/sh/sh-694-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-694-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-694-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-694-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 6410, unit: "per person", range: "¥6410 / person" },
@@ -13038,7 +13038,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-695", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Suzhou",
-    images: ["assets/images/ce/sh/sh-695-1.jpg", "assets/images/ce/sh/sh-695-2.jpg", "assets/images/ce/sh/sh-695-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-695-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-695-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-695-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1310, unit: "per person", range: "¥1310 / person" },
@@ -13050,7 +13050,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-696", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Zhouzhuang & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-696-1.jpg", "assets/images/ce/sh/sh-696-2.jpg", "assets/images/ce/sh/sh-696-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-696-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-696-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-696-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3360, unit: "per person", range: "¥3360 / person" },
@@ -13062,7 +13062,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-697", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Oriental Pearl Tower & Wuzhen & Suzhou & Humble Administrator's Garden",
-    images: ["assets/images/ce/sh/sh-697-1.jpg", "assets/images/ce/sh/sh-697-2.jpg", "assets/images/ce/sh/sh-697-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-697-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-697-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-697-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3400, unit: "per person", range: "¥3400 / person" },
@@ -13074,7 +13074,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-698", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Oriental Pearl Tower & Wuzhen & Hangzhou & West Lake",
-    images: ["assets/images/ce/sh/sh-698-1.jpg", "assets/images/ce/sh/sh-698-2.jpg", "assets/images/ce/sh/sh-698-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-698-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-698-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-698-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 6150, unit: "per person", range: "¥6150 / person" },
@@ -13086,7 +13086,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-699", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower · Route 699",
-    images: ["assets/images/ce/sh/sh-699-1.jpg", "assets/images/ce/sh/sh-699-2.jpg", "assets/images/ce/sh/sh-699-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-699-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-699-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-699-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3680, unit: "per person", range: "¥3680 / person" },
@@ -13098,7 +13098,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-700", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Disney Resort & Suzhou & Humble Administrator's Garden & Wuzhen West Gate",
-    images: ["assets/images/ce/sh/sh-700-1.jpg", "assets/images/ce/sh/sh-700-2.jpg", "assets/images/ce/sh/sh-700-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-700-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-700-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-700-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 7170, unit: "per person", range: "¥7170 / person" },
@@ -13110,7 +13110,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-701", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Disney Resort & Suzhou & Humble Administrator's Garden & Wuzhen West Gate",
-    images: ["assets/images/ce/sh/sh-701-1.jpg", "assets/images/ce/sh/sh-701-2.jpg", "assets/images/ce/sh/sh-701-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-701-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-701-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-701-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 6320, unit: "per person", range: "¥6320 / person" },
@@ -13122,7 +13122,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-702", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou",
-    images: ["assets/images/ce/sh/sh-702-1.jpg", "assets/images/ce/sh/sh-702-2.jpg", "assets/images/ce/sh/sh-702-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-702-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-702-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-702-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 3, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2720, unit: "per person", range: "¥2720 / person" },
@@ -13134,7 +13134,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-703", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Humble Administrator's Garden & Slender West Lake",
-    images: ["assets/images/ce/sh/sh-703-1.jpg", "assets/images/ce/sh/sh-703-2.jpg", "assets/images/ce/sh/sh-703-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-703-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-703-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-703-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2890, unit: "per person", range: "¥2890 / person" },
@@ -13146,7 +13146,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-704", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Suzhou & Humble Administrator's Garden & Nanjing",
-    images: ["assets/images/ce/sh/sh-704-1.jpg", "assets/images/ce/sh/sh-704-2.jpg", "assets/images/ce/sh/sh-704-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-704-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-704-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-704-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4300, unit: "per person", range: "¥4300 / person" },
@@ -13158,7 +13158,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-705", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Suzhou & Zhouzhuang & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-705-1.jpg", "assets/images/ce/sh/sh-705-2.jpg", "assets/images/ce/sh/sh-705-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-705-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-705-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-705-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 11770, unit: "per person", range: "¥11770 / person" },
@@ -13170,7 +13170,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-706", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Shanghai Wild Animal Park",
-    images: ["assets/images/ce/sh/sh-706-1.jpg", "assets/images/ce/sh/sh-706-2.jpg", "assets/images/ce/sh/sh-706-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-706-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-706-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-706-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2690, unit: "per person", range: "¥2690 / person" },
@@ -13182,7 +13182,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-707", subcat: "tour", name: "Shanghai 2-Day Small-Group Tour · Disney Resort · Route 707",
-    images: ["assets/images/ce/sh/sh-707-1.jpg", "assets/images/ce/sh/sh-707-2.jpg", "assets/images/ce/sh/sh-707-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-707-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-707-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-707-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 1590, unit: "per person", range: "¥1590 / person" },
@@ -13194,7 +13194,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-708", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Hangzhou & Qiandao Lake",
-    images: ["assets/images/ce/sh/sh-708-1.jpg", "assets/images/ce/sh/sh-708-2.jpg", "assets/images/ce/sh/sh-708-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-708-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-708-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-708-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2190, unit: "per person", range: "¥2190 / person" },
@@ -13206,7 +13206,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-709", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Zhouzhuang & Wuxi",
-    images: ["assets/images/ce/sh/sh-709-1.jpg", "assets/images/ce/sh/sh-709-2.jpg", "assets/images/ce/sh/sh-709-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-709-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-709-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-709-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2690, unit: "per person", range: "¥2690 / person" },
@@ -13218,7 +13218,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-710", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Suzhou & Qiandao Lake",
-    images: ["assets/images/ce/sh/sh-710-1.jpg", "assets/images/ce/sh/sh-710-2.jpg", "assets/images/ce/sh/sh-710-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-710-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-710-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-710-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2860, unit: "per person", range: "¥2860 / person" },
@@ -13230,7 +13230,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-711", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Putuo Mountain & Hangzhou & Suzhou",
-    images: ["assets/images/ce/sh/sh-711-1.jpg", "assets/images/ce/sh/sh-711-2.jpg", "assets/images/ce/sh/sh-711-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-711-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-711-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-711-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3410, unit: "per person", range: "¥3410 / person" },
@@ -13242,7 +13242,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-712", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-712-1.jpg", "assets/images/ce/sh/sh-712-2.jpg", "assets/images/ce/sh/sh-712-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-712-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-712-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-712-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2440, unit: "per person", range: "¥2440 / person" },
@@ -13254,7 +13254,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-713", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Suzhou & Zhouzhuang & Wuxi",
-    images: ["assets/images/ce/sh/sh-713-1.jpg", "assets/images/ce/sh/sh-713-2.jpg", "assets/images/ce/sh/sh-713-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-713-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-713-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-713-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3190, unit: "per person", range: "¥3190 / person" },
@@ -13266,7 +13266,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-714", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Qiandao Lake & Yellow Mountain & Hongcun Village",
-    images: ["assets/images/ce/sh/sh-714-1.jpg", "assets/images/ce/sh/sh-714-2.jpg", "assets/images/ce/sh/sh-714-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-714-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-714-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-714-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3730, unit: "per person", range: "¥3730 / person" },
@@ -13278,7 +13278,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-715", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Suzhou & Hangzhou & Qiandao Lake & Yellow Mountain & Hongcun Village",
-    images: ["assets/images/ce/sh/sh-715-1.jpg", "assets/images/ce/sh/sh-715-2.jpg", "assets/images/ce/sh/sh-715-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-715-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-715-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-715-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4370, unit: "per person", range: "¥4370 / person" },
@@ -13290,7 +13290,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-716", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Suzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-716-1.jpg", "assets/images/ce/sh/sh-716-2.jpg", "assets/images/ce/sh/sh-716-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-716-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-716-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-716-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2810, unit: "per person", range: "¥2810 / person" },
@@ -13302,7 +13302,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-717", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Hangzhou & Qiandao Lake & Yellow Mountain & Wuyuan Huangling",
-    images: ["assets/images/ce/sh/sh-717-1.jpg", "assets/images/ce/sh/sh-717-2.jpg", "assets/images/ce/sh/sh-717-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-717-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-717-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-717-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4400, unit: "per person", range: "¥4400 / person" },
@@ -13314,7 +13314,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-718", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Hangzhou & Qiandao Lake & Yellow Mountain & Hongcun Village",
-    images: ["assets/images/ce/sh/sh-718-1.jpg", "assets/images/ce/sh/sh-718-2.jpg", "assets/images/ce/sh/sh-718-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-718-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-718-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-718-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4620, unit: "per person", range: "¥4620 / person" },
@@ -13326,7 +13326,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-719", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Wuxi & Yangzhou",
-    images: ["assets/images/ce/sh/sh-719-1.jpg", "assets/images/ce/sh/sh-719-2.jpg", "assets/images/ce/sh/sh-719-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-719-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-719-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-719-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3130, unit: "per person", range: "¥3130 / person" },
@@ -13338,7 +13338,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-720", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou & Shaoxing",
-    images: ["assets/images/ce/sh/sh-720-1.jpg", "assets/images/ce/sh/sh-720-2.jpg", "assets/images/ce/sh/sh-720-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-720-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-720-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-720-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2400, unit: "per person", range: "¥2400 / person" },
@@ -13350,7 +13350,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-721", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Wuzhen West Gate & Hangzhou & West Lake & Leifeng Pagoda",
-    images: ["assets/images/ce/sh/sh-721-1.jpg", "assets/images/ce/sh/sh-721-2.jpg", "assets/images/ce/sh/sh-721-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-721-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-721-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-721-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2930, unit: "per person", range: "¥2930 / person" },
@@ -13362,7 +13362,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-722", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Oriental Pearl Tower & Wuzhen West Gate & Suzhou & Humble Administrator's Garden",
-    images: ["assets/images/ce/sh/sh-722-1.jpg", "assets/images/ce/sh/sh-722-2.jpg", "assets/images/ce/sh/sh-722-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-722-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-722-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-722-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2810, unit: "per person", range: "¥2810 / person" },
@@ -13374,7 +13374,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-723", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Wuzhen West Gate & Suzhou & Humble Administrator's Garden",
-    images: ["assets/images/ce/sh/sh-723-1.jpg", "assets/images/ce/sh/sh-723-2.jpg", "assets/images/ce/sh/sh-723-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-723-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-723-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-723-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2130, unit: "per person", range: "¥2130 / person" },
@@ -13386,7 +13386,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-724", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Wuzhen West Gate & Hangzhou & West Lake",
-    images: ["assets/images/ce/sh/sh-724-1.jpg", "assets/images/ce/sh/sh-724-2.jpg", "assets/images/ce/sh/sh-724-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-724-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-724-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-724-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 1990, unit: "per person", range: "¥1990 / person" },
@@ -13398,7 +13398,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-725", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Oriental Pearl Tower & Wuzhen West Gate & Hangzhou & West Lake",
-    images: ["assets/images/ce/sh/sh-725-1.jpg", "assets/images/ce/sh/sh-725-2.jpg", "assets/images/ce/sh/sh-725-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-725-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-725-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-725-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3520, unit: "per person", range: "¥3520 / person" },
@@ -13410,7 +13410,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-726", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Wuzhen West Gate & Hangzhou & West Lake & Yellow Mountain",
-    images: ["assets/images/ce/sh/sh-726-1.jpg", "assets/images/ce/sh/sh-726-2.jpg", "assets/images/ce/sh/sh-726-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-726-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-726-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-726-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2930, unit: "per person", range: "¥2930 / person" },
@@ -13422,7 +13422,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-727", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Humble Administrator's Garden & Wuzhen West Gate",
-    images: ["assets/images/ce/sh/sh-727-1.jpg", "assets/images/ce/sh/sh-727-2.jpg", "assets/images/ce/sh/sh-727-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-727-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-727-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-727-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2480, unit: "per person", range: "¥2480 / person" },
@@ -13434,7 +13434,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-728", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Wuzhen West Gate & Suzhou & Humble Administrator's Garden & Nanjing",
-    images: ["assets/images/ce/sh/sh-728-1.jpg", "assets/images/ce/sh/sh-728-2.jpg", "assets/images/ce/sh/sh-728-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-728-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-728-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-728-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2720, unit: "per person", range: "¥2720 / person" },
@@ -13446,7 +13446,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-729", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Oriental Pearl Tower & Wuzhen West Gate & Suzhou & Humble Administrator's Garden",
-    images: ["assets/images/ce/sh/sh-729-1.jpg", "assets/images/ce/sh/sh-729-2.jpg", "assets/images/ce/sh/sh-729-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-729-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-729-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-729-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2040, unit: "per person", range: "¥2040 / person" },
@@ -13458,7 +13458,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-730", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Humble Administrator's Garden & Hanshan Temple",
-    images: ["assets/images/ce/sh/sh-730-1.jpg", "assets/images/ce/sh/sh-730-2.jpg", "assets/images/ce/sh/sh-730-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-730-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-730-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-730-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2160, unit: "per person", range: "¥2160 / person" },
@@ -13470,7 +13470,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-731", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Humble Administrator's Garden & Wuzhen West Gate",
-    images: ["assets/images/ce/sh/sh-731-1.jpg", "assets/images/ce/sh/sh-731-2.jpg", "assets/images/ce/sh/sh-731-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-731-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-731-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-731-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3990, unit: "per person", range: "¥3990 / person" },
@@ -13482,7 +13482,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-732", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Oriental Pearl Tower & Hangzhou & West Lake & Wuzhen West Gate",
-    images: ["assets/images/ce/sh/sh-732-1.jpg", "assets/images/ce/sh/sh-732-2.jpg", "assets/images/ce/sh/sh-732-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-732-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-732-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-732-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4030, unit: "per person", range: "¥4030 / person" },
@@ -13494,7 +13494,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-733", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Oriental Pearl Tower & Wuzhen West Gate & Suzhou & Humble Administrator's Garden & Yangzhou",
-    images: ["assets/images/ce/sh/sh-733-1.jpg", "assets/images/ce/sh/sh-733-2.jpg", "assets/images/ce/sh/sh-733-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-733-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-733-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-733-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3350, unit: "per person", range: "¥3350 / person" },
@@ -13506,7 +13506,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-734", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-734-1.jpg", "assets/images/ce/sh/sh-734-2.jpg", "assets/images/ce/sh/sh-734-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-734-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-734-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-734-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3820, unit: "per person", range: "¥3820 / person" },
@@ -13518,7 +13518,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-735", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Nanjing & Suzhou & Wuxi & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-735-1.jpg", "assets/images/ce/sh/sh-735-2.jpg", "assets/images/ce/sh/sh-735-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-735-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-735-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-735-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 5200, unit: "per person", range: "¥5200 / person" },
@@ -13530,7 +13530,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-736", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-736-1.jpg", "assets/images/ce/sh/sh-736-2.jpg", "assets/images/ce/sh/sh-736-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-736-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-736-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-736-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4850, unit: "per person", range: "¥4850 / person" },
@@ -13542,7 +13542,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-737", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Suzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-737-1.jpg", "assets/images/ce/sh/sh-737-2.jpg", "assets/images/ce/sh/sh-737-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-737-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-737-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-737-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4680, unit: "per person", range: "¥4680 / person" },
@@ -13554,7 +13554,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-738", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Suzhou & Qiandao Lake & Hangzhou",
-    images: ["assets/images/ce/sh/sh-738-1.jpg", "assets/images/ce/sh/sh-738-2.jpg", "assets/images/ce/sh/sh-738-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-738-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-738-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-738-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4650, unit: "per person", range: "¥4650 / person" },
@@ -13566,7 +13566,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-739", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Suzhou & Wuxi & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-739-1.jpg", "assets/images/ce/sh/sh-739-2.jpg", "assets/images/ce/sh/sh-739-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-739-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-739-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-739-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4510, unit: "per person", range: "¥4510 / person" },
@@ -13578,7 +13578,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-740", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Yangzhou & Nanjing & Suzhou & Hangzhou",
-    images: ["assets/images/ce/sh/sh-740-1.jpg", "assets/images/ce/sh/sh-740-2.jpg", "assets/images/ce/sh/sh-740-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-740-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-740-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-740-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4550, unit: "per person", range: "¥4550 / person" },
@@ -13590,7 +13590,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-741", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Yangzhou & Nanjing & Suzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-741-1.jpg", "assets/images/ce/sh/sh-741-2.jpg", "assets/images/ce/sh/sh-741-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-741-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-741-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-741-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4650, unit: "per person", range: "¥4650 / person" },
@@ -13602,7 +13602,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-742", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Suzhou & Zhouzhuang & Oriental Pearl Tower",
-    images: ["assets/images/ce/sh/sh-742-1.jpg", "assets/images/ce/sh/sh-742-2.jpg", "assets/images/ce/sh/sh-742-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-742-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-742-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-742-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3750, unit: "per person", range: "¥3750 / person" },
@@ -13614,7 +13614,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-743", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Suzhou & Wuxi & Oriental Pearl Tower",
-    images: ["assets/images/ce/sh/sh-743-1.jpg", "assets/images/ce/sh/sh-743-2.jpg", "assets/images/ce/sh/sh-743-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-743-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-743-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-743-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4000, unit: "per person", range: "¥4000 / person" },
@@ -13626,7 +13626,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-744", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Yangzhou & Slender West Lake & Nanjing & Suzhou",
-    images: ["assets/images/ce/sh/sh-744-1.jpg", "assets/images/ce/sh/sh-744-2.jpg", "assets/images/ce/sh/sh-744-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-744-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-744-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-744-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3750, unit: "per person", range: "¥3750 / person" },
@@ -13638,7 +13638,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-745", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Nanjing & Sun Yat-sen Mausoleum & Suzhou & Humble Administrator's Garden",
-    images: ["assets/images/ce/sh/sh-745-1.jpg", "assets/images/ce/sh/sh-745-2.jpg", "assets/images/ce/sh/sh-745-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-745-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-745-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-745-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 5280, unit: "per person", range: "¥5280 / person" },
@@ -13650,7 +13650,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-746", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Nanjing & Sun Yat-sen Mausoleum & Wuxi & Oriental Pearl Tower",
-    images: ["assets/images/ce/sh/sh-746-1.jpg", "assets/images/ce/sh/sh-746-2.jpg", "assets/images/ce/sh/sh-746-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-746-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-746-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-746-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3380, unit: "per person", range: "¥3380 / person" },
@@ -13662,7 +13662,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-747", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Nanjing & Sun Yat-sen Mausoleum & Suzhou & Humble Administrator's Garden",
-    images: ["assets/images/ce/sh/sh-747-1.jpg", "assets/images/ce/sh/sh-747-2.jpg", "assets/images/ce/sh/sh-747-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-747-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-747-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-747-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3290, unit: "per person", range: "¥3290 / person" },
@@ -13674,7 +13674,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-748", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Sun Yat-sen Mausoleum & Suzhou & Humble Administrator's Garden",
-    images: ["assets/images/ce/sh/sh-748-1.jpg", "assets/images/ce/sh/sh-748-2.jpg", "assets/images/ce/sh/sh-748-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-748-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-748-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-748-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3870, unit: "per person", range: "¥3870 / person" },
@@ -13686,7 +13686,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-749", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Sun Yat-sen Mausoleum & Suzhou & Humble Administrator's Garden & Hangzhou",
-    images: ["assets/images/ce/sh/sh-749-1.jpg", "assets/images/ce/sh/sh-749-2.jpg", "assets/images/ce/sh/sh-749-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-749-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-749-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-749-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4080, unit: "per person", range: "¥4080 / person" },
@@ -13698,7 +13698,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-750", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Sun Yat-sen Mausoleum & Suzhou & Humble Administrator's Garden",
-    images: ["assets/images/ce/sh/sh-750-1.jpg", "assets/images/ce/sh/sh-750-2.jpg", "assets/images/ce/sh/sh-750-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-750-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-750-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-750-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5090, unit: "per person", range: "¥5090 / person" },
@@ -13710,7 +13710,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-751", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Sun Yat-sen Mausoleum & Suzhou & Humble Administrator's Garden & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-751-1.jpg", "assets/images/ce/sh/sh-751-2.jpg", "assets/images/ce/sh/sh-751-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-751-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-751-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-751-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4500, unit: "per person", range: "¥4500 / person" },
@@ -13722,7 +13722,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-752", subcat: "tour", name: "Shanghai 10-Day Guided Group Tour · Nanjing & Sun Yat-sen Mausoleum & Suzhou & Humble Administrator's Garden",
-    images: ["assets/images/ce/sh/sh-752-1.jpg", "assets/images/ce/sh/sh-752-2.jpg", "assets/images/ce/sh/sh-752-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-752-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-752-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-752-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 6570, unit: "per person", range: "¥6570 / person" },
@@ -13734,7 +13734,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-753", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Nanjing & Sun Yat-sen Mausoleum & Suzhou & Humble Administrator's Garden",
-    images: ["assets/images/ce/sh/sh-753-1.jpg", "assets/images/ce/sh/sh-753-2.jpg", "assets/images/ce/sh/sh-753-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-753-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-753-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-753-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5550, unit: "per person", range: "¥5550 / person" },
@@ -13746,7 +13746,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-754", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Nanjing & Sun Yat-sen Mausoleum & Suzhou & Humble Administrator's Garden & Wuxi",
-    images: ["assets/images/ce/sh/sh-754-1.jpg", "assets/images/ce/sh/sh-754-2.jpg", "assets/images/ce/sh/sh-754-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-754-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-754-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-754-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5820, unit: "per person", range: "¥5820 / person" },
@@ -13758,7 +13758,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-755", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Sun Yat-sen Mausoleum & Suzhou & Humble Administrator's Garden & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-755-1.jpg", "assets/images/ce/sh/sh-755-2.jpg", "assets/images/ce/sh/sh-755-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-755-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-755-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-755-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3630, unit: "per person", range: "¥3630 / person" },
@@ -13770,7 +13770,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-756", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Nanjing & Suzhou & Wuzhen & Shaoxing",
-    images: ["assets/images/ce/sh/sh-756-1.jpg", "assets/images/ce/sh/sh-756-2.jpg", "assets/images/ce/sh/sh-756-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-756-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-756-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-756-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4790, unit: "per person", range: "¥4790 / person" },
@@ -13782,7 +13782,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-757", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Zhouzhuang & Suzhou",
-    images: ["assets/images/ce/sh/sh-757-1.jpg", "assets/images/ce/sh/sh-757-2.jpg", "assets/images/ce/sh/sh-757-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-757-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-757-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-757-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2010, unit: "per person", range: "¥2010 / person" },
@@ -13794,7 +13794,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-758", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Suzhou & Wuxi & Wuzhen",
-    images: ["assets/images/ce/sh/sh-758-1.jpg", "assets/images/ce/sh/sh-758-2.jpg", "assets/images/ce/sh/sh-758-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-758-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-758-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-758-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5600, unit: "per person", range: "¥5600 / person" },
@@ -13806,7 +13806,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-759", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Presidential Palace & Suzhou & Humble Administrator's Garden",
-    images: ["assets/images/ce/sh/sh-759-1.jpg", "assets/images/ce/sh/sh-759-2.jpg", "assets/images/ce/sh/sh-759-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-759-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-759-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-759-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5490, unit: "per person", range: "¥5490 / person" },
@@ -13818,7 +13818,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-760", subcat: "tour", name: "Shanghai 10-Day Guided Group Tour · Suzhou & Wuxi & Zhouzhuang & Hangzhou",
-    images: ["assets/images/ce/sh/sh-760-1.jpg", "assets/images/ce/sh/sh-760-2.jpg", "assets/images/ce/sh/sh-760-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-760-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-760-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-760-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 5280, unit: "per person", range: "¥5280 / person" },
@@ -13830,7 +13830,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-761", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Nanjing & Wuxi",
-    images: ["assets/images/ce/sh/sh-761-1.jpg", "assets/images/ce/sh/sh-761-2.jpg", "assets/images/ce/sh/sh-761-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-761-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-761-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-761-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3340, unit: "per person", range: "¥3340 / person" },
@@ -13842,7 +13842,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-762", subcat: "tour", name: "Shanghai 10-Day Guided Group Tour · Nanjing & Yangzhou & Wuxi & Suzhou",
-    images: ["assets/images/ce/sh/sh-762-1.jpg", "assets/images/ce/sh/sh-762-2.jpg", "assets/images/ce/sh/sh-762-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-762-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-762-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-762-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 6790, unit: "per person", range: "¥6790 / person" },
@@ -13854,7 +13854,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-763", subcat: "tour", name: "Shanghai 11-Day Guided Group Tour · Nanjing & Suzhou & Wuxi & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-763-1.jpg", "assets/images/ce/sh/sh-763-2.jpg", "assets/images/ce/sh/sh-763-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-763-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-763-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-763-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "11 days", slot: "allday" },
     price: { fixed: 7620, unit: "per person", range: "¥7620 / person" },
@@ -13866,7 +13866,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-764", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Hangzhou & Suzhou & Qiandao Lake",
-    images: ["assets/images/ce/sh/sh-764-1.jpg", "assets/images/ce/sh/sh-764-2.jpg", "assets/images/ce/sh/sh-764-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-764-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-764-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-764-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3750, unit: "per person", range: "¥3750 / person" },
@@ -13878,7 +13878,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-765", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Suzhou & Hangzhou",
-    images: ["assets/images/ce/sh/sh-765-1.jpg", "assets/images/ce/sh/sh-765-2.jpg", "assets/images/ce/sh/sh-765-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-765-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-765-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-765-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1840, unit: "per person", range: "¥1840 / person" },
@@ -13890,7 +13890,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-766", subcat: "tour", name: "Shanghai 10-Day Guided Group Tour · Nanjing & Suzhou & Wuxi & Hangzhou",
-    images: ["assets/images/ce/sh/sh-766-1.jpg", "assets/images/ce/sh/sh-766-2.jpg", "assets/images/ce/sh/sh-766-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-766-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-766-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-766-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 6390, unit: "per person", range: "¥6390 / person" },
@@ -13902,7 +13902,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-767", subcat: "tour", name: "Shanghai 10-Day Guided Group Tour · Nanjing & Suzhou & Wuxi & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-767-1.jpg", "assets/images/ce/sh/sh-767-2.jpg", "assets/images/ce/sh/sh-767-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-767-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-767-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-767-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 6440, unit: "per person", range: "¥6440 / person" },
@@ -13914,7 +13914,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-768", subcat: "tour", name: "Shanghai 10-Day Guided Group Tour · Nanjing & Suzhou & Wuxi & Wuzhen",
-    images: ["assets/images/ce/sh/sh-768-1.jpg", "assets/images/ce/sh/sh-768-2.jpg", "assets/images/ce/sh/sh-768-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-768-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-768-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-768-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 6540, unit: "per person", range: "¥6540 / person" },
@@ -13926,7 +13926,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-769", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Nanjing & Suzhou & Wuxi & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-769-1.jpg", "assets/images/ce/sh/sh-769-2.jpg", "assets/images/ce/sh/sh-769-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-769-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-769-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-769-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5720, unit: "per person", range: "¥5720 / person" },
@@ -13938,7 +13938,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-770", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Nanjing & Suzhou & Wuxi & Zhouzhuang & Hangzhou",
-    images: ["assets/images/ce/sh/sh-770-1.jpg", "assets/images/ce/sh/sh-770-2.jpg", "assets/images/ce/sh/sh-770-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-770-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-770-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-770-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5860, unit: "per person", range: "¥5860 / person" },
@@ -13950,7 +13950,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-771", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Nanjing & Suzhou & Wuxi & Zhouzhuang & Hangzhou · Route 771",
-    images: ["assets/images/ce/sh/sh-771-1.jpg", "assets/images/ce/sh/sh-771-2.jpg", "assets/images/ce/sh/sh-771-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-771-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-771-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-771-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5760, unit: "per person", range: "¥5760 / person" },
@@ -13962,7 +13962,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-772", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Nanjing & Suzhou & Wuxi & Wuzhen",
-    images: ["assets/images/ce/sh/sh-772-1.jpg", "assets/images/ce/sh/sh-772-2.jpg", "assets/images/ce/sh/sh-772-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-772-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-772-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-772-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 6030, unit: "per person", range: "¥6030 / person" },
@@ -13974,7 +13974,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-773", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Nanjing & Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-773-1.jpg", "assets/images/ce/sh/sh-773-2.jpg", "assets/images/ce/sh/sh-773-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-773-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-773-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-773-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5710, unit: "per person", range: "¥5710 / person" },
@@ -13986,7 +13986,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-774", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Nanjing & Suzhou & Hangzhou & Putuo Mountain",
-    images: ["assets/images/ce/sh/sh-774-1.jpg", "assets/images/ce/sh/sh-774-2.jpg", "assets/images/ce/sh/sh-774-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-774-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-774-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-774-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 5200, unit: "per person", range: "¥5200 / person" },
@@ -13998,7 +13998,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-775", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Nanjing & Suzhou & Zhouzhuang & Wuzhen",
-    images: ["assets/images/ce/sh/sh-775-1.jpg", "assets/images/ce/sh/sh-775-2.jpg", "assets/images/ce/sh/sh-775-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-775-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-775-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-775-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 5030, unit: "per person", range: "¥5030 / person" },
@@ -14010,7 +14010,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-776", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Nanjing & Suzhou & Wuxi & Hangzhou",
-    images: ["assets/images/ce/sh/sh-776-1.jpg", "assets/images/ce/sh/sh-776-2.jpg", "assets/images/ce/sh/sh-776-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-776-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-776-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-776-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 5180, unit: "per person", range: "¥5180 / person" },
@@ -14022,7 +14022,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-777", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Nanjing & Suzhou & Wuxi & Wuzhen",
-    images: ["assets/images/ce/sh/sh-777-1.jpg", "assets/images/ce/sh/sh-777-2.jpg", "assets/images/ce/sh/sh-777-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-777-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-777-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-777-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 5250, unit: "per person", range: "¥5250 / person" },
@@ -14034,7 +14034,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-778", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Suzhou & Zhouzhuang & Hangzhou · Route 778",
-    images: ["assets/images/ce/sh/sh-778-1.jpg", "assets/images/ce/sh/sh-778-2.jpg", "assets/images/ce/sh/sh-778-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-778-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-778-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-778-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4410, unit: "per person", range: "¥4410 / person" },
@@ -14046,7 +14046,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-779", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Suzhou & Hangzhou & Qiandao Lake · Route 779",
-    images: ["assets/images/ce/sh/sh-779-1.jpg", "assets/images/ce/sh/sh-779-2.jpg", "assets/images/ce/sh/sh-779-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-779-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-779-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-779-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4530, unit: "per person", range: "¥4530 / person" },
@@ -14058,7 +14058,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-780", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Suzhou & Zhouzhuang & Nanjing",
-    images: ["assets/images/ce/sh/sh-780-1.jpg", "assets/images/ce/sh/sh-780-2.jpg", "assets/images/ce/sh/sh-780-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-780-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-780-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-780-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4010, unit: "per person", range: "¥4010 / person" },
@@ -14070,7 +14070,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-781", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Humble Administrator's Garden & Nanjing & Presidential Palace",
-    images: ["assets/images/ce/sh/sh-781-1.jpg", "assets/images/ce/sh/sh-781-2.jpg", "assets/images/ce/sh/sh-781-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-781-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-781-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-781-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2770, unit: "per person", range: "¥2770 / person" },
@@ -14082,7 +14082,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-782", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-782-1.jpg", "assets/images/ce/sh/sh-782-2.jpg", "assets/images/ce/sh/sh-782-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-782-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-782-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-782-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4400, unit: "per person", range: "¥4400 / person" },
@@ -14094,7 +14094,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-783", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Shaoxing & Wuzhen & Suzhou",
-    images: ["assets/images/ce/sh/sh-783-1.jpg", "assets/images/ce/sh/sh-783-2.jpg", "assets/images/ce/sh/sh-783-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-783-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-783-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-783-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4190, unit: "per person", range: "¥4190 / person" },
@@ -14106,7 +14106,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-784", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Oriental Pearl Tower & Wuzhen & Hangzhou & West Lake",
-    images: ["assets/images/ce/sh/sh-784-1.jpg", "assets/images/ce/sh/sh-784-2.jpg", "assets/images/ce/sh/sh-784-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-784-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-784-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-784-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5120, unit: "per person", range: "¥5120 / person" },
@@ -14118,7 +14118,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-785", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Humble Administrator's Garden & West Lake",
-    images: ["assets/images/ce/sh/sh-785-1.jpg", "assets/images/ce/sh/sh-785-2.jpg", "assets/images/ce/sh/sh-785-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-785-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-785-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-785-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3480, unit: "per person", range: "¥3480 / person" },
@@ -14130,7 +14130,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-786", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Humble Administrator's Garden & Wuzhen & West Lake",
-    images: ["assets/images/ce/sh/sh-786-1.jpg", "assets/images/ce/sh/sh-786-2.jpg", "assets/images/ce/sh/sh-786-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-786-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-786-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-786-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4340, unit: "per person", range: "¥4340 / person" },
@@ -14142,7 +14142,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-787", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Oriental Pearl Tower & Suzhou & Humble Administrator's Garden & Wuzhen & West Lake · Route 787",
-    images: ["assets/images/ce/sh/sh-787-1.jpg", "assets/images/ce/sh/sh-787-2.jpg", "assets/images/ce/sh/sh-787-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-787-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-787-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-787-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4340, unit: "per person", range: "¥4340 / person" },
@@ -14154,7 +14154,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-788", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Nanjing & Yangzhou & Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-788-1.jpg", "assets/images/ce/sh/sh-788-2.jpg", "assets/images/ce/sh/sh-788-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-788-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-788-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-788-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 6390, unit: "per person", range: "¥6390 / person" },
@@ -14166,7 +14166,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-789", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Hangzhou & Suzhou",
-    images: ["assets/images/ce/sh/sh-789-1.jpg", "assets/images/ce/sh/sh-789-2.jpg", "assets/images/ce/sh/sh-789-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-789-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-789-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-789-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2100, unit: "per person", range: "¥2100 / person" },
@@ -14178,7 +14178,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-790", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Zhouzhuang & Wuxi & Nanjing · Route 790",
-    images: ["assets/images/ce/sh/sh-790-1.jpg", "assets/images/ce/sh/sh-790-2.jpg", "assets/images/ce/sh/sh-790-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-790-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-790-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-790-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3190, unit: "per person", range: "¥3190 / person" },
@@ -14190,7 +14190,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-791", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Qiandao Lake & Yellow Mountain & Hongcun Village",
-    images: ["assets/images/ce/sh/sh-791-1.jpg", "assets/images/ce/sh/sh-791-2.jpg", "assets/images/ce/sh/sh-791-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-791-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-791-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-791-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3530, unit: "per person", range: "¥3530 / person" },
@@ -14202,7 +14202,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-792", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Hangzhou & Suzhou & Zhouzhuang & Wuxi",
-    images: ["assets/images/ce/sh/sh-792-1.jpg", "assets/images/ce/sh/sh-792-2.jpg", "assets/images/ce/sh/sh-792-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-792-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-792-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-792-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3770, unit: "per person", range: "¥3770 / person" },
@@ -14214,7 +14214,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-793", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Putuo Mountain & Hangzhou & Qiandao Lake",
-    images: ["assets/images/ce/sh/sh-793-1.jpg", "assets/images/ce/sh/sh-793-2.jpg", "assets/images/ce/sh/sh-793-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-793-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-793-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-793-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3280, unit: "per person", range: "¥3280 / person" },
@@ -14226,7 +14226,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-794", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Yangzhou & Suzhou",
-    images: ["assets/images/ce/sh/sh-794-1.jpg", "assets/images/ce/sh/sh-794-2.jpg", "assets/images/ce/sh/sh-794-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-794-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-794-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-794-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3900, unit: "per person", range: "¥3900 / person" },
@@ -14238,7 +14238,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-795", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Nanjing & Yangzhou & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-795-1.jpg", "assets/images/ce/sh/sh-795-2.jpg", "assets/images/ce/sh/sh-795-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-795-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-795-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-795-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 6700, unit: "per person", range: "¥6700 / person" },
@@ -14250,7 +14250,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-796", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower & Suzhou & Humble Administrator's Garden & Wuzhen West Gate Night View",
-    images: ["assets/images/ce/sh/sh-796-1.jpg", "assets/images/ce/sh/sh-796-2.jpg", "assets/images/ce/sh/sh-796-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-796-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-796-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-796-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6580, unit: "per person", range: "¥6580 / person" },
@@ -14262,7 +14262,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-797", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Disney Resort & Wuzhen & Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-797-1.jpg", "assets/images/ce/sh/sh-797-2.jpg", "assets/images/ce/sh/sh-797-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-797-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-797-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-797-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5310, unit: "per person", range: "¥5310 / person" },
@@ -14274,7 +14274,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-798", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Suzhou & Zhouzhuang & Wuxi",
-    images: ["assets/images/ce/sh/sh-798-1.jpg", "assets/images/ce/sh/sh-798-2.jpg", "assets/images/ce/sh/sh-798-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-798-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-798-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-798-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4930, unit: "per person", range: "¥4930 / person" },
@@ -14286,7 +14286,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-799", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou & Qiandao Lake",
-    images: ["assets/images/ce/sh/sh-799-1.jpg", "assets/images/ce/sh/sh-799-2.jpg", "assets/images/ce/sh/sh-799-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-799-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-799-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-799-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3510, unit: "per person", range: "¥3510 / person" },
@@ -14298,7 +14298,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-800", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Wuzhen & Suzhou & Zhouzhuang & Wuxi",
-    images: ["assets/images/ce/sh/sh-800-1.jpg", "assets/images/ce/sh/sh-800-2.jpg", "assets/images/ce/sh/sh-800-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-800-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-800-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-800-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4920, unit: "per person", range: "¥4920 / person" },
@@ -14310,7 +14310,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-801", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Hangzhou & Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-801-1.jpg", "assets/images/ce/sh/sh-801-2.jpg", "assets/images/ce/sh/sh-801-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-801-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-801-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-801-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4560, unit: "per person", range: "¥4560 / person" },
@@ -14322,7 +14322,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-802", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Wuxi & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-802-1.jpg", "assets/images/ce/sh/sh-802-2.jpg", "assets/images/ce/sh/sh-802-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-802-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-802-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-802-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2430, unit: "per person", range: "¥2430 / person" },
@@ -14334,7 +14334,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-803", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Wuzhen & Hangzhou & Wuxi & Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-803-1.jpg", "assets/images/ce/sh/sh-803-2.jpg", "assets/images/ce/sh/sh-803-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-803-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-803-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-803-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4830, unit: "per person", range: "¥4830 / person" },
@@ -14346,7 +14346,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-804", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Wuzhen & Suzhou & Zhouzhuang & Wuxi & Hangzhou",
-    images: ["assets/images/ce/sh/sh-804-1.jpg", "assets/images/ce/sh/sh-804-2.jpg", "assets/images/ce/sh/sh-804-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-804-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-804-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-804-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4650, unit: "per person", range: "¥4650 / person" },
@@ -14358,7 +14358,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-805", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Wuzhen & Suzhou & Zhouzhuang & Yangzhou",
-    images: ["assets/images/ce/sh/sh-805-1.jpg", "assets/images/ce/sh/sh-805-2.jpg", "assets/images/ce/sh/sh-805-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-805-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-805-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-805-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4580, unit: "per person", range: "¥4580 / person" },
@@ -14371,7 +14371,7 @@ window.PRODUCTS = [
 ,
   {
     id: "BJ-315", subcat: "tour", name: "Beijing 5-Day Guided Group Tour",
-    images: ["assets/images/ce/bj/bj-315-1.jpg", "assets/images/ce/bj/bj-315-2.jpg", "assets/images/ce/bj/bj-315-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-315-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-315-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-315-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3460, unit: "per person", range: "¥3460 / person" },
@@ -14383,7 +14383,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-316", subcat: "tour", name: "Beijing 3-Day Small-Group Tour",
-    images: ["assets/images/ce/bj/bj-316-1.jpg", "assets/images/ce/bj/bj-316-2.jpg", "assets/images/ce/bj/bj-316-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-316-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-316-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-316-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 3340, unit: "per person", range: "¥3340 / person" },
@@ -14395,7 +14395,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-317", subcat: "tour", name: "Beijing 4-Day Guided Group Tour",
-    images: ["assets/images/ce/bj/bj-317-1.jpg", "assets/images/ce/bj/bj-317-2.jpg", "assets/images/ce/bj/bj-317-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-317-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-317-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-317-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3450, unit: "per person", range: "¥3450 / person" },
@@ -14407,7 +14407,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-318", subcat: "tour", name: "Beijing 4-Day Small-Group Tour",
-    images: ["assets/images/ce/bj/bj-318-1.jpg", "assets/images/ce/bj/bj-318-2.jpg", "assets/images/ce/bj/bj-318-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-318-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-318-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-318-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 4180, unit: "per person", range: "¥4180 / person" },
@@ -14419,7 +14419,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-319", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Route 319",
-    images: ["assets/images/ce/bj/bj-319-1.jpg", "assets/images/ce/bj/bj-319-2.jpg", "assets/images/ce/bj/bj-319-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-319-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-319-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-319-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5550, unit: "per person", range: "¥5550 / person" },
@@ -14431,7 +14431,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-320", subcat: "tour", name: "Beijing 6-Day Small-Group Tour",
-    images: ["assets/images/ce/bj/bj-320-1.jpg", "assets/images/ce/bj/bj-320-2.jpg", "assets/images/ce/bj/bj-320-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-320-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-320-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-320-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5360, unit: "per person", range: "¥5360 / person" },
@@ -14443,7 +14443,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-321", subcat: "tour", name: "Beijing 6-Day Guided Group Tour",
-    images: ["assets/images/ce/bj/bj-321-1.jpg", "assets/images/ce/bj/bj-321-2.jpg", "assets/images/ce/bj/bj-321-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-321-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-321-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-321-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4380, unit: "per person", range: "¥4380 / person" },
@@ -14455,7 +14455,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-322", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Route 322",
-    images: ["assets/images/ce/bj/bj-322-1.jpg", "assets/images/ce/bj/bj-322-2.jpg", "assets/images/ce/bj/bj-322-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-322-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-322-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-322-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4460, unit: "per person", range: "¥4460 / person" },
@@ -14467,7 +14467,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-323", subcat: "tour", name: "Beijing 5-Day Small-Group Tour",
-    images: ["assets/images/ce/bj/bj-323-1.jpg", "assets/images/ce/bj/bj-323-2.jpg", "assets/images/ce/bj/bj-323-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-323-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-323-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-323-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4150, unit: "per person", range: "¥4150 / person" },
@@ -14479,7 +14479,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-324", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Universal Beijing Resort",
-    images: ["assets/images/ce/bj/bj-324-1.jpg", "assets/images/ce/bj/bj-324-2.jpg", "assets/images/ce/bj/bj-324-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-324-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-324-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-324-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5370, unit: "per person", range: "¥5370 / person" },
@@ -14491,7 +14491,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-325", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Tianjin",
-    images: ["assets/images/ce/bj/bj-325-1.jpg", "assets/images/ce/bj/bj-325-2.jpg", "assets/images/ce/bj/bj-325-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-325-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-325-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-325-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3720, unit: "per person", range: "¥3720 / person" },
@@ -14503,7 +14503,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-326", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Universal Beijing Resort",
-    images: ["assets/images/ce/bj/bj-326-1.jpg", "assets/images/ce/bj/bj-326-2.jpg", "assets/images/ce/bj/bj-326-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-326-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-326-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-326-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4500, unit: "per person", range: "¥4500 / person" },
@@ -14515,7 +14515,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-327", subcat: "tour", name: "Beijing 7-Day Guided Group Tour",
-    images: ["assets/images/ce/bj/bj-327-1.jpg", "assets/images/ce/bj/bj-327-2.jpg", "assets/images/ce/bj/bj-327-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-327-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-327-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-327-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5050, unit: "per person", range: "¥5050 / person" },
@@ -14527,7 +14527,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-328", subcat: "tour", name: "Beijing 3-Day Guided Group Tour",
-    images: ["assets/images/ce/bj/bj-328-1.jpg", "assets/images/ce/bj/bj-328-2.jpg", "assets/images/ce/bj/bj-328-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-328-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-328-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-328-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 3520, unit: "per person", range: "¥3520 / person" },
@@ -14539,7 +14539,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-329", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Tianjin",
-    images: ["assets/images/ce/bj/bj-329-1.jpg", "assets/images/ce/bj/bj-329-2.jpg", "assets/images/ce/bj/bj-329-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-329-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-329-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-329-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4770, unit: "per person", range: "¥4770 / person" },
@@ -14551,7 +14551,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-330", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Universal Beijing Resort",
-    images: ["assets/images/ce/bj/bj-330-1.jpg", "assets/images/ce/bj/bj-330-2.jpg", "assets/images/ce/bj/bj-330-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-330-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-330-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-330-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4330, unit: "per person", range: "¥4330 / person" },
@@ -14563,7 +14563,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-331", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Route 331",
-    images: ["assets/images/ce/bj/bj-331-1.jpg", "assets/images/ce/bj/bj-331-2.jpg", "assets/images/ce/bj/bj-331-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-331-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-331-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-331-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5620, unit: "per person", range: "¥5620 / person" },
@@ -14575,7 +14575,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-332", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Universal Beijing Resort",
-    images: ["assets/images/ce/bj/bj-332-1.jpg", "assets/images/ce/bj/bj-332-2.jpg", "assets/images/ce/bj/bj-332-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-332-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-332-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-332-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6120, unit: "per person", range: "¥6120 / person" },
@@ -14587,7 +14587,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-333", subcat: "tour", name: "Beijing 7-Day Small-Group Tour · Universal Beijing Resort",
-    images: ["assets/images/ce/bj/bj-333-1.jpg", "assets/images/ce/bj/bj-333-2.jpg", "assets/images/ce/bj/bj-333-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-333-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-333-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-333-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6500, unit: "per person", range: "¥6500 / person" },
@@ -14599,7 +14599,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-334", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Universal Beijing Resort",
-    images: ["assets/images/ce/bj/bj-334-1.jpg", "assets/images/ce/bj/bj-334-2.jpg", "assets/images/ce/bj/bj-334-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-334-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-334-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-334-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5970, unit: "per person", range: "¥5970 / person" },
@@ -14612,7 +14612,7 @@ window.PRODUCTS = [
 ,
   {
     id: "BJ-335", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Ulan Butong Grassland & Mulan Weichang & Saihanba Forest Park & Bashang Grassland",
-    images: ["assets/images/ce/bj/bj-335-1.jpg", "assets/images/ce/bj/bj-335-2.jpg", "assets/images/ce/bj/bj-335-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-335-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-335-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-335-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4560, unit: "per person", range: "¥4560 / person" },
@@ -14624,7 +14624,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-336", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Route 336",
-    images: ["assets/images/ce/bj/bj-336-1.jpg", "assets/images/ce/bj/bj-336-2.jpg", "assets/images/ce/bj/bj-336-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-336-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-336-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-336-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3700, unit: "per person", range: "¥3700 / person" },
@@ -14636,7 +14636,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-337", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Qinhuangdao & Beidaihe & Ulan Butong Grassland & Mulan Weichang",
-    images: ["assets/images/ce/bj/bj-337-1.jpg", "assets/images/ce/bj/bj-337-2.jpg", "assets/images/ce/bj/bj-337-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-337-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-337-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-337-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6210, unit: "per person", range: "¥6210 / person" },
@@ -14648,7 +14648,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-338", subcat: "tour", name: "Beijing 4-Day Small-Group Tour · Route 338",
-    images: ["assets/images/ce/bj/bj-338-1.jpg", "assets/images/ce/bj/bj-338-2.jpg", "assets/images/ce/bj/bj-338-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-338-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-338-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-338-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 4770, unit: "per person", range: "¥4770 / person" },
@@ -14660,7 +14660,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-339", subcat: "tour", name: "Beijing 4-Day Small-Group Tour · Forbidden City & Prince Gong's Mansion & Badaling Great Wall & Summer Palace",
-    images: ["assets/images/ce/bj/bj-339-1.jpg", "assets/images/ce/bj/bj-339-2.jpg", "assets/images/ce/bj/bj-339-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-339-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-339-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-339-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 4590, unit: "per person", range: "¥4590 / person" },
@@ -14672,7 +14672,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-340", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Gubei Water Town",
-    images: ["assets/images/ce/bj/bj-340-1.jpg", "assets/images/ce/bj/bj-340-2.jpg", "assets/images/ce/bj/bj-340-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-340-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-340-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-340-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5970, unit: "per person", range: "¥5970 / person" },
@@ -14684,7 +14684,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-341", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Route 341",
-    images: ["assets/images/ce/bj/bj-341-1.jpg", "assets/images/ce/bj/bj-341-2.jpg", "assets/images/ce/bj/bj-341-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-341-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-341-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-341-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6790, unit: "per person", range: "¥6790 / person" },
@@ -14696,7 +14696,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-342", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Gubei Water Town",
-    images: ["assets/images/ce/bj/bj-342-1.jpg", "assets/images/ce/bj/bj-342-2.jpg", "assets/images/ce/bj/bj-342-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-342-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-342-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-342-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5590, unit: "per person", range: "¥5590 / person" },
@@ -14708,7 +14708,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-343", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Chengde",
-    images: ["assets/images/ce/bj/bj-343-1.jpg", "assets/images/ce/bj/bj-343-2.jpg", "assets/images/ce/bj/bj-343-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-343-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-343-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-343-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5880, unit: "per person", range: "¥5880 / person" },
@@ -14720,7 +14720,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-344", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Beidaihe",
-    images: ["assets/images/ce/bj/bj-344-1.jpg", "assets/images/ce/bj/bj-344-2.jpg", "assets/images/ce/bj/bj-344-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-344-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-344-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-344-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5240, unit: "per person", range: "¥5240 / person" },
@@ -14732,7 +14732,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-345", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Zhangjiakou & Chengde & Saihanba Forest Park & Ulan Butong Grassland",
-    images: ["assets/images/ce/bj/bj-345-1.jpg", "assets/images/ce/bj/bj-345-2.jpg", "assets/images/ce/bj/bj-345-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-345-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-345-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-345-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5210, unit: "per person", range: "¥5210 / person" },
@@ -14744,7 +14744,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-346", subcat: "tour", name: "Beijing 3-Day Guided Group Tour · Forbidden City",
-    images: ["assets/images/ce/bj/bj-346-1.jpg", "assets/images/ce/bj/bj-346-2.jpg", "assets/images/ce/bj/bj-346-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-346-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-346-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-346-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2760, unit: "per person", range: "¥2760 / person" },
@@ -14756,7 +14756,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-347", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Tianjin",
-    images: ["assets/images/ce/bj/bj-347-1.jpg", "assets/images/ce/bj/bj-347-2.jpg", "assets/images/ce/bj/bj-347-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-347-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-347-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-347-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4450, unit: "per person", range: "¥4450 / person" },
@@ -14768,7 +14768,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-348", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City",
-    images: ["assets/images/ce/bj/bj-348-1.jpg", "assets/images/ce/bj/bj-348-2.jpg", "assets/images/ce/bj/bj-348-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-348-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-348-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-348-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4140, unit: "per person", range: "¥4140 / person" },
@@ -14780,7 +14780,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-349", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Forbidden City",
-    images: ["assets/images/ce/bj/bj-349-1.jpg", "assets/images/ce/bj/bj-349-2.jpg", "assets/images/ce/bj/bj-349-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-349-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-349-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-349-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2820, unit: "per person", range: "¥2820 / person" },
@@ -14792,7 +14792,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-350", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Forbidden City",
-    images: ["assets/images/ce/bj/bj-350-1.jpg", "assets/images/ce/bj/bj-350-2.jpg", "assets/images/ce/bj/bj-350-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-350-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-350-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-350-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 2910, unit: "per person", range: "¥2910 / person" },
@@ -14804,7 +14804,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-351", subcat: "tour", name: "Beijing 7-Day Small-Group Tour",
-    images: ["assets/images/ce/bj/bj-351-1.jpg", "assets/images/ce/bj/bj-351-2.jpg", "assets/images/ce/bj/bj-351-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-351-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-351-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-351-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5390, unit: "per person", range: "¥5390 / person" },
@@ -14816,7 +14816,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-352", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Badaling Great Wall & Forbidden City & Temple of Heaven & Summer Palace",
-    images: ["assets/images/ce/bj/bj-352-1.jpg", "assets/images/ce/bj/bj-352-2.jpg", "assets/images/ce/bj/bj-352-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-352-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-352-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-352-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4650, unit: "per person", range: "¥4650 / person" },
@@ -14828,7 +14828,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-353", subcat: "tour", name: "Beijing 3-Day Small-Group Tour · Badaling Great Wall & Summer Palace & Temple of Heaven & Old Summer Palace",
-    images: ["assets/images/ce/bj/bj-353-1.jpg", "assets/images/ce/bj/bj-353-2.jpg", "assets/images/ce/bj/bj-353-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-353-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-353-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-353-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 4110, unit: "per person", range: "¥4110 / person" },
@@ -14840,7 +14840,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-354", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Badaling Great Wall & Summer Palace & Temple of Heaven",
-    images: ["assets/images/ce/bj/bj-354-1.jpg", "assets/images/ce/bj/bj-354-2.jpg", "assets/images/ce/bj/bj-354-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-354-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-354-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-354-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4200, unit: "per person", range: "¥4200 / person" },
@@ -14853,7 +14853,7 @@ window.PRODUCTS = [
 ,
   {
     id: "BJ-355", subcat: "tour", name: "Beijing 9-Day Guided Group Tour · Tianjin & Chengde & Beidaihe",
-    images: ["assets/images/ce/bj/bj-355-1.jpg", "assets/images/ce/bj/bj-355-2.jpg", "assets/images/ce/bj/bj-355-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-355-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-355-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-355-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 7410, unit: "per person", range: "¥7410 / person" },
@@ -14865,7 +14865,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-356", subcat: "tour", name: "Beijing 3-Day Small-Group Tour · Forbidden City & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-356-1.jpg", "assets/images/ce/bj/bj-356-2.jpg", "assets/images/ce/bj/bj-356-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-356-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-356-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-356-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 4090, unit: "per person", range: "¥4090 / person" },
@@ -14877,7 +14877,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-357", subcat: "tour", name: "Beijing 3-Day Guided Group Tour · Forbidden City & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-357-1.jpg", "assets/images/ce/bj/bj-357-2.jpg", "assets/images/ce/bj/bj-357-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-357-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-357-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-357-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 3260, unit: "per person", range: "¥3260 / person" },
@@ -14889,7 +14889,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-358", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Forbidden City & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-358-1.jpg", "assets/images/ce/bj/bj-358-2.jpg", "assets/images/ce/bj/bj-358-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-358-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-358-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-358-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 4470, unit: "per person", range: "¥4470 / person" },
@@ -14901,7 +14901,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-359", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Chengde",
-    images: ["assets/images/ce/bj/bj-359-1.jpg", "assets/images/ce/bj/bj-359-2.jpg", "assets/images/ce/bj/bj-359-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-359-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-359-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-359-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6170, unit: "per person", range: "¥6170 / person" },
@@ -14913,7 +14913,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-360", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Chengde & Bashang Grassland & Ulan Butong Grassland",
-    images: ["assets/images/ce/bj/bj-360-1.jpg", "assets/images/ce/bj/bj-360-2.jpg", "assets/images/ce/bj/bj-360-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-360-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-360-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-360-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4960, unit: "per person", range: "¥4960 / person" },
@@ -14925,7 +14925,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-361", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Tianjin & Forbidden City",
-    images: ["assets/images/ce/bj/bj-361-1.jpg", "assets/images/ce/bj/bj-361-2.jpg", "assets/images/ce/bj/bj-361-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-361-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-361-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-361-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 2990, unit: "per person", range: "¥2990 / person" },
@@ -14937,7 +14937,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-362", subcat: "tour", name: "Beijing 3-Day Small-Group Tour · Forbidden City & Summer Palace & Temple of Heaven",
-    images: ["assets/images/ce/bj/bj-362-1.jpg", "assets/images/ce/bj/bj-362-2.jpg", "assets/images/ce/bj/bj-362-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-362-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-362-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-362-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 4110, unit: "per person", range: "¥4110 / person" },
@@ -14949,7 +14949,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-363", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Temple of Heaven & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-363-1.jpg", "assets/images/ce/bj/bj-363-2.jpg", "assets/images/ce/bj/bj-363-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-363-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-363-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-363-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 6170, unit: "per person", range: "¥6170 / person" },
@@ -14961,7 +14961,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-364", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Forbidden City & Badaling Great Wall & Summer Palace & Temple of Heaven",
-    images: ["assets/images/ce/bj/bj-364-1.jpg", "assets/images/ce/bj/bj-364-2.jpg", "assets/images/ce/bj/bj-364-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-364-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-364-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-364-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 4920, unit: "per person", range: "¥4920 / person" },
@@ -14973,7 +14973,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-365", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Tianjin & Chengde & Beidaihe",
-    images: ["assets/images/ce/bj/bj-365-1.jpg", "assets/images/ce/bj/bj-365-2.jpg", "assets/images/ce/bj/bj-365-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-365-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-365-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-365-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5430, unit: "per person", range: "¥5430 / person" },
@@ -14985,7 +14985,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-366", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-366-1.jpg", "assets/images/ce/bj/bj-366-2.jpg", "assets/images/ce/bj/bj-366-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-366-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-366-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-366-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4490, unit: "per person", range: "¥4490 / person" },
@@ -14997,7 +14997,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-367", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Tianjin",
-    images: ["assets/images/ce/bj/bj-367-1.jpg", "assets/images/ce/bj/bj-367-2.jpg", "assets/images/ce/bj/bj-367-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-367-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-367-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-367-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4940, unit: "per person", range: "¥4940 / person" },
@@ -15009,7 +15009,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-368", subcat: "tour", name: "Beijing 10-Day Guided Group Tour · Tianjin & Chengde & Beidaihe",
-    images: ["assets/images/ce/bj/bj-368-1.jpg", "assets/images/ce/bj/bj-368-2.jpg", "assets/images/ce/bj/bj-368-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-368-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-368-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-368-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 8080, unit: "per person", range: "¥8080 / person" },
@@ -15021,7 +15021,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-369", subcat: "tour", name: "Beijing 8-Day Guided Group Tour · Chengde & Beidaihe",
-    images: ["assets/images/ce/bj/bj-369-1.jpg", "assets/images/ce/bj/bj-369-2.jpg", "assets/images/ce/bj/bj-369-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-369-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-369-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-369-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 7480, unit: "per person", range: "¥7480 / person" },
@@ -15033,7 +15033,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-370", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Qinhuangdao & Beidaihe",
-    images: ["assets/images/ce/bj/bj-370-1.jpg", "assets/images/ce/bj/bj-370-2.jpg", "assets/images/ce/bj/bj-370-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-370-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-370-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-370-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6100, unit: "per person", range: "¥6100 / person" },
@@ -15045,7 +15045,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-371", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Tianjin & Universal Beijing Resort",
-    images: ["assets/images/ce/bj/bj-371-1.jpg", "assets/images/ce/bj/bj-371-2.jpg", "assets/images/ce/bj/bj-371-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-371-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-371-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-371-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 2, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3790, unit: "per person", range: "¥3790 / person" },
@@ -15057,7 +15057,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-372", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Forbidden City",
-    images: ["assets/images/ce/bj/bj-372-1.jpg", "assets/images/ce/bj/bj-372-2.jpg", "assets/images/ce/bj/bj-372-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-372-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-372-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-372-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5650, unit: "per person", range: "¥5650 / person" },
@@ -15069,7 +15069,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-373", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Summer Palace & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-373-1.jpg", "assets/images/ce/bj/bj-373-2.jpg", "assets/images/ce/bj/bj-373-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-373-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-373-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-373-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5620, unit: "per person", range: "¥5620 / person" },
@@ -15081,7 +15081,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-374", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Chengde",
-    images: ["assets/images/ce/bj/bj-374-1.jpg", "assets/images/ce/bj/bj-374-2.jpg", "assets/images/ce/bj/bj-374-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-374-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-374-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-374-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5790, unit: "per person", range: "¥5790 / person" },
@@ -15094,7 +15094,7 @@ window.PRODUCTS = [
 ,
   {
     id: "BJ-375", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Beidaihe",
-    images: ["assets/images/ce/bj/bj-375-1.jpg", "assets/images/ce/bj/bj-375-2.jpg", "assets/images/ce/bj/bj-375-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-375-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-375-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-375-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6460, unit: "per person", range: "¥6460 / person" },
@@ -15106,7 +15106,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-376", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Tianjin & Qinhuangdao & Beidaihe",
-    images: ["assets/images/ce/bj/bj-376-1.jpg", "assets/images/ce/bj/bj-376-2.jpg", "assets/images/ce/bj/bj-376-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-376-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-376-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-376-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6770, unit: "per person", range: "¥6770 / person" },
@@ -15118,7 +15118,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-377", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Tianjin & Chengde",
-    images: ["assets/images/ce/bj/bj-377-1.jpg", "assets/images/ce/bj/bj-377-2.jpg", "assets/images/ce/bj/bj-377-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-377-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-377-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-377-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 7160, unit: "per person", range: "¥7160 / person" },
@@ -15130,7 +15130,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-378", subcat: "tour", name: "Beijing 8-Day Guided Group Tour · Tianjin & Chengde",
-    images: ["assets/images/ce/bj/bj-378-1.jpg", "assets/images/ce/bj/bj-378-2.jpg", "assets/images/ce/bj/bj-378-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-378-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-378-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-378-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 8510, unit: "per person", range: "¥8510 / person" },
@@ -15142,7 +15142,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-379", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Chengde & Beidaihe",
-    images: ["assets/images/ce/bj/bj-379-1.jpg", "assets/images/ce/bj/bj-379-2.jpg", "assets/images/ce/bj/bj-379-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-379-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-379-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-379-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5330, unit: "per person", range: "¥5330 / person" },
@@ -15154,7 +15154,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-380", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Tianjin & Beidaihe",
-    images: ["assets/images/ce/bj/bj-380-1.jpg", "assets/images/ce/bj/bj-380-2.jpg", "assets/images/ce/bj/bj-380-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-380-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-380-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-380-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6420, unit: "per person", range: "¥6420 / person" },
@@ -15166,7 +15166,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-381", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Summer Palace",
-    images: ["assets/images/ce/bj/bj-381-1.jpg", "assets/images/ce/bj/bj-381-2.jpg", "assets/images/ce/bj/bj-381-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-381-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-381-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-381-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4040, unit: "per person", range: "¥4040 / person" },
@@ -15178,7 +15178,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-382", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Chengde & Beidaihe",
-    images: ["assets/images/ce/bj/bj-382-1.jpg", "assets/images/ce/bj/bj-382-2.jpg", "assets/images/ce/bj/bj-382-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-382-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-382-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-382-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4760, unit: "per person", range: "¥4760 / person" },
@@ -15190,7 +15190,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-383", subcat: "tour", name: "Beijing 10-Day Guided Group Tour · Nanjing & Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/bj/bj-383-1.jpg", "assets/images/ce/bj/bj-383-2.jpg", "assets/images/ce/bj/bj-383-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-383-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-383-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-383-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 5870, unit: "per person", range: "¥5870 / person" },
@@ -15202,7 +15202,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-384", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Ulan Butong Grassland & Mulan Weichang & Saihanba Forest Park & Chengde",
-    images: ["assets/images/ce/bj/bj-384-1.jpg", "assets/images/ce/bj/bj-384-2.jpg", "assets/images/ce/bj/bj-384-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-384-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-384-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-384-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 7960, unit: "per person", range: "¥7960 / person" },
@@ -15214,7 +15214,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-385", subcat: "tour", name: "Beijing 10-Day Guided Group Tour · Hangzhou & Wuzhen & Forbidden City & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-385-1.jpg", "assets/images/ce/bj/bj-385-2.jpg", "assets/images/ce/bj/bj-385-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-385-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-385-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-385-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 7140, unit: "per person", range: "¥7140 / person" },
@@ -15226,7 +15226,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-386", subcat: "tour", name: "Beijing 7-Day Small-Group Tour · Tianjin & Universal Beijing Resort",
-    images: ["assets/images/ce/bj/bj-386-1.jpg", "assets/images/ce/bj/bj-386-2.jpg", "assets/images/ce/bj/bj-386-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-386-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-386-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-386-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 7180, unit: "per person", range: "¥7180 / person" },
@@ -15238,7 +15238,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-387", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Tianjin",
-    images: ["assets/images/ce/bj/bj-387-1.jpg", "assets/images/ce/bj/bj-387-2.jpg", "assets/images/ce/bj/bj-387-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-387-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-387-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-387-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5280, unit: "per person", range: "¥5280 / person" },
@@ -15250,7 +15250,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-388", subcat: "tour", name: "Beijing 7-Day Small-Group Tour · Tianjin",
-    images: ["assets/images/ce/bj/bj-388-1.jpg", "assets/images/ce/bj/bj-388-2.jpg", "assets/images/ce/bj/bj-388-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-388-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-388-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-388-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6610, unit: "per person", range: "¥6610 / person" },
@@ -15262,7 +15262,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-389", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Temple of Heaven & Summer Palace & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-389-1.jpg", "assets/images/ce/bj/bj-389-2.jpg", "assets/images/ce/bj/bj-389-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-389-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-389-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-389-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4860, unit: "per person", range: "¥4860 / person" },
@@ -15274,7 +15274,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-390", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City · Route 390",
-    images: ["assets/images/ce/bj/bj-390-1.jpg", "assets/images/ce/bj/bj-390-2.jpg", "assets/images/ce/bj/bj-390-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-390-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-390-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-390-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5150, unit: "per person", range: "¥5150 / person" },
@@ -15286,7 +15286,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-391", subcat: "tour", name: "Beijing 7-Day Guided Group Tour · Beidaihe",
-    images: ["assets/images/ce/bj/bj-391-1.jpg", "assets/images/ce/bj/bj-391-2.jpg", "assets/images/ce/bj/bj-391-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-391-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-391-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-391-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6360, unit: "per person", range: "¥6360 / person" },
@@ -15298,7 +15298,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-392", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Temple of Heaven & Summer Palace",
-    images: ["assets/images/ce/bj/bj-392-1.jpg", "assets/images/ce/bj/bj-392-2.jpg", "assets/images/ce/bj/bj-392-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-392-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-392-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-392-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4550, unit: "per person", range: "¥4550 / person" },
@@ -15310,7 +15310,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-393", subcat: "tour", name: "Beijing 3-Day Small-Group Tour · Tiananmen Square & Forbidden City & Summer Palace & Old Summer Palace",
-    images: ["assets/images/ce/bj/bj-393-1.jpg", "assets/images/ce/bj/bj-393-2.jpg", "assets/images/ce/bj/bj-393-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-393-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-393-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-393-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 5550, unit: "per person", range: "¥5550 / person" },
@@ -15322,7 +15322,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-394", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Forbidden City",
-    images: ["assets/images/ce/bj/bj-394-1.jpg", "assets/images/ce/bj/bj-394-2.jpg", "assets/images/ce/bj/bj-394-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-394-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-394-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-394-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5030, unit: "per person", range: "¥5030 / person" },
@@ -15335,7 +15335,7 @@ window.PRODUCTS = [
 ,
   {
     id: "BJ-395", subcat: "tour", name: "Beijing 7-Day Small-Group Tour · Forbidden City",
-    images: ["assets/images/ce/bj/bj-395-1.jpg", "assets/images/ce/bj/bj-395-2.jpg", "assets/images/ce/bj/bj-395-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-395-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-395-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-395-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 12880, unit: "per person", range: "¥12880 / person" },
@@ -15347,7 +15347,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-396", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Forbidden City & Summer Palace & Prince Gong's Mansion",
-    images: ["assets/images/ce/bj/bj-396-1.jpg", "assets/images/ce/bj/bj-396-2.jpg", "assets/images/ce/bj/bj-396-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-396-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-396-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-396-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 4220, unit: "per person", range: "¥4220 / person" },
@@ -15359,7 +15359,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-397", subcat: "tour", name: "Beijing 4-Day Guided Group Tour · Forbidden City & Summer Palace & Badaling Great Wall",
-    images: ["assets/images/ce/bj/bj-397-1.jpg", "assets/images/ce/bj/bj-397-2.jpg", "assets/images/ce/bj/bj-397-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-397-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-397-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-397-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 5060, unit: "per person", range: "¥5060 / person" },
@@ -15371,7 +15371,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-398", subcat: "tour", name: "Beijing 7-Day Small-Group Tour · Forbidden City & Badaling Great Wall & Universal Beijing Resort",
-    images: ["assets/images/ce/bj/bj-398-1.jpg", "assets/images/ce/bj/bj-398-2.jpg", "assets/images/ce/bj/bj-398-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-398-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-398-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-398-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 10610, unit: "per person", range: "¥10610 / person" },
@@ -15383,7 +15383,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-399", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Forbidden City & Summer Palace",
-    images: ["assets/images/ce/bj/bj-399-1.jpg", "assets/images/ce/bj/bj-399-2.jpg", "assets/images/ce/bj/bj-399-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-399-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-399-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-399-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5410, unit: "per person", range: "¥5410 / person" },
@@ -15395,7 +15395,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-400", subcat: "tour", name: "Beijing 6-Day Guided Group Tour · Tianjin & Universal Beijing Resort",
-    images: ["assets/images/ce/bj/bj-400-1.jpg", "assets/images/ce/bj/bj-400-2.jpg", "assets/images/ce/bj/bj-400-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-400-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-400-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-400-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3970, unit: "per person", range: "¥3970 / person" },
@@ -15407,7 +15407,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-401", subcat: "tour", name: "Beijing 6-Day Small-Group Tour · Tianjin & Universal Beijing Resort",
-    images: ["assets/images/ce/bj/bj-401-1.jpg", "assets/images/ce/bj/bj-401-2.jpg", "assets/images/ce/bj/bj-401-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-401-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-401-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-401-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6860, unit: "per person", range: "¥6860 / person" },
@@ -15419,7 +15419,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-402", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Forbidden City & Badaling Great Wall & Summer Palace & Tiananmen Square",
-    images: ["assets/images/ce/bj/bj-402-1.jpg", "assets/images/ce/bj/bj-402-2.jpg", "assets/images/ce/bj/bj-402-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-402-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-402-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-402-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 7520, unit: "per person", range: "¥7520 / person" },
@@ -15431,7 +15431,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-403", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Badaling Great Wall & Forbidden City & Summer Palace & Old Summer Palace",
-    images: ["assets/images/ce/bj/bj-403-1.jpg", "assets/images/ce/bj/bj-403-2.jpg", "assets/images/ce/bj/bj-403-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-403-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-403-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-403-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5660, unit: "per person", range: "¥5660 / person" },
@@ -15443,7 +15443,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-404", subcat: "tour", name: "Beijing 9-Day Guided Group Tour · Forbidden City & Temple of Heaven & Badaling Great Wall & Summer Palace",
-    images: ["assets/images/ce/bj/bj-404-1.jpg", "assets/images/ce/bj/bj-404-2.jpg", "assets/images/ce/bj/bj-404-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-404-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-404-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-404-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 6920, unit: "per person", range: "¥6920 / person" },
@@ -15455,7 +15455,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-405", subcat: "tour", name: "Beijing 9-Day Guided Group Tour · Forbidden City & Badaling Great Wall & Summer Palace",
-    images: ["assets/images/ce/bj/bj-405-1.jpg", "assets/images/ce/bj/bj-405-2.jpg", "assets/images/ce/bj/bj-405-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-405-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-405-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-405-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 6520, unit: "per person", range: "¥6520 / person" },
@@ -15467,7 +15467,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-406", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Forbidden City & Badaling Great Wall & Summer Palace",
-    images: ["assets/images/ce/bj/bj-406-1.jpg", "assets/images/ce/bj/bj-406-2.jpg", "assets/images/ce/bj/bj-406-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-406-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-406-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-406-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4780, unit: "per person", range: "¥4780 / person" },
@@ -15479,7 +15479,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-407", subcat: "tour", name: "Beijing 9-Day Guided Group Tour",
-    images: ["assets/images/ce/bj/bj-407-1.jpg", "assets/images/ce/bj/bj-407-2.jpg", "assets/images/ce/bj/bj-407-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-407-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-407-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-407-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 7020, unit: "per person", range: "¥7020 / person" },
@@ -15491,7 +15491,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-408", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Chengde & Bashang Grassland & Ulan Butong Grassland & Mulan Weichang",
-    images: ["assets/images/ce/bj/bj-408-1.jpg", "assets/images/ce/bj/bj-408-2.jpg", "assets/images/ce/bj/bj-408-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-408-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-408-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-408-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2890, unit: "per person", range: "¥2890 / person" },
@@ -15503,7 +15503,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-409", subcat: "tour", name: "Beijing 9-Day Guided Group Tour · Route 409",
-    images: ["assets/images/ce/bj/bj-409-1.jpg", "assets/images/ce/bj/bj-409-2.jpg", "assets/images/ce/bj/bj-409-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-409-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-409-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-409-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 7330, unit: "per person", range: "¥7330 / person" },
@@ -15515,7 +15515,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-410", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Zhangjiakou & Bashang Grassland & Ulan Butong Grassland & Chengde",
-    images: ["assets/images/ce/bj/bj-410-1.jpg", "assets/images/ce/bj/bj-410-2.jpg", "assets/images/ce/bj/bj-410-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-410-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-410-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-410-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3200, unit: "per person", range: "¥3200 / person" },
@@ -15527,7 +15527,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-411", subcat: "tour", name: "Beijing 8-Day Small-Group Tour · Tianjin",
-    images: ["assets/images/ce/bj/bj-411-1.jpg", "assets/images/ce/bj/bj-411-2.jpg", "assets/images/ce/bj/bj-411-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-411-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-411-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-411-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 10970, unit: "per person", range: "¥10970 / person" },
@@ -15539,7 +15539,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-412", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Zhangjiakou & Chongli & Bashang Grassland & Ulan Butong Grassland",
-    images: ["assets/images/ce/bj/bj-412-1.jpg", "assets/images/ce/bj/bj-412-2.jpg", "assets/images/ce/bj/bj-412-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-412-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-412-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-412-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3610, unit: "per person", range: "¥3610 / person" },
@@ -15551,7 +15551,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-413", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Zhangjiakou & Chengde & Bashang Grassland & Ulan Butong Grassland",
-    images: ["assets/images/ce/bj/bj-413-1.jpg", "assets/images/ce/bj/bj-413-2.jpg", "assets/images/ce/bj/bj-413-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-413-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-413-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-413-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3870, unit: "per person", range: "¥3870 / person" },
@@ -15563,7 +15563,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-414", subcat: "tour", name: "Beijing 5-Day Small-Group Tour · Ulan Butong Grassland & Mulan Weichang & Saihanba Forest Park & Chengde",
-    images: ["assets/images/ce/bj/bj-414-1.jpg", "assets/images/ce/bj/bj-414-2.jpg", "assets/images/ce/bj/bj-414-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-414-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-414-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-414-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5960, unit: "per person", range: "¥5960 / person" },
@@ -15576,7 +15576,7 @@ window.PRODUCTS = [
 ,
   {
     id: "BJ-415", subcat: "tour", name: "Beijing 8-Day Guided Group Tour · Suzhou & Hangzhou & Wuzhen & Forbidden City",
-    images: ["assets/images/ce/bj/bj-415-1.jpg", "assets/images/ce/bj/bj-415-2.jpg", "assets/images/ce/bj/bj-415-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-415-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-415-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-415-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 7490, unit: "per person", range: "¥7490 / person" },
@@ -15588,7 +15588,7 @@ window.PRODUCTS = [
   },
   {
     id: "BJ-416", subcat: "tour", name: "Beijing 5-Day Guided Group Tour · Chengde & Bashang Grassland & Ulan Butong Grassland",
-    images: ["assets/images/ce/bj/bj-416-1.jpg", "assets/images/ce/bj/bj-416-2.jpg", "assets/images/ce/bj/bj-416-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/bj/bj-416-1.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-416-2.jpg", "https://jingweiyixing.com/jw-img/ce/bj/bj-416-3.jpg"],
     city: "Beijing", region: "Beijing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5080, unit: "per person", range: "¥5080 / person" },
@@ -15600,7 +15600,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-806", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-806-1.jpg", "assets/images/ce/sh/sh-806-2.jpg", "assets/images/ce/sh/sh-806-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-806-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-806-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-806-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 1030, unit: "per person", range: "¥1030 / person" },
@@ -15612,7 +15612,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-807", subcat: "tour", name: "Shanghai 2-Day Guided Group Tour",
-    images: ["assets/images/ce/sh/sh-807-1.jpg", "assets/images/ce/sh/sh-807-2.jpg", "assets/images/ce/sh/sh-807-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-807-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-807-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-807-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 850, unit: "per person", range: "¥850 / person" },
@@ -15624,7 +15624,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-808", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-808-1.jpg", "assets/images/ce/sh/sh-808-2.jpg", "assets/images/ce/sh/sh-808-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-808-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-808-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-808-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 1800, unit: "per person", range: "¥1800 / person" },
@@ -15636,7 +15636,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-809", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-809-1.jpg", "assets/images/ce/sh/sh-809-2.jpg", "assets/images/ce/sh/sh-809-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-809-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-809-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-809-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2660, unit: "per person", range: "¥2660 / person" },
@@ -15648,7 +15648,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-810", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour",
-    images: ["assets/images/ce/sh/sh-810-1.jpg", "assets/images/ce/sh/sh-810-2.jpg", "assets/images/ce/sh/sh-810-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-810-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-810-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-810-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2260, unit: "per person", range: "¥2260 / person" },
@@ -15660,7 +15660,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-811", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Suzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-811-1.jpg", "assets/images/ce/sh/sh-811-2.jpg", "assets/images/ce/sh/sh-811-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-811-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-811-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-811-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3440, unit: "per person", range: "¥3440 / person" },
@@ -15672,7 +15672,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-812", subcat: "tour", name: "Shanghai 7-Day Small-Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-812-1.jpg", "assets/images/ce/sh/sh-812-2.jpg", "assets/images/ce/sh/sh-812-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-812-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-812-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-812-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6450, unit: "per person", range: "¥6450 / person" },
@@ -15684,7 +15684,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-813", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-813-1.jpg", "assets/images/ce/sh/sh-813-2.jpg", "assets/images/ce/sh/sh-813-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-813-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-813-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-813-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 1990, unit: "per person", range: "¥1990 / person" },
@@ -15696,7 +15696,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-814", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-814-1.jpg", "assets/images/ce/sh/sh-814-2.jpg", "assets/images/ce/sh/sh-814-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-814-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-814-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-814-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4500, unit: "per person", range: "¥4500 / person" },
@@ -15708,7 +15708,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-815", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort",
-    images: ["assets/images/ce/sh/sh-815-1.jpg", "assets/images/ce/sh/sh-815-2.jpg", "assets/images/ce/sh/sh-815-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-815-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-815-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-815-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2650, unit: "per person", range: "¥2650 / person" },
@@ -15720,7 +15720,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-816", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour",
-    images: ["assets/images/ce/sh/sh-816-1.jpg", "assets/images/ce/sh/sh-816-2.jpg", "assets/images/ce/sh/sh-816-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-816-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-816-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-816-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2400, unit: "per person", range: "¥2400 / person" },
@@ -15732,7 +15732,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-817", subcat: "tour", name: "Shanghai 4-Day Small-Group Tour · Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-817-1.jpg", "assets/images/ce/sh/sh-817-2.jpg", "assets/images/ce/sh/sh-817-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-817-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-817-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-817-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3120, unit: "per person", range: "¥3120 / person" },
@@ -15744,7 +15744,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-818", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort",
-    images: ["assets/images/ce/sh/sh-818-1.jpg", "assets/images/ce/sh/sh-818-2.jpg", "assets/images/ce/sh/sh-818-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-818-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-818-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-818-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2560, unit: "per person", range: "¥2560 / person" },
@@ -15756,7 +15756,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-819", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Five East China Cities & Wuzhen",
-    images: ["assets/images/ce/sh/sh-819-1.jpg", "assets/images/ce/sh/sh-819-2.jpg", "assets/images/ce/sh/sh-819-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-819-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-819-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-819-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3000, unit: "per person", range: "¥3000 / person" },
@@ -15768,7 +15768,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-820", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-820-1.jpg", "assets/images/ce/sh/sh-820-2.jpg", "assets/images/ce/sh/sh-820-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-820-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-820-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-820-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2550, unit: "per person", range: "¥2550 / person" },
@@ -15780,7 +15780,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-821", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Five East China Cities & Wuzhen",
-    images: ["assets/images/ce/sh/sh-821-1.jpg", "assets/images/ce/sh/sh-821-2.jpg", "assets/images/ce/sh/sh-821-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-821-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-821-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-821-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3750, unit: "per person", range: "¥3750 / person" },
@@ -15792,7 +15792,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-822", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-822-1.jpg", "assets/images/ce/sh/sh-822-2.jpg", "assets/images/ce/sh/sh-822-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-822-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-822-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-822-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2400, unit: "per person", range: "¥2400 / person" },
@@ -15804,7 +15804,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-823", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-823-1.jpg", "assets/images/ce/sh/sh-823-2.jpg", "assets/images/ce/sh/sh-823-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-823-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-823-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-823-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3200, unit: "per person", range: "¥3200 / person" },
@@ -15817,7 +15817,7 @@ window.PRODUCTS = [
 ,
   {
     id: "SH-824", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Oriental Pearl Tower & Huangpu River Cruise",
-    images: ["assets/images/ce/sh/sh-824-1.jpg", "assets/images/ce/sh/sh-824-2.jpg", "assets/images/ce/sh/sh-824-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-824-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-824-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-824-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1500, unit: "per person", range: "¥1500 / person" },
@@ -15829,7 +15829,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-825", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower & Huangpu River Cruise & The Bund",
-    images: ["assets/images/ce/sh/sh-825-1.jpg", "assets/images/ce/sh/sh-825-2.jpg", "assets/images/ce/sh/sh-825-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-825-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-825-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-825-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2400, unit: "per person", range: "¥2400 / person" },
@@ -15841,7 +15841,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-826", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-826-1.jpg", "assets/images/ce/sh/sh-826-2.jpg", "assets/images/ce/sh/sh-826-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-826-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-826-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-826-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 2520, unit: "per person", range: "¥2520 / person" },
@@ -15853,7 +15853,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-827", subcat: "tour", name: "Shanghai 3-Day Small-Group Tour · Oriental Pearl Tower & Huangpu River Cruise & The Bund",
-    images: ["assets/images/ce/sh/sh-827-1.jpg", "assets/images/ce/sh/sh-827-2.jpg", "assets/images/ce/sh/sh-827-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-827-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-827-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-827-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 3000, unit: "per person", range: "¥3000 / person" },
@@ -15865,7 +15865,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-828", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-828-1.jpg", "assets/images/ce/sh/sh-828-2.jpg", "assets/images/ce/sh/sh-828-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-828-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-828-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-828-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 1350, unit: "per person", range: "¥1350 / person" },
@@ -15877,7 +15877,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-829", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-829-1.jpg", "assets/images/ce/sh/sh-829-2.jpg", "assets/images/ce/sh/sh-829-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-829-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-829-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-829-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4500, unit: "per person", range: "¥4500 / person" },
@@ -15889,7 +15889,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-830", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-830-1.jpg", "assets/images/ce/sh/sh-830-2.jpg", "assets/images/ce/sh/sh-830-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-830-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-830-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-830-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 2510, unit: "per person", range: "¥2510 / person" },
@@ -15901,7 +15901,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-831", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Five East China Cities & Wuzhen",
-    images: ["assets/images/ce/sh/sh-831-1.jpg", "assets/images/ce/sh/sh-831-2.jpg", "assets/images/ce/sh/sh-831-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-831-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-831-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-831-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4440, unit: "per person", range: "¥4440 / person" },
@@ -15913,7 +15913,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-832", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Hangzhou & Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-832-1.jpg", "assets/images/ce/sh/sh-832-2.jpg", "assets/images/ce/sh/sh-832-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-832-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-832-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-832-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3870, unit: "per person", range: "¥3870 / person" },
@@ -15925,7 +15925,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-833", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Nanjing & Wuxi & Suzhou & Hangzhou",
-    images: ["assets/images/ce/sh/sh-833-1.jpg", "assets/images/ce/sh/sh-833-2.jpg", "assets/images/ce/sh/sh-833-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-833-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-833-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-833-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4230, unit: "per person", range: "¥4230 / person" },
@@ -15937,7 +15937,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-834", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-834-1.jpg", "assets/images/ce/sh/sh-834-2.jpg", "assets/images/ce/sh/sh-834-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-834-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-834-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-834-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1350, unit: "per person", range: "¥1350 / person" },
@@ -15949,7 +15949,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-835", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Hangzhou & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-835-1.jpg", "assets/images/ce/sh/sh-835-2.jpg", "assets/images/ce/sh/sh-835-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-835-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-835-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-835-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 1270, unit: "per person", range: "¥1270 / person" },
@@ -15961,7 +15961,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-836", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-836-1.jpg", "assets/images/ce/sh/sh-836-2.jpg", "assets/images/ce/sh/sh-836-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-836-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-836-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-836-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3000, unit: "per person", range: "¥3000 / person" },
@@ -15973,7 +15973,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-837", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Five East China Cities & Wuzhen",
-    images: ["assets/images/ce/sh/sh-837-1.jpg", "assets/images/ce/sh/sh-837-2.jpg", "assets/images/ce/sh/sh-837-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-837-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-837-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-837-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4350, unit: "per person", range: "¥4350 / person" },
@@ -15985,7 +15985,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-838", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Hangzhou & Suzhou & Wuzhen · Route 838",
-    images: ["assets/images/ce/sh/sh-838-1.jpg", "assets/images/ce/sh/sh-838-2.jpg", "assets/images/ce/sh/sh-838-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-838-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-838-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-838-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 1570, unit: "per person", range: "¥1570 / person" },
@@ -15997,7 +15997,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-839", subcat: "tour", name: "Shanghai 7-Day Small-Group Tour · Five East China Cities & Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-839-1.jpg", "assets/images/ce/sh/sh-839-2.jpg", "assets/images/ce/sh/sh-839-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-839-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-839-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-839-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6570, unit: "per person", range: "¥6570 / person" },
@@ -16009,7 +16009,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-840", subcat: "tour", name: "Shanghai 8-Day Small-Group Tour · Five East China Cities & Wuzhen",
-    images: ["assets/images/ce/sh/sh-840-1.jpg", "assets/images/ce/sh/sh-840-2.jpg", "assets/images/ce/sh/sh-840-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-840-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-840-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-840-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 6450, unit: "per person", range: "¥6450 / person" },
@@ -16021,7 +16021,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-841", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-841-1.jpg", "assets/images/ce/sh/sh-841-2.jpg", "assets/images/ce/sh/sh-841-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-841-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-841-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-841-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2520, unit: "per person", range: "¥2520 / person" },
@@ -16033,7 +16033,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-842", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Suzhou & Wuzhen & Shaoxing",
-    images: ["assets/images/ce/sh/sh-842-1.jpg", "assets/images/ce/sh/sh-842-2.jpg", "assets/images/ce/sh/sh-842-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-842-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-842-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-842-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1470, unit: "per person", range: "¥1470 / person" },
@@ -16045,7 +16045,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-843", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing & Wuzhen",
-    images: ["assets/images/ce/sh/sh-843-1.jpg", "assets/images/ce/sh/sh-843-2.jpg", "assets/images/ce/sh/sh-843-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-843-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-843-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-843-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3610, unit: "per person", range: "¥3610 / person" },
@@ -16058,7 +16058,7 @@ window.PRODUCTS = [
 ,
   {
     id: "SH-844", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-844-1.jpg", "assets/images/ce/sh/sh-844-2.jpg", "assets/images/ce/sh/sh-844-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-844-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-844-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-844-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4590, unit: "per person", range: "¥4590 / person" },
@@ -16070,7 +16070,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-845", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-845-1.jpg", "assets/images/ce/sh/sh-845-2.jpg", "assets/images/ce/sh/sh-845-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-845-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-845-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-845-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 2370, unit: "per person", range: "¥2370 / person" },
@@ -16082,7 +16082,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-846", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Hangzhou & Zhouzhuang & Suzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-846-1.jpg", "assets/images/ce/sh/sh-846-2.jpg", "assets/images/ce/sh/sh-846-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-846-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-846-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-846-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 6630, unit: "per person", range: "¥6630 / person" },
@@ -16094,7 +16094,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-847", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Five East China Cities & Disney Resort & Wuzhen",
-    images: ["assets/images/ce/sh/sh-847-1.jpg", "assets/images/ce/sh/sh-847-2.jpg", "assets/images/ce/sh/sh-847-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-847-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-847-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-847-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4760, unit: "per person", range: "¥4760 / person" },
@@ -16106,7 +16106,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-848", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Five East China Cities & Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-848-1.jpg", "assets/images/ce/sh/sh-848-2.jpg", "assets/images/ce/sh/sh-848-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-848-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-848-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-848-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4440, unit: "per person", range: "¥4440 / person" },
@@ -16118,7 +16118,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-849", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Wuzhen",
-    images: ["assets/images/ce/sh/sh-849-1.jpg", "assets/images/ce/sh/sh-849-2.jpg", "assets/images/ce/sh/sh-849-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-849-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-849-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-849-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2250, unit: "per person", range: "¥2250 / person" },
@@ -16130,7 +16130,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-850", subcat: "tour", name: "Shanghai 7-Day Small-Group Tour · Nanjing & Wuxi & Suzhou & Hangzhou",
-    images: ["assets/images/ce/sh/sh-850-1.jpg", "assets/images/ce/sh/sh-850-2.jpg", "assets/images/ce/sh/sh-850-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-850-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-850-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-850-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 8820, unit: "per person", range: "¥8820 / person" },
@@ -16142,7 +16142,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-851", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Wuzhen",
-    images: ["assets/images/ce/sh/sh-851-1.jpg", "assets/images/ce/sh/sh-851-2.jpg", "assets/images/ce/sh/sh-851-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-851-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-851-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-851-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3600, unit: "per person", range: "¥3600 / person" },
@@ -16154,7 +16154,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-852", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Legoland Resort & Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-852-1.jpg", "assets/images/ce/sh/sh-852-2.jpg", "assets/images/ce/sh/sh-852-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-852-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-852-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-852-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2500, unit: "per person", range: "¥2500 / person" },
@@ -16166,7 +16166,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-853", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing & Wuzhen",
-    images: ["assets/images/ce/sh/sh-853-1.jpg", "assets/images/ce/sh/sh-853-2.jpg", "assets/images/ce/sh/sh-853-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-853-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-853-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-853-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4740, unit: "per person", range: "¥4740 / person" },
@@ -16178,7 +16178,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-854", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Suzhou & Hangzhou & Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-854-1.jpg", "assets/images/ce/sh/sh-854-2.jpg", "assets/images/ce/sh/sh-854-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-854-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-854-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-854-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 6480, unit: "per person", range: "¥6480 / person" },
@@ -16190,7 +16190,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-855", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-855-1.jpg", "assets/images/ce/sh/sh-855-2.jpg", "assets/images/ce/sh/sh-855-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-855-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-855-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-855-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4460, unit: "per person", range: "¥4460 / person" },
@@ -16202,7 +16202,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-856", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Legoland Resort & Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-856-1.jpg", "assets/images/ce/sh/sh-856-2.jpg", "assets/images/ce/sh/sh-856-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-856-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-856-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-856-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2730, unit: "per person", range: "¥2730 / person" },
@@ -16214,7 +16214,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-857", subcat: "tour", name: "Shanghai 9-Day Small-Group Tour · Five East China Cities & Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-857-1.jpg", "assets/images/ce/sh/sh-857-2.jpg", "assets/images/ce/sh/sh-857-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-857-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-857-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-857-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 8060, unit: "per person", range: "¥8060 / person" },
@@ -16226,7 +16226,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-858", subcat: "tour", name: "Shanghai 7-Day Small-Group Tour · Five East China Cities & Wuzhen",
-    images: ["assets/images/ce/sh/sh-858-1.jpg", "assets/images/ce/sh/sh-858-2.jpg", "assets/images/ce/sh/sh-858-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-858-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-858-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-858-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6290, unit: "per person", range: "¥6290 / person" },
@@ -16238,7 +16238,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-859", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Suzhou & Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-859-1.jpg", "assets/images/ce/sh/sh-859-2.jpg", "assets/images/ce/sh/sh-859-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-859-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-859-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-859-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3530, unit: "per person", range: "¥3530 / person" },
@@ -16250,7 +16250,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-860", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Suzhou & Wuzhen & Disney Resort · Route 860",
-    images: ["assets/images/ce/sh/sh-860-1.jpg", "assets/images/ce/sh/sh-860-2.jpg", "assets/images/ce/sh/sh-860-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-860-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-860-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-860-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3750, unit: "per person", range: "¥3750 / person" },
@@ -16262,7 +16262,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-861", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Wuzhen",
-    images: ["assets/images/ce/sh/sh-861-1.jpg", "assets/images/ce/sh/sh-861-2.jpg", "assets/images/ce/sh/sh-861-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-861-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-861-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-861-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 1460, unit: "per person", range: "¥1460 / person" },
@@ -16274,7 +16274,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-862", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Five East China Cities & Wuzhen",
-    images: ["assets/images/ce/sh/sh-862-1.jpg", "assets/images/ce/sh/sh-862-2.jpg", "assets/images/ce/sh/sh-862-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-862-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-862-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-862-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4140, unit: "per person", range: "¥4140 / person" },
@@ -16286,7 +16286,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-863", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Disney Resort & Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-863-1.jpg", "assets/images/ce/sh/sh-863-2.jpg", "assets/images/ce/sh/sh-863-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-863-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-863-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-863-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4500, unit: "per person", range: "¥4500 / person" },
@@ -16299,7 +16299,7 @@ window.PRODUCTS = [
 ,
   {
     id: "SH-864", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Legoland Resort & Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-864-1.jpg", "assets/images/ce/sh/sh-864-2.jpg", "assets/images/ce/sh/sh-864-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-864-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-864-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-864-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3180, unit: "per person", range: "¥3180 / person" },
@@ -16311,7 +16311,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-865", subcat: "tour", name: "Shanghai 8-Day Small-Group Tour · Five East China Cities & Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-865-1.jpg", "assets/images/ce/sh/sh-865-2.jpg", "assets/images/ce/sh/sh-865-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-865-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-865-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-865-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 7240, unit: "per person", range: "¥7240 / person" },
@@ -16323,7 +16323,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-866", subcat: "tour", name: "Shanghai 7-Day Small-Group Tour · Suzhou & Hangzhou & Wuxi & Nanjing & Wuzhen",
-    images: ["assets/images/ce/sh/sh-866-1.jpg", "assets/images/ce/sh/sh-866-2.jpg", "assets/images/ce/sh/sh-866-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-866-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-866-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-866-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6520, unit: "per person", range: "¥6520 / person" },
@@ -16335,7 +16335,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-867", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Disney Resort & Nanjing & Wuxi & Suzhou",
-    images: ["assets/images/ce/sh/sh-867-1.jpg", "assets/images/ce/sh/sh-867-2.jpg", "assets/images/ce/sh/sh-867-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-867-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-867-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-867-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4320, unit: "per person", range: "¥4320 / person" },
@@ -16347,7 +16347,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-868", subcat: "tour", name: "Shanghai 7-Day Small-Group Tour · Five East China Cities & Wuzhen & Disney Resort · Route 868",
-    images: ["assets/images/ce/sh/sh-868-1.jpg", "assets/images/ce/sh/sh-868-2.jpg", "assets/images/ce/sh/sh-868-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-868-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-868-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-868-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6210, unit: "per person", range: "¥6210 / person" },
@@ -16359,7 +16359,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-869", subcat: "tour", name: "Shanghai 7-Day Small-Group Tour · Yangzhou & Nanjing & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-869-1.jpg", "assets/images/ce/sh/sh-869-2.jpg", "assets/images/ce/sh/sh-869-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-869-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-869-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-869-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5490, unit: "per person", range: "¥5490 / person" },
@@ -16371,7 +16371,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-870", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower & Huangpu River Cruise & The Bund",
-    images: ["assets/images/ce/sh/sh-870-1.jpg", "assets/images/ce/sh/sh-870-2.jpg", "assets/images/ce/sh/sh-870-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-870-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-870-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-870-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4420, unit: "per person", range: "¥4420 / person" },
@@ -16383,7 +16383,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-871", subcat: "tour", name: "Shanghai 2-Day Guided Group Tour · Disney Resort",
-    images: ["assets/images/ce/sh/sh-871-1.jpg", "assets/images/ce/sh/sh-871-2.jpg", "assets/images/ce/sh/sh-871-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-871-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-871-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-871-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 2170, unit: "per person", range: "¥2170 / person" },
@@ -16395,7 +16395,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-872", subcat: "tour", name: "Shanghai 2-Day Small-Group Tour · Disney Resort",
-    images: ["assets/images/ce/sh/sh-872-1.jpg", "assets/images/ce/sh/sh-872-2.jpg", "assets/images/ce/sh/sh-872-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-872-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-872-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-872-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 1690, unit: "per person", range: "¥1690 / person" },
@@ -16407,7 +16407,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-873", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Hangzhou & Nanjing & Wuxi",
-    images: ["assets/images/ce/sh/sh-873-1.jpg", "assets/images/ce/sh/sh-873-2.jpg", "assets/images/ce/sh/sh-873-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-873-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-873-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-873-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3580, unit: "per person", range: "¥3580 / person" },
@@ -16419,7 +16419,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-874", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Hangzhou & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-874-1.jpg", "assets/images/ce/sh/sh-874-2.jpg", "assets/images/ce/sh/sh-874-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-874-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-874-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-874-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1050, unit: "per person", range: "¥1050 / person" },
@@ -16431,7 +16431,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-875", subcat: "tour", name: "Shanghai 4-Day Small-Group Tour · Disney Resort & Oriental Pearl Tower & Huangpu River Cruise & The Bund",
-    images: ["assets/images/ce/sh/sh-875-1.jpg", "assets/images/ce/sh/sh-875-2.jpg", "assets/images/ce/sh/sh-875-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-875-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-875-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-875-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 4950, unit: "per person", range: "¥4950 / person" },
@@ -16443,7 +16443,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-876", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Suzhou",
-    images: ["assets/images/ce/sh/sh-876-1.jpg", "assets/images/ce/sh/sh-876-2.jpg", "assets/images/ce/sh/sh-876-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-876-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-876-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-876-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5290, unit: "per person", range: "¥5290 / person" },
@@ -16455,7 +16455,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-877", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Hangzhou & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-877-1.jpg", "assets/images/ce/sh/sh-877-2.jpg", "assets/images/ce/sh/sh-877-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-877-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-877-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-877-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2700, unit: "per person", range: "¥2700 / person" },
@@ -16467,7 +16467,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-878", subcat: "tour", name: "Shanghai 2-Day Guided Group Tour · Oriental Pearl Tower & The Bund",
-    images: ["assets/images/ce/sh/sh-878-1.jpg", "assets/images/ce/sh/sh-878-2.jpg", "assets/images/ce/sh/sh-878-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-878-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-878-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-878-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 1, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 1200, unit: "per person", range: "¥1200 / person" },
@@ -16479,7 +16479,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-879", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour",
-    images: ["assets/images/ce/sh/sh-879-1.jpg", "assets/images/ce/sh/sh-879-2.jpg", "assets/images/ce/sh/sh-879-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-879-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-879-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-879-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4060, unit: "per person", range: "¥4060 / person" },
@@ -16491,7 +16491,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-880", subcat: "tour", name: "Shanghai 3-Day Small-Group Tour",
-    images: ["assets/images/ce/sh/sh-880-1.jpg", "assets/images/ce/sh/sh-880-2.jpg", "assets/images/ce/sh/sh-880-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-880-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-880-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-880-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2110, unit: "per person", range: "¥2110 / person" },
@@ -16503,7 +16503,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-881", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-881-1.jpg", "assets/images/ce/sh/sh-881-2.jpg", "assets/images/ce/sh/sh-881-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-881-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-881-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-881-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5200, unit: "per person", range: "¥5200 / person" },
@@ -16515,7 +16515,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-882", subcat: "tour", name: "Shanghai 3-Day Small-Group Tour · Disney Resort",
-    images: ["assets/images/ce/sh/sh-882-1.jpg", "assets/images/ce/sh/sh-882-2.jpg", "assets/images/ce/sh/sh-882-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-882-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-882-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-882-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1770, unit: "per person", range: "¥1770 / person" },
@@ -16527,7 +16527,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-883", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Maglev Train & Oriental Pearl Tower & Huangpu River & Shanghai Wild Animal Park",
-    images: ["assets/images/ce/sh/sh-883-1.jpg", "assets/images/ce/sh/sh-883-2.jpg", "assets/images/ce/sh/sh-883-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-883-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-883-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-883-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1710, unit: "per person", range: "¥1710 / person" },
@@ -16540,7 +16540,7 @@ window.PRODUCTS = [
 ,
   {
     id: "SH-884", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Disney Resort",
-    images: ["assets/images/ce/sh/sh-884-1.jpg", "assets/images/ce/sh/sh-884-2.jpg", "assets/images/ce/sh/sh-884-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-884-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-884-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-884-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3110, unit: "per person", range: "¥3110 / person" },
@@ -16552,7 +16552,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-885", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Oriental Pearl Tower & Huangpu River Cruise & The Bund",
-    images: ["assets/images/ce/sh/sh-885-1.jpg", "assets/images/ce/sh/sh-885-2.jpg", "assets/images/ce/sh/sh-885-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-885-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-885-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-885-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 3, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1950, unit: "per person", range: "¥1950 / person" },
@@ -16564,7 +16564,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-886", subcat: "tour", name: "Shanghai 2-Day Guided Group Tour · The Bund & Oriental Pearl Tower",
-    images: ["assets/images/ce/sh/sh-886-1.jpg", "assets/images/ce/sh/sh-886-2.jpg", "assets/images/ce/sh/sh-886-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-886-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-886-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-886-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 1350, unit: "per person", range: "¥1350 / person" },
@@ -16576,7 +16576,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-887", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour",
-    images: ["assets/images/ce/sh/sh-887-1.jpg", "assets/images/ce/sh/sh-887-2.jpg", "assets/images/ce/sh/sh-887-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-887-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-887-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-887-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 3, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3470, unit: "per person", range: "¥3470 / person" },
@@ -16588,7 +16588,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-888", subcat: "tour", name: "Shanghai 2-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-888-1.jpg", "assets/images/ce/sh/sh-888-2.jpg", "assets/images/ce/sh/sh-888-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-888-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-888-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-888-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 1600, unit: "per person", range: "¥1600 / person" },
@@ -16600,7 +16600,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-889", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-889-1.jpg", "assets/images/ce/sh/sh-889-2.jpg", "assets/images/ce/sh/sh-889-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-889-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-889-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-889-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4950, unit: "per person", range: "¥4950 / person" },
@@ -16612,7 +16612,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-890", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Suzhou & Hangzhou & Wuzhen · Route 890",
-    images: ["assets/images/ce/sh/sh-890-1.jpg", "assets/images/ce/sh/sh-890-2.jpg", "assets/images/ce/sh/sh-890-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-890-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-890-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-890-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3010, unit: "per person", range: "¥3010 / person" },
@@ -16624,7 +16624,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-891", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou · Route 891",
-    images: ["assets/images/ce/sh/sh-891-1.jpg", "assets/images/ce/sh/sh-891-2.jpg", "assets/images/ce/sh/sh-891-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-891-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-891-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-891-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1750, unit: "per person", range: "¥1750 / person" },
@@ -16636,7 +16636,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-892", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Haichang Ocean Park & Shanghai Wild Animal Park",
-    images: ["assets/images/ce/sh/sh-892-1.jpg", "assets/images/ce/sh/sh-892-2.jpg", "assets/images/ce/sh/sh-892-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-892-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-892-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-892-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2420, unit: "per person", range: "¥2420 / person" },
@@ -16648,7 +16648,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-893", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Yangzhou & Wuxi & Suzhou",
-    images: ["assets/images/ce/sh/sh-893-1.jpg", "assets/images/ce/sh/sh-893-2.jpg", "assets/images/ce/sh/sh-893-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-893-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-893-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-893-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 1260, unit: "per person", range: "¥1260 / person" },
@@ -16660,7 +16660,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-894", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Huangpu River Cruise & Haichang Ocean Park",
-    images: ["assets/images/ce/sh/sh-894-1.jpg", "assets/images/ce/sh/sh-894-2.jpg", "assets/images/ce/sh/sh-894-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-894-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-894-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-894-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2250, unit: "per person", range: "¥2250 / person" },
@@ -16672,7 +16672,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-895", subcat: "tour", name: "Shanghai 7-Day Small-Group Tour · Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-895-1.jpg", "assets/images/ce/sh/sh-895-2.jpg", "assets/images/ce/sh/sh-895-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-895-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-895-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-895-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 6450, unit: "per person", range: "¥6450 / person" },
@@ -16684,7 +16684,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-896", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour",
-    images: ["assets/images/ce/sh/sh-896-1.jpg", "assets/images/ce/sh/sh-896-2.jpg", "assets/images/ce/sh/sh-896-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-896-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-896-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-896-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4330, unit: "per person", range: "¥4330 / person" },
@@ -16696,7 +16696,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-897", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-897-1.jpg", "assets/images/ce/sh/sh-897-2.jpg", "assets/images/ce/sh/sh-897-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-897-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-897-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-897-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3540, unit: "per person", range: "¥3540 / person" },
@@ -16708,7 +16708,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-898", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou",
-    images: ["assets/images/ce/sh/sh-898-1.jpg", "assets/images/ce/sh/sh-898-2.jpg", "assets/images/ce/sh/sh-898-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-898-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-898-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-898-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3090, unit: "per person", range: "¥3090 / person" },
@@ -16720,7 +16720,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-899", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-899-1.jpg", "assets/images/ce/sh/sh-899-2.jpg", "assets/images/ce/sh/sh-899-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-899-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-899-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-899-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 2120, unit: "per person", range: "¥2120 / person" },
@@ -16732,7 +16732,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-900", subcat: "tour", name: "Shanghai 2-Day Guided Group Tour · Oriental Pearl Tower & Huangpu River Cruise",
-    images: ["assets/images/ce/sh/sh-900-1.jpg", "assets/images/ce/sh/sh-900-2.jpg", "assets/images/ce/sh/sh-900-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-900-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-900-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-900-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: 1100, unit: "per person", range: "¥1100 / person" },
@@ -16744,7 +16744,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-901", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Suzhou & Wuxi & Nanjing & Wuzhen",
-    images: ["assets/images/ce/sh/sh-901-1.jpg", "assets/images/ce/sh/sh-901-2.jpg", "assets/images/ce/sh/sh-901-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-901-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-901-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-901-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3450, unit: "per person", range: "¥3450 / person" },
@@ -16756,7 +16756,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-902", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Five East China Cities & Disney Resort",
-    images: ["assets/images/ce/sh/sh-902-1.jpg", "assets/images/ce/sh/sh-902-2.jpg", "assets/images/ce/sh/sh-902-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-902-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-902-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-902-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 5060, unit: "per person", range: "¥5060 / person" },
@@ -16768,7 +16768,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-903", subcat: "tour", name: "Shanghai 4-Day Small-Group Tour · Suzhou",
-    images: ["assets/images/ce/sh/sh-903-1.jpg", "assets/images/ce/sh/sh-903-2.jpg", "assets/images/ce/sh/sh-903-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-903-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-903-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-903-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 6720, unit: "per person", range: "¥6720 / person" },
@@ -16781,7 +16781,7 @@ window.PRODUCTS = [
 ,
   {
     id: "SH-904", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Hangzhou",
-    images: ["assets/images/ce/sh/sh-904-1.jpg", "assets/images/ce/sh/sh-904-2.jpg", "assets/images/ce/sh/sh-904-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-904-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-904-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-904-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3850, unit: "per person", range: "¥3850 / person" },
@@ -16793,7 +16793,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-905", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Wuzhen & Hangzhou & Wuxi & Suzhou",
-    images: ["assets/images/ce/sh/sh-905-1.jpg", "assets/images/ce/sh/sh-905-2.jpg", "assets/images/ce/sh/sh-905-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-905-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-905-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-905-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 4330, unit: "per person", range: "¥4330 / person" },
@@ -16805,7 +16805,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-906", subcat: "tour", name: "Shanghai 4-Day Small-Group Tour · Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-906-1.jpg", "assets/images/ce/sh/sh-906-2.jpg", "assets/images/ce/sh/sh-906-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-906-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-906-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-906-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3000, unit: "per person", range: "¥3000 / person" },
@@ -16817,7 +16817,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-907", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Hangzhou",
-    images: ["assets/images/ce/sh/sh-907-1.jpg", "assets/images/ce/sh/sh-907-2.jpg", "assets/images/ce/sh/sh-907-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-907-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-907-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-907-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4570, unit: "per person", range: "¥4570 / person" },
@@ -16829,7 +16829,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-908", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Wuzhen & Xitang",
-    images: ["assets/images/ce/sh/sh-908-1.jpg", "assets/images/ce/sh/sh-908-2.jpg", "assets/images/ce/sh/sh-908-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-908-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-908-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-908-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 1280, unit: "per person", range: "¥1280 / person" },
@@ -16841,7 +16841,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-909", subcat: "tour", name: "Shanghai 3-Day Small-Group Tour · Disney Resort · Route 909",
-    images: ["assets/images/ce/sh/sh-909-1.jpg", "assets/images/ce/sh/sh-909-2.jpg", "assets/images/ce/sh/sh-909-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-909-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-909-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-909-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2330, unit: "per person", range: "¥2330 / person" },
@@ -16853,7 +16853,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-910", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-910-1.jpg", "assets/images/ce/sh/sh-910-2.jpg", "assets/images/ce/sh/sh-910-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-910-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-910-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-910-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3000, unit: "per person", range: "¥3000 / person" },
@@ -16865,7 +16865,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-911", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-911-1.jpg", "assets/images/ce/sh/sh-911-2.jpg", "assets/images/ce/sh/sh-911-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-911-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-911-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-911-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4290, unit: "per person", range: "¥4290 / person" },
@@ -16877,7 +16877,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-912", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Huangpu River Cruise & Disney Resort",
-    images: ["assets/images/ce/sh/sh-912-1.jpg", "assets/images/ce/sh/sh-912-2.jpg", "assets/images/ce/sh/sh-912-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-912-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-912-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-912-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2610, unit: "per person", range: "¥2610 / person" },
@@ -16889,7 +16889,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-913", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Hangzhou & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-913-1.jpg", "assets/images/ce/sh/sh-913-2.jpg", "assets/images/ce/sh/sh-913-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-913-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-913-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-913-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2520, unit: "per person", range: "¥2520 / person" },
@@ -16901,7 +16901,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-914", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Disney Resort & Wuzhen",
-    images: ["assets/images/ce/sh/sh-914-1.jpg", "assets/images/ce/sh/sh-914-2.jpg", "assets/images/ce/sh/sh-914-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-914-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-914-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-914-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3600, unit: "per person", range: "¥3600 / person" },
@@ -16913,7 +16913,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-915", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Oriental Pearl Tower & Shanghai Wild Animal Park & Nanjing & The Bund",
-    images: ["assets/images/ce/sh/sh-915-1.jpg", "assets/images/ce/sh/sh-915-2.jpg", "assets/images/ce/sh/sh-915-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-915-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-915-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-915-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2820, unit: "per person", range: "¥2820 / person" },
@@ -16925,7 +16925,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-916", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Yangzhou & Suzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-916-1.jpg", "assets/images/ce/sh/sh-916-2.jpg", "assets/images/ce/sh/sh-916-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-916-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-916-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-916-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4270, unit: "per person", range: "¥4270 / person" },
@@ -16937,7 +16937,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-917", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Hangzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-917-1.jpg", "assets/images/ce/sh/sh-917-2.jpg", "assets/images/ce/sh/sh-917-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-917-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-917-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-917-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2760, unit: "per person", range: "¥2760 / person" },
@@ -16949,7 +16949,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-918", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Oriental Pearl Tower & Disney Resort",
-    images: ["assets/images/ce/sh/sh-918-1.jpg", "assets/images/ce/sh/sh-918-2.jpg", "assets/images/ce/sh/sh-918-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-918-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-918-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-918-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2550, unit: "per person", range: "¥2550 / person" },
@@ -16961,7 +16961,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-919", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Wuzhen & Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-919-1.jpg", "assets/images/ce/sh/sh-919-2.jpg", "assets/images/ce/sh/sh-919-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-919-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-919-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-919-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2760, unit: "per person", range: "¥2760 / person" },
@@ -16973,7 +16973,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-920", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Disney Resort & Nanjing",
-    images: ["assets/images/ce/sh/sh-920-1.jpg", "assets/images/ce/sh/sh-920-2.jpg", "assets/images/ce/sh/sh-920-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-920-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-920-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-920-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5240, unit: "per person", range: "¥5240 / person" },
@@ -16985,7 +16985,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-921", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Suzhou & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-921-1.jpg", "assets/images/ce/sh/sh-921-2.jpg", "assets/images/ce/sh/sh-921-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-921-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-921-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-921-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3940, unit: "per person", range: "¥3940 / person" },
@@ -16997,7 +16997,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-922", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou & Disney Resort",
-    images: ["assets/images/ce/sh/sh-922-1.jpg", "assets/images/ce/sh/sh-922-2.jpg", "assets/images/ce/sh/sh-922-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-922-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-922-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-922-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4930, unit: "per person", range: "¥4930 / person" },
@@ -17009,7 +17009,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-923", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-923-1.jpg", "assets/images/ce/sh/sh-923-2.jpg", "assets/images/ce/sh/sh-923-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-923-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-923-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-923-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 1910, unit: "per person", range: "¥1910 / person" },
@@ -17022,7 +17022,7 @@ window.PRODUCTS = [
 ,
   {
     id: "SH-924", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-924-1.jpg", "assets/images/ce/sh/sh-924-2.jpg", "assets/images/ce/sh/sh-924-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-924-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-924-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-924-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 2990, unit: "per person", range: "¥2990 / person" },
@@ -17034,7 +17034,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-925", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort · Route 925",
-    images: ["assets/images/ce/sh/sh-925-1.jpg", "assets/images/ce/sh/sh-925-2.jpg", "assets/images/ce/sh/sh-925-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-925-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-925-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-925-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2850, unit: "per person", range: "¥2850 / person" },
@@ -17046,7 +17046,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-926", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Yangzhou & Wuxi & Suzhou & Hangzhou",
-    images: ["assets/images/ce/sh/sh-926-1.jpg", "assets/images/ce/sh/sh-926-2.jpg", "assets/images/ce/sh/sh-926-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-926-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-926-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-926-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 1620, unit: "per person", range: "¥1620 / person" },
@@ -17058,7 +17058,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-927", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-927-1.jpg", "assets/images/ce/sh/sh-927-2.jpg", "assets/images/ce/sh/sh-927-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-927-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-927-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-927-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 4, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2360, unit: "per person", range: "¥2360 / person" },
@@ -17070,7 +17070,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-928", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Five East China Cities & Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-928-1.jpg", "assets/images/ce/sh/sh-928-2.jpg", "assets/images/ce/sh/sh-928-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-928-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-928-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-928-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3060, unit: "per person", range: "¥3060 / person" },
@@ -17082,7 +17082,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-929", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Hangzhou & Wuzhen & Xitang",
-    images: ["assets/images/ce/sh/sh-929-1.jpg", "assets/images/ce/sh/sh-929-2.jpg", "assets/images/ce/sh/sh-929-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-929-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-929-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-929-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 4210, unit: "per person", range: "¥4210 / person" },
@@ -17094,7 +17094,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-930", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Yangzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-930-1.jpg", "assets/images/ce/sh/sh-930-2.jpg", "assets/images/ce/sh/sh-930-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-930-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-930-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-930-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4620, unit: "per person", range: "¥4620 / person" },
@@ -17106,7 +17106,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-931", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Hangzhou",
-    images: ["assets/images/ce/sh/sh-931-1.jpg", "assets/images/ce/sh/sh-931-2.jpg", "assets/images/ce/sh/sh-931-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-931-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-931-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-931-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 3720, unit: "per person", range: "¥3720 / person" },
@@ -17118,7 +17118,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-932", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Zhouzhuang & Nanjing",
-    images: ["assets/images/ce/sh/sh-932-1.jpg", "assets/images/ce/sh/sh-932-2.jpg", "assets/images/ce/sh/sh-932-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-932-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-932-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-932-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3070, unit: "per person", range: "¥3070 / person" },
@@ -17130,7 +17130,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-933", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Disney Resort & Nanjing & Wuxi & Suzhou",
-    images: ["assets/images/ce/sh/sh-933-1.jpg", "assets/images/ce/sh/sh-933-2.jpg", "assets/images/ce/sh/sh-933-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-933-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-933-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-933-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 5440, unit: "per person", range: "¥5440 / person" },
@@ -17142,7 +17142,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-934", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Wuzhen · Route 934",
-    images: ["assets/images/ce/sh/sh-934-1.jpg", "assets/images/ce/sh/sh-934-2.jpg", "assets/images/ce/sh/sh-934-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-934-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-934-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-934-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3600, unit: "per person", range: "¥3600 / person" },
@@ -17154,7 +17154,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-935", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Wuzhen & Suzhou",
-    images: ["assets/images/ce/sh/sh-935-1.jpg", "assets/images/ce/sh/sh-935-2.jpg", "assets/images/ce/sh/sh-935-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-935-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-935-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-935-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1730, unit: "per person", range: "¥1730 / person" },
@@ -17166,7 +17166,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-936", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Disney Resort & Five East China Cities & Wuzhen",
-    images: ["assets/images/ce/sh/sh-936-1.jpg", "assets/images/ce/sh/sh-936-2.jpg", "assets/images/ce/sh/sh-936-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-936-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-936-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-936-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4050, unit: "per person", range: "¥4050 / person" },
@@ -17178,7 +17178,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-937", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Suzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-937-1.jpg", "assets/images/ce/sh/sh-937-2.jpg", "assets/images/ce/sh/sh-937-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-937-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-937-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-937-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4640, unit: "per person", range: "¥4640 / person" },
@@ -17190,7 +17190,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-938", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Qiandao Lake & Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-938-1.jpg", "assets/images/ce/sh/sh-938-2.jpg", "assets/images/ce/sh/sh-938-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-938-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-938-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-938-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4840, unit: "per person", range: "¥4840 / person" },
@@ -17202,7 +17202,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-939", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-939-1.jpg", "assets/images/ce/sh/sh-939-2.jpg", "assets/images/ce/sh/sh-939-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-939-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-939-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-939-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4160, unit: "per person", range: "¥4160 / person" },
@@ -17214,7 +17214,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-940", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Five East China Cities & Disney Resort & Wuzhen",
-    images: ["assets/images/ce/sh/sh-940-1.jpg", "assets/images/ce/sh/sh-940-2.jpg", "assets/images/ce/sh/sh-940-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-940-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-940-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-940-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: 1, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3810, unit: "per person", range: "¥3810 / person" },
@@ -17226,7 +17226,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-941", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Suzhou & Hangzhou & Wuzhen & Xitang",
-    images: ["assets/images/ce/sh/sh-941-1.jpg", "assets/images/ce/sh/sh-941-2.jpg", "assets/images/ce/sh/sh-941-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-941-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-941-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-941-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4520, unit: "per person", range: "¥4520 / person" },
@@ -17238,7 +17238,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-942", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Wuzhen & Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-942-1.jpg", "assets/images/ce/sh/sh-942-2.jpg", "assets/images/ce/sh/sh-942-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-942-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-942-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-942-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3370, unit: "per person", range: "¥3370 / person" },
@@ -17250,7 +17250,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-943", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Wuzhen & Hangzhou & Qiandao Lake",
-    images: ["assets/images/ce/sh/sh-943-1.jpg", "assets/images/ce/sh/sh-943-2.jpg", "assets/images/ce/sh/sh-943-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-943-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-943-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-943-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3670, unit: "per person", range: "¥3670 / person" },
@@ -17263,7 +17263,7 @@ window.PRODUCTS = [
 ,
   {
     id: "SH-944", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Wuzhen & Hangzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-944-1.jpg", "assets/images/ce/sh/sh-944-2.jpg", "assets/images/ce/sh/sh-944-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-944-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-944-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-944-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4010, unit: "per person", range: "¥4010 / person" },
@@ -17275,7 +17275,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-945", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Five East China Cities & Yangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-945-1.jpg", "assets/images/ce/sh/sh-945-2.jpg", "assets/images/ce/sh/sh-945-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-945-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-945-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-945-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4140, unit: "per person", range: "¥4140 / person" },
@@ -17287,7 +17287,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-946", subcat: "tour", name: "Shanghai 8-Day Guided Group Tour · Disney Resort & Wuzhen & Hangzhou & Suzhou",
-    images: ["assets/images/ce/sh/sh-946-1.jpg", "assets/images/ce/sh/sh-946-2.jpg", "assets/images/ce/sh/sh-946-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-946-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-946-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-946-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "8 days", slot: "allday" },
     price: { fixed: 5930, unit: "per person", range: "¥5930 / person" },
@@ -17299,7 +17299,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-947", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Five East China Cities & Wuzhen & Suzhou & The Bund",
-    images: ["assets/images/ce/sh/sh-947-1.jpg", "assets/images/ce/sh/sh-947-2.jpg", "assets/images/ce/sh/sh-947-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-947-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-947-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-947-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4260, unit: "per person", range: "¥4260 / person" },
@@ -17311,7 +17311,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-948", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuxi & Suzhou & Zhouzhuang & Nanjing",
-    images: ["assets/images/ce/sh/sh-948-1.jpg", "assets/images/ce/sh/sh-948-2.jpg", "assets/images/ce/sh/sh-948-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-948-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-948-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-948-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4870, unit: "per person", range: "¥4870 / person" },
@@ -17323,7 +17323,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-949", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Disney Resort & Nanjing & Wuxi & Suzhou",
-    images: ["assets/images/ce/sh/sh-949-1.jpg", "assets/images/ce/sh/sh-949-2.jpg", "assets/images/ce/sh/sh-949-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-949-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-949-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-949-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5230, unit: "per person", range: "¥5230 / person" },
@@ -17335,7 +17335,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-950", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-950-1.jpg", "assets/images/ce/sh/sh-950-2.jpg", "assets/images/ce/sh/sh-950-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-950-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-950-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-950-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 6790, unit: "per person", range: "¥6790 / person" },
@@ -17347,7 +17347,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-951", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Five East China Cities & Yangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-951-1.jpg", "assets/images/ce/sh/sh-951-2.jpg", "assets/images/ce/sh/sh-951-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-951-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-951-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-951-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 7720, unit: "per person", range: "¥7720 / person" },
@@ -17359,7 +17359,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-952", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Disney Resort",
-    images: ["assets/images/ce/sh/sh-952-1.jpg", "assets/images/ce/sh/sh-952-2.jpg", "assets/images/ce/sh/sh-952-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-952-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-952-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-952-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 7460, unit: "per person", range: "¥7460 / person" },
@@ -17371,7 +17371,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-953", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Hangzhou & Suzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-953-1.jpg", "assets/images/ce/sh/sh-953-2.jpg", "assets/images/ce/sh/sh-953-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-953-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-953-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-953-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4160, unit: "per person", range: "¥4160 / person" },
@@ -17383,7 +17383,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-954", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Suzhou & Wuxi & Yangzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-954-1.jpg", "assets/images/ce/sh/sh-954-2.jpg", "assets/images/ce/sh/sh-954-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-954-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-954-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-954-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4180, unit: "per person", range: "¥4180 / person" },
@@ -17395,7 +17395,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-955", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Wuzhen & Suzhou & Hangzhou & Qiandao Lake",
-    images: ["assets/images/ce/sh/sh-955-1.jpg", "assets/images/ce/sh/sh-955-2.jpg", "assets/images/ce/sh/sh-955-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-955-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-955-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-955-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 6360, unit: "per person", range: "¥6360 / person" },
@@ -17407,7 +17407,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-956", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Hangzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-956-1.jpg", "assets/images/ce/sh/sh-956-2.jpg", "assets/images/ce/sh/sh-956-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-956-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-956-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-956-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1930, unit: "per person", range: "¥1930 / person" },
@@ -17419,7 +17419,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-957", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Putuo Mountain & Hangzhou",
-    images: ["assets/images/ce/sh/sh-957-1.jpg", "assets/images/ce/sh/sh-957-2.jpg", "assets/images/ce/sh/sh-957-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-957-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-957-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-957-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2740, unit: "per person", range: "¥2740 / person" },
@@ -17431,7 +17431,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-958", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Zhouzhuang & Nanjing",
-    images: ["assets/images/ce/sh/sh-958-1.jpg", "assets/images/ce/sh/sh-958-2.jpg", "assets/images/ce/sh/sh-958-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-958-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-958-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-958-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3030, unit: "per person", range: "¥3030 / person" },
@@ -17443,7 +17443,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-959", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Suzhou & Wuxi & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-959-1.jpg", "assets/images/ce/sh/sh-959-2.jpg", "assets/images/ce/sh/sh-959-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-959-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-959-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-959-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 7910, unit: "per person", range: "¥7910 / person" },
@@ -17455,7 +17455,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-960", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Suzhou & Hangzhou & Wuzhen & Disney Resort · Route 960",
-    images: ["assets/images/ce/sh/sh-960-1.jpg", "assets/images/ce/sh/sh-960-2.jpg", "assets/images/ce/sh/sh-960-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-960-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-960-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-960-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5900, unit: "per person", range: "¥5900 / person" },
@@ -17467,7 +17467,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-961", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Hangzhou & Disney Resort",
-    images: ["assets/images/ce/sh/sh-961-1.jpg", "assets/images/ce/sh/sh-961-2.jpg", "assets/images/ce/sh/sh-961-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-961-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-961-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-961-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 8180, unit: "per person", range: "¥8180 / person" },
@@ -17479,7 +17479,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-962", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Suzhou & Disney Resort",
-    images: ["assets/images/ce/sh/sh-962-1.jpg", "assets/images/ce/sh/sh-962-2.jpg", "assets/images/ce/sh/sh-962-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-962-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-962-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-962-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6990, unit: "per person", range: "¥6990 / person" },
@@ -17491,7 +17491,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-963", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Nanjing & Wuxi & Suzhou & Hangzhou · Route 963",
-    images: ["assets/images/ce/sh/sh-963-1.jpg", "assets/images/ce/sh/sh-963-2.jpg", "assets/images/ce/sh/sh-963-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-963-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-963-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-963-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 2550, unit: "per person", range: "¥2550 / person" },
@@ -17504,7 +17504,7 @@ window.PRODUCTS = [
 ,
   {
     id: "SH-964", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Disney Resort & Oriental Pearl Tower & The Bund & Nanjing",
-    images: ["assets/images/ce/sh/sh-964-1.jpg", "assets/images/ce/sh/sh-964-2.jpg", "assets/images/ce/sh/sh-964-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-964-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-964-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-964-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3530, unit: "per person", range: "¥3530 / person" },
@@ -17516,7 +17516,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-965", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Suzhou & Yangzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-965-1.jpg", "assets/images/ce/sh/sh-965-2.jpg", "assets/images/ce/sh/sh-965-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-965-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-965-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-965-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4120, unit: "per person", range: "¥4120 / person" },
@@ -17528,7 +17528,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-966", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Suzhou & Wuxi & Nanjing · Route 966",
-    images: ["assets/images/ce/sh/sh-966-1.jpg", "assets/images/ce/sh/sh-966-2.jpg", "assets/images/ce/sh/sh-966-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-966-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-966-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-966-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 5010, unit: "per person", range: "¥5010 / person" },
@@ -17540,7 +17540,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-967", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Wuzhen & Suzhou & Wuxi & Yangzhou",
-    images: ["assets/images/ce/sh/sh-967-1.jpg", "assets/images/ce/sh/sh-967-2.jpg", "assets/images/ce/sh/sh-967-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-967-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-967-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-967-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5580, unit: "per person", range: "¥5580 / person" },
@@ -17552,7 +17552,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-968", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Yangzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-968-1.jpg", "assets/images/ce/sh/sh-968-2.jpg", "assets/images/ce/sh/sh-968-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-968-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-968-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-968-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3150, unit: "per person", range: "¥3150 / person" },
@@ -17564,7 +17564,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-969", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Suzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-969-1.jpg", "assets/images/ce/sh/sh-969-2.jpg", "assets/images/ce/sh/sh-969-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-969-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-969-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-969-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4200, unit: "per person", range: "¥4200 / person" },
@@ -17576,7 +17576,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-970", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Suzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-970-1.jpg", "assets/images/ce/sh/sh-970-2.jpg", "assets/images/ce/sh/sh-970-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-970-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-970-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-970-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2030, unit: "per person", range: "¥2030 / person" },
@@ -17588,7 +17588,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-971", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-971-1.jpg", "assets/images/ce/sh/sh-971-2.jpg", "assets/images/ce/sh/sh-971-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-971-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-971-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-971-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2440, unit: "per person", range: "¥2440 / person" },
@@ -17600,7 +17600,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-972", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Suzhou & Wuxi & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-972-1.jpg", "assets/images/ce/sh/sh-972-2.jpg", "assets/images/ce/sh/sh-972-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-972-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-972-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-972-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 6460, unit: "per person", range: "¥6460 / person" },
@@ -17612,7 +17612,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-973", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Hangzhou",
-    images: ["assets/images/ce/sh/sh-973-1.jpg", "assets/images/ce/sh/sh-973-2.jpg", "assets/images/ce/sh/sh-973-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-973-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-973-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-973-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 5930, unit: "per person", range: "¥5930 / person" },
@@ -17624,7 +17624,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-974", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Hangzhou & Disney Resort",
-    images: ["assets/images/ce/sh/sh-974-1.jpg", "assets/images/ce/sh/sh-974-2.jpg", "assets/images/ce/sh/sh-974-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-974-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-974-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-974-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 6280, unit: "per person", range: "¥6280 / person" },
@@ -17636,7 +17636,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-975", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Hangzhou & Suzhou & Disney Resort",
-    images: ["assets/images/ce/sh/sh-975-1.jpg", "assets/images/ce/sh/sh-975-2.jpg", "assets/images/ce/sh/sh-975-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-975-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-975-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-975-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6910, unit: "per person", range: "¥6910 / person" },
@@ -17648,7 +17648,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-976", subcat: "tour", name: "Shanghai 7-Day Small-Group Tour · Suzhou & Hangzhou & Wuzhen & Disney Resort",
-    images: ["assets/images/ce/sh/sh-976-1.jpg", "assets/images/ce/sh/sh-976-2.jpg", "assets/images/ce/sh/sh-976-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-976-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-976-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-976-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 10070, unit: "per person", range: "¥10070 / person" },
@@ -17660,7 +17660,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-977", subcat: "tour", name: "Shanghai 7-Day Small-Group Tour · Nanjing & Wuxi & Hangzhou & Wuzhen",
-    images: ["assets/images/ce/sh/sh-977-1.jpg", "assets/images/ce/sh/sh-977-2.jpg", "assets/images/ce/sh/sh-977-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-977-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-977-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-977-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 10880, unit: "per person", range: "¥10880 / person" },
@@ -17672,7 +17672,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-978", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Wuzhen & Suzhou",
-    images: ["assets/images/ce/sh/sh-978-1.jpg", "assets/images/ce/sh/sh-978-2.jpg", "assets/images/ce/sh/sh-978-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-978-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-978-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-978-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2240, unit: "per person", range: "¥2240 / person" },
@@ -17684,7 +17684,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-979", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-979-1.jpg", "assets/images/ce/sh/sh-979-2.jpg", "assets/images/ce/sh/sh-979-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-979-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-979-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-979-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 1930, unit: "per person", range: "¥1930 / person" },
@@ -17696,7 +17696,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-980", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Wuzhen & Suzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-980-1.jpg", "assets/images/ce/sh/sh-980-2.jpg", "assets/images/ce/sh/sh-980-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-980-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-980-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-980-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3300, unit: "per person", range: "¥3300 / person" },
@@ -17708,7 +17708,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-981", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-981-1.jpg", "assets/images/ce/sh/sh-981-2.jpg", "assets/images/ce/sh/sh-981-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-981-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-981-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-981-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1620, unit: "per person", range: "¥1620 / person" },
@@ -17720,7 +17720,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-982", subcat: "tour", name: "Shanghai 9-Day Guided Group Tour · Wuzhen & Suzhou & Wuxi & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-982-1.jpg", "assets/images/ce/sh/sh-982-2.jpg", "assets/images/ce/sh/sh-982-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-982-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-982-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-982-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "9 days", slot: "allday" },
     price: { fixed: 7500, unit: "per person", range: "¥7500 / person" },
@@ -17732,7 +17732,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-983", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour",
-    images: ["assets/images/ce/sh/sh-983-1.jpg", "assets/images/ce/sh/sh-983-2.jpg", "assets/images/ce/sh/sh-983-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-983-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-983-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-983-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4400, unit: "per person", range: "¥4400 / person" },
@@ -17745,7 +17745,7 @@ window.PRODUCTS = [
 ,
   {
     id: "SH-984", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Suzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-984-1.jpg", "assets/images/ce/sh/sh-984-2.jpg", "assets/images/ce/sh/sh-984-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-984-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-984-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-984-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3550, unit: "per person", range: "¥3550 / person" },
@@ -17757,7 +17757,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-985", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Hangzhou & Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-985-1.jpg", "assets/images/ce/sh/sh-985-2.jpg", "assets/images/ce/sh/sh-985-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-985-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-985-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-985-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3070, unit: "per person", range: "¥3070 / person" },
@@ -17769,7 +17769,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-986", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Wuzhen & Suzhou & Zhouzhuang",
-    images: ["assets/images/ce/sh/sh-986-1.jpg", "assets/images/ce/sh/sh-986-2.jpg", "assets/images/ce/sh/sh-986-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-986-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-986-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-986-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 1800, unit: "per person", range: "¥1800 / person" },
@@ -17781,7 +17781,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-987", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-987-1.jpg", "assets/images/ce/sh/sh-987-2.jpg", "assets/images/ce/sh/sh-987-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-987-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-987-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-987-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 1430, unit: "per person", range: "¥1430 / person" },
@@ -17793,7 +17793,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-988", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Suzhou & Zhouzhuang & Hangzhou",
-    images: ["assets/images/ce/sh/sh-988-1.jpg", "assets/images/ce/sh/sh-988-2.jpg", "assets/images/ce/sh/sh-988-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-988-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-988-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-988-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3580, unit: "per person", range: "¥3580 / person" },
@@ -17805,7 +17805,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-989", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Disney Resort · Route 989",
-    images: ["assets/images/ce/sh/sh-989-1.jpg", "assets/images/ce/sh/sh-989-2.jpg", "assets/images/ce/sh/sh-989-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-989-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-989-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-989-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2520, unit: "per person", range: "¥2520 / person" },
@@ -17817,7 +17817,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-990", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Suzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-990-1.jpg", "assets/images/ce/sh/sh-990-2.jpg", "assets/images/ce/sh/sh-990-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-990-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-990-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-990-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2000, unit: "per person", range: "¥2000 / person" },
@@ -17829,7 +17829,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-991", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Hangzhou & Suzhou",
-    images: ["assets/images/ce/sh/sh-991-1.jpg", "assets/images/ce/sh/sh-991-2.jpg", "assets/images/ce/sh/sh-991-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-991-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-991-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-991-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3000, unit: "per person", range: "¥3000 / person" },
@@ -17841,7 +17841,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-992", subcat: "tour", name: "Shanghai 4-Day Small-Group Tour",
-    images: ["assets/images/ce/sh/sh-992-1.jpg", "assets/images/ce/sh/sh-992-2.jpg", "assets/images/ce/sh/sh-992-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-992-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-992-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-992-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2430, unit: "per person", range: "¥2430 / person" },
@@ -17853,7 +17853,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-993", subcat: "tour", name: "Shanghai 5-Day Small-Group Tour · Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-993-1.jpg", "assets/images/ce/sh/sh-993-2.jpg", "assets/images/ce/sh/sh-993-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-993-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-993-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-993-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 4190, unit: "per person", range: "¥4190 / person" },
@@ -17865,7 +17865,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-994", subcat: "tour", name: "Shanghai 6-Day Small-Group Tour · Legoland Resort & Disney Resort & The Bund",
-    images: ["assets/images/ce/sh/sh-994-1.jpg", "assets/images/ce/sh/sh-994-2.jpg", "assets/images/ce/sh/sh-994-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-994-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-994-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-994-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 6120, unit: "per person", range: "¥6120 / person" },
@@ -17877,7 +17877,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-995", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-995-1.jpg", "assets/images/ce/sh/sh-995-2.jpg", "assets/images/ce/sh/sh-995-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-995-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-995-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-995-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 2300, unit: "per person", range: "¥2300 / person" },
@@ -17889,7 +17889,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-996", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Hangzhou & Wuzhen & Suzhou & Wuxi · Route 996",
-    images: ["assets/images/ce/sh/sh-996-1.jpg", "assets/images/ce/sh/sh-996-2.jpg", "assets/images/ce/sh/sh-996-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-996-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-996-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-996-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3660, unit: "per person", range: "¥3660 / person" },
@@ -17901,7 +17901,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-997", subcat: "tour", name: "Shanghai 4-Day Small-Group Tour · Disney Resort",
-    images: ["assets/images/ce/sh/sh-997-1.jpg", "assets/images/ce/sh/sh-997-2.jpg", "assets/images/ce/sh/sh-997-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-997-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-997-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-997-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 3320, unit: "per person", range: "¥3320 / person" },
@@ -17913,7 +17913,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-998", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Suzhou & Zhouzhuang & Wuxi",
-    images: ["assets/images/ce/sh/sh-998-1.jpg", "assets/images/ce/sh/sh-998-2.jpg", "assets/images/ce/sh/sh-998-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-998-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-998-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-998-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3840, unit: "per person", range: "¥3840 / person" },
@@ -17925,7 +17925,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-999", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Wuzhen & Hangzhou & Shaoxing",
-    images: ["assets/images/ce/sh/sh-999-1.jpg", "assets/images/ce/sh/sh-999-2.jpg", "assets/images/ce/sh/sh-999-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-999-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-999-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-999-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 2420, unit: "per person", range: "¥2420 / person" },
@@ -17937,7 +17937,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-1000", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Suzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-1000-1.jpg", "assets/images/ce/sh/sh-1000-2.jpg", "assets/images/ce/sh/sh-1000-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-1000-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-1000-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-1000-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3650, unit: "per person", range: "¥3650 / person" },
@@ -17949,7 +17949,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-1001", subcat: "tour", name: "Shanghai 4-Day Guided Group Tour · Zhouzhuang & Suzhou",
-    images: ["assets/images/ce/sh/sh-1001-1.jpg", "assets/images/ce/sh/sh-1001-2.jpg", "assets/images/ce/sh/sh-1001-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-1001-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-1001-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-1001-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "4 days", slot: "allday" },
     price: { fixed: 2040, unit: "per person", range: "¥2040 / person" },
@@ -17961,7 +17961,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-1002", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Suzhou & Zhouzhuang & Nanjing",
-    images: ["assets/images/ce/sh/sh-1002-1.jpg", "assets/images/ce/sh/sh-1002-2.jpg", "assets/images/ce/sh/sh-1002-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-1002-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-1002-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-1002-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 4580, unit: "per person", range: "¥4580 / person" },
@@ -17973,7 +17973,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-1003", subcat: "tour", name: "Shanghai 10-Day Guided Group Tour · Suzhou & Wuxi & Zhouzhuang & Hangzhou",
-    images: ["assets/images/ce/sh/sh-1003-1.jpg", "assets/images/ce/sh/sh-1003-2.jpg", "assets/images/ce/sh/sh-1003-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-1003-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-1003-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-1003-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "10 days", slot: "allday" },
     price: { fixed: 5850, unit: "per person", range: "¥5850 / person" },
@@ -17986,7 +17986,7 @@ window.PRODUCTS = [
 ,
   {
     id: "SH-1004", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Oriental Pearl Tower & Wuzhen & Hangzhou & West Lake",
-    images: ["assets/images/ce/sh/sh-1004-1.jpg", "assets/images/ce/sh/sh-1004-2.jpg", "assets/images/ce/sh/sh-1004-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-1004-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-1004-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-1004-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3350, unit: "per person", range: "¥3350 / person" },
@@ -17998,7 +17998,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-1005", subcat: "tour", name: "Shanghai 3-Day Guided Group Tour · Hangzhou & Suzhou",
-    images: ["assets/images/ce/sh/sh-1005-1.jpg", "assets/images/ce/sh/sh-1005-2.jpg", "assets/images/ce/sh/sh-1005-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-1005-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-1005-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-1005-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "3 days", slot: "allday" },
     price: { fixed: 1900, unit: "per person", range: "¥1900 / person" },
@@ -18010,7 +18010,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-1006", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Nanjing & Suzhou & Wuzhen & Hangzhou",
-    images: ["assets/images/ce/sh/sh-1006-1.jpg", "assets/images/ce/sh/sh-1006-2.jpg", "assets/images/ce/sh/sh-1006-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-1006-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-1006-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-1006-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5430, unit: "per person", range: "¥5430 / person" },
@@ -18022,7 +18022,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-1007", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Nanxun Old Town & Suzhou & Wuxi",
-    images: ["assets/images/ce/sh/sh-1007-1.jpg", "assets/images/ce/sh/sh-1007-2.jpg", "assets/images/ce/sh/sh-1007-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-1007-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-1007-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-1007-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3460, unit: "per person", range: "¥3460 / person" },
@@ -18034,7 +18034,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-1008", subcat: "tour", name: "Shanghai 5-Day Guided Group Tour · Suzhou & Wuxi & Yangzhou",
-    images: ["assets/images/ce/sh/sh-1008-1.jpg", "assets/images/ce/sh/sh-1008-2.jpg", "assets/images/ce/sh/sh-1008-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-1008-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-1008-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-1008-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "5 days", slot: "allday" },
     price: { fixed: 3700, unit: "per person", range: "¥3700 / person" },
@@ -18046,7 +18046,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-1009", subcat: "tour", name: "Shanghai 6-Day Guided Group Tour · Wuzhen & Hangzhou & Suzhou & Nanjing",
-    images: ["assets/images/ce/sh/sh-1009-1.jpg", "assets/images/ce/sh/sh-1009-2.jpg", "assets/images/ce/sh/sh-1009-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-1009-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-1009-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-1009-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "6 days", slot: "allday" },
     price: { fixed: 3990, unit: "per person", range: "¥3990 / person" },
@@ -18058,7 +18058,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-1010", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Wuzhen & Suzhou & Wuxi & Nanjing",
-    images: ["assets/images/ce/sh/sh-1010-1.jpg", "assets/images/ce/sh/sh-1010-2.jpg", "assets/images/ce/sh/sh-1010-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-1010-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-1010-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-1010-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 5210, unit: "per person", range: "¥5210 / person" },
@@ -18070,7 +18070,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-1011", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Hangzhou & Suzhou & Zhouzhuang & Wuxi",
-    images: ["assets/images/ce/sh/sh-1011-1.jpg", "assets/images/ce/sh/sh-1011-2.jpg", "assets/images/ce/sh/sh-1011-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-1011-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-1011-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-1011-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4090, unit: "per person", range: "¥4090 / person" },
@@ -18082,7 +18082,7 @@ window.PRODUCTS = [
   },
   {
     id: "SH-1012", subcat: "tour", name: "Shanghai 7-Day Guided Group Tour · Wuzhen & Suzhou & Zhouzhuang & Nanjing",
-    images: ["assets/images/ce/sh/sh-1012-1.jpg", "assets/images/ce/sh/sh-1012-2.jpg", "assets/images/ce/sh/sh-1012-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sh/sh-1012-1.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-1012-2.jpg", "https://jingweiyixing.com/jw-img/ce/sh/sh-1012-3.jpg"],
     city: "Shanghai", region: "Shanghai", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "7 days", slot: "allday" },
     price: { fixed: 4890, unit: "per person", range: "¥4890 / person" },
@@ -18251,7 +18251,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-21", subcat: "ticket", name: "Dujiangyan Irrigation Project Scenic Area Admission Ticket",
-    images: ["assets/images/ce/cd/cd-21-1.jpg", "assets/images/ce/cd/cd-21-2.jpg", "assets/images/ce/cd/cd-21-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/cd/cd-21-1.jpg", "https://jingweiyixing.com/jw-img/ce/cd/cd-21-2.jpg", "https://jingweiyixing.com/jw-img/ce/cd/cd-21-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 20, unit: "per person", range: "¥20 / person" },
@@ -18335,7 +18335,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-28", subcat: "tour", name: "Chengdu Xiling Snow Mountain Sightseeing Day Tour (Round Trip from Chengdu)",
-    images: ["assets/images/ce/cd/cd-28-1.jpg", "assets/images/ce/cd/cd-28-2.jpg", "assets/images/ce/cd/cd-28-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/cd/cd-28-1.jpg", "https://jingweiyixing.com/jw-img/ce/cd/cd-28-2.jpg", "https://jingweiyixing.com/jw-img/ce/cd/cd-28-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -18395,7 +18395,7 @@ window.PRODUCTS = [
   },
   {
     id: "CD-33", subcat: "show", name: "Dujiangyan & Panda Valley Day Tour in Chengdu + Sichuan Opera Performance",
-    images: ["assets/images/ce/cd/cd-33-1.jpg", "assets/images/ce/cd/cd-33-2.jpg", "assets/images/ce/cd/cd-33-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/cd/cd-33-1.jpg", "https://jingweiyixing.com/jw-img/ce/cd/cd-33-2.jpg", "https://jingweiyixing.com/jw-img/ce/cd/cd-33-3.jpg"],
     city: "Chengdu", region: "Chengdu", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -19019,7 +19019,7 @@ window.PRODUCTS = [
   },
   {
     id: "GZ-17", subcat: "ticket", name: "Canton Tower (Guangzhou Tower) Observation Deck Ticket",
-    images: ["assets/images/ce/gz/gz-17-1.jpg", "assets/images/ce/gz/gz-17-2.jpg", "assets/images/ce/gz/gz-17-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/gz/gz-17-1.jpg", "https://jingweiyixing.com/jw-img/ce/gz/gz-17-2.jpg", "https://jingweiyixing.com/jw-img/ce/gz/gz-17-3.jpg"],
     city: "Guangzhou", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 220, unit: "per person", range: "¥220 / person" },
@@ -20243,7 +20243,7 @@ window.PRODUCTS = [
   },
   {
     id: "SZ-32", subcat: "dining", name: "Huaqiangbei Electronics Market & Dongmen Old Street Private Half-Day Tour (Includes Local Stories)",
-    images: ["assets/images/ce/sz/sz-32-1.jpg", "assets/images/ce/sz/sz-32-2.jpg", "assets/images/ce/sz/sz-32-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/sz/sz-32-1.jpg", "https://jingweiyixing.com/jw-img/ce/sz/sz-32-2.jpg", "https://jingweiyixing.com/jw-img/ce/sz/sz-32-3.jpg"],
     city: "Shenzhen", region: "Guangzhou & Shenzhen", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Half day", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -20423,7 +20423,7 @@ window.PRODUCTS = [
   },
   {
     id: "XA-10", subcat: "show", name: "Xi'an Daming Palace Banquet (Immersive Tang Dynasty Feast & Performance)",
-    images: ["assets/images/ce/xa/xa-10-1.jpg", "assets/images/ce/xa/xa-10-2.jpg", "assets/images/ce/xa/xa-10-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/xa/xa-10-1.jpg", "https://jingweiyixing.com/jw-img/ce/xa/xa-10-2.jpg", "https://jingweiyixing.com/jw-img/ce/xa/xa-10-3.jpg"],
     city: "Xi'an", region: "Xi'an", country: "China", cat: "attraction",
     tags: { stars: 5, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: 270, unit: "per person", range: "¥270 / person" },
@@ -26654,7 +26654,7 @@ window.PRODUCTS = [
   },
   {
     id: "GL-67", subcat: "tour", name: "Guilin Li River & Longji Terraces 2-Day Small Group Tour",
-    images: ["assets/images/ce/gl/gl-67-1.jpg", "assets/images/ce/gl/gl-67-2.jpg", "assets/images/ce/gl/gl-67-3.jpg"],
+    images: ["assets/images/ce/gl/gl-67-1.jpg", "https://jingweiyixing.com/jw-img/ce/gl/gl-67-2.jpg", "https://jingweiyixing.com/jw-img/ce/gl/gl-67-3.jpg"],
     city: "Guilin", region: "Guilin & Yangshuo", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "2 days", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27471,7 +27471,7 @@ window.PRODUCTS = [
   },
   {
     id: "CQ-82", subcat: "tour", name: "Chongqing City Private Car Charter for One Day",
-    images: ["assets/images/ce/cq/cq-82-1.jpg", "assets/images/ce/cq/cq-82-2.jpg", "assets/images/ce/cq/cq-82-3.jpg"],
+    images: ["assets/images/ce/cq/cq-82-1.jpg", "https://jingweiyixing.com/jw-img/ce/cq/cq-82-2.jpg", "assets/images/ce/cq/cq-82-3.jpg"],
     city: "Chongqing", region: "Chongqing", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
@@ -27909,7 +27909,7 @@ window.PRODUCTS = [
 ,
   {
     id: "ZJJ-64", subcat: "tour", name: "Zhangjiajie Museum · 72 Wonders Tower & Dayong Ancient Town City Tour",
-    images: ["assets/images/ce/zjj/zjj-64-1.jpg", "assets/images/ce/zjj/zjj-64-2.jpg", "assets/images/ce/zjj/zjj-64-3.jpg"],
+    images: ["https://jingweiyixing.com/jw-img/ce/zjj/zjj-64-1.jpg", "https://jingweiyixing.com/jw-img/ce/zjj/zjj-64-2.jpg", "https://jingweiyixing.com/jw-img/ce/zjj/zjj-64-3.jpg"],
     city: "Zhangjiajie", region: "Zhangjiajie", country: "China", cat: "attraction",
     tags: { stars: null, age: "all", dur: "Flexible", slot: "allday" },
     price: { fixed: null, unit: "per person", range: "" },
